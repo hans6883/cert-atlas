@@ -1,112 +1,79 @@
 {
   "exam_id": "icc-e1-electrical",
-  "exam_name": "ICC E1 Electrical Inspector",
+  "exam_name": "Residential Electrical Inspector - E1",
   "exam_code": "E1",
   "certifying_body": "ICC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-  "passing_score": 75,
-  "passing_score_scale": "Percentage (75% passing for all ICC exams)",
+  "source_url": "https://www.iccsafe.org/certification-exam-catalog/",
   "total_questions": 60,
-  "question_types": [
-    "Multiple Choice"
-  ],
-  "exam_format": "Computer-based at Pearson VUE or ICC testing sites",
   "duration_minutes": 120,
-  "exam_price_usd": 174.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": null,
-  "testing_centers": [
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/icc",
-      "notes": "Computer-based testing at Pearson VUE testing centers nationwide. Schedule at home.pearsonvue.com/icc."
-    },
-    {
-      "provider": "ICC Authorized Testing Sites",
-      "scheduling_url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-      "notes": "Select ICC exams also available at ICC-authorized proctoring sites."
-    }
-  ],
-  "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Computer-based exams administered at Pearson VUE testing centers or ICC-authorized sites. No personal reference materials permitted during the exam. Certain ICC exams are open-book (code book allowed) — verify for specific exam. Candidates must present valid photo ID at the testing center.",
-  "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "ICC certifications are valid for 3 years. Renewal requires 45 continuing education units (CEUs) within the 3-year period. CEUs can be earned through ICC-approved courses, seminars, and events. Renew through your ICC member account at iccsafe.org.",
-  "continuing_education_units": 45,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": {
-    "waiting_period_days": null,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "Retake policies set by ICC; contact ICC or check the candidate handbook for current waiting period and attempt limits per exam."
-  },
   "domains": [
     {
       "id": "1",
-      "name": "National Electrical Code (NEC)",
-      "weight_percent": null,
-      "objectives": []
+      "name": "General Requirements",
+      "weight_percent": 10.0,
+      "objectives": [
+        "Project Administration (1%)",
+        "Public Information and Legal (1%)",
+        "Electrical Theory (2%)",
+        "Clearances and Guarding (2%)",
+        "Connections and Splices (2%)",
+        "Conductors (2%)"
+      ]
     },
     {
       "id": "2",
-      "name": "Electrical System Inspection Procedures",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Services",
+      "weight_percent": 17.0,
+      "objectives": [
+        "Service Size and Rating (8%)",
+        "Service Grounding and Bonding (9%)"
+      ]
     },
     {
       "id": "3",
-      "name": "Wiring Methods and Materials",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Branch Circuit and Feeder Requirements",
+      "weight_percent": 28.0,
+      "objectives": [
+        "Feeders (5%)",
+        "Branch Circuit and Feeder Calculations (6%)",
+        "Branch Circuit Ratings and Overcurrent Protection (7%)",
+        "Required Branch Circuits (5%)",
+        "Panelboards (5%)"
+      ]
     },
     {
       "id": "4",
-      "name": "Overcurrent Protection and Grounding",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Wiring Methods and Power and Lighting Distribution",
+      "weight_percent": 21.0,
+      "objectives": [
+        "Installation Methods (4%)",
+        "Branch Circuits Required Outlets (4%)",
+        "Branch Circuits – GFCI (4%)",
+        "Boxes and Enclosures (3%)",
+        "Equipment Grounding (3%)",
+        "Flexible Cords (2%)",
+        "Class 2 Circuits (1%)"
+      ]
     },
     {
       "id": "5",
-      "name": "Service Equipment and Panels",
-      "weight_percent": null,
-      "objectives": []
-    }
-  ],
-  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/e1_content.pdf",
-  "official_study_resources": [
-    {
-      "resource_type": "study_guide",
-      "title": "ICC Certification Exam Study Companions",
-      "url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-      "provider": "ICC",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "ICC publishes official study companions for each exam. Check iccsafe.org for current titles and pricing."
+      "name": "Devices, Lighting Fixtures, and Appliances",
+      "weight_percent": 19.0,
+      "objectives": [
+        "Switches and Receptacles (6%)",
+        "Light Fixtures (4%)",
+        "Appliances (5%)",
+        "Heating and Cooling Equipment (4%)"
+      ]
     },
     {
-      "resource_type": "practice_exam",
-      "title": "ICC Online Practice Exams",
-      "url": "https://www.iccsafe.org/professional-development/",
-      "provider": "ICC",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "ICC offers online practice exams; pricing varies by exam."
+      "id": "6",
+      "name": "Swimming Pools and Similar Installations",
+      "weight_percent": 5.0,
+      "objectives": [
+        "Swimming Pool Wiring (5%)"
+      ]
     }
-  ],
-  "aliases": [
-    "building electrical inspector",
-    "e1",
-    "icc e1",
-    "icc e1 electrical inspector",
-    "icc electrical inspector",
-    "icc-e1-electrical"
   ],
   "practice_url": "https://quizforge.ai/tests/icc-e1-electrical",
   "credential": {
@@ -115,5 +82,6 @@
     "examination": true,
     "verified_at": "2026-09-20T08:02:21Z",
     "evidence_url": "https://www.iccsafe.org/professional-development/icc-iaei-electrical-inspector-joint-certification-program/"
-  }
+  },
+  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/e1_content.pdf"
 }

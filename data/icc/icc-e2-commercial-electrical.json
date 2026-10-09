@@ -1,112 +1,96 @@
 {
   "exam_id": "icc-e2-commercial-electrical",
-  "exam_name": "ICC E2 Commercial Electrical Inspector",
+  "exam_name": "Commercial Electrical Inspector - E2",
   "exam_code": "E2",
   "certifying_body": "ICC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-  "passing_score": 75,
-  "passing_score_scale": "Percentage (75% passing for all ICC exams)",
+  "source_url": "https://www.iccsafe.org/certification-exam-catalog/",
   "total_questions": 80,
-  "question_types": [
-    "Multiple Choice"
-  ],
-  "exam_format": "Computer-based at Pearson VUE or ICC testing sites",
-  "duration_minutes": 150,
-  "exam_price_usd": 174.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": null,
-  "testing_centers": [
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/icc",
-      "notes": "Computer-based testing at Pearson VUE testing centers nationwide. Schedule at home.pearsonvue.com/icc."
-    },
-    {
-      "provider": "ICC Authorized Testing Sites",
-      "scheduling_url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-      "notes": "Select ICC exams also available at ICC-authorized proctoring sites."
-    }
-  ],
-  "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Computer-based exams administered at Pearson VUE testing centers or ICC-authorized sites. No personal reference materials permitted during the exam. Certain ICC exams are open-book (code book allowed) — verify for specific exam. Candidates must present valid photo ID at the testing center.",
-  "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "ICC certifications are valid for 3 years. Renewal requires 45 continuing education units (CEUs) within the 3-year period. CEUs can be earned through ICC-approved courses, seminars, and events. Renew through your ICC member account at iccsafe.org.",
-  "continuing_education_units": 45,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": {
-    "waiting_period_days": null,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "Retake policies set by ICC; contact ICC or check the candidate handbook for current waiting period and attempt limits per exam."
-  },
+  "duration_minutes": 210,
   "domains": [
     {
       "id": "1",
-      "name": "National Electrical Code (NEC) — Commercial Applications",
-      "weight_percent": null,
-      "objectives": []
+      "name": "General Requirements",
+      "weight_percent": 10.0,
+      "objectives": [
+        "Plan Reading (3%)",
+        "Code Terminology and Communication (2%)",
+        "Conductors (5%)"
+      ]
     },
     {
       "id": "2",
-      "name": "Commercial Electrical Inspection Procedures",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Services",
+      "weight_percent": 17.0,
+      "objectives": [
+        "Service Size, Rating, and Installations (8%)",
+        "Service and Feeder Grounding and Bonding (9%)"
+      ]
     },
     {
       "id": "3",
-      "name": "Special Occupancies and Equipment",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Branch Circuit and Feeder Requirements",
+      "weight_percent": 19.0,
+      "objectives": [
+        "Branch Circuit and Feeder Installation (5%)",
+        "Branch Circuit and Feeder Calculations (4%)",
+        "Branch Circuit Ratings and Overcurrent Protection (5%)",
+        "Equipment Grounding and Bonding (5%)"
+      ]
     },
     {
       "id": "4",
-      "name": "Emergency and Standby Power Systems",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Wiring Methods and Distribution Systems",
+      "weight_percent": 19.0,
+      "objectives": [
+        "Branch Circuit Required Outlets (3%)",
+        "Boxes, Enclosures, and Conduit Bodies (5%)",
+        "Panelboards and Swtichboards (6%)",
+        "Raceways, Cable, and Bus Ducts (3%)",
+        "Flexible Cords and Fixture Wires (2%)"
+      ]
     },
     {
       "id": "5",
-      "name": "Hazardous Locations",
-      "weight_percent": null,
-      "objectives": []
-    }
-  ],
-  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/safety_profexams/E2_content.pdf",
-  "official_study_resources": [
-    {
-      "resource_type": "study_guide",
-      "title": "ICC Certification Exam Study Companions",
-      "url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-      "provider": "ICC",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "ICC publishes official study companions for each exam. Check iccsafe.org for current titles and pricing."
+      "name": "General Use Equipment",
+      "weight_percent": 12.0,
+      "objectives": [
+        "General Use Equipment (3%)",
+        "General Use Equipment and Other Appliances (3%)",
+        "Motors and Controllers (3%)",
+        "Transformers, Generators, and Miscellaneous Equipment (3%)"
+      ]
     },
     {
-      "resource_type": "practice_exam",
-      "title": "ICC Online Practice Exams",
-      "url": "https://www.iccsafe.org/professional-development/",
-      "provider": "ICC",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "ICC offers online practice exams; pricing varies by exam."
+      "id": "6",
+      "name": "Special Occupancies",
+      "weight_percent": 9.0,
+      "objectives": [
+        "Hazardous Locations (3%)",
+        "Health Care Facilities (2%)",
+        "Miscellaneous Other Special Occupancies (1%)",
+        "Commercial Garages, Gas Stations, and Bulk Stations (3%)"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Special Equipment",
+      "weight_percent": 7.0,
+      "objectives": [
+        "Swimming Pools, Fountains, and Similar Installations (4%)",
+        "Miscellaneous Special Equipment (3%)"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Special Systems",
+      "weight_percent": 7.0,
+      "objectives": [
+        "Emergency Systems (2%)",
+        "Signaling Systems (2%)",
+        "Fire Alarm Systems (2%)",
+        "Communication Systems (1%)"
+      ]
     }
-  ],
-  "aliases": [
-    "commercial electrical inspector",
-    "e2",
-    "icc commercial electrical",
-    "icc e2",
-    "icc e2 commercial electrical inspector",
-    "icc-e2-commercial-electrical"
   ],
   "practice_url": "https://quizforge.ai/tests/icc-e2-commercial-electrical",
   "lifecycle": {
@@ -121,5 +105,6 @@
     "examination": true,
     "verified_at": "2026-09-20T00:23:51Z",
     "evidence_url": "https://www.iccsafe.org/professional-development/icc-iaei-electrical-inspector-joint-certification-program/"
-  }
+  },
+  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/safety_profexams/E2_content.pdf"
 }

@@ -1,112 +1,106 @@
 {
   "exam_id": "icc-b2-residential",
-  "exam_name": "ICC B2 Residential Building Inspector",
-  "exam_code": "B2",
+  "exam_name": "Residential Building Inspector - B1",
+  "exam_code": "B1",
   "certifying_body": "ICC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-  "passing_score": 75,
-  "passing_score_scale": "Percentage (75% passing for all ICC exams)",
+  "source_url": "https://www.iccsafe.org/certification-exam-catalog/",
   "total_questions": 60,
-  "question_types": [
-    "Multiple Choice"
-  ],
-  "exam_format": "Computer-based at Pearson VUE or ICC testing sites",
   "duration_minutes": 120,
-  "exam_price_usd": 174.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": null,
-  "testing_centers": [
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/icc",
-      "notes": "Computer-based testing at Pearson VUE testing centers nationwide. Schedule at home.pearsonvue.com/icc."
-    },
-    {
-      "provider": "ICC Authorized Testing Sites",
-      "scheduling_url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-      "notes": "Select ICC exams also available at ICC-authorized proctoring sites."
-    }
-  ],
-  "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Computer-based exams administered at Pearson VUE testing centers or ICC-authorized sites. No personal reference materials permitted during the exam. Certain ICC exams are open-book (code book allowed) — verify for specific exam. Candidates must present valid photo ID at the testing center.",
-  "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "ICC certifications are valid for 3 years. Renewal requires 45 continuing education units (CEUs) within the 3-year period. CEUs can be earned through ICC-approved courses, seminars, and events. Renew through your ICC member account at iccsafe.org.",
-  "continuing_education_units": 45,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": {
-    "waiting_period_days": null,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "Retake policies set by ICC; contact ICC or check the candidate handbook for current waiting period and attempt limits per exam."
-  },
   "domains": [
     {
       "id": "1",
-      "name": "Building Codes and Ordinances",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Code Administration",
+      "weight_percent": 4.0,
+      "objectives": [
+        "Project Administration (2%)",
+        "Public Information and Legal (2%)"
+      ]
     },
     {
       "id": "2",
-      "name": "Residential Construction Inspection",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Building Planning",
+      "weight_percent": 8.0,
+      "objectives": [
+        "Unit Separation (3%)",
+        "Building Location (3%)",
+        "Room and Opening Dimensions (2%)"
+      ]
     },
     {
       "id": "3",
-      "name": "Structural Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Footings and Foundations",
+      "weight_percent": 16.0,
+      "objectives": [
+        "Footings (5%)",
+        "Stepped Footings and Special Foundations (3%)",
+        "Columns and Piers (3%)",
+        "Site Preparations, Foundations, and Basement Walls (5%)"
+      ]
     },
     {
       "id": "4",
-      "name": "Life Safety and Fire Protection",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Floor Construction",
+      "weight_percent": 14.0,
+      "objectives": [
+        "Lumber Quality – Floors (3%)",
+        "Floor Joist Framing (3%)",
+        "Concrete Slab Inspection (2%)",
+        "Subflooring and Decking (2%)",
+        "Crawl Spaces (2%)",
+        "Draftstops (2%)"
+      ]
     },
     {
       "id": "5",
-      "name": "Accessibility Requirements (ADA)",
-      "weight_percent": null,
-      "objectives": []
-    }
-  ],
-  "official_objectives_url": null,
-  "official_study_resources": [
-    {
-      "resource_type": "study_guide",
-      "title": "ICC Certification Exam Study Companions",
-      "url": "https://www.iccsafe.org/professional-development/certifications-and-testing/",
-      "provider": "ICC",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "ICC publishes official study companions for each exam. Check iccsafe.org for current titles and pricing."
+      "name": "Wall Construction and Coverings",
+      "weight_percent": 27.0,
+      "objectives": [
+        "Lumber Quality – Walls (4%)",
+        "Wood Framing – Walls (4%)",
+        "Header Spans (2%)",
+        "Steel Framing (2%)",
+        "Fireblocking (2%)",
+        "Masonry Materials and Placement (2%)",
+        "Concrete Wall Inspection (2%)",
+        "Braced Wall Panels (2%)",
+        "Interior Coverings (2%)",
+        "Exterior Sheathing, Veneers, and Weather-Resistant Coverings (3%)",
+        "Exterior Plaster, Stucco, and Lath (2%)"
+      ]
     },
     {
-      "resource_type": "practice_exam",
-      "title": "ICC Online Practice Exams",
-      "url": "https://www.iccsafe.org/professional-development/",
-      "provider": "ICC",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "ICC offers online practice exams; pricing varies by exam."
+      "id": "6",
+      "name": "Roof/Ceiling Construction",
+      "weight_percent": 14.0,
+      "objectives": [
+        "Roof/Ceiling Insulation and Vapor Barriers (2%)",
+        "Attics/Ceiling (2%)",
+        "Roof Framing (4%)",
+        "Roof Sheathing (2%)",
+        "Roofs and Roof Coverings and Reroofing (2%)",
+        "Fireplaces and Chimneys (2%)"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Public Safety and Special Construction",
+      "weight_percent": 17.0,
+      "objectives": [
+        "Means of Egress (4%)",
+        "Exit Stairways and Ramps (3%)",
+        "Exterior Construction (3%)",
+        "Smoke Detectors (2%)",
+        "Flamespread of Insulation and Finishes (2%)",
+        "Safety Glazing (3%)"
+      ]
     }
   ],
-  "aliases": [
-    "b2",
-    "icc b2",
-    "icc b2 residential building inspector",
-    "icc residential inspector",
-    "icc-b2-residential",
-    "residential building inspector"
-  ],
-  "practice_url": "https://quizforge.ai/?q=ICC%20B2%20Residential%20Building%20Inspector"
+  "practice_url": "https://quizforge.ai/?q=Residential%20Building%20Inspector%20-%20B1",
+  "credential": {
+    "type": "certification",
+    "label": "certification examination",
+    "examination": true,
+    "verified_at": "2026-10-09T18:05:21Z",
+    "evidence_url": "https://www.iccsafe.org/certification-exam-catalog/"
+  }
 }
