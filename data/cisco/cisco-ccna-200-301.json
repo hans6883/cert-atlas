@@ -3,22 +3,21 @@
   "exam_name": "CCNA",
   "exam_code": "200-301",
   "certifying_body": "Cisco",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.cisco.com/c/en/us/training-events/training-certifications/exams/current-list/ccna-200-301.html",
+  "certification_name": "Cisco Certified Network Associate (CCNA)",
+  "version": "200-301 CCNA v1.1",
+  "source_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "Grading is pass/fail and results are available online within 48 hours",
   "total_questions": 100,
   "question_types": [
-    "Multiple Choice",
-    "Drag and Drop",
-    "Fill in the Blank",
-    "Testlet"
+    "performance-based questions",
+    "multiple choice",
+    "drag-and-drop"
   ],
-  "exam_format": "Linear",
+  "exam_format": "secure, proctored environment",
   "duration_minutes": 120,
-  "exam_price_usd": 330.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 300,
+  "exam_price_notes": "The cost to take the CCNA exam (200-301 CCNA) is $300 USD or you can use Cisco Learning Credits.",
   "voucher_url": null,
   "exam_registration_url": "https://home.pearsonvue.com/cisco",
   "testing_centers": [
@@ -33,70 +32,400 @@
   "exam_rules": "No notes, books, or electronic devices. Scratch paper or whiteboard provided. No breaks for most exams; timer continues during any unscheduled break.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn Continuing Education (CE) credits, pass any Associate or higher exam, pass any technology core exam, or pass a Professional or Specialist exam. Credits tracked on cisco.com.",
+  "renewal_options": "You can renew with Continuing Education credits or retake exams before they expire.",
   "continuing_education_units": 30,
   "available_languages": [
     "English",
-    "Japanese",
-    "Simplified Chinese"
+    "Japanese"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "The CCNA certification is designed for entry-to-mid-level IT professionals who want to specialize in networking, security, or automation.",
+  "recommended_experience": "The CCNA certification is designed as a starting point and assumes you have little to no networking knowledge.",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 5,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "5-day waiting period before retaking the same exam. After 3 failed attempts, 180-day waiting period. No limit on total attempts."
+    "notes": "If you need to retake the exam, you must wait five calendar days after your previous attempt."
   },
   "domains": [
     {
       "id": "1.0",
       "name": "Network Fundamentals",
       "weight_percent": 20.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the role and function of network components",
+          "sub_objectives": [
+            "Routers",
+            "Layer 2 and Layer 3 switches",
+            "Next-generation firewalls and IPS",
+            "Access points",
+            "Controllers",
+            "Endpoints",
+            "Servers",
+            "PoE"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe characteristics of network topology architectures",
+          "sub_objectives": [
+            "Two-tier",
+            "Three-tier",
+            "Spine-leaf",
+            "WAN",
+            "Small office/home office (SOHO)",
+            "On-premises and cloud"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compare physical interface and cabling types",
+          "sub_objectives": [
+            "Single-mode fiber, multimode fiber, copper",
+            "Connections (Ethernet shared media and point-to-point)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify interface and cable issues (collisions, errors, mismatch duplex, and/or speed)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare TCP to UDP",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify IPv4 addressing and subnetting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe private IPv4 addressing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify IPv6 addressing and prefix",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe IPv6 address types",
+          "sub_objectives": [
+            "Unicast (global, unique local, and link local)",
+            "Anycast",
+            "Multicast",
+            "Modified EUI 64"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Verify IP parameters for Client OS (Windows, Mac OS, Linux)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe wireless principles",
+          "sub_objectives": [
+            "Nonoverlapping Wi-Fi channels",
+            "SSID",
+            "RF",
+            "Encryption"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain virtualization fundamentals (server virtualization, containers, and VRFs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe switching concepts",
+          "sub_objectives": [
+            "MAC learning and aging",
+            "Frame switching",
+            "Frame flooding",
+            "MAC address table"
+          ]
+        }
+      ]
     },
     {
       "id": "2.0",
       "name": "Network Access",
       "weight_percent": 20.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure and verify VLANs (normal range) spanning multiple switches",
+          "sub_objectives": [
+            "Access ports (data and voice)",
+            "Default VLAN",
+            "InterVLAN connectivity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure and verify interswitch connectivity",
+          "sub_objectives": [
+            "Trunk ports",
+            "802.1Q",
+            "Native VLAN"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure and verify Layer 2 discovery protocols (Cisco Discovery Protocol and LLDP)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify (Layer 2/Layer 3) EtherChannel (LACP)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret basic operations of Rapid PVST+ Spanning Tree Protocol",
+          "sub_objectives": [
+            "Root port, root bridge (primary/secondary), and other port names",
+            "Port states and roles",
+            "PortFast",
+            "Root guard, loop guard, BPDU filter, and BPDU guard"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe Cisco Wireless Architectures and AP modes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe physical infrastructure connections of WLAN components (AP, WLC, access/trunk ports, and LAG)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe network device management access (Telnet, SSH, HTTP, HTTPS, console, TACACS+/RADIUS, and cloud managed)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret the wireless LAN GUI configuration for client connectivity, such as WLAN creation, security settings, QoS profiles, and advanced settings",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3.0",
       "name": "IP Connectivity",
       "weight_percent": 25.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Interpret the components of routing table",
+          "sub_objectives": [
+            "Routing protocol code",
+            "Prefix",
+            "Network mask",
+            "Next hop",
+            "Administrative distance",
+            "Metric",
+            "Gateway of last resort"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Determine how a router makes a forwarding decision by default",
+          "sub_objectives": [
+            "Longest prefix match",
+            "Administrative distance",
+            "Routing protocol metric"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure and verify IPv4 and IPv6 static routing",
+          "sub_objectives": [
+            "Default route",
+            "Network route",
+            "Host route",
+            "Floating static"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure and verify single area OSPFv2",
+          "sub_objectives": [
+            "Neighbor adjacencies",
+            "Point-to-point",
+            "Broadcast (DR/BDR selection)",
+            "Router ID"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose, functions, and concepts of first hop redundancy protocols",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4.0",
       "name": "IP Services",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure and verify inside source NAT using static and pools",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify NTP operating in a client and server mode",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the role of DHCP and DNS within the network",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the function of SNMP in network operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the use of syslog features, including facilities and severity levels",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify DHCP client and relay",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the forwarding per-hop behavior (PHB) for QoS such as classification, marking, queuing, congestion, policing, and shaping",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure network devices for remote access using SSH",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the capabilities and functions of TFTP/FTP in the network",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5.0",
       "name": "Security Fundamentals",
       "weight_percent": 15.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define key security concepts (threats, vulnerabilities, exploits, and mitigation techniques)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe security program elements (user awareness, training, and physical access control)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify device access control using local passwords",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe security password policy elements, such as management, complexity, and password alternatives (multifactor authentication, certificates, and biometrics)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe IPsec remote access and site-to-site VPNs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify access control lists",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify Layer 2 security features (DHCP snooping, dynamic ARP inspection, and port security)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare authentication, authorization, and accounting concepts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe wireless security protocols (WPA, WPA2, and WPA3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify WLAN within the GUI using WPA2 PSK",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6.0",
       "name": "Automation and Programmability",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain how automation impacts network management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare traditional networks with controller-based networking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe controller-based, software defined architecture (overlay, underlay, and fabric)",
+          "sub_objectives": [
+            "Separation of control plane and data plane",
+            "Northbound and Southbound APIs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain AI (generative and predictive) and machine learning in network operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe characteristics of REST-based APIs (authentication types, CRUD, HTTP verbs, and data encoding)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize the capabilities of configuration management mechanisms such as Ansible and Terraform",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize components of JSON-encoded data",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf",

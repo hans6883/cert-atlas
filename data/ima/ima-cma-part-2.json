@@ -1,19 +1,19 @@
 {
   "exam_id": "ima-cma-part-2",
   "exam_name": "CMA Exam Part 2 – Strategic Financial Management",
-  "exam_code": "CMA Part 2",
+  "exam_code": "Part 2",
   "certifying_body": "IMA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.imanet.org/cma-certification/cma-exam-overview",
+  "certification_name": "Certified Management Accountant",
+  "version": "Content Specification Outlines effective September 1, 2024",
+  "source_url": "https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf",
   "passing_score": 360,
   "passing_score_scale": "0-500 scaled score; 360 required to pass",
   "total_questions": 100,
   "question_types": [
-    "Multiple Choice",
-    "Essay"
+    "multiple-choice",
+    "essay"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based",
   "duration_minutes": 240,
   "exam_price_usd": 415.0,
   "exam_price_notes": "IMA member price $311. Non-member price $415. Both parts must be passed within 3 years.",
@@ -28,23 +28,36 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "One government-issued photo ID with your name, signature, and photograph. A second form of ID bearing your name and signature is recommended.",
-  "exam_rules": "Closed-book for MCQ section. Essays are open-book (access to a dictionary allowed). On-screen calculator provided. No personal calculators permitted. Scratch paper provided. Essays graded holistically by IMA-trained graders.",
+  "exam_rules": "All exam appointments must be scheduled at least 72 hours in advance of the exam date. Once you are registered, you must take the exam part during your assigned testing session.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Maintain active IMA membership and complete 30 hours of CPE per year (including 2 hours of ethics). Report CPE through IMA's online system.",
+  "renewal_options": "Once you have completed both parts of the CMA exam, you will be required to report 30 hours of CPE on an annual basis and a minimum of two hours must be in the field of ethics.",
   "continuing_education_units": 30,
   "available_languages": [
     "English",
     "Chinese",
     "Spanish"
   ],
-  "target_audience": null,
+  "target_audience": "Candidates for the CMA designation",
   "recommended_experience": null,
   "prerequisites": [
     {
+      "prerequisite_type": "other",
+      "description": "Active IMA membership",
+      "is_required": true,
+      "source_url": "https://www.imaglobal.org/certifications/cma/how-to"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "A bachelor's degree from an accredited college/university or a related professional certification",
+      "is_required": true,
+      "source_url": "https://www.imaglobal.org/certifications/cma/how-to"
+    },
+    {
       "prerequisite_type": "experience",
-      "description": "Same experience requirements as Part 1; both parts must be passed within 3 years of each other",
-      "is_required": true
+      "description": "Complete two continuous years of professional experience in management accounting or financial management. This requirement may be completed prior to or within seven years of passing the examination.",
+      "is_required": true,
+      "source_url": "https://www.imaglobal.org/certifications/cma/how-to"
     }
   ],
   "retake_policy": {
@@ -55,55 +68,246 @@
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Financial Statement Analysis",
       "weight_percent": 20.0,
-      "objectives": [],
-      "weight_min": 20.0,
-      "weight_max": 20.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Comparative financial statement analysis",
+          "sub_objectives": [
+            "Common size financial statements",
+            "Common base year financial statements",
+            "Financial trend analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Financial ratios",
+          "sub_objectives": [
+            "Liquidity",
+            "Leverage",
+            "Activity",
+            "Profitability",
+            "Market"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Profitability analysis",
+          "sub_objectives": [
+            "Income measurement analysis",
+            "Revenue analysis",
+            "Cost of sales analysis",
+            "Expense analysis",
+            "Variation analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Special issues",
+          "sub_objectives": [
+            "Impact of foreign exchange rate changes on financial statements",
+            "Effects of changing prices and inflation",
+            "Impact of changes in accounting treatment",
+            "Accounting and economic concepts of value and income",
+            "Earnings quality"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Corporate Finance",
       "weight_percent": 20.0,
-      "objectives": [],
-      "weight_min": 20.0,
-      "weight_max": 20.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Financial risk and return",
+          "sub_objectives": [
+            "Calculating return",
+            "Types of financial risk",
+            "Relationship between risk and return"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Long-term financial management",
+          "sub_objectives": [
+            "Term structure of interest rates",
+            "Types of financial instruments",
+            "Cost of capital",
+            "Valuation of financial instruments"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Raising capital",
+          "sub_objectives": [
+            "Financial markets",
+            "Financial institutions",
+            "Initial and secondary public offerings",
+            "Dividend policy and share repurchases",
+            "Lease financing",
+            "Debt financing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Working capital management",
+          "sub_objectives": [
+            "Net working capital",
+            "Cash management",
+            "Marketable securities management",
+            "Accounts receivable management",
+            "Inventory management",
+            "Types of short-term credit",
+            "Short-term credit management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Corporate restructuring",
+          "sub_objectives": [
+            "Mergers and acquisitions",
+            "Other forms of restructuring"
+          ]
+        },
+        {
+          "id": "",
+          "title": "International finance",
+          "sub_objectives": [
+            "Fixed, flexible, and floating exchange rates",
+            "Managing transaction exposure",
+            "Financing international trade"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Decision Analysis",
+      "id": "",
+      "name": "Business Decision Analysis",
       "weight_percent": 25.0,
-      "objectives": [],
-      "weight_min": 25.0,
-      "weight_max": 25.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cost/volume/profit analysis",
+          "sub_objectives": [
+            "Breakeven analysis",
+            "Profit performance and alternative operating levels",
+            "Analysis of multiple products"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Marginal analysis",
+          "sub_objectives": [
+            "Sunk costs, opportunity costs, and other related concepts",
+            "Marginal costs and marginal revenue",
+            "Special orders and pricing",
+            "Make vs. buy",
+            "Sell or process further",
+            "Add or drop a segment",
+            "Capacity considerations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pricing",
+          "sub_objectives": [
+            "Pricing methodologies",
+            "Target costing",
+            "Price elasticity of demand",
+            "Product life-cycle considerations",
+            "Market structure considerations"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Risk Management",
+      "id": "",
+      "name": "Enterprise Risk Management",
       "weight_percent": 10.0,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 10.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Enterprise risk",
+          "sub_objectives": [
+            "Types of risk",
+            "Risk identification and assessment",
+            "Risk mitigation strategies",
+            "Managing risk"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Investment Decisions",
+      "id": "",
+      "name": "Capital Investment Decisions",
       "weight_percent": 10.0,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 10.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Capital budgeting process",
+          "sub_objectives": [
+            "Stages of capital budgeting",
+            "Incremental cash flows",
+            "Income tax considerations",
+            "Evaluating uncertainty",
+            "Discount rates"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Capital investment analysis methods",
+          "sub_objectives": [
+            "Net present value (NPV)",
+            "Internal rate of return (IRR)",
+            "Payback",
+            "Comparison of investment analysis methods",
+            "Sensitivity analysis"
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
+      "id": "",
       "name": "Professional Ethics",
       "weight_percent": 15.0,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 15.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Business ethics",
+          "sub_objectives": [
+            "Ethical decision making",
+            "Types of business fraud"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Ethical considerations for management accounting and financial management professionals",
+          "sub_objectives": [
+            "The IMA Statement of Ethical Professional Practice",
+            "Fraud triangle",
+            "Evaluation and resolution of ethical issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Ethical considerations for the organization",
+          "sub_objectives": [
+            "Organizational factors and ethical culture",
+            "Ethical leadership",
+            "Legal compliance",
+            "Responsibility for ethical conduct",
+            "Sustainability and social responsibility",
+            "Data ethics"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",

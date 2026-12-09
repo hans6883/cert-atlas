@@ -3,21 +3,21 @@
   "exam_name": "ASQ Certified Six Sigma Green Belt (CSSGB)",
   "exam_code": "CSSGB",
   "certifying_body": "IASSC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://asq.org/cert/six-sigma-green-belt",
-  "passing_score": null,
-  "passing_score_scale": "Percentage (IASSC: 70% fixed; ASQ: scaled score per exam cycle)",
+  "certification_name": "ASQ Certified Six Sigma Green Belt (CSSGB)",
+  "version": "2022 ASQ CSSGB Body of Knowledge (BoK)",
+  "source_url": "https://asq.org/cert/resource/pdf/certification/cssgb-cert-insert.pdf",
+  "passing_score": 550,
+  "passing_score_scale": "Outcome is determined by the total raw score on the exam form. Passing points are adapted between published forms using pre-equating.",
   "total_questions": 110,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
-  "exam_format": "Linear (fixed-form, Pearson VUE or online proctored)",
-  "duration_minutes": 240,
-  "exam_price_usd": 388.0,
-  "exam_price_notes": null,
+  "exam_format": "Computer Delivered",
+  "duration_minutes": 258,
+  "exam_price_usd": 483,
+  "exam_price_notes": "ASQ Members Save $100 on Initial Examination Fee",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://asq.org/cert/six-sigma-green-belt",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -26,76 +26,293 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "IASSC exams: closed-book; no notes or reference materials permitted; calculator provided on-screen. ASQ exams: open-book; candidates may bring bound reference materials but no loose papers or electronic devices. Both: all candidates must accept the respective organization's Code of Ethics.",
+  "id_requirements": "You will be required to present one valid, government-issued photo ID with a signature (e.g., driver's license or passport).",
+  "exam_rules": "All ASQ exams are open book and all reference materials (including all forms of notes) must be bound and remain bound during the exam.",
   "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "IASSC: 3-year renewal cycle; no CEU/CPE required — renewal is knowledge-based via a renewal exam or by retaking the full exam. ASQ: 3-year recertification cycle requiring 18 Continuing Development Units (CDUs); or recertification by exam. Both organizations require active standing with their respective bodies.",
+  "renewal_required": false,
+  "renewal_options": "The Quality Inspector (CQI), Quality Improvement Associate (CQIA), Quality Process Analyst (CQPA), Quality Technician (CQT), Six Sigma Green Belt (CSSGB), and Six Sigma Yellow Belt (CSSYB) are lifetime certifications. They have no recertification requirements.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "This certification is ideal for professionals with at least three years of work experience who want to showcase their expertise in Six Sigma tools, data-driven problem-solving, and process optimization.",
+  "recommended_experience": "A Green Belt has at least three years of work experience and wants to demonstrate his or her knowledge of Six Sigma tools and processes.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "3 years of work experience in one or more areas of the CSSGB Body of Knowledge",
-      "is_required": false
+      "prerequisite_type": "experience",
+      "description": "The Six Sigma Green Belt certification requires three years of work experience in one or more areas of the Six Sigma Green Belt Body of Knowledge. Candidates must have worked in a full-time, paid role.",
+      "is_required": true,
+      "source_url": "https://asq.org/cert/resource/pdf/certification/ASQ-Certification-Candidate-Handbook.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "IASSC: no mandatory waiting period specified; standard retake fee applies. ASQ: retake available at next scheduled exam window; retake fee is the same as the initial exam fee."
+    "notes": "There is no limit to the number of times you may retake an exam. You will, however, be charged a retake fee each time. You must retake the exam within two years of your last attempt."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Overview and Leadership",
+      "id": "",
+      "name": "Overview: Six Sigma and the Organization",
+      "question_count": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Six Sigma and Organizational Goals",
+          "sub_objectives": [
+            "Value of Six Sigma",
+            "Organizational goals and Six Sigma projects",
+            "Organizational drivers and metrics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lean Principles in the Organization",
+          "sub_objectives": [
+            "Lean concepts",
+            "Value stream mapping"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Design for Six Sigma (DfSS) Methodologies",
+          "sub_objectives": [
+            "Road maps for DfSS",
+            "Basic failure mode and effects analysis (FMEA)",
+            "Design FMEA and process FMEA"
+          ]
+        }
+      ],
       "weight_percent": 11.0,
-      "objectives": [],
-      "weight_min": 11.0,
-      "weight_max": 11.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Define Phase",
+      "question_count": 20,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Project Identification",
+          "sub_objectives": [
+            "Project selection",
+            "Process elements",
+            "Benchmarking",
+            "Process input and outputs",
+            "Owners and stakeholders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Voice of the Customer (VoC)",
+          "sub_objectives": [
+            "Customer identification",
+            "Customer data",
+            "Customer requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Project Management Basics",
+          "sub_objectives": [
+            "Project methodology",
+            "Project charter",
+            "Project scope",
+            "Project metrics",
+            "Project planning tools",
+            "Project documentation",
+            "Project risk analysis and management",
+            "Project closure"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Management and Planning Tools",
+          "sub_objectives": [
+            "Define, select, and apply these tools: 1) affinity diagrams, 2) interrelationship digraphs, 3) tree diagrams, 4) prioritization matrices, 5) matrix diagrams, 6) process decision program charts (PDPC), 7) activity network diagrams, and 8) SWOT analysis. (Apply)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Business Results for Projects",
+          "sub_objectives": [
+            "Process performance",
+            "Communication"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Team Dynamics and Performance",
+          "sub_objectives": [
+            "Team stages and dynamics",
+            "Team roles and responsibilities",
+            "Team tools and decision-making concepts",
+            "Team Communication"
+          ]
+        }
+      ],
       "weight_percent": 20.0,
-      "objectives": [],
-      "weight_min": 20.0,
-      "weight_max": 20.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Measure Phase",
+      "question_count": 20,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Process Analysis and Documentation",
+          "sub_objectives": [
+            "Develop process maps and review written procedures, work instructions, and flowcharts to identify any gaps or areas of the process that are misaligned. (Create)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Probability and Statistics",
+          "sub_objectives": [
+            "Basic probability concepts",
+            "Central limit theorem"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Statistical Distributions",
+          "sub_objectives": [
+            "Define and describe various distributions as they apply to statistical process control and probability: normal, binomial, Poisson, chi square, Student’s t, and F. (Understand)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Collecting and Summarizing Data",
+          "sub_objectives": [
+            "Types of data and measurement scales",
+            "Sampling and data collection plans and methods",
+            "Descriptive statistics",
+            "Graphical methods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Measurement System Analysis (MSA)",
+          "sub_objectives": [
+            "Calculate, analyze, and interpret measurement system capability using gauge repeatability and reproducibility (GR&R) studies, measurement correlation, bias, linearity, percent agreement, and precision/tolerance (P/T). (Evaluate)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Process and Performance Capability",
+          "sub_objectives": [
+            "Process performance vs. process specifications",
+            "Process capability studies",
+            "Process capability (Cp, Cpk) and process performance (Pp, Ppk) indices",
+            "Short-term vs. long-term capability and sigma shift"
+          ]
+        }
+      ],
       "weight_percent": 20.0,
-      "objectives": [],
-      "weight_min": 20.0,
-      "weight_max": 20.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Analyze Phase",
+      "question_count": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Exploratory Data Analysis",
+          "sub_objectives": [
+            "Multi-vari studies",
+            "Correlation and linear regression"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hypothesis Testing",
+          "sub_objectives": [
+            "Basics",
+            "Tests for means, variances, and proportions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Additional Analysis Methods",
+          "sub_objectives": [
+            "Gap analysis",
+            "Root cause analysis"
+          ]
+        }
+      ],
       "weight_percent": 18.0,
-      "objectives": [],
-      "weight_min": 18.0,
-      "weight_max": 18.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Improve Phase",
+      "question_count": 16,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Design of Experiments (DoE)",
+          "sub_objectives": [
+            "Basic terms",
+            "DoE graphs and plots"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementation Planning",
+          "sub_objectives": [
+            "Apply implementation planning by using proof of concepts, try-storming, simulations, and pilot tests. (Apply)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lean Tools",
+          "sub_objectives": [
+            "Waste elimination",
+            "Cycle-time reduction",
+            "Kaizen and kaizen blitz"
+          ]
+        }
+      ],
       "weight_percent": 16.0,
-      "objectives": [],
-      "weight_min": 16.0,
-      "weight_max": 16.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
+      "id": "",
       "name": "Control Phase",
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Statistical Process Control (SPC)",
+          "sub_objectives": [
+            "SPC Basics",
+            "Rational subgrouping",
+            "Control charts"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sustain Improvements",
+          "sub_objectives": [
+            "Control plan",
+            "Document control",
+            "Training plans",
+            "Audits",
+            "Plan-do-check-act (PDCA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lean Tools for Process Control",
+          "sub_objectives": [
+            "Total productive maintenance (TPM)",
+            "Visual factory"
+          ]
+        }
+      ],
       "weight_percent": 15.0,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 15.0
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.asq.org/cert/resource/pdf/certification/2022-SSGB-BoK-Map.pdf",
