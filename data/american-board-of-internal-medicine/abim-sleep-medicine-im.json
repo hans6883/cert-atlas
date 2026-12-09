@@ -3,66 +3,477 @@
   "exam_name": "ABIM Sleep Medicine",
   "exam_code": null,
   "certifying_body": "American Board of Internal Medicine",
-  "version": null,
+  "version": "January 2026",
   "source_url": "https://www.abim.org/media/mhhjez5k/sleep-medicine-cert.pdf",
+  "passing_score_scale": "pass-fail",
   "total_questions": 240,
+  "question_types": [
+    "single-best-answer multiple-choice questions",
+    "multiple-choice questions"
+  ],
   "duration_minutes": 600,
+  "exam_price_notes": "The schedule of examination dates, examination fees and \npolicies regarding late applications and refunds may be found at \nwww.abim.org/certification/exam-information.aspx.",
+  "exam_registration_url": "https://www.abim.org/certification/becoming-certified-in-a-subspecialty/register-prepare-for-and-take-your-exam/sleep-medicine/",
+  "testing_centers": [
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "exam_rules": "bringing unauthorized items, \nincluding electronic devices (e.g., pagers, cell phones, tablets, \nPDAs, etc.), into the examination, failing to comply with time limits \nor instructions, talking or other disruptive behavior.",
+  "renewal_required": true,
+  "renewal_options": "Participation in MOC means that a physician is demonstrating \nthat s/he participates in certain continuing learning and education \nactivities.",
+  "target_audience": "The exam is designed to evaluate the knowledge, diagnostic reasoning, and clinical judgment \nskills expected of the certified sleep medicine specialist in the broad domain of the discipline.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "At the time of application, be previously certified by ABIM in internal medicine",
+      "is_required": true,
+      "source_url": "https://www.abim.org/certification/policies/internal-medicine-subspecialty-policies/sleep-medicine/"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "The Training Pathway for ABIM candidates requires satisfactory completion of 12 months of accredited full-time clinical sleep medicine fellowship training",
+      "is_required": true,
+      "source_url": "https://www.abim.org/certification/policies/internal-medicine-subspecialty-policies/sleep-medicine/"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Hold a valid, unrestricted and unchallenged license to practice medicine",
+      "is_required": true,
+      "source_url": "https://www.abim.org/certification/policies/internal-medicine-subspecialty-policies/sleep-medicine/"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "Normal Sleep and Variants",
       "weight_percent": 16.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sleep-wake mechanisms, neurophysiology",
+          "sub_objectives": [
+            "Circadian timing",
+            "Homeostatic sleep regulation",
+            "Non-rapid eye movement (NREM) sleep mechanism",
+            "REM sleep regulation",
+            "Wake neurophysiology"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other physiology",
+          "sub_objectives": [
+            "Gastrointestinal",
+            "Pulmonary",
+            "Endocrine",
+            "Cardiovascular"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Normal sleep",
+          "sub_objectives": [
+            "Infancy",
+            "Childhood",
+            "Adolescence",
+            "Adulthood",
+            "Elder years",
+            "Pregnancy",
+            "Menopause"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Effects of sleep deprivation",
+          "sub_objectives": [
+            "Neurocognitive function",
+            "Mood disturbances",
+            "Metabolic disturbances"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Scoring and staging",
+          "sub_objectives": [
+            "Staging and arousals",
+            "Respiratory events",
+            "Movement",
+            "Cardiac",
+            "Electroencephalogram (EEG) variant",
+            "Other scorable events"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Circadian Rhythm Sleep-Wake Disorders",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Circadian sleep disorders",
+          "sub_objectives": [
+            "Delayed sleep-wake phase disorder",
+            "Advanced sleep-wake phase disorder",
+            "Non-24-hour sleep-wake rhythm disorder (free-running circadian sleep disorder)",
+            "Irregular sleep-wake disorder",
+            "Shift work disorder"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Jet lag disorder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Circadian sleep-wake disorder not otherwise specified, including disruption related to behavior, medical conditions, or drugs or substances",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Insomnia",
       "weight_percent": 17.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Short-term insomnia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic insomnia in adults",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic insomnia in children",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Insomnia related to behavior, medical conditions, or drugs or substances, and isolated symptoms and normal variants associated with complaints of insomnia",
+          "sub_objectives": [
+            "Insomnia related to behavior, medical conditions, or drugs or substances",
+            "Isolated symptoms and normal variants associated with complaints of insomnia",
+            "Excessive time in bed",
+            "Short sleeper"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Central Disorders of Hypersomnia",
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Narcolepsy",
+          "sub_objectives": [
+            "Type 1 (with cataplexy)",
+            "Type 2 (without cataplexy)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Idiopathic hypersomnia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Kleine-Levin syndrome (periodic hypersomnia)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Insufficient sleep syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypersomnia due to medical disorders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypersomnia due to medications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypersomnia associated with psychiatric disorders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Long Sleeper",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Parasomnias",
       "weight_percent": 7.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "NREM-related parasomnias",
+          "sub_objectives": [
+            "Confusional arousals",
+            "Sleep walking",
+            "Sleep terrors",
+            "Sleep-related eating disorder"
+          ]
+        },
+        {
+          "id": "",
+          "title": "REM-related parasomnias",
+          "sub_objectives": [
+            "REM sleep behavior disorder",
+            "Recurrent isolated sleep paralysis",
+            "Nightmare disorder"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other parasomnias",
+          "sub_objectives": [
+            "Exploding head syndrome",
+            "Sleep-related hallucinations",
+            "Enuresis",
+            "Parasomnia due to medical disorders, medications, or substances or unspecified"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Isolated symptoms and normal variants",
+          "sub_objectives": [
+            "Sleep talking"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Sleep-Related Movements",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Restless legs syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Periodic limb movement",
+          "sub_objectives": [
+            "Periodic limb movements during sleep",
+            "Periodic limb movement disorder"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rhythmic movement disorder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sleep-related leg cramps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bruxism",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sleep myoclonus",
+          "sub_objectives": [
+            "Benign sleep myoclonus of infancy",
+            "Propriospinal myoclonus at sleep onset",
+            "Other-sleep-related movement disorders due to medical disorders, medications, or substances"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Isolated symptoms and normal variants",
+          "sub_objectives": [
+            "Excessive fragmentary myoclonus",
+            "Hypnagogic foot tremor and alternating leg muscle activation",
+            "Sleep starts (hypnic jerks)"
+          ]
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Sleep-Related Breathing Disorders",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Obstructive sleep apnea",
+          "sub_objectives": [
+            "Adult obstructive sleep apnea",
+            "Pediatric obstructive sleep apnea"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Central sleep apnea syndromes",
+          "sub_objectives": [
+            "Central sleep apnea with Cheyne-Stokes breathing",
+            "Central sleep apnea due to a medical disorder without Cheyne-Stokes breathing",
+            "Central sleep apnea due to high-altitude periodic breathing",
+            "Central sleep apnea due to medications or substances",
+            "Primary central sleep apnea",
+            "Primary central sleep apnea of infancy",
+            "Primary central sleep apnea of prematurity",
+            "Treatment-emergent central sleep apnea"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sleep-related hypoventilation disorders",
+          "sub_objectives": [
+            "Obesity-hypoventilation syndrome",
+            "Congenital central alveolar hypoventilation syndrome",
+            "Late-onset central hypoventilation with hypothalamic dysfunction",
+            "Idiopathic central alveolar hypoventilation",
+            "Sleep-related hypoventilation due to medications or substances",
+            "Sleep-related hypoventilation due to medical disorders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sleep-related hypoxemia disorder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Isolated symptoms and normal variants",
+          "sub_objectives": [
+            "Snoring",
+            "Catathrenia"
+          ]
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Sleep in Other Disorders",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Neurologic disorders",
+          "sub_objectives": [
+            "Neurodegenerative disorders",
+            "Synucleinopathies",
+            "Alzheimer’s disease",
+            "Fatal Familial Insomnia",
+            "Traumatic brain injury",
+            "Neuromuscular disorders",
+            "Cerebrovascular disorders",
+            "Sleep-related epilepsy and seizure disorders",
+            "Congenital disorders",
+            "Sleep-related headaches",
+            "Neurodevelopmental",
+            "Sleep-related laryngospasm"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychiatric disorders",
+          "sub_objectives": [
+            "Mood disorders",
+            "Psychotic disorders",
+            "Anxiety",
+            "Substance abuse"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other conditions and general topics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Other medical disorders",
+          "sub_objectives": [
+            "Genetic disorders",
+            "Endocrine disorders",
+            "Cardiac disorders",
+            "Pulmonary disorders",
+            "Gastrointestinal disorders",
+            "Hematologic disorders"
+          ]
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Instrumentation and Testing",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Electrical components",
+          "sub_objectives": [
+            "Sensors",
+            "Filters",
+            "Analog-to-digital (A-to-D) convertors",
+            "Display"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Technical aspects of sleep devices",
+          "sub_objectives": [
+            "Actigraphy",
+            "Positive airway pressure (PAP) and ventilatory support devices"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Electrical safety",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Artifacts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Study preparation and testing conditions",
+          "sub_objectives": [
+            "Polysomnography (PSG)",
+            "Multiple Sleep Latency Test (MSLT) and Maintenance of Wakefulness Test (MWT)",
+            "Home sleep apnea testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Epidemiology and screening",
+          "sub_objectives": [
+            "Statistics and testing characteristics",
+            "Questionnaires"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.abim.org/media/mhhjez5k/sleep-medicine-cert.pdf",
   "aliases": [
     "ABIM Sleep Medicine"
   ],
@@ -270,6 +681,5 @@
     "examination": true,
     "verified_at": "2026-09-18T20:09:58Z",
     "evidence_url": "https://www.abim.org/media/mhhjez5k/sleep-medicine-cert.pdf"
-  },
-  "official_objectives_url": "https://www.abim.org/media/mhhjez5k/sleep-medicine-cert.pdf"
+  }
 }
