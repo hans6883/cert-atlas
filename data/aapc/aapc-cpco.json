@@ -3,82 +3,180 @@
   "exam_name": "Certified Professional Compliance Officer (CPCO)",
   "exam_code": "CPCO",
   "certifying_body": "AAPC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.aapc.com/certification/cpco/",
+  "certification_name": "CPCO",
+  "version": "2026",
+  "source_url": "https://www.aapc.com/certifications/cpco/taking-the-cpco-exam",
   "passing_score": 70,
-  "passing_score_scale": null,
-  "total_questions": 90,
+  "passing_score_scale": "70% or higher",
+  "total_questions": 100,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 180,
-  "exam_price_usd": 399.0,
-  "exam_price_notes": "AAPC member price $299. Non-member $399.",
-  "voucher_url": null,
-  "exam_registration_url": "https://www.aapc.com/certification/exam-scheduling.aspx",
+  "exam_format": "100 multiple-choice questions",
+  "duration_minutes": 240,
+  "exam_price_usd": 425,
+  "exam_price_notes": "one exam attempt for $425 or two exam attempts for $499",
+  "voucher_url": "https://www.aapc.com/certifications/cpco",
+  "exam_registration_url": "https://www.aapc.com/certifications/cpco",
   "testing_centers": [
     {
-      "provider": "AAPC Proctored (online)",
-      "scheduling_url": "https://www.aapc.com/certification/exam-scheduling.aspx",
-      "notes": "Online proctored via AAPC's proctoring service"
-    },
-    {
-      "provider": "AAPC Local Chapter In-Person",
-      "scheduling_url": "https://www.aapc.com/find-local-chapter/",
-      "notes": "May also be taken at AAPC local chapter meetings with in-person proctor"
+      "provider": "Testing centers",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match AAPC account registration.",
-  "exam_rules": "Open-book for coding manuals (ICD-10-CM, CPT, HCPCS Level II code books). Physical books only — no electronic or online resources. Tabs and highlighting allowed in code books. Scratch paper provided. Proctor monitors via webcam.",
+  "id_requirements": "You are required to present a valid, government-issued photo ID (e.g., driver's license, passport, state-issued ID card) on exam day.",
+  "exam_rules": "No physical references are allowed. All necessary materials are available within the exam.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Complete 36 CEUs (Continuing Education Units) every 2 years. CEUs earned through AAPC approved education, workshops, webinars, and conferences.",
+  "renewal_options": "maintain your AAPC annual membership, and earn 36 continuing education units (CEUs) every two years",
   "continuing_education_units": 36,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "This certification is designed for coders, billers, auditors, and administrators who want to expand into compliance leadership.",
+  "recommended_experience": "We recommend that you have at least two years of healthcare work experience and a solid understanding of medical terminology, anatomy, and pathophysiology before registering for the CPCO exam.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "CPCO candidates should undertake training and/or have two years of experience working with compliance programs.",
+      "is_required": false,
+      "source_url": "https://www.aapc.com/certifications/cpco"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Must wait 30 days between attempts. Full exam fee required for retake."
+    "notes": "If you don’t pass, you will be notified of the categories/areas of study with sub-scores of 65% or less to help you prepare for retesting."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Healthcare Compliance Programs",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Healthcare compliance program history",
+      "question_count": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "These questions will assess your knowledge of the history of healthcare laws in the United States, past healthcare industry investigations, federal sentencing guidelines, the implementation of compliance program guidance, key agencies involved in healthcare compliance, current statistics related to CERT reports and national healthcare expenditures, and the OIG five-principle strategy.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Regulatory Environment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "OIG compliance program guidance for physicians and small group practices",
+      "question_count": 22,
+      "objectives": [
+        {
+          "id": "",
+          "title": "These questions will address general guidance information and the seven “steps” — standards of conduct and operational policies, oversight requirements, compliance training, monitoring and auditing, communications, disciplinary actions, and responding to detected offenses.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 22.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Coding and Billing Compliance",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Compliance program guidance for third-party billing companies and clinical laboratories",
+      "question_count": 3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "This section will test your knowledge of lab orders and billing, the Balanced Budget Act of 1997 and diagnoses, and the use of outside billing companies.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Risk Management",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "OIG compliance program guidance for hospitals",
+      "question_count": 3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "This section will address supplemental hospital guidance.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "HIPAA and Privacy",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Key and other risk areas",
+      "question_count": 19,
+      "objectives": [
+        {
+          "id": "",
+          "title": "This section will test your knowledge of physician compliance program guidance risks, documentation, conflict of interest, gifts/gratuities, medical necessity, advance beneficiary notices, incident to, overpayments/credit balances, certificates of medical necessity, certifications for home health and therapy services, billing of non-covered services as if covered, teaching physicians, gainsharing arrangements, joint ventures, limiting charges for par and non-par practices, professional courtesy/discounts/adjustments, rental of office space, unlawful advertising, and state escheat laws.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 19.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Fraud and abuse laws",
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "In this section of the exam, you will be tested on the difference between fraud and abuse, civil monetary penalties, the False Claim Act, the anti-kickback statute, Stark laws, the Fraud Enforcement and Recovery Act (FERA), and the Patient Protection and Affordable Care Act (PPACA/health reform).",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 12.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Other laws and regulations",
+      "question_count": 24,
+      "objectives": [
+        {
+          "id": "",
+          "title": "These questions will assess your knowledge of HIPAA, EMTALA, CLIA, OSHA, RICO, and mail/wire fraud.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 24.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Investigation process/audits",
+      "question_count": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "In this section of the exam, you will be tested on subpoenas and search warrants, use of legal counsel, self-disclosure protocol, qui tam and whistleblowers, corporate integrity agreements (CIAs), certification of compliance agreements (CCAs), excluded parties (OIG and GSA), and RACs, UPICs, MICs, PSCs, and MFCUs.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "References/resources",
+      "question_count": 3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "These questions will assess your knowledge of federal regulations/citations/references, the Office of Inspector General, the Centers for Medicare & Medicaid Services, and Medicaid and workers’ compensation.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.aapc.com/certifications/cpco/taking-the-cpco-exam",
@@ -110,170 +208,6 @@
     "healthcare compliance"
   ],
   "practice_url": "https://quizforge.ai/tests/certified-professional-compliance-officer-cpco-35n6vc",
-  "editorial": {
-    "meta_description": "AAPC CPCO exam overview: 90 questions, 180 minutes, covering healthcare compliance programs, regulatory environment, coding, risk, and HIPAA privacy.",
-    "overview": "The Certified Professional Compliance Officer (CPCO) exam is administered by AAPC. It tests knowledge across five domains: healthcare compliance programs, the regulatory environment, coding and billing compliance, risk management, and HIPAA and privacy. The credential is aimed at professionals who build and run compliance programs in healthcare settings, and it carries a passing score of 70.",
-    "who_should_take": "The CPCO suits compliance officers, practice managers, billing supervisors, auditors, and consultants who design or oversee healthcare compliance programs. Candidates typically have working knowledge of federal healthcare law, coding, and privacy rules before sitting for the exam.",
-    "skills_summary": [
-      "Designing written compliance policies and codes of conduct",
-      "Applying federal anti-kickback, Stark, and False Claims Act principles",
-      "Auditing coding and billing for compliance risk",
-      "Running risk assessments, monitoring, and corrective action",
-      "Implementing HIPAA Privacy and Security safeguards",
-      "Responding to detected offenses and government reporting"
-    ],
-    "preparation_strategy": "Start with AAPC's official CPCO study guide and practice exams, then map each chapter to the five exam domains. Read the OIG General Compliance Program Guidance for the compliance program and regulatory environment sections. Build a checklist of the seven compliance program elements and rehearse applying them to short scenarios before test day.",
-    "domain_guidance": [
-      {
-        "domain_id": "1",
-        "summary": "Domain 1 covers the structure of a healthcare compliance program. It addresses written policies, codes of conduct, training, communication channels, enforcement standards, auditing, and corrective action initiatives that form an effective program.",
-        "study_focus": [
-          "Written policies and code of conduct",
-          "Compliance officer, committee, and board roles",
-          "Training, communication, and enforcement",
-          "Auditing, monitoring, and corrective action"
-        ],
-        "source_ids": [
-          "aapc-cpco-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "2",
-        "summary": "Domain 2 covers the federal regulatory environment that frames healthcare compliance. It includes the anti-kickback statute, physician self-referral law, False Claims Act, civil monetary penalty authorities, exclusion authorities, and criminal healthcare fraud statutes.",
-        "study_focus": [
-          "Federal anti-kickback statute and safe harbors",
-          "Physician self-referral (Stark) law",
-          "False Claims Act and civil monetary penalties",
-          "Exclusion authorities and criminal fraud statutes"
-        ],
-        "source_ids": [
-          "aapc-cpco-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "3",
-        "summary": "Domain 3 covers coding and billing compliance. It focuses on identifying improper billing patterns, applying correct coding rules, and using audits and monitoring to detect and prevent coding and billing errors.",
-        "study_focus": [
-          "Coding accuracy and documentation",
-          "Billing compliance and overpayment identification",
-          "Audit and monitoring processes",
-          "Corrective action for billing errors"
-        ],
-        "source_ids": [
-          "aapc-cpco-exam_guide-4"
-        ]
-      },
-      {
-        "domain_id": "4",
-        "summary": "Domain 4 covers risk management within a compliance program. It addresses risk assessment, auditing and monitoring, and the response to detected offenses, including investigations, government reporting, and corrective action initiatives.",
-        "study_focus": [
-          "Risk assessment methodology",
-          "Auditing and monitoring activities",
-          "Investigations of detected violations",
-          "Reporting to government and corrective action"
-        ],
-        "source_ids": [
-          "aapc-cpco-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "5",
-        "summary": "Domain 5 covers HIPAA and privacy. It addresses the HIPAA Privacy and Security Rules, breach response, patient rights, and the role of the compliance officer in protecting protected health information across the organization.",
-        "study_focus": [
-          "HIPAA Privacy Rule requirements",
-          "HIPAA Security Rule safeguards",
-          "Breach identification and response",
-          "Patient rights and minimum necessary use"
-        ],
-        "source_ids": [
-          "aapc-cpco-exam_guide"
-        ]
-      }
-    ],
-    "exam_day_guidance": "Arrive early with valid identification. The 180-minute, 90-question linear format allows about two minutes per question. Read each stem carefully, flag uncertain items, and review flagged questions before submitting.",
-    "faq": [
-      {
-        "question_title": "How many questions are on the CPCO exam?",
-        "answer_text": "The CPCO exam contains 90 multiple-choice questions delivered in a linear format. Candidates answer all items in one sitting and cannot return to earlier questions after advancing through the exam."
-      },
-      {
-        "question_title": "What is the passing score for the CPCO exam?",
-        "answer_text": "The passing score for the CPCO exam is 70. Candidates must achieve at least 70 to earn the Certified Professional Compliance Officer credential from AAPC."
-      },
-      {
-        "question_title": "How long is the CPCO exam?",
-        "answer_text": "The CPCO exam lasts 180 minutes, giving candidates three hours to answer all 90 multiple‑choice questions presented in a linear, one‑pass format, meaning you cannot return to earlier items once you move forward."
-      },
-      {
-        "question_title": "How much does the CPCO exam cost?",
-        "answer_text": "The CPCO exam costs $299 for AAPC members and $399 for non-members. Membership pricing is available through AAPC for candidates who hold or pursue other AAPC credentials."
-      },
-      {
-        "question_title": "How long is the CPCO certification valid?",
-        "answer_text": "The CPCO certification is valid for 2 years. Renewal is required, and certificants must meet AAPC's continuing education and renewal requirements to maintain the credential."
-      },
-      {
-        "question_title": "What domains does the CPCO exam cover?",
-        "answer_text": "The CPCO exam covers five domains: Healthcare Compliance Programs, Regulatory Environment, Coding and Billing Compliance, Risk Management, and HIPAA and Privacy. Each domain tests a distinct area of compliance officer knowledge."
-      }
-    ],
-    "methodology": {
-      "summary": "This page was built from verified AAPC exam facts and the OIG General Compliance Program Guidance excerpt. Domain summaries were mapped directly to the five CPCO domains listed in the facts file.",
-      "source_ids": [
-        "aapc-cpco-exam_guide",
-        "aapc-cpco-study"
-      ]
-    },
-    "source_ids": [
-      "aapc-cpco-exam_guide",
-      "aapc-cpco-study",
-      "aapc-cpco-study-3",
-      "aapc-cpco-exam_guide-4"
-    ]
-  },
-  "sources": [
-    {
-      "id": "aapc-cpco-exam_guide",
-      "url": "https://cache.aapc.com/cache/pdf/coc_study_guide_sample_pages_1.pdf",
-      "title": "AAPC exam guide",
-      "publisher": "AAPC",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:2b56eaf24bfc4d00d2f35605687c53cbf30459956f2748923e0c104fb1450d5d"
-    },
-    {
-      "id": "aapc-cpco-study",
-      "url": "https://www.aapc.com/training/",
-      "title": "AAPC study documentation",
-      "publisher": "AAPC",
-      "source_type": "official_documentation",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:3acf020e41edd522caafbc09e4ee70156302df9f6495e81969775ea8a27f52cc"
-    },
-    {
-      "id": "aapc-cpco-study-3",
-      "url": "https://www.aapc.com/certification/practice-exams.aspx",
-      "title": "AAPC study documentation",
-      "publisher": "AAPC",
-      "source_type": "official_documentation",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:4d228dc1e4905c410ea8391fc260c0891243d2dcb08c2208bb764c5f2f22735e"
-    },
-    {
-      "id": "aapc-cpco-exam_guide-4",
-      "url": "https://www.aapc.com/shop2/study-guides",
-      "title": "AAPC exam guide",
-      "publisher": "AAPC",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:dc641270d377736a339cc02ddd1ee24e8dbe63c2c2255b0ec6eeae56ffe49d20"
-    }
-  ],
-  "content_quality": {
-    "status": "reviewed",
-    "publishable": true,
-    "reviewed_at": "2026-09-02T00:53:27+00:00"
-  },
   "lifecycle": {
     "status": "current",
     "summary": "Confirmed current on the issuer host on 2026-09-20: \"Choose to take the exam online at home with a live remote proctor or at a testing center.\"",

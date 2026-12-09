@@ -3,21 +3,21 @@
   "exam_name": "Certified Professional Medical Auditor (CPMA)",
   "exam_code": "CPMA",
   "certifying_body": "AAPC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.aapc.com/certification/cpma/",
+  "certification_name": "CPMA",
+  "version": "2026",
+  "source_url": "https://www.aapc.com/certifications/cpma/taking-the-cpma-exam",
   "passing_score": 70,
-  "passing_score_scale": null,
+  "passing_score_scale": "70% or higher",
   "total_questions": 100,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 340,
-  "exam_price_usd": 399.0,
-  "exam_price_notes": "AAPC member price $299. Non-member $399. CPC or equivalent required.",
-  "voucher_url": null,
-  "exam_registration_url": "https://www.aapc.com/certification/exam-scheduling.aspx",
+  "exam_format": "open book",
+  "duration_minutes": 240,
+  "exam_price_usd": 425,
+  "exam_price_notes": "one exam attempt for $425 or two exam attempts for $499",
+  "voucher_url": "https://www.aapc.com/certifications/cpma",
+  "exam_registration_url": "https://www.aapc.com/certifications/cpma",
   "testing_centers": [
     {
       "provider": "AAPC Proctored (online)",
@@ -31,7 +31,7 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match AAPC account registration.",
+  "id_requirements": "You are required to present a valid, government-issued photo ID",
   "exam_rules": "Open-book for coding manuals (ICD-10-CM, CPT, HCPCS Level II code books). Physical books only — no electronic or online resources. Tabs and highlighting allowed in code books. Scratch paper provided. Proctor monitors via webcam.",
   "certification_validity_years": 2,
   "renewal_required": true,
@@ -40,13 +40,14 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "This certification is designed for coders, billers, auditors, and compliance professionals who want to advance their careers by specializing in auditing.",
+  "recommended_experience": "A minimum of two years of coding experience is strongly suggested prior to taking this exam.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended_certification",
-      "description": "Active CPC or equivalent professional coding certification strongly recommended",
-      "is_required": false
+      "prerequisite_type": "experience",
+      "description": "A minimum of two years of coding experience is strongly suggested prior to taking this exam.",
+      "is_required": false,
+      "source_url": "https://www.aapc.com/certifications/cpma/taking-the-cpma-exam"
     }
   ],
   "retake_policy": {
@@ -57,34 +58,267 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "E/M Documentation and Audit",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Medical record standards and documentation guidelines",
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The medical record",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "HIPAA privacy and release of medical record information",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Covered entities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "HIPAA privacy regulations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "JCAHO documentation standards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Record retention",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The advance beneficiary notification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Legal requirements of the medical record",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyzing the operative report",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 17.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Surgical Documentation and Audit",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Compliance and regulatory guidelines",
+      "question_count": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The compliance plan",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fraud and abuse",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Civil Monetary Penalties Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Federal False Claims Act",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stark Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Types of audits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "OIG regulations and Work Plan",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "National Correct Coding Initiative",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "CMS guidelines for E/M documentation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "OIG imposed CIA (Corporate Integrity Agreements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recovery audits and other government programs",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 21.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Diagnostic Services Audit",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Coding and reimbursement concepts",
+      "question_count": 13,
+      "objectives": [
+        {
+          "id": "",
+          "title": "CPT® coding concepts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modifier usage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diagnosis coding and medical necessity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluation and management documentation guidelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coding guidelines versus payer guidelines",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 13.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Compliance and Regulatory",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Scope and statistical sampling methodologies",
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Audit scope",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Statistical sampling",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Quality Improvement",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Quality assurance and risk analysis",
+      "question_count": 2,
+      "objectives": [
+        {
+          "id": "",
+          "title": "List resources required for various types of audits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify support for audit decisions",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 2.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Communication of results and findings",
+      "question_count": 4,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Validation of audit results",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analysis and report of audit findings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communicating audit results",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Corrective action",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 4.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Medical record auditing abstraction",
+      "question_count": 36,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluation and management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Surgery",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Physical therapy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Radiology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Psychiatry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hematology/oncology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Infusion services",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 36.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.aapc.com/certifications/cpma/taking-the-cpma-exam",
@@ -115,155 +349,6 @@
     "medical auditor"
   ],
   "practice_url": "https://quizforge.ai/tests/certified-professional-medical-auditor-cpma-35wy2e",
-  "editorial": {
-    "meta_description": "The CPMA exam assesses E/M and surgical documentation, diagnostic services audit, compliance, and quality improvement for medical auditors.",
-    "overview": "Developed by AAPC, the Certified Professional Medical Auditor (CPMA) validates expertise in reviewing medical records and billing practices. The exam spans five domains: E/M documentation and audit, surgical documentation and audit, diagnostic services audit, compliance and regulatory issues, and quality improvement. Candidates must demonstrate ability to apply coding guidelines, detect compliance risks, and drive quality initiatives within health‑care organizations.",
-    "who_should_take": "Medical auditors, coding specialists, compliance officers, and health‑care managers who regularly review E/M, surgical, or diagnostic documentation should pursue CPMA to formalize their audit expertise and demonstrate advanced competency.",
-    "skills_summary": [
-      "E/M documentation audit",
-      "Surgical documentation audit",
-      "Diagnostic services audit",
-      "Compliance and regulatory knowledge",
-      "Quality improvement techniques"
-    ],
-    "preparation_strategy": "Review AAPC’s official study guides and complete the practice exams on the AAPC training portal. Focus on each domain’s key concepts, memorize coding rules, and practice audit scenarios. Use flashcards for compliance statutes and quality‑improvement metrics. Schedule timed mock exams to build stamina for the 340‑minute, 100‑question linear format. Join a study group to discuss tricky cases and reinforce learning.",
-    "domain_guidance": [
-      {
-        "domain_id": "1",
-        "summary": "Focuses on evaluating Evaluation and Management notes for completeness, accuracy, and appropriate level of service. Candidates must assess documentation against coding criteria, identify gaps, and apply correct E/M codes consistently.",
-        "study_focus": [
-          "E/M coding guidelines",
-          "Documentation completeness checklist",
-          "Audit case studies"
-        ],
-        "source_ids": [
-          "aapc-cpma-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "2",
-        "summary": "Examines operative reports, postoperative notes, and related records to ensure surgical services are documented and coded correctly. Review of procedure descriptions, implant tracking, and compliance with surgical coding standards is required.",
-        "study_focus": [
-          "Surgical coding tables",
-          "Operative report audit checklist",
-          "Implant documentation rules"
-        ],
-        "source_ids": [
-          "aapc-cpma-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "3",
-        "summary": "Targets laboratory, radiology, and other diagnostic claims. Candidates must verify that test orders match clinical indications, assess proper use of CPT codes, and detect overutilization or unbundling errors within the billing cycle.",
-        "study_focus": [
-          "Diagnostic CPT coding",
-          "Clinical indication verification",
-          "Utilization review methods"
-        ],
-        "source_ids": [
-          "aapc-cpma-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "4",
-        "summary": "Focuses on federal fraud and abuse statutes, OIG guidance, and payer regulations. Candidates must recognize kickback risks, self‑referral rules, and exclusion criteria, and apply safe‑harbor provisions during audits to ensure compliance.",
-        "study_focus": [
-          "Federal fraud statutes",
-          "Safe harbor criteria",
-          "Exclusion database checks"
-        ],
-        "source_ids": [
-          "aapc-cpma-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "5",
-        "summary": "Addresses methods for measuring and enhancing care quality through audit data. Candidates learn to develop performance metrics, conduct root‑cause analysis, and implement corrective action plans that align with regulatory expectations.",
-        "study_focus": [
-          "Performance metric design",
-          "Root cause analysis",
-          "Corrective action planning"
-        ],
-        "source_ids": [
-          "aapc-cpma-exam_guide"
-        ]
-      }
-    ],
-    "exam_day_guidance": "Arrive early, bring a valid photo ID, and have your confirmation email ready. The linear exam lasts 340 minutes with 100 multiple‑choice questions; pace yourself, flag uncertain items, and review answers before submitting.",
-    "faq": [
-      {
-        "question_title": "How many questions are on the exam?",
-        "answer_text": "The CPMA exam contains 100 multiple‑choice questions presented in a linear format. All questions must be answered in the allotted 340‑minute window, and there is no penalty for guessing."
-      },
-      {
-        "question_title": "What is the passing score?",
-        "answer_text": "A score of 70 percent or higher is required to pass the CPMA certification. The exam is scored on a scale that reflects mastery of the five domain areas."
-      },
-      {
-        "question_title": "How long is the exam?",
-        "answer_text": "The CPMA test is a 340‑minute, linear exam lasting just under six hours. It is administered in one continuous session, allowing you to manage time across all 100 questions."
-      },
-      {
-        "question_title": "What are the renewal requirements for CPMA?",
-        "answer_text": "CPMA certification is valid for two years. Renewal requires meeting AAPC’s continuing education criteria, which includes completing the required number of credits and paying the renewal fee before expiration."
-      }
-    ],
-    "methodology": {
-      "summary": "Content was compiled from AAPC’s official exam guide and study documentation, cross‑referenced with additional AAPC resources, and synthesized into concise editorial sections to ensure accuracy, relevance, and alignment with the certification objectives.",
-      "source_ids": [
-        "aapc-cpma-exam_guide"
-      ]
-    },
-    "source_ids": [
-      "aapc-cpma-exam_guide",
-      "aapc-cpma-study",
-      "aapc-cpma-study-3",
-      "aapc-cpma-exam_guide-4"
-    ]
-  },
-  "sources": [
-    {
-      "id": "aapc-cpma-exam_guide",
-      "url": "https://cache.aapc.com/cache/pdf/coc_study_guide_sample_pages_1.pdf",
-      "title": "AAPC exam guide",
-      "publisher": "AAPC",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:2b56eaf24bfc4d00d2f35605687c53cbf30459956f2748923e0c104fb1450d5d"
-    },
-    {
-      "id": "aapc-cpma-study",
-      "url": "https://www.aapc.com/training/",
-      "title": "AAPC study documentation",
-      "publisher": "AAPC",
-      "source_type": "official_documentation",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:3acf020e41edd522caafbc09e4ee70156302df9f6495e81969775ea8a27f52cc"
-    },
-    {
-      "id": "aapc-cpma-study-3",
-      "url": "https://www.aapc.com/certification/practice-exams.aspx",
-      "title": "AAPC study documentation",
-      "publisher": "AAPC",
-      "source_type": "official_documentation",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:79702eaf4ad9896824f0c6fd593a40daaf9b6c872c5898c7fa47c2f42fb41714"
-    },
-    {
-      "id": "aapc-cpma-exam_guide-4",
-      "url": "https://www.aapc.com/shop2/study-guides",
-      "title": "AAPC exam guide",
-      "publisher": "AAPC",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-01",
-      "content_hash": "sha256:833999df2375d3e0db9ef8b392489be218f05f2354efbcd8c67c2a0f89047df9"
-    }
-  ],
-  "content_quality": {
-    "status": "reviewed",
-    "publishable": true,
-    "reviewed_at": "2026-09-02T00:53:27+00:00"
-  },
   "lifecycle": {
     "status": "current",
     "summary": "Confirmed current on the issuer host on 2026-09-19: \"The CPMA credential validates a professional’s expertise in medical auditing.\"",
