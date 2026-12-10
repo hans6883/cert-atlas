@@ -1,20 +1,19 @@
 {
   "exam_id": "acca-sbl",
   "exam_name": "Strategic Business Leader (SBL/P1)",
-  "exam_code": "SBL/P1",
+  "exam_code": "SBL",
   "certifying_body": "ACCA",
   "certification_name": null,
-  "version": null,
+  "version": "September 2026 to June 2027",
   "source_url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/acca/SBL/sbl_s26_j27_syllabus_and_study_guide.pdf",
   "passing_score": 50,
-  "passing_score_scale": null,
-  "total_questions": null,
+  "passing_score_scale": "50%",
+  "total_questions": 3,
   "question_types": [
-    "Objective Test Questions (OTQ)",
-    "Constructed Response"
+    "tasks"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 240,
+  "exam_format": "closed book exam",
+  "duration_minutes": 195,
   "exam_price_usd": 222.0,
   "exam_price_notes": null,
   "voucher_url": null,
@@ -28,7 +27,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Valid government-issued photo ID required. Name on ID must match ACCA registration exactly.",
-  "exam_rules": "Closed-book. Scientific calculators permitted (non-programmable, non-financial). No graphical or financial calculators. No phones or electronic devices. Scratch paper provided.",
+  "exam_rules": "All tasks must be completed.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "Passed exams do not expire. Once qualified, ACCA members must complete 40 CPD hours per year (21 verifiable hours minimum). Annual membership subscription required to maintain active ACCA status.",
@@ -40,9 +39,16 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
-      "description": "Must complete all Applied Skills exams before attempting Strategic Professional",
-      "is_required": true
+      "prerequisite_type": "education",
+      "description": "essential technical \nskills and knowledge have been acquired in the Applied Knowledge and Applied Skills \nexaminations where some of the core capabilities of Strategic Business Leader will have been \nintroduced in a subject-specific context, such as governance, internal audit, control, risk, \nfinance, and management.",
+      "is_required": false,
+      "source_url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/acca/SBL/sbl_s26_j27_syllabus_and_study_guide.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "The examination also draws upon a range of ethical and \nprofessional skills acquired in the Ethics and Professional Skills module, which should be \ncompleted before attempting any of the Strategic Professional examinations.",
+      "is_required": false,
+      "source_url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/acca/SBL/sbl_s26_j27_syllabus_and_study_guide.pdf"
     }
   ],
   "retake_policy": {
@@ -55,65 +61,466 @@
     {
       "id": "1",
       "name": "Leadership",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Qualities of leadership",
+          "sub_objectives": [
+            "Explain the role of effective leadership and identify the key leadership traits effective in the successful formulation and implementation of strategy and change management.[3]",
+            "Apply the concepts of entrepreneurship and ‘intrapreuneurship’ to exploit strategic opportunities and to innovate successfully.[3]",
+            "Apply, in the context of organisation governance and leadership qualities, the key ethical and professional values underpinning governance.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Leadership and organisational culture",
+          "sub_objectives": [
+            "Discuss the importance of leadership in defining and managing organisational culture.[3]",
+            "Advise on the style of leadership appropriate to manage strategic change.[2]",
+            "Analyse the culture of an organisation, to recommend suitable changes, using appropriate models such as the cultural web.[3]",
+            "Assess the impact of culture on organisational purpose and strategy. [3}"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Professionalism, ethical codes and the public interest",
+          "sub_objectives": [
+            "Critically evaluate the concept of responsible leadership and the creation of public value by acting in the public interest.[3]",
+            "Assess management behaviour against the codes of ethics relevant to accounting professionals including the IESBA (IFAC) or professional body codes.[3]",
+            "Analyse the reasons for conflicts of interest and ethical conflicts in organisations and recommend resolutions.[3]",
+            "Assess the nature and impact of different ethical threats and recommend appropriate safeguards to prevent or mitigate such threats.[3]",
+            "Recommend best practice for reducing and combating fraud, bribery and corruption to increase public confidence and trust in organisations.[3]"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Governance and sustainability",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Agency",
+          "sub_objectives": [
+            "Discuss the nature of the principal-agent relationship in the context of governance.[3]",
+            "Analyse the issues connected with the separation of ownership of an organisation from control over its activities.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Stakeholder analysis and social responsibility",
+          "sub_objectives": [
+            "Discuss, and critically assess, the concept of stakeholder power and interest using the Mendelow model and apply this to strategy and governance.[3]",
+            "Evaluate the stakeholders’ roles, claims and interests in an organisation and how they may conflict and be resolved.[3]",
+            "Explain social responsibility in the context of governance and sustainability for the public good.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Governance scope and approaches",
+          "sub_objectives": [
+            "Analyse and discuss the role and influence of institutional investors in governance systems and structures.[2]",
+            "Compare rules versus principles-based approaches to governance and advise when they may each be appropriate.[3]",
+            "Discuss different models of organisational ownership that influence different governance regimes (family firms versus joint stock company-based models) and explain how they work in practice.[2]",
+            "Apply the general principles of the International Corporate Governance Network (ICGN)’s Global Governance Principles to organisations’ corporate governance.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Reporting to stakeholders",
+          "sub_objectives": [
+            "Discuss the factors that determine organisational policies on reporting to stakeholders, including stakeholder power and interests.[3]",
+            "Assess the role and value of integrated reporting <IR> and evaluate the issues concerning accounting for sustainability.[2]",
+            "Advise on the guiding principles, the typical content elements and the six capitals of an integrated report <IR>, and discuss the usefulness of this information to stakeholders.[3]",
+            "Describe and assess the social and environmental impacts that economic activity can have (in terms of social and environmental ‘footprints’ and environmental reporting).[3]",
+            "Describe the main features of internal management systems for underpinning environmental and sustainability accounting such as EMAS and ISO 14000.[2]",
+            "Examine how the audit of integrated reports <IR> can provide adequate assurance of the relevance and reliability of <IR> to stakeholders.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The board of directors",
+          "sub_objectives": [
+            "Assess the duties and roles of directors and functions of the board (including setting a responsible ‘tone’ from the top and being accountable for the performance and impact of the organisation):[3]",
+            "Evaluate the case for and against unitary and two-tier board structures.[3]",
+            "Describe and assess the purposes, responsibilities and performance of Non-Executive Directors (NEDs).[3]",
+            "Describe and assess the importance of induction, performance appraisal and the continuing professional development of directors on the board.[3]",
+            "Explain the meaning of ‘diversity’ and critically evaluate issues relating to diversity on the board of directors.[3]",
+            "Assess the importance, roles, purposes and accountabilities of the main board committees in respect of effective governance:[3]",
+            "Describe and assess the general principles of remunerating directors and modifying directors’ behaviour to align with stakeholder interests: [3]",
+            "Explain and analyse the regulatory, strategic and labour market issues associated with determining directors’ remuneration.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Public sector governance",
+          "sub_objectives": [
+            "Discuss public sector, private sector, charitable status and non-governmental (NGO and quasi-NGOs) forms of organisation, including agency relationships, stakeholders’ objectives and performance criteria.[2]",
+            "Assess and evaluate the strategic objectives, leadership and governance arrangements that are specific to public sector organisations as contrasted with the private sector.[3]",
+            "Explain democratic control, political influence and policy implementation in public sector organisations.[3]",
+            "Discuss obligations of public sector organisations to meet the economy, effectiveness and efficiency (the 3 E’s) criteria and promote public value.[3]"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Strategy",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Concepts of strategy",
+          "sub_objectives": [
+            "Explain the fundamental importance of strategy and strategic decisions within different organisational contexts.[2]",
+            "Apply the Johnson, Scholes and Whittington model of strategic management –strategic analysis, strategic choices and strategic implementation.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Environmental issues",
+          "sub_objectives": [
+            "Assess the macro-environment of an organisation using appropriate models such as PESTEL.[3]",
+            "Assess the implications of strategic drift.[3]",
+            "Evaluate the external key drivers of change likely to affect the structure of a sector or market.[3]",
+            "Apply Porter’s Diamond to explore the influence of national competitiveness on the strategic position of an organisation.[3]",
+            "Assess scenarios reflecting different assumptions about the future environment of an organisation.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Competitive forces",
+          "sub_objectives": [
+            "Evaluate the sources of competition in an industry or sector using Porter’s Five Forces framework.[3]",
+            "Analyse customers and markets including market segmentation.[2]",
+            "Apply Porter’s value chain to assist organisations to identify value adding activities in order to create and sustain competitive advantage.[2]",
+            "Advise on the role and influence of value networks.[3]",
+            "Evaluate the opportunities and threats posed by the competitive environment of an organisation.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The internal resources, capabilities and competences of an organisation",
+          "sub_objectives": [
+            "Identify and evaluate an organisation’s strategic capability, its threshold resources, threshold competences, unique resources and core competences.[3]",
+            "Discuss the capabilities required to sustain competitive advantage.[2]",
+            "Discuss the contribution of organisational knowledge to the strategic capability of an organisation.[2]",
+            "Identify and evaluate the strengths and weaknesses of an organisation and formulate an appropriate SWOT analysis.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Strategic choices",
+          "sub_objectives": [
+            "Assess and advise on the different strategic options available to an organisation.[3]",
+            "Assess the opportunities and potential problems of pursuing different strategies of product/market diversification from a national, multinational and global perspective.[3]",
+            "Advise on how the 7 P’s, price-based strategies, differentiation and lock-in can help an organisation sustain its competitive advantage.[3]",
+            "Apply the Boston Consulting Group (BCG) and public sector portfolio matrix models to assist organisations in managing their portfolios.[3]",
+            "Recommend generic development directions using the Ansoff growth vector matrix.[2]",
+            "Assess how internal development, business combinations, strategic alliances and partnering can be used to achieve business growth.[3]"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Risk",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identification, assessment and measurement of risk",
+          "sub_objectives": [
+            "Discuss the relationship between organisational strategy and risk management strategy.[3]",
+            "Apply the enterprise risk management (ERM) approach to risk management and for establishing risk management systems.[2]",
+            "Identify and evaluate key risks, including environmental and climate related risks, and their impact on organisations and projects.[3]",
+            "Distinguish between strategic and operational risks.[2]",
+            "Assess attitudes towards risk and risk appetite and how this can affect risk policy.[2]",
+            "Discuss the dynamic nature of risk and the ways in which risk varies in relation to the size, structure, industry, sector and development of an organisation.[2]",
+            "Assess the severity and probability of risk events.[2]",
+            "Explain and evaluate the concepts of related and correlated risk factors.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing, monitoring and mitigating risk",
+          "sub_objectives": [
+            "Explain and assess the role of a risk manager.[3]",
+            "Evaluate a risk register and use heat maps when identifying or monitoring risk.[3]",
+            "Evaluate the concept of embedding risk in an organisation’s culture and values.[3]",
+            "Explain and analyse the concepts of spreading and diversifying risk and when this would be appropriate.[2]",
+            "Advise on risk management strategies, including the use of the TARA model.[3]",
+            "Explain and assess the benefits of incurring or accepting some risk as part of competitively managing an organisation referring to the ‘as low as reasonably practicable’ (ALARP) principle.[3]",
+            "Apply the concept of assurance mapping to modern risk management using the 'four lines of defence' [3]"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Technology and data analytics",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cloud, mobile and smart technology",
+          "sub_objectives": [
+            "Discuss, from a strategic perspective, the need to explore opportunities for adopting new technologies such as cloud, mobile and smart technology within an organisation.[3]",
+            "Discuss key benefits and risks of cloud, mobile and smart technology.[2]",
+            "Assess and advise on using the cloud as an alternative to owned hardware and software technology to support organisation information system needs.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Big data and data analytics",
+          "sub_objectives": [
+            "Discuss how information technology and data analysis can effectively be used to inform and implement organisational strategy.[3]",
+            "Describe big data and discuss the opportunities and threats big data presents to organisations.[2]",
+            "Identify and analyse relevant data for strategic decisions on new product developments, marketing and pricing.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Machine learning, AI and robotics",
+          "sub_objectives": [
+            "Explain the potential benefits of using artificial intelligence (AI), robotics and other forms of machine learning to support strategic decisions and the pursuit of corporate objectives.[2]",
+            "Assess the risk, control and ethical implications of using AI, robotics and other forms of machine learning.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "E- business: value chain",
+          "sub_objectives": [
+            "Assess the organisation’s approach to delivering e-business.[3]",
+            "Assess and advise on the potential application of information technology to support e- business.[3]",
+            "Explore the characteristics of e-marketing using the 6 I’s of interactivity, intelligence, individualisation, integration, industry structure and independence of location.[2]",
+            "Assess the importance of online branding in e-marketing and compare it with traditional branding.[2]",
+            "Explore different methods of acquiring and managing suppliers and customers through exploiting e-business technologies.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IT systems security and control",
+          "sub_objectives": [
+            "Discuss, from a strategic perspective, the continuing need for effective information systems control within an organisation.[3]",
+            "Assess and advise on the adequacy of information technology and systems security controls for an organisation.[3]",
+            "Evaluate and recommend ways to promote cyber security.[3]",
+            "Evaluate and recommend improvements or changes to controls over the safeguard of information technology assets, to ensure the organisation meets its business objectives.[3]"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Organisational control and audit",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Management and internal control systems",
+          "sub_objectives": [
+            "Evaluate the key features of effective internal control systems such as those included in the COSO framework.[3]",
+            "Assess whether information flows to management are adequate for the purpose of managing internal control and risk.[3]",
+            "Evaluate the effectiveness and potential weaknesses of internal control systems.[3]",
+            "Discuss and advise on the importance of sound internal control and legal and regulatory compliance and the consequences to an organisation of poor control and non-compliance.[2]",
+            "Recommend new internal control systems or changes to the components of existing systems to help prevent fraud, error, waste or harmful environmental impacts.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Audit and compliance",
+          "sub_objectives": [
+            "Examine the need for an internal audit function in the light of regulatory and organisational requirements.[3]",
+            "Justify the importance of auditor independence in all client-auditor situations (including internal audit) and the role of internal audit in compliance.[3]",
+            "Justify the importance of having an effective internal audit committee overseeing the internal audit function.[2]",
+            "Assess the appropriate responses to auditors’ recommendations.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Internal control and management reporting",
+          "sub_objectives": [
+            "Justify the need for reports on internal controls to shareholders.[3]",
+            "Discuss the typical contents of a report on internal control and internal audit including environmental and sustainability audits.[2]",
+            "Assess how internal controls underpin and provide information for reliable financial and sustainable reporting.[3]"
+          ]
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Finance in planning and decision-making",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Finance transformation",
+          "sub_objectives": [
+            "Discuss how advances in technology are transforming the finance sector and the role and structure of the finance function within organisations.[2]",
+            "Evaluate alternative structures for the finance function using business partnering, outsourcing and shared or global business services.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Financial analysis and decision-making techniques",
+          "sub_objectives": [
+            "Determine the overall investment requirements of the organisation.[2]",
+            "Assess and advise on alternative sources of short and long-term finance available to the organisation to support strategy and operations.[3]",
+            "Review and justify decisions to select or abandon competing investments. applying suitable investment appraisal techniques.[3]",
+            "Justify strategic and operational decisions taking into account risk and uncertainty.[3]",
+            "Assess the broad financial reporting and tax implications of taking alternative strategic or investment decisions.[2]",
+            "Assess organisational performance and position using appropriate performance management techniques, key performance indicators (KPIs) and ratios.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cost and management accounting",
+          "sub_objectives": [
+            "Discuss, from a strategic perspective, the continuing need for effective cost management and control systems within organisations.[3]",
+            "Evaluate methods of forecasting, budgeting, standard costing and variance analysis in support of strategic planning and decision making.[3]"
+          ]
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Enabling success, managing change and project management",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Enabling success: organising",
+          "sub_objectives": [
+            "Advise on how organisational structure and internal relationships can be re-organised to deliver a selected strategy.[3]",
+            "Advise on the implications of collaborative working and partnering, including franchising, process outsourcing, shared services and global business services.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Enabling success: disruptive technology",
+          "sub_objectives": [
+            "Identify and assess the potential impact of disruptive technologies such as Fintech, including cryptocurrencies.[3]",
+            "Assess the impact of new products, processes, service developments and innovation in supporting organisation strategy.[2]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Enabling success: talent management",
+          "sub_objectives": [
+            "Discuss how talent management can contribute to supporting organisational strategy.[3]",
+            "Analyse opportunities for organisational improvement using the four view POPIT (people, organisation, processes and information technology) model.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Enabling success: performance excellence",
+          "sub_objectives": [
+            "Apply the Baldrige model for world class organisations to achieve and maintain business performance excellence.[3]",
+            "Assess and advise on how an organisation can be empowered to reach its strategic goals, improve its results and be more competitive, focusing on its critical success factors (CSF).[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing strategic change",
+          "sub_objectives": [
+            "Evaluate the effectiveness of current organisational processes.[3)",
+            "Evaluate different types of strategic change and assess their implications.[2]",
+            "Establish an appropriate scope and focus for organisational process change using Harmon’s process-strategy matrix.[3]",
+            "Assess and advise on possible redesign options for improving the current processes of an organisation.[3]",
+            "Recommend a process redesign methodology for an organisation.[2]",
+            "Manage change in the organisation using models such as Lewin’s three stage model.[2]",
+            "Assess implications of change in an organisation using Balogun and Hope Hailey’s contextual features.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Leading and managing projects",
+          "sub_objectives": [
+            "Determine the distinguishing features of projects and the constraints they operate in.[2]",
+            "Discuss the implications of the triple constraints of scope, time and cost.[2]",
+            "Prepare a business case document and project initiation document.[2]",
+            "Analyse, assess and classify the costs and benefits of a project investment.[3]",
+            "Establish the role and responsibilities of the project manager and the project sponsor.[2]",
+            "Assess the importance of developing a project plan and its key elements.[3]",
+            "Monitor and control project risks and slippages, recommending improvements.[2]",
+            "Discuss the benefits of a post-implementation and a post-project review.[2]"
+          ]
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Professional skills",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Communication",
+          "sub_objectives": [
+            "Inform concisely, objectively, and unambiguously, while being sensitive to cultural differences, using appropriate media and technology.[3]",
+            "Persuade using compelling and logical arguments demonstrating the ability to counter argue when appropriate.[3]",
+            "Clarify and simplify complex issues to convey relevant information in a way that adopts an appropriate tone and is easily understood by the intended audience.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Commercial acumen",
+          "sub_objectives": [
+            "Demonstrate awareness of organisational and wider external factors affecting the work of an individual or a team in contributing to the wider organisational objectives.[3]",
+            "Use judgement to identify key issues in determining how to address or resolve problems and in proposing and recommending the solutions to be implemented.[3]",
+            "Show insight and perception in understanding work-related and organisational issues, including the management of conflict, demonstrating acumen in arriving at appropriate solutions or outcomes.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Analysis",
+          "sub_objectives": [
+            "Investigate relevant information from a wide range of sources, using a variety of analytical techniques to establish the reasons and causes of problems, or to identify opportunities or solutions.[3]",
+            "Enquire of individuals or analyse appropriate data sources to obtain suitable evidence to corroborate or dispute existing beliefs or opinion and come to appropriate conclusions.[3]",
+            "Consider information, evidence and findings carefully, reflecting on their implications and how they can be used in the interests of the department and wider organisational goals.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Scepticism",
+          "sub_objectives": [
+            "Probe deeply into the underlying reasons for issues and problems, beyond what is immediately apparent from the usual sources and opinions available.[3]",
+            "Question facts, opinions and assertions, by seeking justifications and obtaining sufficient evidence for their support and acceptance.[3]",
+            "Challenge information presented or decisions made, where this is clearly justified, in a professional and courteous manner; in the wider professional, ethical, organisational, or public interest.[3]"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Evaluation",
+          "sub_objectives": [
+            "Assess and use professional judgement when considering organisational issues, problems or when making decisions; taking into account the implications of such decisions on the organisation and those affected.[3]",
+            "Estimate trends or make reasoned forecasts of the implications of external and internal factors on the organisation, or of the outcomes of decisions available to the organisation.[3]",
+            "Appraise facts, opinions and findings objectively, with a view to balancing the costs, risks, benefits and opportunities, before making or recommending solutions or decisions.[3]"
+          ]
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Other employability and digital skills",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use computer technology to efficiently access and manipulate relevant information.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work on relevant response options, using available functions and technology, as would be required in the workplace.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Navigate windows and computer screens to create and amend responses to exam requirements, using the appropriate tools.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Present data and information effectively, using the appropriate tools.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/acca/SBL/sbl_s26_j27_syllabus_and_study_guide.pdf",
   "official_study_resources": [
     {
       "resource_type": "webpage",
