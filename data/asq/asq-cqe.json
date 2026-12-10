@@ -4,89 +4,476 @@
   "exam_code": "CQE",
   "certifying_body": "ASQ",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://asq.org/cert/quality-engineer",
+  "version": "2022 CQE BoK",
+  "source_url": "https://www.asq.org/cert/resource/pdf/certification/2022-cqe-bok.pdf",
   "passing_score": 550,
-  "passing_score_scale": null,
-  "total_questions": 160,
+  "passing_score_scale": "pass/fail",
+  "total_questions": 175,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 270,
-  "exam_price_usd": 338.0,
-  "exam_price_notes": null,
+  "exam_format": "Computer Delivered",
+  "duration_minutes": 318,
+  "exam_price_usd": 550,
+  "exam_price_notes": "ASQ Members Save $100 on Initial Examination Fee",
   "voucher_url": null,
-  "exam_registration_url": "https://asq.org/cert",
+  "exam_registration_url": "https://asq.org/cert/apply-certification",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/asq",
-      "notes": "Pearson VUE CBT test centers or remote proctored online. CSSWB is online only through ASQ website."
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match ASQ registration exactly.",
-  "exam_rules": "Open-book: printed and bound reference materials allowed. No electronic reference aids (no tablets, phones, laptops, e-readers). No programmable calculators. Basic scientific calculators permitted. Available in English and Spanish for some exams.",
+  "id_requirements": "You will be required to present one valid, government-issued photo ID with a signature (e.g., driver's license or passport).",
+  "exam_rules": "All ASQ exams are open book and all reference materials (including all forms of notes) must be bound and remain bound during the exam.\nBound refers to material permanently bound by stitching or glue and materials fastened securely in its cover by fasteners, which penetrate all papers (i.e., ring binders, spiral binders, plastic snap binders, brads, or screw posts).",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "3-year recertification cycle. 18 Recertification Units (RUs) required per 3-year period. RUs can be earned through education, experience, and professional activities. Alternatively, recertify by retaking and passing the exam.",
-  "continuing_education_units": null,
+  "renewal_options": "ASQE requires that you recertify every three \nyears—either by journal or by exam.",
+  "continuing_education_units": 18,
   "available_languages": [
     "English",
-    "Spanish"
+    "German",
+    "Spanish",
+    "Mandarin",
+    "Korean"
   ],
-  "target_audience": null,
+  "target_audience": "Business Process Analyst \nManufacturing Manager   \nOperating Systems Specialist\nProject Manager   \nQuality Assurance Professional\nQuality Auditor\nQuality Control Inspector\nQuality Engineer\nSupplier Quality Engineer\nWarehouse Operations Manager",
   "recommended_experience": null,
   "prerequisites": [
     {
       "prerequisite_type": "experience",
-      "description": "8 years of work experience in one or more areas of the CQE Body of Knowledge, of which 3 years must be in a decision-making position.",
-      "is_required": true
+      "description": "Candidates must have eight years of on-the-job experience \nin one or more of the areas of the Certified Quality Engineer \nBody of Knowledge. A minimum of three years of this \nexperience must be in a decision-making position. ",
+      "is_required": true,
+      "source_url": "https://www.asq.org/cert/resource/pdf/certification/ASQ-Certification-Candidate-Handbook.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Candidates who have completed a degree from a college, university or technical school will have part of the eight-year experience requirement waived, as follows (only one of these waivers may be claimed):",
+      "is_required": false,
+      "source_url": "https://www.asq.org/cert/quality-engineer"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 8,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "8-day waiting period between attempts. Full exam fee required for each retake. No limit on total number of attempts."
+    "notes": "There is no limit to the number of times you \nmay retake an exam. You will, however, be charged a retake fee each time.  \nYou must retake the exam within two years of your last attempt. If you do not retake within this \nperiod, you will have to submit a new application with full certification fees. You may NOT retake \nyour exam within the same window that you took your initial exam. "
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Management and Leadership",
-      "weight_percent": 15.0,
-      "objectives": []
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Quality Philosophies and Foundations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Quality Management System (QMS)",
+          "sub_objectives": [
+            "Strategic planning",
+            "Deployment techniques",
+            "Benchmarking",
+            "Stakeholder",
+            "Performance",
+            "Project management",
+            "Quality information system (QIS)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "ASQ Code of Ethics for Professional Conduct",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leadership Principles and Techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facilitation Principles and Techniques",
+          "sub_objectives": [
+            "Roles and responsibilities",
+            "Facilitation tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Communication Skills",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Customer Relations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Supplier Management",
+          "sub_objectives": [
+            "Techniques",
+            "Improvement",
+            "Risk"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Barriers to Quality Improvement",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
+      "id": "",
       "name": "The Quality System",
-      "weight_percent": 22.0,
-      "objectives": []
+      "question_count": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Elements of the Quality System",
+          "sub_objectives": [
+            "Basic elements",
+            "Design"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Documentation of the Quality System",
+          "sub_objectives": [
+            "Document components",
+            "Document control"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Quality Standards and Other Guidelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Quality Audits",
+          "sub_objectives": [
+            "Types of audits",
+            "Roles and responsibilities in audits",
+            "Audit planning and implementation",
+            "Audit reporting and follow-up"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cost of Quality (COQ)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Quality Training",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.2,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Product, Process, and Service Design",
-      "weight_percent": 18.0,
-      "objectives": []
+      "question_count": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Classification of Quality Characteristics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design Inputs, Techniques, and Review",
+          "sub_objectives": [
+            "Inputs",
+            "Techniques",
+            "Review"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Technical Drawings and Specifications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Verification and Validation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reliability and Maintainability",
+          "sub_objectives": [
+            "Predictive and preventive maintenance tools",
+            "Reliability and maintainability indices",
+            "Reliability models",
+            "Reliability / Safety / Hazard Assessment Tools"
+          ]
+        }
+      ],
+      "weight_percent": 13.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Product and Process Control",
-      "weight_percent": 20.0,
-      "objectives": []
+      "question_count": 23,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Material Control",
+          "sub_objectives": [
+            "Material identification, status, and traceability",
+            "Material segregation",
+            "Material classification",
+            "Material review board (MRB)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Acceptance Sampling",
+          "sub_objectives": [
+            "Sampling concepts",
+            "Sampling standards and plans",
+            "Sample integrity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Measurement and Test",
+          "sub_objectives": [
+            "Measurement tools",
+            "Destructive and nondestructive tests"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Metrology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Measurement System Analysis (MSA)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 14.4,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Continuous Improvement",
-      "weight_percent": 14.0,
-      "objectives": []
+      "question_count": 26,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Quality Control Tools",
+          "sub_objectives": [
+            "Flowcharts",
+            "Pareto charts",
+            "Cause and effect diagrams",
+            "Control charts",
+            "Check sheets",
+            "Scatter diagrams",
+            "Histograms"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Quality Management and Planning Tools",
+          "sub_objectives": [
+            "Affinity diagrams and force field analysis",
+            "Tree diagrams",
+            "Process decision program charts (PDPC)",
+            "Matrix diagrams",
+            "Interrelationship digraphs",
+            "Prioritization matrices",
+            "Activity network diagrams"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Continuous Improvement Methodologies",
+          "sub_objectives": [
+            "Total quality management (TQM)",
+            "Kaizen",
+            "Plan-do-check-act (PDCA)",
+            "Six sigma"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lean tools",
+          "sub_objectives": [
+            "5S",
+            "Value-stream mapping",
+            "Kanban",
+            "Visual control",
+            "8 Wastes",
+            "Standardized work",
+            "Takt time",
+            "Single minute exchange of die (SMED)",
+            "Overall equipment effectiveness (OEE)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Corrective Action",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Preventive Action",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 16.2,
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
+      "id": "",
       "name": "Quantitative Methods and Tools",
-      "weight_percent": 11.0,
-      "objectives": []
+      "question_count": 34,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Collecting and Summarizing Data",
+          "sub_objectives": [
+            "Types of data",
+            "Measurement scales",
+            "Data collection methods",
+            "Data accuracy and integrity",
+            "Data visualization techniques",
+            "Descriptive statistics",
+            "Graphical methods for depicting distributions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Quantitative Concepts",
+          "sub_objectives": [
+            "Terminology",
+            "Drawing statistical conclusions",
+            "Probability terms and concepts"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Probability Distributions",
+          "sub_objectives": [
+            "Continuous distributions",
+            "Discrete distributions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Statistical Decision-Making",
+          "sub_objectives": [
+            "Point estimates and confidence intervals",
+            "Hypothesis testing",
+            "Paired-comparison tests",
+            "Goodness-of-fit tests",
+            "Analysis of variance (ANOVA)",
+            "Contingency tables"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Relationships Between Variables",
+          "sub_objectives": [
+            "Linear regression",
+            "Simple linear correlation",
+            "Time-series analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Statistical Process Control (SPC)",
+          "sub_objectives": [
+            "Objectives and benefits",
+            "Common and special causes",
+            "Selection of variable",
+            "Rational subgrouping",
+            "Control charts",
+            "Control chart analysis",
+            "Short-run SPC"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Process and Performance Capability",
+          "sub_objectives": [
+            "Process capability studies",
+            "Process performance vs. specifications",
+            "Process capability indices",
+            "Process performance indices"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Design and Analysis of Experiments",
+          "sub_objectives": [
+            "Terminology",
+            "Planning and organizing experiments",
+            "Design principles",
+            "Full-factorial experiments",
+            "Two-level fractional factorial experiments"
+          ]
+        }
+      ],
+      "weight_percent": 21.2,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Risk Management",
+      "question_count": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Risk Fundamentals",
+          "sub_objectives": [
+            "Risk terminology",
+            "Types of risk management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Risk Planning and Assessment",
+          "sub_objectives": [
+            "Risk management plan",
+            "Risk assessment"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Risk Treatment, Control, and Monitoring",
+          "sub_objectives": [
+            "Identification and documentation",
+            "Risk management system evaluation",
+            "Risk treatment strategies",
+            "Risk monitoring",
+            "Mitigation planning"
+          ]
+        }
+      ],
+      "weight_percent": 13.1,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.asq.org/cert/resource/pdf/certification/cqe-cert-insert.pdf",
