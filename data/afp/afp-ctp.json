@@ -3,33 +3,35 @@
   "exam_name": "Certified Treasury Professional (CTP)",
   "exam_code": "CTP",
   "certifying_body": "AFP",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.afponline.org/certifications/ctp",
-  "passing_score": 70,
-  "passing_score_scale": null,
+  "certification_name": "Certified Treasury Professional",
+  "version": "2026 - 2028",
+  "source_url": "https://ctpcert.afponline.org/overview/ctp-test-specifications",
+  "passing_score": 300,
+  "passing_score_scale": "Scaled scores range from 200 to 500",
   "total_questions": 170,
-  "question_types": [],
-  "exam_format": null,
-  "duration_minutes": 180,
-  "exam_price_usd": 695.0,
-  "exam_price_notes": "$695 USD for AFP members (plus $250 application fee); $895 USD for non-members (plus $250 application fee)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "computer-based",
+  "duration_minutes": 210,
+  "exam_price_usd": 1320,
+  "exam_price_notes": "*Non-Member\nAFP Member\n**Corporate Member\nEarly Registration\n$1,320\n$925\n$825\nFinal Deadline\n$1,420\n$1,025\n$925\n*Your non-member application fee includes membership for one year.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/test-takers/search/afp",
+      "provider": "Pearson",
+      "scheduling_url": null,
       "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Two forms of ID required at the test center: one must be a government-issued photo ID (passport, driver's license, national ID). The name must match exactly the name on the exam registration.",
-  "exam_rules": "Exams are administered at Prometric test centers or via online proctoring. No notes, calculators, or reference materials are permitted unless provided by the exam. A basic financial calculator may be available via the testing software. Candidates must arrive 30 minutes early for check-in at test centers. Scores are reported on a scaled basis; passing score is 70.",
+  "id_requirements": "Before you are allowed to test, you will be required to provide one form of identification (no photo copies or digital IDs).\nThe primary form of identification must include your photograph, signature, and expiration date (unexpired).",
+  "exam_rules": "No other calculator will be allowed in the testing room.\nDo not bring books or other reference material into the examination room. The TA will not permit anyone found possessing such materials to continue the test.\nVisitors are not permitted at the test center.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "CTP: 36 Recertification Credit Hours (RCHs) within the 3-year certification period. FP&A: 30 RCHs within the 3-year certification period. RCHs are earned through AFP conference attendance, webinars, academic courses, and other approved continuing education activities. Alternatively, lapsed credential holders may retake the exam.",
-  "continuing_education_units": null,
+  "renewal_options": "A CTP must earn a total of 36 CTP continuing education credits within a three-year recertification cycle to maintain the CTP credential",
+  "continuing_education_units": 36,
   "available_languages": [
     "English"
   ],
@@ -37,50 +39,242 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Either (A) a bachelor's degree and 2 years of relevant treasury/finance experience, or (B) no degree and 5 years of relevant experience. AFP membership is not required.",
-      "is_required": false
+      "prerequisite_type": "experience",
+      "description": "The professional experience requirement to earn the CTP credential is a minimum of two years full-time work experience in a career-based corporate cash/treasury management or corporate finance-related position.",
+      "is_required": true,
+      "source_url": "https://ctpcert.financialprofessionals.org/before-you-apply/eligibility"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "An advanced business degree from a graduate-level program is equivalent to one year of work experience.",
+      "is_required": false,
+      "source_url": "https://ctpcert.financialprofessionals.org/before-you-apply/eligibility"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 90,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Candidates who fail must wait 90 days before retaking the exam. Full exam fee is required for each retake attempt. Contact AFP for current retake policies."
+    "notes": "AFP does not limit the number of times an exam candidate can retake the exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Working Capital Management",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Maintain corporate liquidity required to meet current and future obligations in a timely and cost-effective manner",
+      "question_count_min": 55,
+      "question_count_max": 60,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manage optimal cash positioning through short-term investing and borrowing activities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Forecast/manage cash receipts and disbursements [cash flows, account funding]",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage optimal banking structure such as cash concentration/pooling etc.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage foreign exchange (FX) exposure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage trade financing (including letters of credit)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage intercompany financing (including loans, repatriation, in-house banking)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Review cash balances and reconcile transaction activity to ensure accuracy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Optimize treasury operations (including considerations for roles/responsibilities and outsourcing options)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculate, analyze and evaluate financial ratios to optimize financial decision making",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 36.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Cash and Liquidity Management",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Manage capital structure, manage costs of long-term capital and quantitatively evaluate long-term capital resource investments",
+      "question_count_min": 33,
+      "question_count_max": 37,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Negotiate and manage syndicated agreements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage investment portfolio",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage issuance of debt and equity, including issuance, post-issuance compliance, dividends and retirement",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage revolving debt agreements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess impact of mergers, acquisitions and divestitures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate current market conditions (including credit availability, spreads, interest rates, terms, risk) as they relate to long-term borrowing strategies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hedge FX, interest rate and commodities exposure",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 22.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Capital Markets and Funding",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Manage internal and external relationships",
+      "question_count_min": 12,
+      "question_count_max": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Build, maintain and review relationships with external financial service providers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Administer bank accounts (including bank fee analysis and signer management) and maintain documentation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify, negotiate and select relationships and operational agreements with external service providers (including financial, technological and investment and retirement advisors) to ensure best practices and competitive pricing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Serve as an internal trusted advisor and consultant",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Build and maintain relationships with internal stakeholders (including accounting, IT, legal audit, investor relations, FP&A and tax departments)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.2,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Financial Risk Management",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Monitor and control corporate exposure to financial, regulatory and operational risk (including emerging and reputational risk)",
+      "question_count_min": 23,
+      "question_count_max": 27,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Comply with treasury policies, procedures and controls (such as investment, FX, risk management, hedging, credit approval, Sarbanes-Oxley, SSAE 18, SOC 1, SOC 2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Draft treasury policies and procedures for approval (such as investment, FX, risk management, hedging, credit approval)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Detect and mitigate fraud (such as payments, bank transactions, internal, external)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Benchmark performance against external sources to ensure best practices (including banking fees comparative analysis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate and manage counterparty risk (including risk related to supply chain, banks, brokers, dealers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop, maintain and test business continuity plans (including bank balance reporting process, funds transfer capabilities)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage merchant services programs (including fees, risk, controls, card security compliance, retention requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ensure regulatory compliance, and report internally and externally on compliance",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Treasury Technology and Operations",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Assess impact of technologies on the treasury function",
+      "question_count_min": 23,
+      "question_count_max": 27,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Leverage technology systems (including enterprise resource planning (ERP) systems, e-commerce, payment card and treasury management systems)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify security issues and concerns associated with new and existing technology (including merchant services, Artificial Intelligence, and cashless environment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Monitor information security risk and cyber-related risk (including e-mail scams and phishing and payment card scams)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement treasury products and services (including banking products, treasury workstations)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.9,
+      "weight_basis": "question_count"
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://ctpcert.afponline.org/overview/ctp-test-specifications",
   "official_study_resources": [
     {
       "resource_type": "guide",

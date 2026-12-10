@@ -5,20 +5,20 @@
   "certifying_body": "ACT",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.act.org/content/act/en/products-and-services/the-act.html",
+  "source_url": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/act-exam-sections-and-structure.html",
   "passing_score": null,
-  "passing_score_scale": "Composite score 1-36 (average of English, Math, Reading, Science). Writing scored separately 2-12.",
+  "passing_score_scale": "Composite score of 1–36",
   "total_questions": 215,
   "question_types": [
-    "Multiple Choice",
-    "Essay (Writing section, optional)"
+    "multiple-choice",
+    "essay"
   ],
-  "exam_format": "Paper or computer-based; multiple choice + optional writing",
+  "exam_format": "Paper, online",
   "duration_minutes": 215,
   "exam_price_usd": 93.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "Late fee applies.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.act.org/content/act/en/products-and-services/the-act.html",
   "testing_centers": [
     {
       "provider": "ACT authorized test centers",
@@ -27,52 +27,123 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Photo ID required for ACT on test day. Acceptable forms: school ID, driver's license, passport, or other government-issued photo ID. Name must match registration.",
-  "exam_rules": "Closed-book. No phones or electronic devices. Approved calculators permitted on Math section only. Photo ID required. No sharing of test content.",
+  "id_requirements": "Acceptable photo identification. You will not be permitted to test if your ID does not meet A‌C‌T requirements. See A‌C‌T requirements for ID on your ticket or at www.act.org/the-act/id.",
+  "exam_rules": "You may not fill in or alter responses to any multiple-choice questions or continue to write or alter the essay after time has been called. This includes fixing stray marks.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "These tests measure skills and abilities highly related to high school course work and success in college.",
+  "recommended_experience": "If some content areas of the A‌C‌T are unfamiliar to you, consider taking coursework in those areas before you take the test.",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": 12,
-    "notes": "Test takers may attempt the ACT up to 12 times. Superscore (highest section scores across sittings) accepted by many colleges. No mandatory waiting period between attempts beyond standard registration windows."
+    "notes": "You may not receive scores from more than one test taken during a scheduled National or International test date."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "English (grammar and usage)",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "English",
+      "question_count": 50,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Production of Writing (38-43%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of Language (18–23%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conventions of Standard English (38–43%)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 37.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Mathematics (pre-algebra through trigonometry)",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Mathematics",
+      "question_count": 45,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Preparing for Higher Math (80%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrating Essential Skills (20%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modeling",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 34.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Reading (comprehension and analysis)",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Reading",
+      "question_count": 36,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Key Ideas & Details (44-52%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Craft & Structure (26-33%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integration of Knowledge & Ideas (19-26%)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 27.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Science (data interpretation and reasoning)",
-      "weight_percent": 25.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Writing (optional essay)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Writing (Optional)",
+      "question_count": 1,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ideas and Analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Development and Support",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Organization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Language Use and Conventions",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 0.8,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-writing-test.html",

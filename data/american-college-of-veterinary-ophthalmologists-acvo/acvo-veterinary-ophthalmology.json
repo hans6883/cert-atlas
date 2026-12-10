@@ -3,41 +3,346 @@
   "exam_name": "ACVO Veterinary Ophthalmology",
   "exam_code": null,
   "certifying_body": "American College of Veterinary Ophthalmologists (ACVO)",
-  "version": null,
+  "certification_name": "Diplomate of the American College of Veterinary Ophthalmologists",
+  "version": "ACVO blueprint 2020",
   "source_url": "https://static1.squarespace.com/static/5eb9742dd2ae880e0ffa1abe/t/5ffc8f83abc9bd29e770d300/1742227172101/ACVO+blueprint+2020.pdf",
   "total_questions": 250,
+  "exam_format": "takes place over multiple days and consists of multiple parts, including image recognition, an academic written portion, ophthalmic examination, and surgery",
+  "target_audience": "veterinarians who wish to train to become boarded in veterinary ophthalmology",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "graduate from veterinary school",
+      "is_required": true,
+      "source_url": "https://www.acvo.org/certification-1"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "attain a minimum of 12 months full-time clinical practice as a veterinarian",
+      "is_required": true,
+      "source_url": "https://www.acvo.org/certification-1"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "complete a 3-year or longer residency training program in veterinary ophthalmology",
+      "is_required": true,
+      "source_url": "https://www.acvo.org/certification-1"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "ethical standards must be met and credentials must be accepted by the ABVO before the certifying examination may be taken",
+      "is_required": true,
+      "source_url": "https://www.acvo.org/education-position-statement"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "Canine",
       "weight_percent": 50.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adnexa (20-22%)",
+          "sub_objectives": [
+            "25-28",
+            "Examination 8-10",
+            "Assessment 8-10",
+            "Treatment Planning 8-10"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anterior Segment (54-69%)",
+          "sub_objectives": [
+            "Cornea (20-24%)",
+            "Iris/CB (7-10%)",
+            "Glaucoma (12-15%)",
+            "Lens (15-20%)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cornea (20-24%)",
+          "sub_objectives": [
+            "25-30",
+            "Examination 8-11",
+            "Assessment 8-11",
+            "Treatment Planning 8-11"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Iris/CB (7-10%)",
+          "sub_objectives": [
+            "9-13",
+            "Examination 3-5",
+            "Assessment 3-5",
+            "Treatment Planning 3-5"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Glaucoma (12-15%)",
+          "sub_objectives": [
+            "15-19",
+            "Examination 5-7",
+            "Assessment 5-7",
+            "Treatment Planning 5-7"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lens (15-20%)",
+          "sub_objectives": [
+            "19-25",
+            "Examination 6-9",
+            "Assessment 6-9",
+            "Treatment Planning 6-9"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Posterior Segment (15-18%)",
+          "sub_objectives": [
+            "19-23",
+            "Examination 6-8",
+            "Assessment 6-8",
+            "Treatment Planning 6-8"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Feline",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adnexa (15-20%)",
+          "sub_objectives": [
+            "8-10",
+            "Examination 2-4",
+            "Assessment 2-4",
+            "Treatment Planning 2-4"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anterior Segment (58-70%)",
+          "sub_objectives": [
+            "Cornea (30-34%)",
+            "Iris/CB (14-18%)",
+            "Glaucoma (8-10%)",
+            "Lens (6-8%)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cornea (30-34%)",
+          "sub_objectives": [
+            "15-17",
+            "Examination 4-6",
+            "Assessment 4-6",
+            "Treatment Planning 4-6"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Iris/CB (14-18%)",
+          "sub_objectives": [
+            "7-9",
+            "Examination 2-4",
+            "Assessment 2-4",
+            "Treatment Planning 2-4"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Glaucoma (8-10%)",
+          "sub_objectives": [
+            "4-5",
+            "Examination 1-3",
+            "Assessment 1-3",
+            "Treatment Planning 1-3"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lens (6-8%)",
+          "sub_objectives": [
+            "3-4",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Posterior Segment (15-20%)",
+          "sub_objectives": [
+            "8-10",
+            "Examination 2-4",
+            "Assessment 2-4",
+            "Treatment Planning 2-4"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Equine",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adnexa (10-15%)",
+          "sub_objectives": [
+            "5-8",
+            "Examination 1-3",
+            "Assessment 1-3",
+            "Treatment Planning 1-3"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anterior Segment (65-70%)",
+          "sub_objectives": [
+            "Cornea (38-40%)",
+            "Iris/CB (16-20%)",
+            "Glaucoma (7-9%)",
+            "Lens (5-7%)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cornea (38-40%)",
+          "sub_objectives": [
+            "19-20",
+            "Examination 6-7",
+            "Assessment 6-7",
+            "Treatment Planning 6-7"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Iris/CB (16-20%)",
+          "sub_objectives": [
+            "8-10",
+            "Examination 2-4",
+            "Assessment 2-4",
+            "Treatment Planning 2-4"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Glaucoma (7-9%)",
+          "sub_objectives": [
+            "4-5",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lens (5-7%)",
+          "sub_objectives": [
+            "3-4",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Posterior Segment (8-10%)",
+          "sub_objectives": [
+            "4-5",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Lab Animals",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adnexa (20-25%)",
+          "sub_objectives": [
+            "2-3",
+            "Examination 0-2",
+            "Assessment 0-2",
+            "Treatment Planning 0-2"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anterior Segment (40-45%)",
+          "sub_objectives": [
+            "4-6",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Posterior Segment (30-35%)",
+          "sub_objectives": [
+            "3-4",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Other Animals*",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adnexa (20-25%)",
+          "sub_objectives": [
+            "2-4",
+            "Examination 0-2",
+            "Assessment 0-2",
+            "Treatment Planning 0-2"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anterior Segment (40-45%)",
+          "sub_objectives": [
+            "4-6",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Posterior Segment (30-35%)",
+          "sub_objectives": [
+            "3-4",
+            "Examination 1-2",
+            "Assessment 1-2",
+            "Treatment Planning 1-2"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://static1.squarespace.com/static/5eb9742dd2ae880e0ffa1abe/t/5ffc8f83abc9bd29e770d300/1742227172101/ACVO+blueprint+2020.pdf",
   "aliases": [
     "ACVO Veterinary Ophthalmology"
   ],
@@ -198,6 +503,5 @@
     "examination": true,
     "verified_at": "2026-09-20T01:18:53Z",
     "evidence_url": "https://www.acvo.org/certification-1"
-  },
-  "official_objectives_url": "https://static1.squarespace.com/static/5eb9742dd2ae880e0ffa1abe/t/5ffc8f83abc9bd29e770d300/1742227172101/ACVO+blueprint+2020.pdf"
+  }
 }
