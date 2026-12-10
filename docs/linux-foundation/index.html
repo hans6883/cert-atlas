@@ -58,7 +58,8 @@ header {
 }
 header .container { display: flex; align-items: center; justify-content: space-between; }
 header .site-name { font-size: 20px; font-weight: 700; }
-header .site-name a { color: var(--text); }
+header .site-name a { color: var(--text); display: inline-flex; align-items: center; gap: 10px; }
+header .site-name img { width: 28px; height: 28px; display: block; }
 header nav a { margin-left: 24px; font-size: 14px; color: var(--text-muted); }
 header nav a:hover { color: var(--accent); text-decoration: none; }
 
@@ -205,7 +206,7 @@ footer a { color: var(--text-muted); }
 <body>
 <header>
 <div class="container">
-<div class="site-name"><a href="https://atlas.quizforge.ai/">Cert Atlas</a></div>
+<div class="site-name"><a href="https://atlas.quizforge.ai/"><img src="https://atlas.quizforge.ai/plate-a.png" width="28" height="28" alt="">Cert Atlas</a></div>
 <nav>
 <a href="https://atlas.quizforge.ai/">Browse</a>
 <a href="https://raw.githubusercontent.com/hans6883/cert-atlas/master/data/index.json">Download</a>
