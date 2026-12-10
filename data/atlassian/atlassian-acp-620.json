@@ -3,9 +3,9 @@
   "exam_name": "Atlassian Certified in Managing Jira Projects for Cloud",
   "exam_code": "ACP-620",
   "certifying_body": "Atlassian",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.atlassian.com/university/certification/certifications/managing-jira-projects-cloud",
+  "certification_name": "Managing Jira Projects for Cloud certification",
+  "version": "Version 2 | April 2021",
+  "source_url": "https://www.atlassian.com/dam/jcr:90960354-c158-4a0e-b31a-71f53b207669/ACP-620%20Managing%20Jira%20Projects%20for%20Cloud%20Exam%20Topics%20V2.pdf",
   "passing_score": 70,
   "passing_score_scale": null,
   "total_questions": 75,
@@ -16,7 +16,7 @@
   "exam_format": "Linear (online proctored or in-person)",
   "duration_minutes": 120,
   "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "The exam is now available at half price.",
   "voucher_url": null,
   "exam_registration_url": "https://www.atlassian.com/university/certification",
   "testing_centers": [
@@ -36,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "The Managing Jira Projects for Cloud certification exam is for Jira project admins who want to prove their expertise in managing and streamlining Jira scrum and kanban projects for their teams.",
+  "recommended_experience": "Get exam-ready by combining documentation review, independent study, real-world experience, and our free on-demand training.",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 14,
@@ -47,34 +47,174 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Project Setup and Configuration",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Project Creation",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a scenario, recommend a project implementation (company-managed, team-managed, project templates, shared configuration)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and configure team-managed projects (access, issue types, fields, project features)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given business requirements, recommend an issue type configuration for a company-managed project",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe how to manage general project configurations (project details, project sidebar)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Issue and Workflow Management",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Board Configuration",
+      "weight_min": 25.0,
+      "weight_max": 35.0,
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a scenario, recommend an appropriate board type (Scrum, Kanban, Kanban with backlog)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given business requirements, configure boards across multiple teams and projects",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure board columns to match a workflow process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Translate requirements into board filters, sub-filters, and quick filters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine the effects of estimation and time tracking on Scrum boards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure board swimlanes, card colors, card layout, working days, and issue detail view",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot board and filter configurations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Team Collaboration and Permissions",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Managing Projects",
+      "weight_min": 25.0,
+      "weight_max": 35.0,
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine appropriate permissions for project team members (project, global)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assign team members to project roles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement versioning, manage releases, predict the impact of scope changes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recommend a method to sub-categorize issues (components, labels, custom fields)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and troubleshoot automatic issue assignment (project default, components)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure issue field layout",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate ways to enrich issues (attachments, links, time tracking, developer information)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Reporting and Analytics",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Automation",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify ways to automate Jira (bulk change, workflow, automation, apps)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create an automation rule based on business requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot Jira automation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Agile Practices in Jira",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Reporting",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Translate business requirements into appropriate JQL queries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine an appropriate gadget and dashboard configuration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze information from agile reports and issue analysis reports",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize how Jira can facilitate agile at scale",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.atlassian.com/dam/jcr:90960354-c158-4a0e-b31a-71f53b207669/ACP-620%20Managing%20Jira%20Projects%20for%20Cloud%20Exam%20Topics%20V2.pdf",
@@ -99,10 +239,11 @@
   ],
   "practice_url": "https://quizforge.ai/tests/atlassian-certified-in-managing-jira-projects-for-cloud-32mnta",
   "lifecycle": {
-    "status": "current",
-    "summary": "Atlassian's own learning hub lists the certification among its live prep tracks: 'Prepare for the Managing Jira Projects for Cloud certification - Refresh your knowledge of how to create and configure a Jira project according to your team's requirements with these helpful courses and study resources.' The hub also lists the Atlassian Certified Associate and Professional families; no retirement language.",
-    "evidence_url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
-    "verified_at": "2026-09-23T17:56:03Z"
+    "status": "scheduled_retirement",
+    "retires_on": "2027-01-01",
+    "summary": "Managing Jira Projects for Cloud retires on 2027-01-01 per the issuer. No replacement is named.",
+    "evidence_url": "https://learning.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification",
+    "verified_at": "2026-12-10T18:55:14+00:00"
   },
   "credential": {
     "type": "certification",

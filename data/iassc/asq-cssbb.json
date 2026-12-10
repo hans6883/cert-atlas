@@ -3,123 +3,445 @@
   "exam_name": "ASQ Certified Six Sigma Black Belt (CSSBB)",
   "exam_code": "CSSBB",
   "certifying_body": "IASSC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://asq.org/cert/six-sigma-black-belt",
-  "passing_score": null,
-  "passing_score_scale": "Percentage (IASSC: 70% fixed; ASQ: scaled score per exam cycle)",
-  "total_questions": 150,
+  "certification_name": "Certified Six Sigma Black Belt (CSSBB)",
+  "version": "2022 Certified Six Sigma Black Belt Body of Knowledge",
+  "source_url": "https://www.asq.org/cert/resource/pdf/certification/2022-SSBB-BoK-Map.pdf",
+  "passing_score": 550,
+  "passing_score_scale": "passing exam score of 550",
+  "total_questions": 165,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (fixed-form, Pearson VUE or online proctored)",
-  "duration_minutes": 240,
-  "exam_price_usd": 438.0,
-  "exam_price_notes": null,
+  "exam_format": "Computer Delivered - The CSSBB examination is a one-part, 165-question exam, and is offered in English only.",
+  "duration_minutes": 258,
+  "exam_price_usd": 585,
+  "exam_price_notes": "Exam Fee $585\nRetakes\n$385\nApply Now\n*\nASQ Members Save $100 on Initial Examination Fee",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "IASSC exams scheduled via Pearson VUE testing centers worldwide. Online proctored option available. ASQ exams also administered at Prometric testing centers for some locations."
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "IASSC exams: closed-book; no notes or reference materials permitted; calculator provided on-screen. ASQ exams: open-book; candidates may bring bound reference materials but no loose papers or electronic devices. Both: all candidates must accept the respective organization's Code of Ethics.",
+  "id_requirements": "You will be required to present one valid, government-issued photo ID with a signature (e.g., driver's license or passport).\nThe ID you bring must match your name as stated on your application.",
+  "exam_rules": "All ASQ exams are open book and all reference materials (including all forms of notes) must be bound and remain bound during the exam.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "IASSC: 3-year renewal cycle; no CEU/CPE required — renewal is knowledge-based via a renewal exam or by retaking the full exam. ASQ: 3-year recertification cycle requiring 18 Continuing Development Units (CDUs); or recertification by exam. Both organizations require active standing with their respective bodies.",
-  "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "renewal_options": "ASQE requires that you recertify every three \nyears—either by journal or by exam.",
+  "continuing_education_units": 18,
+  "available_languages": [
+    "English",
+    "Mandarin"
+  ],
+  "target_audience": "The Six Sigma Black Belt Certification is designed for professionals aiming to lead quality improvement initiatives and drive organizational excellence.",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "3 years of work experience in one or more areas of the CSSBB Body of Knowledge; completed 2 projects with signed affidavits, or 1 project with signed affidavit plus 3 years professional experience",
-      "is_required": false
+      "prerequisite_type": "experience",
+      "description": "Candidates must have worked in a full-time, paid role.\n3\nYears of on-the-job experience in one or more of the areas of the CSSBB Body of Knowledge & one completed project with signed affidavit, or two\ncompleted projects\nwith signed affidavits.",
+      "is_required": true,
+      "source_url": "https://asq.org/cert/six-sigma-black-belt/bok"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "You do not \nneed to be a Certified Six Sigma Green Belt.",
+      "is_required": false,
+      "source_url": "https://asq.org/cert/resource/pdf/certification/cert-fact-sheet-ssbb.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Educational waivers are not granted.",
+      "is_required": true,
+      "source_url": "https://asq.org/cert/resource/pdf/certification/cert-fact-sheet-ssbb.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "IASSC: no mandatory waiting period specified; standard retake fee applies. ASQ: retake available at next scheduled exam window; retake fee is the same as the initial exam fee."
+    "notes": "There is no limit to the number of times you \nmay retake an exam. You will, however, be charged a retake fee each time.  \nYou must retake the exam within two years of your last attempt. If you do not retake within this \nperiod, you will have to submit a new application with full certification fees. You may NOT retake \nyour exam within the same window that you took your initial exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Enterprise-Wide Deployment",
+      "id": "",
+      "name": "Organization-wide Planning and Deployment",
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Organization-wide considerations",
+          "sub_objectives": [
+            "Fundamentals of six sigma and lean methodologies",
+            "Six sigma, lean, and continuous improvement methodologies",
+            "Relationships among business systems and processes",
+            "Strategic planning and deployment for initiatives"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Leadership",
+          "sub_objectives": [
+            "Roles and responsibilities",
+            "Organizational barriers",
+            "Change management"
+          ]
+        }
+      ],
       "weight_percent": 8.0,
-      "objectives": [],
-      "weight_min": 8.0,
-      "weight_max": 8.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Organizational Process Management and Measures",
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Impact on stakeholders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Benchmarking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Business measures",
+          "sub_objectives": [
+            "Performance measures",
+            "Financial measures"
+          ]
+        }
+      ],
       "weight_percent": 8.0,
-      "objectives": [],
-      "weight_min": 8.0,
-      "weight_max": 8.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Team Management",
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Team formation",
+          "sub_objectives": [
+            "Team types and constraints",
+            "Team roles and responsibilities",
+            "Team member selection criteria",
+            "Team success factors"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Team facilitation",
+          "sub_objectives": [
+            "Motivational techniques",
+            "Team stages of development",
+            "Team communication",
+            "Team leadership models"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Team dynamics",
+          "sub_objectives": [
+            "Group behaviors",
+            "Meeting management",
+            "Team decision-making methods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Team training",
+          "sub_objectives": [
+            "Needs assessment",
+            "Delivery",
+            "Evaluation"
+          ]
+        }
+      ],
       "weight_percent": 10.0,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 10.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Define Phase",
+      "id": "",
+      "name": "Define",
+      "question_count": 20,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Voice of the customer",
+          "sub_objectives": [
+            "Customer identification",
+            "Customer data collection",
+            "Customer requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Business case and project charter",
+          "sub_objectives": [
+            "Business case",
+            "Problem statement",
+            "Project scope",
+            "Goals and objectives",
+            "Project performance measurements",
+            "Project charter review"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Project management (PM) tools",
+          "sub_objectives": [
+            "Gantt charts",
+            "Toll-gate reviews",
+            "Work breakdown structure (WBS)",
+            "RACI model (responsible, accountable, consulted, and informed)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Analytical tools",
+          "sub_objectives": [
+            "Affinity diagrams",
+            "Tree diagrams",
+            "Matrix diagrams",
+            "Prioritization matrices",
+            "Activity network diagrams",
+            "Process decision program chart (PDPC)",
+            "Interrelationship digraph (ID)"
+          ]
+        }
+      ],
       "weight_percent": 13.3,
-      "objectives": [],
-      "weight_min": 13.33,
-      "weight_max": 13.33
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Measure Phase",
+      "id": "",
+      "name": "Measure",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Process characteristics",
+          "sub_objectives": [
+            "Process flow metrics",
+            "Process analysis tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Data collection",
+          "sub_objectives": [
+            "Types of data",
+            "Measurement scales",
+            "Sampling",
+            "Data collection plans and methods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Measurement systems",
+          "sub_objectives": [
+            "Measurement system analysis (MSA)",
+            "Measurement systems across the organization",
+            "Metrology"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Basic statistics",
+          "sub_objectives": [
+            "Basic statistical terms",
+            "Central limit theorem",
+            "Descriptive statistics",
+            "Graphical methods",
+            "Valid statistical conclusions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Probability",
+          "sub_objectives": [
+            "Basic concepts",
+            "Common distributions",
+            "Additional distributions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Process capability",
+          "sub_objectives": [
+            "Process capability indices",
+            "Process performance indices",
+            "General process capability studies",
+            "Process capability for attributes data",
+            "Process capability for non-normal data",
+            "Process performance vs. specification",
+            "Short-term and long-term capability"
+          ]
+        }
+      ],
       "weight_percent": 16.7,
-      "objectives": [],
-      "weight_min": 16.67,
-      "weight_max": 16.67
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
-      "name": "Analyze Phase",
+      "id": "",
+      "name": "Analyze",
+      "question_count": 22,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Measuring and modeling relationships between variables",
+          "sub_objectives": [
+            "Correlation coefficient",
+            "Linear regression",
+            "Multivariate tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hypothesis testing",
+          "sub_objectives": [
+            "Terminology",
+            "Statistical vs. practical significance",
+            "Sample size",
+            "Point and interval estimates",
+            "Tests for means, variances, and proportions",
+            "Analysis of variance (ANOVA)",
+            "Goodness-of-fit (chi square) tests"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Risk analysis and management",
+          "sub_objectives": [
+            "Types of risk",
+            "Failure mode and effects analysis (FMEA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Additional analysis methods",
+          "sub_objectives": [
+            "Gap analysis",
+            "Root cause analysis",
+            "Waste analysis"
+          ]
+        }
+      ],
       "weight_percent": 14.7,
-      "objectives": [],
-      "weight_min": 14.67,
-      "weight_max": 14.67
+      "weight_basis": "question_count"
     },
     {
-      "id": "7",
-      "name": "Improve Phase",
+      "id": "",
+      "name": "Improve",
+      "question_count": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Design of experiments (DOE)",
+          "sub_objectives": [
+            "Terminology",
+            "Design principles",
+            "Planning experiments",
+            "One-factor experiments",
+            "Two-level fractional factorial experiments",
+            "Full factorial experiments"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lean methods",
+          "sub_objectives": [
+            "Waste elimination",
+            "Cycle-time reduction",
+            "Kaizen",
+            "Other improvement tools and techniques"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementation",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 14.0,
-      "objectives": [],
-      "weight_min": 14.0,
-      "weight_max": 14.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "8",
-      "name": "Control Phase",
+      "id": "",
+      "name": "Control",
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Statistical process control (SPC)",
+          "sub_objectives": [
+            "Objectives",
+            "Selection of variables",
+            "Rational subgrouping",
+            "Control chart selection",
+            "Control chart analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other controls",
+          "sub_objectives": [
+            "Total productive maintenance (TPM)",
+            "Visual controls"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Maintain controls",
+          "sub_objectives": [
+            "Measurement system reanalysis",
+            "Control plan"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sustain improvements",
+          "sub_objectives": [
+            "Lessons learned",
+            "Documentation",
+            "Training for process owners and staff",
+            "Ongoing evaluation"
+          ]
+        }
+      ],
       "weight_percent": 11.3,
-      "objectives": [],
-      "weight_min": 11.33,
-      "weight_max": 11.33
+      "weight_basis": "question_count"
     },
     {
-      "id": "9",
-      "name": "Design for Six Sigma (DFSS) Frameworks and Methodologies",
+      "id": "",
+      "name": "Design For Six Sigma (DFSS) Framework and Methodologies",
+      "question_count": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Common DFSS methodologies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design for X (DFX)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Robust designs",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 4.0,
-      "objectives": [],
-      "weight_min": 4.0,
-      "weight_max": 4.0
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.asq.org/cert/resource/pdf/certification/cssbb-cert-insert.pdf",

@@ -3,16 +3,17 @@
   "exam_name": "Certified Artificial Intelligence Practitioner (CAIP)",
   "exam_code": "AIP-210",
   "certifying_body": "CertNexus",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://certnexus.com/certified-artificial-intelligence-practitioner-caip/",
+  "certification_name": "Certified Artificial Intelligence Practitioner™ (CAIP)",
+  "version": "Version: 1.10",
+  "source_url": "https://certnexus.com/wp-content/uploads/2025/03/Certified-Artificial-Intelligence-Practitioner-blueprint-v-1.10_final.pdf",
   "passing_score": 70,
-  "passing_score_scale": null,
+  "passing_score_scale": "60% or 59% depending on exam form",
   "total_questions": 80,
   "question_types": [
-    "Multiple Choice"
+    "Multiple Choice",
+    "Multiple Response"
   ],
-  "exam_format": "Proctored multiple-choice exam (some certifications include scenario-based items)",
+  "exam_format": "In person at Pearson VUE test centers or online with Pearson OnVUE online proctoring",
   "duration_minutes": 120,
   "exam_price_usd": 349.0,
   "exam_price_notes": null,
@@ -30,14 +31,21 @@
   "exam_rules": "Closed book. No external resources or notes unless explicitly permitted. Follow Pearson VUE and CertNexus candidate rules.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Recertification every 3 years via continuing education, re-examination, or approved activities. CertNexus regularly updates content for new AI regulations and techniques.",
-  "continuing_education_units": null,
+  "renewal_options": "may either retake the exam (using the form that is current at the time) or demonstrate completion of sixty hours of continuing education",
+  "continuing_education_units": 60,
   "available_languages": [
     "English"
   ],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Exposure in a professional environment: 1 to 3 years",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There should be no prerequisites for the examination.",
+      "is_required": false,
+      "source_url": "https://certnexus.com/wp-content/uploads/2025/03/Certified-Artificial-Intelligence-Practitioner-blueprint-v-1.10_final.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
@@ -46,34 +54,132 @@
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Understanding the Artificial Intelligence Problem",
-      "weight_percent": 22.0,
-      "objectives": []
+      "weight_percent": 26.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe how artificial intelligence and machine learning are used to solve business (including commercial, government, public interest, and research) problems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze the use cases of ML algorithms to rank them by their success probability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Research Learning Systems [Identify business case for image recognition; NLP; Speech recognition; Predictive & recommendation systems; Discovery & diagnostic systems; Robotics and autonomous systems]",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze machine learning system use cases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communicate with stakeholders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify potential ethical concerns",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Machine Learning and Data Foundations for AI",
-      "weight_percent": 25.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Implementing AI Solutions",
+      "id": "",
+      "name": "Engineering Features for Machine Learning",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Recognize relative impact of data quality and size to algorithms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain data collection/transformation process in ML workflow (transformations include standardization; normalization; log, square-root, and logit transformations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with textual, numerical, audio, or video data formats",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transform numerical and categorical data",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Address business risks, ethical concerns, and related concepts in data exploration/feature engineering",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Evaluating, Deploying, and Monitoring AI",
-      "weight_percent": 18.0,
-      "objectives": []
+      "id": "",
+      "name": "Training and Tuning ML Systems and Models",
+      "weight_percent": 24.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Design machine and deep learning models [Differentiate types of ML algorithms; differentiate types of DL algorithms; design for pattern recognition in predictive models]",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Optimize the algorithm (e.g., structure, run time, tuning hyperparameters)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Train, validate, and test data subsets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the model",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Address business risks, ethical concerns, and related concepts in training and tuning",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Ethical, Responsible, and Legal AI",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Operationalizing ML Models",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Deploy a model",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Secure a pipeline (includes maintenance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintain the model postproduction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Address business risks, ethical concerns, and related concepts in operationalizing the model",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://certnexus.com/wp-content/uploads/2025/03/Certified-Artificial-Intelligence-Practitioner-blueprint-v-1.10_final.pdf",

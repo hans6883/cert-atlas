@@ -4,18 +4,18 @@
   "exam_code": "Bachelors",
   "certifying_body": "ASWB",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.aswb.org/exam-candidates/about-the-exams/exam-levels/",
+  "version": "2026 blueprint",
+  "source_url": "https://www.aswb.org/wp-content/uploads/2026/05/2026-Social-Work-Licensing-Exam-Guidebook-5.4.2026.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": 170,
+  "passing_score_scale": "pass/fail",
+  "total_questions": 122,
   "question_types": [
-    "Multiple Choice"
+    "three- or four-option multiple-choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "administered on a Pearson computer",
   "duration_minutes": 240,
   "exam_price_usd": 230.0,
-  "exam_price_notes": "$230 exam fee paid to ASWB. Separate application fee may be required by state board.",
+  "exam_price_notes": "Associate, Bachelors, or Masters exam: US$230",
   "voucher_url": null,
   "exam_registration_url": "https://www.aswb.org/exam-candidates/",
   "testing_centers": [
@@ -26,8 +26,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid government-issued photo ID with name and signature. Name must match ASWB Authorization to Test (ATT) exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. On-screen calculator provided. Scratch paper available at test center. No personal items in testing area.",
+  "id_requirements": "you must present two original forms of identification to test",
+  "exam_rules": "Arrive at least 30 minutes before your appointment. Late arrivals are treated as no-shows and the exam fee is forfeited.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "License renewal requirements (CE hours, renewal period, fees) are set by each state licensing board, not by ASWB. Contact your state board for specific renewal requirements.",
@@ -35,51 +35,219 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "Basic generalist practice of baccalaureate",
   "recommended_experience": null,
   "prerequisites": [
     {
       "prerequisite_type": "education",
-      "description": "Bachelor of Social Work (BSW) degree from a CSWE-accredited program; eligibility determined by state licensing board",
-      "is_required": true
+      "description": "Bachelor’s degree in social work",
+      "is_required": true,
+      "source_url": "https://www.aswb.org/wp-content/uploads/2026/05/2026-Social-Work-Licensing-Exam-Guidebook-5.4.2026.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "You must apply for a social work license and be preapproved in order to take the licensing exam.",
+      "is_required": true,
+      "source_url": "https://www.aswb.org/exam/getting-ready-for-the-exam/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 90,
     "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "90-day waiting period between exam attempts. Maximum 3 attempts per year. Full exam fee required for each retake. State board may impose additional restrictions."
+    "notes": "Some licensing boards limit the number of times a test-taker may retake a Social Work Licensing Exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Human Development, Diversity, and Behavior in the Environment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "VALUES AND ETHICS",
+      "weight_percent": 35.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "IA. ETHICAL PRINCIPLES AND RESPONSIBILITIES",
+          "sub_objectives": [
+            "Legal and ethical issues related to the practice of social work, including responsibility to clients/client systems, colleagues, the profession, and society",
+            "Principles and processes of obtaining informed consent",
+            "Legal and ethical issues regarding confidentiality, including limitations of confidentiality (e.g., HIPAA, PHI, privacy)",
+            "Identifying and resolving ethical dilemmas",
+            "Professional values and principles (e.g., competence, social justice, integrity, dignity and worth of the person)",
+            "Burnout, secondary trauma, and compassion fatigue",
+            "Social worker self-care principles",
+            "Importance of professional development activities to improve practice and maintain current professional knowledge (e.g., in-service training, licensing requirements, reviews of literature, workshops, on-going supervision, consultation)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IB. ETHICAL SERVICE DELIVERY",
+          "sub_objectives": [
+            "Professional boundaries in the social worker-client/client system relationship (e.g., power differences, influence, privilege, conflicts of interest, self-disclosure, dual relationships)",
+            "Protecting and enhancing client/client system self-determination (e.g., medication, medical treatment, counseling, placement, right to refuse services)",
+            "Legal and ethical issues regarding mandatory reporting (e.g., abuse, threat of harm, impaired professionals, duty to warn)",
+            "Legal and ethical issues regarding documentation (e.g., maintaining client records)",
+            "Impact of governmental policies on service delivery (e.g., local, state, federal legislation and policy)",
+            "Legal and ethical issues related to death and dying",
+            "Ethical issues in supervision and management",
+            "Responsible billing practices (e.g., managed care, insurance reimbursement, incident to billing)",
+            "Ethical issues related to electronic practice",
+            "Legal and ethical issues regarding termination"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IC. DIVERSITY AND SOCIAL JUSTICE",
+          "sub_objectives": [
+            "Anti-oppressive and anti-racist approaches",
+            "Social, racial, environmental, and economic justice principles",
+            "Impact of culture, race, ethnicity, sexual orientation, gender, and intersectionality on behaviors, attitudes, and identity formation",
+            "Accessibility including language, physical, and cultural access (e.g., translation and interpretation, neurodiversity, American Sign Language)",
+            "Social justice, truth and reconciliation, and restorative practices related to clients/client systems from historically oppressed and marginalized communities",
+            "Cultural impacts of exploitation across marginalized communities (e.g., financial, immigration status, trafficking, Missing and Murdered Indigenous Women)",
+            "Privilege and bias and their impact on client/client systems (e.g., implicit bias, microaggressions)",
+            "Power differential and racial privilege (e.g., internalized racial and ethnic inferiority and superiority)",
+            "Impact of globalization, immigration, and refugee or immigration status on clients/client systems and service delivery"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Intervention Processes and Techniques",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "ASSESSMENT AND PLANNING",
+      "weight_percent": 33.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "IIA. ASSESSMENT CONCEPTS",
+          "sub_objectives": [
+            "Impact of poverty on individuals, families, groups, organizations, and communities (e.g., social determinants of health)",
+            "Indicators and impact of trauma, stressors, violence, and crises on individuals, families, groups, organizations, and communities (e.g., intergenerational, historical, and complex)",
+            "Indicators and impact of addiction and substance use and abuse on individuals, families, groups, organizations, and communities",
+            "Indicators, dynamics, and impact of physical, sexual, and psychological abuse and neglect on individuals, families, groups, organizations, and communities",
+            "Family dynamics and functioning and the effects on individuals, families, groups, organizations, and communities",
+            "Dynamics of interpersonal relationships and relationship development (e.g., family, couples, groups, polyamory)",
+            "Indicators of mental and emotional illness throughout the lifespan",
+            "Impact of out-of-home placement (e.g., hospitalization, foster care, residential care, criminal justice system) on clients/client systems",
+            "Factors of out-of-home displacement (e.g., homelessness, immigration, and refugee status) on clients/client systems",
+            "Co-occurring disorders and conditions",
+            "Factors influencing self- and body-image (e.g., culture, race, religion/spirituality, age, ability, trauma, gender, sexuality, size)",
+            "Characteristics of perpetrators of abuse, neglect, and exploitation",
+            "Impact of caregiving on families",
+            "Indicators, dynamics, and impact of exploitation across the lifespan (e.g., financial, immigration status, trafficking)",
+            "Biopsychosocial assessment model and related components and factors",
+            "Effects of physical and mental ability throughout the lifespan",
+            "Typical and atypical physical, cognitive, emotional, and sexual development throughout the lifespan",
+            "Impact of aging on the individual and family systems",
+            "Racial, ethnic, cultural, and spiritual/faith development throughout the lifespan",
+            "Defense mechanisms and their effects on behavior and relationships",
+            "The influence and impact of technology, including social media, on client/client-systems (personal and professional)",
+            "Impact of urbanization, globalization, environmental hazards, and climate change on individuals, families, groups, organizations, and communities",
+            "Client/client system competence, self-determination, and self-monitoring techniques (e.g., financial decisions, treatment decisions, emancipation, age of consent, permanency planning)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IIB. ASSESSMENT METHODS AND TECHNIQUES",
+          "sub_objectives": [
+            "Methods of assessing risk of harm to self and others",
+            "Principles and techniques of interviewing (e.g., supporting, clarifying, confronting, validating, feedback, reflecting, language differences, use of interpreters)",
+            "Methods of involving clients/client systems in problem identification, problem solving, and intervention planning",
+            "Methods, techniques, and instruments for assessing client/client system strengths, resources, needs, and challenges",
+            "Methods for obtaining sensitive and/or confidential information (e.g., substance use, sexual abuse)",
+            "Methods for assessing resilience and coping abilities",
+            "Indicators of and methods of assessing motivation, barriers, and readiness for change",
+            "Components and function of the mental status examination",
+            "Methods of assessing clients’/client systems’ communication skills",
+            "Methods of incorporating information from records and evaluations (e.g., employment, medical, psychological, school)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IIC. ASSESSMENT PRACTICES",
+          "sub_objectives": [
+            "Assessing the availability of and determining appropriate community resources",
+            "Factors and processes used in goal planning, treatment planning, triage, and service plans",
+            "Criteria used in the selection of intervention/treatment modalities (e.g., client/client system abilities, developmental level, culture, life stage)",
+            "Cultural considerations in the creation of an intervention plan",
+            "Indicators of client/client system readiness for termination",
+            "Use and side effects of common prescription, over-the-counter, and alternative medications"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Assessment",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Communication",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Professional Relationships and Ethics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "INTERVENTION AND PRACTICE",
+      "weight_percent": 32.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "IIIA. PRACTICE CONCEPTS",
+          "sub_objectives": [
+            "Principles and techniques for building and maintaining a helping relationship (e.g., acceptance, empathy, rapport)",
+            "The social worker’s role in the problem-solving process",
+            "Strengths-based and empowerment strategies and interventions",
+            "Interdisciplinary and intra-disciplinary team collaboration (e.g., co-therapy, care conference, IEP)",
+            "End of life practice (e.g., continuity of care, hospice, palliative care, stages of death and dying)",
+            "Parenting capacities and skill building",
+            "Permanency planning (e.g., child welfare)",
+            "Policies, procedures, regulations, and legislation and their impact on social work practice and service delivery",
+            "Community organizing, development, and mobilizing community participation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IIIB. INTERVENTION METHODS AND TECHNIQUES",
+          "sub_objectives": [
+            "Principles of active listening and observation",
+            "Verbal and nonverbal communication (e.g., body language, congruence, feedback)",
+            "Methods and approaches for providing trauma-informed care for various types of trauma (e.g., complex, vicarious)",
+            "Limit and boundary setting techniques",
+            "Case management techniques (e.g., case recording, documentation, case presentation)",
+            "Approaches to and methods of advocacy for needed services and resources",
+            "Evidence-based practices (e.g., cognitive behavioral therapy, dialectical behavior therapy, mindfulness based stress reduction, motivational interviewing, eye movement desensitization and reprocessing)",
+            "Methods for engaging and motivating voluntary and involuntary clients/client systems",
+            "Contracting and goal-setting techniques (e.g., partializing, measurable objectives)",
+            "Practice with clients experiencing loss, separation, and grief",
+            "Emotional regulation techniques",
+            "Crisis intervention and treatment approaches",
+            "Stress management techniques",
+            "Discharge, aftercare, wrap-around services, and follow-up",
+            "Methods of teaching coping and other self-care skills to clients",
+            "Techniques and methods for addiction intervention",
+            "Establishing service networks or community resources",
+            "Problem-solving models and approaches",
+            "Harm reduction techniques",
+            "Conflict resolution methods",
+            "Anger management techniques",
+            "Task-centered approaches",
+            "Psychoeducation methods",
+            "Group work techniques and approaches (e.g., developing and managing group processes and cohesion)",
+            "Role modeling techniques",
+            "Social change and social planning methods",
+            "Assertiveness training techniques",
+            "Role play techniques"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IIIC. PRACTICE EVALUATION AND RESEARCH",
+          "sub_objectives": [
+            "Techniques for evaluating progress and effectiveness of intervention, treatment, and service plans",
+            "Methods of evaluating agency programs (e.g., needs assessment, formative/summative assessment, cost-effectiveness, cost-benefit analysis, outcomes assessment)",
+            "Methods, techniques, and instruments used to evaluate social work practice"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IIID. SUPERVISION AND ADMINISTRATION",
+          "sub_objectives": [
+            "Organizational development, structure, and functioning (e.g., policies, procedures)",
+            "Supervisee’s role in supervision (e.g., identifying learning needs, self-assessment, prioritizing)",
+            "Supervision and consultation models and techniques (e.g., individual, peer, group, case recording)",
+            "Transference and countertransference within supervisory relationships"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.aswb.org/wp-content/uploads/2026/05/2026-Social-Work-Licensing-Exam-Guidebook-5.4.2026.pdf",

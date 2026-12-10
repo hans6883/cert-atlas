@@ -5,57 +5,218 @@
   "certifying_body": "Corporate Finance Institute",
   "version": null,
   "source_url": "https://corporatefinanceinstitute.com/certifications/capital-markets-securities-analyst-cmsa/",
-  "passing_score": "70%",
+  "passing_score": 70,
+  "passing_score_scale": "70%",
+  "total_questions": 50,
+  "exam_format": "The exam is online and does not need to be scheduled.",
+  "duration_minutes": 120,
+  "online_proctoring_available": true,
+  "exam_rules": "The exam should only be opened in one browser tab. Opening in additional tabs or windows may lead to issues with the exam, including automatic exam failure.",
+  "target_audience": "The Capital Markets & Securities Analyst (CMSA®) Certification is designed for professionals and students pursuing careers in sales and trading, research, asset management, and other front–office roles.",
+  "recommended_experience": "There are no formal prerequisites to enroll in the CMSA® Certification. The program is open to beginners and experienced professionals alike.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "All you need is a computer, Excel 2016 or newer, and an internet connection to complete the online training and exercises.",
+      "is_required": true,
+      "source_url": "https://corporatefinanceinstitute.com/certifications/capital-markets-securities-analyst-cmsa/"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "To enroll in the CMSA Certification Program, you must have an active Self-Study or Full-Immersion Subscription.",
+      "is_required": true,
+      "source_url": "https://help.corporatefinanceinstitute.com/article/295-cmsa-program-information"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Program candidates must sign and abide by the CFI Honor Pledge to receive and maintain program certification.",
+      "is_required": true,
+      "source_url": "https://help.corporatefinanceinstitute.com/article/295-cmsa-program-information"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "Candidates who do not pass must wait thirty days before retaking the exam. Once passed, final exams cannot be retaken."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Equities",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Build an understanding of equity market structure, including participants, trading venues, and order execution.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate companies and industries to identify equity investment opportunities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret market data and equity research to support informed trading and investment decisions.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Derivatives",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify how futures, options, and swaps are structured and traded across global markets.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply derivative strategies to hedge risk and manage portfolio exposures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the key factors that drive derivative pricing and market behavior.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Fixed Income",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the structure and characteristics of bonds and other fixed income securities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze yield, duration, and credit risk to evaluate fixed income investment opportunities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess how interest rate changes and market conditions affect bond pricing and performance.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Valuation",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply valuation techniques to estimate the value of financial securities and companies.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Build and use financial models to analyze investment opportunities using real market data.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare valuation methodologies across different securities and market conditions.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Commodities",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify how commodity markets operate and what drives commodity price movements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze commodity instruments and derivatives used in trading and hedging strategies.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the impact of global supply, demand, and macroeconomic factors on commodity markets.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Risk Management",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify major sources of market risk, including price volatility, interest rate shifts, and currency movements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Measure and monitor risk exposures across trading positions and investment portfolios.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply risk management frameworks used by financial institutions and investment professionals.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Trade Operations",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Trace the full lifecycle of a trade from execution through clearing and settlement.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze the roles of brokers, exchanges, clearinghouses, and custodians in capital markets.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the operational processes and controls that support efficient market transactions.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Foreign Exchange",
       "weight_percent": 7.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify how foreign exchange markets operate and how currencies are traded globally.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze macroeconomic and market factors that drive exchange rate movements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply FX concepts to trading, hedging, and international investment decisions.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://corporatefinanceinstitute.com/certifications/capital-markets-securities-analyst-cmsa/",
   "aliases": [
     "CMSA Capital Markets and Securities Analyst"
   ],

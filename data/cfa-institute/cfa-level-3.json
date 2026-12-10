@@ -5,16 +5,16 @@
   "certifying_body": "CFA Institute",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.cfainstitute.org/programs/cfa/exam/examinationtopics",
+  "source_url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Constructed Response (Essay) — Level III AM session"
+    "item sets",
+    "constructed response (essay) sets"
   ],
   "exam_format": "Linear (computer-based)",
-  "duration_minutes": 270,
+  "duration_minutes": 264,
   "exam_price_usd": 1000.0,
   "exam_price_notes": "Registration fee $700–$1,450 depending on registration window. Passing Level III + 4,000 hours work experience earns the CFA Charter.",
   "voucher_url": null,
@@ -28,7 +28,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "One valid, unexpired, original government-issued photo ID (passport strongly recommended internationally). ID must match the name on the CFA Institute registration exactly. Photocopies not accepted.",
-  "exam_rules": "Closed-book. Only approved CFA Institute calculators permitted: Texas Instruments BA II Plus (including Professional) or HP 12C (including Platinum). No personal calculators, phones, or electronic devices. Scratch paper provided and collected. Two sessions per day with optional break.",
+  "exam_rules": "All questions must be answered in English based on the information in the vignette.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "CFA Charter is permanent. No renewal or continuing education required.",
@@ -36,97 +36,87 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Budding Single Security Analysts who want to move to the buy-side or be promoted to PM may choose Portfolio Management. Analyst or Associate bankers who want to land a role as an Investment Associate at a General Partner firm may choose Private Markets. Junior Wealth/Relationship Managers or Investment Advisers who want to serve High-Net Worth individuals may choose the Private Wealth pathway.",
+  "recommended_experience": "Successful candidates report studying on average over 300 hours for each level of the CFA Exam.",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
-      "description": "Must pass CFA Level II before registering for Level III",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "After passing Level II of the CFA Program, candidates should have an idea for which career path on the buy-side is of most interest to them.",
+      "is_required": true,
+      "source_url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam/specialized-pathways"
     },
     {
-      "prerequisite_type": "experience",
-      "description": "4,000 hours of relevant professional work experience required to receive CFA Charter after passing all 3 levels",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "In addition to completing the exam, you must complete one PSM at each level in order to receive your exam result (beginning February 2025 for Level III candidates).",
+      "is_required": true,
+      "source_url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Candidates may register for the next available exam window after a failed attempt. CFA exams offered 2–4 times per year depending on level. No limit on total attempts."
+    "notes": "You can change your selection if you take Level III more than once."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Ethical and Professional Standards",
-      "weight_percent": 12.5,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 15.0
-    },
-    {
-      "id": "2",
-      "name": "Behavioral Finance",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Capital Market Expectations",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
+      "id": "",
       "name": "Asset Allocation",
-      "weight_percent": 17.5,
-      "objectives": [],
       "weight_min": 15.0,
-      "weight_max": 20.0
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": []
     },
     {
-      "id": "5",
+      "id": "",
+      "name": "Portfolio Construction",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "Performance Measurement",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Investment Manager Selection",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Derivatives and Risk Management",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Swaps, Forwards, and Futures Strategies",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Fixed Income",
-      "weight_percent": null,
+      "id": "",
+      "name": "Ethical and Professional Standards",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": []
     },
     {
-      "id": "7",
-      "name": "Equity Investments",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Alternative Investments",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "9",
-      "name": "Portfolio Management for Institutional Investors",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "10",
-      "name": "Trading, Performance Evaluation, and Manager Selection",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "11",
-      "name": "Private Wealth Management",
-      "weight_percent": null,
+      "id": "",
+      "name": "Pathways (Portfolio Management or Private Markets or Private Wealth)",
+      "weight_min": 30.0,
+      "weight_max": 35.0,
+      "weight_percent": 32.5,
       "objectives": []
     }
   ],

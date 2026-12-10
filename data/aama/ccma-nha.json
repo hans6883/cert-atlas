@@ -3,27 +3,22 @@
   "exam_name": "CCMA (Certified Clinical Medical Assistant) Exam — NHA",
   "exam_code": "CCMA",
   "certifying_body": "AAMA",
-  "certification_name": null,
+  "certification_name": "Certified Clinical Medical Assistant (CCMA)",
   "version": null,
-  "source_url": "https://www.nhanow.com/certifications/medical-assistant",
-  "passing_score": 70,
-  "passing_score_scale": "Scaled score or percentage depending on certifying body",
+  "source_url": "https://www.nhanow.com/docs/default-source/test-plans/nha_ccma_test_plan_2022.pdf",
+  "passing_score": 390,
+  "passing_score_scale": "scaled score",
   "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
-  "exam_format": "Linear (computer-based, fixed-form)",
+  "exam_format": "computer-based test",
   "duration_minutes": 180,
-  "exam_price_usd": 117.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 169,
+  "exam_price_notes": "Applicable exam fees are shown on the NHA website",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.nhanow.com",
   "testing_centers": [
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "CMA (AAMA) and CCMA (NHA) administered at Pearson VUE test centers. Schedule at home.pearsonvue.com. Government-issued photo ID required."
-    },
     {
       "provider": "PSI",
       "scheduling_url": "https://candidate.psiexams.com/",
@@ -36,9 +31,11 @@
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "CMA (AAMA): Valid for 5 years; renewal requires 60 continuing education units (CEUs) or retaking the exam. RMA (AMT): Annual renewal with CE requirements set by AMT. NCMA (NCCT): Annual renewal with CE requirements. CCMA (NHA): 2-year renewal with 10 CE hours required.",
-  "continuing_education_units": 60,
-  "available_languages": [],
-  "target_audience": null,
+  "continuing_education_units": 10,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "entry-level medical assisting roles found in various practice settings including Physician's offices, surgery centers, hospitals, and more",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -48,53 +45,330 @@
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 60,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "CMA (AAMA): 60-day waiting period between failed attempts; maximum 3 attempts within a 12-month eligibility window. RMA (AMT): Retake policies set by AMT; contact AMT for current policy. NCMA (NCCT): 30-day waiting period. CCMA (NHA): 30-day waiting period between attempts."
+    "max_attempts_total": 3,
+    "notes": "For each repeated failure after the third attempt, you are required to wait one (1) year before attempting to take the exam again."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
+      "name": "Foundational Knowledge and Basic Science",
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Health Care Systems and Settings",
+          "sub_objectives": [
+            "Roles, responsibilities, scope of practice, and titles of medical assistants",
+            "Roles, responsibilities, scope of practice, titles, and credentials of medical providers and allied health personnel",
+            "Licensing versus certification; maintenance of certification",
+            "Types of health care organizations and delivery models (for example, outpatient/inpatient, patient centered medical home, collaborative care, accountable care organization, hospice, home health care, mobile health unit)",
+            "Technology-based methods for providing health care and health information (for example, telehealth/virtual, patient portals)",
+            "Health care payment models (for example, fee for service, value-based plans)",
+            "General versus specialty health care and services",
+            "Ancillary services and complementary therapies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Medical Terminology",
+          "sub_objectives": [
+            "Common abbreviations, acronyms, and symbols",
+            "The Joint Commission's (TJC) \"Do Not Use\" List",
+            "Medical word building (roots, prefixes, suffixes, plurals)",
+            "Lay terms and medical terms for common conditions, symptoms, and procedures",
+            "Positional and directional terminology"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Basic Pharmacology",
+          "sub_objectives": [
+            "Drug classifications and schedules of controlled substances",
+            "Differences between side effects and adverse effects; and between indications and contraindications",
+            "Measurements (for both metric and standard systems) and dosage calculations, mathematical conversions/formulas",
+            "Forms of medication (for example, tablets, patches, capsules)",
+            "Look-alike/sound-alike medications",
+            "Routes of medication administration",
+            "Pharmacokinetics (absorption, distribution, metabolism, excretion)",
+            "Rights of medication administration",
+            "Principles of storage and disposal",
+            "Sources of drug/medication information and FDA regulations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Nutrition",
+          "sub_objectives": [
+            "Dietary nutrients, suggested guidelines, and food labels",
+            "Dietary needs related to diseases and conditions (for example, diabetes, kidney disease, celiac disease)",
+            "Vitamins and supplements",
+            "Eating disorders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychology",
+          "sub_objectives": [
+            "Developmental stages",
+            "Signs and symptoms of common mental health conditions (for example, anxiety, depression, PTSD, ADHD)",
+            "Environmental and socioeconomic stressors",
+            "Psychology of the physically disabled, developmentally delayed, and those who have diseases",
+            "Defense mechanisms",
+            "End of life and stages of grief"
+          ]
+        }
+      ],
+      "weight_percent": 10.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Anatomy and Physiology",
+      "question_count": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Body Structures and Organ Systems",
+          "sub_objectives": [
+            "Cell structure (for example, nucleus, cell membrane, cytoplasm, ribosomes, mitochondria, lysosomes)",
+            "Anatomical structures, locations, and positions",
+            "Structure and function of major body systems, including organs and their locations",
+            "Interactions between organ systems, homeostasis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pathophysiology and Disease Processes",
+          "sub_objectives": [
+            "Signs, symptoms, and etiology of common diseases, conditions, and injuries",
+            "Diagnostic measures (for example, labs, imaging, biopsies) and treatment modalities (for example, infusion, chemotherapy, medication, surgery)",
+            "Incidence, prevalence, risk factors, and comorbidities",
+            "Epidemics and pandemics"
+          ]
+        }
+      ],
+      "weight_percent": 5.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Clinical Patient Care",
+      "question_count": 84,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Patient Intake and Vitals",
+          "sub_objectives": [
+            "Ensure patient safety within the clinical setting.",
+            "Identify patient.",
+            "Complete a comprehensive clinical intake process, including the purpose of the visit.",
+            "Measure and obtain vital signs.",
+            "Convert measurements of vital signs.",
+            "Obtain anthropometric measurements.",
+            "Identify, document, and report abnormal signs and symptoms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "General Patient Care",
+          "sub_objectives": [
+            "Prepare examination/procedure room.",
+            "Prepare and maintain a sterile field.",
+            "Prepare patient for procedures, including providing education.",
+            "Prepare and administer medications and/or injectables using nonparenteral routes.",
+            "Prepare and administer medications and/or injectables using parenteral routes (excluding intravenous).",
+            "Manage injection logs (for example, controlled substances, tuberculosis medications, immunizations).",
+            "Perform staple and suture removal.",
+            "Perform ear and eye irrigation.",
+            "Administer first aid and basic wound care.",
+            "Identify and respond to emergency/priority situations.",
+            "Assist provider with patients presenting with minor and traumatic injury.",
+            "Assist with surgical interventions (for example, sebaceous cyst removal, toenail removal, colposcopy, cryosurgery).",
+            "Review provider's discharge instructions/plan of care with patients.",
+            "Follow guidelines for sending orders for prescriptions and refills electronically, by telephone, fax, or email.",
+            "Order and obtain durable medical equipment (DME) and supplies (for example, CPAP, wheelchair, hospital bed).",
+            "Document relevant aspects of patient care in patient record.",
+            "Operate basic functions of an electronic medical record/electronic health record (EMR/EHR) system.",
+            "Implement updates in EMR/EHR (for example, quality measures, alerts, telemedicine, population health reporting).",
+            "Enter orders using computerized physician order entry."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Infection Control and Safety",
+          "sub_objectives": [
+            "Adhere to standard and universal precautions and guidelines related to infection control.",
+            "Follow guidelines related to use of personal protective equipment (PPE), including donning and doffing.",
+            "Adhere to guidelines regarding hand hygiene.",
+            "Perform disinfection/sanitization.",
+            "Perform sterilization of medical equipment.",
+            "Perform appropriate aseptic techniques for various clinical situations.",
+            "Dispose of biohazardous materials as dictated by Occupational Safety and Health Administration (OSHA) (for example, sharps containers, biohazard bags).",
+            "Follow post-exposure guidelines (for example, needle safety guidelines, use of eyewash stations)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Point of Care Testing and Laboratory Procedures",
+          "sub_objectives": [
+            "Collect nonblood specimens (for example, urine, stool, cultures, sputum).",
+            "Perform CLIA-waived testing.",
+            "Recognize, document, and report in-range and out-of-range laboratory and test values.",
+            "Match and label specimen to patient and completed requisition.",
+            "Perform vision and hearing tests.",
+            "Perform allergy testing.",
+            "Perform spirometry/pulmonary function tests (electronic or manual).",
+            "Identify common testing errors leading to testing discrepancies or inaccurate results."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Phlebotomy",
+          "sub_objectives": [
+            "Prepare patient for procedure.",
+            "Verify order details.",
+            "Select appropriate supplies for test(s) ordered (for example needle sizes, tubes).",
+            "Determine venipuncture site accessibility based on patient age and condition.",
+            "Prepare site for venipuncture.",
+            "Determine order of draw.",
+            "Perform venipuncture.",
+            "Perform capillary puncture.",
+            "Perform postprocedural care.",
+            "Handle blood samples as required for diagnostic purposes.",
+            "Process blood specimens for laboratory.",
+            "Match and label specimen to patient and completed requisition.",
+            "Recognize and respond appropriately to out-of-range test results.",
+            "Prepare samples for transportation to a reference (outside) laboratory.",
+            "Follow guidelines in distributing laboratory results to providers after matching patient to provider."
+          ]
+        },
+        {
+          "id": "",
+          "title": "EKG and Cardiovascular Testing",
+          "sub_objectives": [
+            "Prepare patient for EKG or ambulatory cardiac monitoring procedure.",
+            "Identify types of leads and proper anatomical electrode placement.",
+            "Perform EKG tests.",
+            "Recognize abnormal or emergent EKG results (for example, dysrhythmia, arrhythmia, versus artifact).",
+            "Assist provider with ambulatory cardiac monitoring (for example, stress test, Holter monitoring, event monitoring).",
+            "Transmit results or report to patient's electronic medical record or paper chart and provider.",
+            "Ensure proper functioning and storage of EKG equipment."
+          ]
+        }
+      ],
+      "weight_percent": 56.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Patient Care Coordination and Education",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Patient Care Coordination and Education",
+          "sub_objectives": [
+            "Review patient records prior to visit to ensure health care is comprehensively addressed.",
+            "Ensure that documentation of preventative maintenance and screenings is included in patient record.",
+            "Identify timelines and track recommendations for screenings and preventative maintenance (for example, mammogram, Papanicolaou (Pap) test, colonoscopy, immunizations).",
+            "Assist provider with researching and supplying information on community resources for clinical and non-clinical services.",
+            "Coordinate with health care providers and community-based organizations for continuity of care.",
+            "Facilitate patient compliance (for example, continuity of care, follow up, medication compliance) to optimize health outcomes.",
+            "Participate in team-based patient care (for example, patient-centered medical home [PCMH], accountable care organization [ACO]).",
+            "Participate in transition of care for patients.",
+            "Provide patient education via telehealth/virtual visit systems and processes.",
+            "Provide education to patients on communicable disease prevention."
+          ]
+        }
+      ],
+      "weight_percent": 8.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Infection Control",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Pharmacology",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Therapeutic Procedures",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Diagnostic Procedures",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
+      "id": "",
       "name": "Administrative Assisting",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Administrative Assisting",
+          "sub_objectives": [
+            "Schedule and monitor patient appointments using electronic and paper-based systems.",
+            "Prioritize appointment needs based on urgency.",
+            "Monitor patient flow sheets, superbill, or encounter forms.",
+            "Verify insurance coverage/financial eligibility.",
+            "Identify and check patients in/out.",
+            "Confirm appropriate diagnostic and procedural codes.",
+            "Obtain and verify prior authorizations and precertifications (for example, for prescriptions, procedures, radiology).",
+            "Prepare documentation and billing requests using current coding guidelines.",
+            "Ensure that documentation complies with government and insurance requirements.",
+            "Perform charge reconciliation (for example, enter charges, post payments, make adjustments, process accounts receivable).",
+            "Bill patients, insurers, and third-party payers for services performed.",
+            "Resolve billing issues with insurers and third-party payers, including appeals and denials.",
+            "Manage electronic and paper-based medical records.",
+            "Process office mail and faxes to appropriate staff member.",
+            "Facilitate/generate referrals to other health care providers and allied health care professionals.",
+            "Follow up patient calls and appointment confirmations.",
+            "Enter information into databases or spreadsheets (for example, electronic medical record [EMR], electronic health record [EHR], Excel, billing modules, scheduling systems).",
+            "Participate in safety evaluations and report safety concerns.",
+            "Maintain inventory of clinical and administrative supplies.",
+            "Provide technical instruction on the use of telehealth/virtual visits and troubleshoot issues."
+          ]
+        }
+      ],
+      "weight_percent": 8.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "7",
+      "id": "",
+      "name": "Communication and Customer Service",
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Communication and Customer Service",
+          "sub_objectives": [
+            "Recognize the diversity of patient cultures and backgrounds when providing care.",
+            "Recognize stereotypes and biases and interact appropriately with patients, colleagues, and others.",
+            "Modify verbal and nonverbal communication for diverse audiences (for example, providers, coworkers, supervisors, patients and caregivers, external providers).",
+            "Modify verbal and nonverbal communications with patients and caregivers based on special considerations (for example, pediatric, geriatric, hearing, vision, or cognitive impairment).",
+            "Modify communications based on type of visit (for example, in-person, telehealth/virtual visits).",
+            "Clarify and relay communications between patients and providers.",
+            "Communicate on the telephone with patients and caregivers, providers, third-party payers using HIPAA guidelines.",
+            "Prepare written/electronic communications/business correspondence.",
+            "Handle challenging/difficult customer service occurrences.",
+            "Utilize conflict management and complaint resolution to improve patient satisfaction.",
+            "Facilitate teamwork and team engagement.",
+            "Demonstrate professionalism (for example, appropriate demeanor, clothing, language, tone)."
+          ]
+        }
+      ],
+      "weight_percent": 8.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Medical Law and Ethics",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Medical Law and Ethics",
+          "sub_objectives": [
+            "Comply with legal and regulatory requirements.",
+            "Obtain patient consent as needed.",
+            "Adhere to professional codes of ethics.",
+            "Obtain, review, and comply with medical directives (for example, advance directives, living will, health care proxy, medical order for life sustaining treatment).",
+            "Protect patient privacy and confidentiality, including medical records.",
+            "Adhere to legal requirements regarding reportable violations or incidents.",
+            "Identify personal or religious beliefs and values and provide unbiased care."
+          ]
+        }
+      ],
+      "weight_percent": 4.7,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.nhanow.com/docs/default-source/test-plans/nha_ccma_test_plan_2022.pdf",
