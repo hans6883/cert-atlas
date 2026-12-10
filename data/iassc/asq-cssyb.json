@@ -3,91 +3,239 @@
   "exam_name": "ASQ Certified Six Sigma Yellow Belt (CSSYB)",
   "exam_code": "CSSYB",
   "certifying_body": "IASSC",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://asq.org/cert/six-sigma-yellow-belt",
-  "passing_score": null,
-  "passing_score_scale": "Percentage (IASSC: 70% fixed; ASQ: scaled score per exam cycle)",
-  "total_questions": 75,
+  "certification_name": "Certified Six Sigma Yellow Belt",
+  "version": "2022 CSSYB BoK",
+  "source_url": "https://www.asq.org/cert/resource/pdf/certification/cssyb-cert-insert.pdf",
+  "passing_score": 550,
+  "passing_score_scale": "pass/fail",
+  "total_questions": 90,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
-  "exam_format": "Linear (fixed-form, Pearson VUE or online proctored)",
-  "duration_minutes": 120,
-  "exam_price_usd": 338.0,
-  "exam_price_notes": null,
+  "exam_format": "Computer Delivered",
+  "duration_minutes": 138,
+  "exam_price_usd": 434,
+  "exam_price_notes": "ASQ Members Save $100 on Initial Examination Fee",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.asq.org/cert/six-sigma-yellow-belt",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "IASSC exams scheduled via Pearson VUE testing centers worldwide. Online proctored option available. ASQ exams also administered at Prometric testing centers for some locations."
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "IASSC exams: closed-book; no notes or reference materials permitted; calculator provided on-screen. ASQ exams: open-book; candidates may bring bound reference materials but no loose papers or electronic devices. Both: all candidates must accept the respective organization's Code of Ethics.",
+  "id_requirements": "You will be required to present one valid, government-issued photo ID with a signature (e.g., driver's license or passport). The ID you bring must match your name as stated on your application.",
+  "exam_rules": "All ASQ exams are open book and all reference materials (including all forms of notes) must be bound and remain bound during the exam.",
   "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "IASSC: 3-year renewal cycle; no CEU/CPE required — renewal is knowledge-based via a renewal exam or by retaking the full exam. ASQ: 3-year recertification cycle requiring 18 Continuing Development Units (CDUs); or recertification by exam. Both organizations require active standing with their respective bodies.",
+  "renewal_required": false,
+  "renewal_options": "No, the CSSYB is a lifetime certification.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "The Certified Six Sigma Yellow Belt is aimed at candidates who have a small role, interest, or need to develop foundational knowledge.",
+  "recommended_experience": "The Six Sigma Yellow Belt certification requires no education or work experience.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "No formal experience requirement; recommended for those supporting Six Sigma projects",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "The Certified Six Sigma Yellow Belt has no experience or education requirements.",
+      "is_required": false,
+      "source_url": "https://www.asq.org/cert/six-sigma-yellow-belt"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "IASSC: no mandatory waiting period specified; standard retake fee applies. ASQ: retake available at next scheduled exam window; retake fee is the same as the initial exam fee."
+    "notes": "There is no limit to the number of times you may retake an exam. You will, however, be charged a retake fee each time. You must retake the exam within two years of your last attempt. If you do not retake within this period, you will have to submit a new application with full certification fees. You may NOT retake your exam within the same window that you took your initial exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Overview of Six Sigma and the Organization",
+      "id": "",
+      "name": "Six Sigma Fundamentals",
+      "question_count": 20,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Six Sigma Foundations and Principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lean Foundations and Principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Six Sigma Roles and Responsibilities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Team Basics",
+          "sub_objectives": [
+            "Types of teams",
+            "Stages of development",
+            "Decision-making tools",
+            "Communication methods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Quality Tools and Six Sigma Metrics",
+          "sub_objectives": [
+            "Quality tools",
+            "Six Sigma metrics"
+          ]
+        }
+      ],
       "weight_percent": 25.0,
-      "objectives": [],
-      "weight_min": 25.0,
-      "weight_max": 25.0
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Define Phase",
+      "question_count": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Project Identification",
+          "sub_objectives": [
+            "Voice of the customer",
+            "Project selection",
+            "Stakeholder analysis",
+            "Process inputs and outputs",
+            "Supply chain management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Project Management (PM) Basics",
+          "sub_objectives": [
+            "Project charter",
+            "Communication plan",
+            "Project planning",
+            "Project management tools",
+            "Phase reviews"
+          ]
+        }
+      ],
       "weight_percent": 17.5,
-      "objectives": [],
-      "weight_min": 17.5,
-      "weight_max": 17.5
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Measure Phase",
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic Statistics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data Collection",
+          "sub_objectives": [
+            "Data collection plans",
+            "Qualitative and quantitative data",
+            "Data collection techniques"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Measurement System Analysis (MSA)",
+          "sub_objectives": [
+            "MSA terms",
+            "Gauge repeatability and reproducibility (GR&R)"
+          ]
+        }
+      ],
       "weight_percent": 18.8,
-      "objectives": [],
-      "weight_min": 18.75,
-      "weight_max": 18.75
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Analyze Phase",
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Process analysis tools",
+          "sub_objectives": [
+            "Lean tools",
+            "Failure mode and effects analysis (FMEA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Root cause analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Corrective action",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Preventive action",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data analysis",
+          "sub_objectives": [
+            "Basic distribution types",
+            "Common and special cause variation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Correlation and regression",
+          "sub_objectives": [
+            "Correlation",
+            "Regression"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hypothesis testing",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 21.2,
-      "objectives": [],
-      "weight_min": 21.25,
-      "weight_max": 21.25
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Improve and Control Phases",
+      "question_count": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Improvement techniques",
+          "sub_objectives": [
+            "Kaizen and kaizen blitz",
+            "Plan-do-check-act (PDCA) cycle",
+            "Cost-benefit analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Control Tools and Documentation",
+          "sub_objectives": [
+            "Control plan",
+            "Control charts",
+            "Document control",
+            "Work instructions and standard operating procedures (SOPs)"
+          ]
+        }
+      ],
       "weight_percent": 17.5,
-      "objectives": [],
-      "weight_min": 17.5,
-      "weight_max": 17.5
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://asq.org/cert/resource/pdf/certification/cssyb-cert-insert.pdf",

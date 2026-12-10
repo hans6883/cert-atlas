@@ -4,39 +4,38 @@
   "exam_code": "CQT",
   "certifying_body": "ASQ",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://asq.org/cert/quality-technician",
+  "version": "2024",
+  "source_url": "https://www.asq.org/cert/resource/pdf/certification/2024%20CQT%20BoK.pdf",
   "passing_score": 550,
-  "passing_score_scale": null,
-  "total_questions": 130,
+  "passing_score_scale": "pass/fail",
+  "total_questions": 110,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 270,
-  "exam_price_usd": 338.0,
-  "exam_price_notes": null,
+  "exam_format": "Computer Delivered",
+  "duration_minutes": 258,
+  "exam_price_usd": 460,
+  "exam_price_notes": "Exam Fee $460 Retakes $260 Apply Now * ASQ Members Save $100 on Initial Examination Fee",
   "voucher_url": null,
-  "exam_registration_url": "https://asq.org/cert",
+  "exam_registration_url": "https://www.asq.org/cert/quality-technician",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/asq",
-      "notes": "Pearson VUE CBT test centers or remote proctored online. CSSWB is online only through ASQ website."
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match ASQ registration exactly.",
-  "exam_rules": "Open-book: printed and bound reference materials allowed. No electronic reference aids (no tablets, phones, laptops, e-readers). No programmable calculators. Basic scientific calculators permitted. Available in English and Spanish for some exams.",
+  "id_requirements": "You will be required to present one valid, government-issued photo ID with a signature (e.g., driver's license or passport). The ID you bring must match your name as stated on your application.",
+  "exam_rules": "All ASQ exams are open book and all reference materials (including all forms of notes) must be bound and remain bound during the exam.",
   "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "3-year recertification cycle. 18 Recertification Units (RUs) required per 3-year period. RUs can be earned through education, experience, and professional activities. Alternatively, recertify by retaking and passing the exam.",
+  "renewal_required": false,
+  "renewal_options": "No, the CQT is a lifetime certification.",
   "continuing_education_units": null,
   "available_languages": [
-    "English",
-    "Spanish"
+    "English"
   ],
-  "target_audience": null,
+  "target_audience": "A Certified Quality Technician (CQT) is a professional who supports quality assurance and control processes by performing inspections, collecting data, and analyzing results.",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -49,38 +48,219 @@
     "waiting_period_days": 8,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "8-day waiting period between attempts. Full exam fee required for each retake. No limit on total number of attempts."
+    "notes": "There is no limit to the number of times you may retake an exam. You will, however, be charged a retake fee each time. You must retake the exam within two years of your last attempt. If you do not retake within this period, you will have to submit a new application with full certification fees. You may NOT retake your exam within the same window that you took your initial exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Quality Fundamentals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Quality Concepts and Tools",
+      "question_count": 19,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Quality Concepts",
+          "sub_objectives": [
+            "Customers and suppliers",
+            "Quality principles for products and processes",
+            "Quality standards, requirements, and specifications",
+            "Cost of quality (COQ)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Quality Tools",
+          "sub_objectives": [
+            "The seven basic quality tools",
+            "Problem-solving techniques",
+            "Lean",
+            "Continuous improvement techniques"
+          ]
+        },
+        {
+          "id": "",
+          "title": "ASQ Code of Ethics for Professional Conduct",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 19.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Statistical Methods and Tools",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Statistical Techniques",
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "General Concepts",
+          "sub_objectives": [
+            "Terminology",
+            "Normal distribution"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Calculations",
+          "sub_objectives": [
+            "Measures of central tendency",
+            "Measures of dispersion",
+            "Confidence levels and limits"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Control Charts",
+          "sub_objectives": [
+            "Control limits vs. specification limits",
+            "Variables charts",
+            "Attributes charts",
+            "Process capability measures",
+            "Common and special cause variation"
+          ]
+        }
+      ],
+      "weight_percent": 17.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Process Control and Monitoring",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Metrology and Calibration",
+      "question_count": 16,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Types of Measurement and Test Equipment (M&TE)",
+          "sub_objectives": [
+            "Hand tools (e.g., calipers, micrometers, linear scales, analog, digital, vernier scales, and dial indicators)",
+            "Gauges (e.g., pins, threads, custom gauges, and gauge blocks)",
+            "Optical tools (e.g., comparators, profiles, and microscopes)",
+            "Coordinate measuring machines (CMMs) (e.g., touch probes, vision, and laser)",
+            "Electronic measuring equipment (e.g., digital displays and output)",
+            "Weights, balances, and scales",
+            "Surface plate methods and equipment",
+            "Surface analyzers (e.g., profilometers)",
+            "Force measurement tools (e.g., torque wrenches and tensometers)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Control and Maintenance of M&TE",
+          "sub_objectives": [
+            "M&TE identification, control, and maintenance",
+            "Customer-supplied M&TE"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Calibration of M&TE",
+          "sub_objectives": [
+            "Calibration intervals",
+            "Calibration results",
+            "Calibration error",
+            "Hierarchy of standards"
+          ]
+        }
+      ],
+      "weight_percent": 16.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Inspection and Testing",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Inspection and Test",
+      "question_count": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Reading and Interpreting Drawings",
+          "sub_objectives": [
+            "Drawing symbols and components",
+            "Geometric dimensioning and tolerancing (GD&T)",
+            "Classification of product defect characteristics and symbols"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Inspection Concepts",
+          "sub_objectives": [
+            "Types of measurements",
+            "Gauge selection",
+            "Measurement system analysis (MSA)",
+            "Rounding rules",
+            "Conversion of measurements",
+            "Inspection points",
+            "Inspection error",
+            "Product traceability",
+            "Certificates of compliance (CoC) and analysis (CoA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sampling",
+          "sub_objectives": [
+            "Sampling characteristics",
+            "Sampling types",
+            "Selecting samples from lots"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Nonconforming Material",
+          "sub_objectives": [
+            "Identifying and segregating",
+            "Material review process"
+          ]
+        }
+      ],
+      "weight_percent": 21.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Problem-Solving and Continuous Improvement",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Quality Audits",
+      "question_count": 13,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Audit Types and Terminology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Audit Components",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Audit Tools and Techniques",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 13.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Risk Management",
+      "question_count": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Risk Assessment and Mitigation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Corrective Action",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Preventive Action",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 14.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.asq.org/cert/resource/pdf/certification/2024%20CQT%20BoK.pdf",
