@@ -4,16 +4,16 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-chemistry",
+  "version": "Effective Fall 2024",
+  "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-chemistry-course-and-exam-description.pdf",
   "passing_score": 3,
-  "passing_score_scale": "1–5",
+  "passing_score_scale": "1–5 scale",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "multiple-choice",
+    "free-response"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
+  "exam_format": "hybrid digital exam",
   "duration_minutes": 195,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
@@ -28,15 +28,22 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "A scientific or graphing calculator is recommended for use on both sections of the exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "High school courses in chemistry and Algebra II",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Students should have successfully completed an introductory high school chemistry course and Algebra II, or an equivalent course.",
+      "is_required": false,
+      "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-chemistry-course-and-exam-description.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -45,70 +52,540 @@
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Atomic Structure and Properties",
-      "weight_percent": 8.0,
-      "objectives": [],
       "weight_min": 7.0,
-      "weight_max": 9.0
-    },
-    {
-      "id": "2",
-      "name": "Molecular and Ionic Compound Structure and Properties",
+      "weight_max": 9.0,
       "weight_percent": 8.0,
-      "objectives": [],
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Moles and Molar Mass",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.2 Mass Spectra of Elements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.3 Elemental Composition of Pure Substances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.4 Composition of Mixtures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.5 Atomic Structure and Electron Configuration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.6 Photoelectron Spectroscopy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.7 Periodic Trends",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.8 Valence Electrons and Ionic Compounds",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Compound Structure and Properties",
       "weight_min": 7.0,
-      "weight_max": 9.0
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Types of Chemical Bonds",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.2 Intramolecular Force and Potential Energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.3 Structure of Ionic Solids",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.4 Structure of Metals and Alloys",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.5 Lewis Diagrams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.6 Resonance and Formal Charge",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.7 VSEPR and Hybridization",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Intermolecular Forces and Properties",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Properties of Substances and Mixtures",
+      "weight_min": 18.0,
+      "weight_max": 22.0,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Intermolecular and Interparticle Forces",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.2 Properties of Solids",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.3 Solids, Liquids, and Gases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.4 Ideal Gas Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.5 Kinetic Molecular Theory",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.6 Deviation from Ideal Gas Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.7 Solutions and Mixtures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.8 Representations of Solutions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.9 Separation of Solutions and Mixtures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.10 Solubility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.11 Spectroscopy and the Electromagnetic Spectrum",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.12 Properties of Photons",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.13 Beer-Lambert Law",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Chemical Reactions",
-      "weight_percent": 8.0,
-      "objectives": [],
       "weight_min": 7.0,
-      "weight_max": 9.0
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Introduction for Reactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.2 Net Ionic Equations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.3 Representations of Reactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.4 Physical and Chemical Changes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.5 Stoichiometry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.6 Introduction to Titration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.7 Types of Chemical Reactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.8 Introduction to Acid-Base Reactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.9 Oxidation-Reduction (Redox) Reactions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Kinetics",
-      "weight_percent": 8.0,
-      "objectives": [],
       "weight_min": 7.0,
-      "weight_max": 9.0
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Reaction Rates",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.2 Introduction to Rate Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.3 Concentration Changes Over Time",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.4 Elementary Reactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.5 Collision Model",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.6 Reaction Energy Profile",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.7 Introduction to Reaction Mechanisms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.8 Reaction Mechanism and Rate Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.9 Pre-Equilibrium Approximation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.10 Multistep Reaction Energy Profile",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.11 Catalysis",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Thermodynamics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Thermochemistry",
+      "weight_min": 7.0,
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 Endothermic and Exothermic Processes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.2 Energy Diagrams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.3 Heat Transfer and Thermal Equilibrium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.4 Heat Capacity and Calorimetry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.5 Energy of Phase Changes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.6 Introduction to Enthalpy of Reaction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.7 Bond Enthalpies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.8 Enthalpy of Formation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.9 Hess’s Law",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
+      "id": "",
       "name": "Equilibrium",
-      "weight_percent": 8.0,
-      "objectives": [],
       "weight_min": 7.0,
-      "weight_max": 9.0
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "7.1 Introduction to Equilibrium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.2 Direction of Reversible Reactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.3 Reaction Quotient and Equilibrium Constant",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.4 Calculating the Equilibrium Constant",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.5 Magnitude of the Equilibrium Constant",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.6 Properties of the Equilibrium Constant",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.7 Calculating Equilibrium Concentrations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.8 Representations of Equilibrium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.9 Introduction to Le Châtelier’s Principle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.10 Reaction Quotient and Le Châtelier’s Principle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.11 Introduction to Solubility Equilibria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.12 Common-Ion Effect",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "8",
+      "id": "",
       "name": "Acids and Bases",
-      "weight_percent": 13.0,
-      "objectives": [],
       "weight_min": 11.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "8.1 Introduction to Acids and Bases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.2 pH and pOH of Strong Acids and Bases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.3 Weak Acid and Base Equilibria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.4 Acid-Base Reactions and Buffers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.5 Acid-Base Titrations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.6 Molecular Structure of Acids and Bases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.7 pH and pKa",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.8 Properties of Buffers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.9 Henderson-Hasselbalch Equation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.10 Buffer Capacity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.11 pH and Solubility",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "9",
-      "name": "Applications of Thermodynamics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Thermodynamics and Electrochemistry",
+      "weight_min": 7.0,
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "9.1 Introduction to Entropy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.2 Absolute Entropy and Entropy Change",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.3 Gibbs Free Energy and Thermodynamic Favorability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.4 Thermodynamic and Kinetic Control",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.5 Free Energy and Equilibrium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.6 Free Energy of Dissolution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.7 Coupled Reactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.8 Galvanic (Voltaic) and Electrolytic Cells",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.9 Cell Potential and Free Energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.10 Cell Potential Under Nonstandard Conditions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.11 Electrolysis and Faraday’s Law",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/pdf/ap-chemistry-course-and-exam-description.pdf",

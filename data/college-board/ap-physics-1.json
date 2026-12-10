@@ -4,16 +4,16 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-physics-1-algebra-based",
+  "version": "Effective Fall 2024",
+  "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-1-course-and-exam-description.pdf",
   "passing_score": 3,
-  "passing_score_scale": "1–5",
+  "passing_score_scale": "composite AP score on a 1–5 scale",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "multiple choice",
+    "free response"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
+  "exam_format": "hybrid digital exam",
   "duration_minutes": 180,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
@@ -28,7 +28,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "A four-function, scientific, or graphing calculator is allowed on both sections of the exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
@@ -36,7 +36,14 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Students should have completed Geometry and be concurrently taking Algebra II or an equivalent course.",
+      "is_required": false,
+      "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-1-course-and-exam-description.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -45,64 +52,402 @@
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Kinematics",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Scalars and Vectors in One Dimension",
+          "sub_objectives": [
+            "Describe a scalar or vector quantity using magnitude and direction, as appropriate.",
+            "Describe a vector sum in one dimension."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Displacement, Velocity, and Acceleration",
+          "sub_objectives": [
+            "Describe a change in an object’s position.",
+            "Describe the average velocity and acceleration of an object."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Representing Motion",
+          "sub_objectives": [
+            "Describe the position, velocity, and acceleration of an object using representations of that object’s motion."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Reference Frames and Relative Motion",
+          "sub_objectives": [
+            "Describe the reference frame of a given observer.",
+            "Describe the motion of objects as measured by observers in different inertial reference frames."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Vectors and Motion in Two Dimensions",
+          "sub_objectives": [
+            "Describe the perpendicular components of a vector.",
+            "Describe the motion of an object moving in two dimensions."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Forces and Newton's Laws of Motion",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Force and Translational Dynamics",
+      "weight_min": 18.0,
+      "weight_max": 23.0,
+      "weight_percent": 20.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Systems and Center of Mass",
+          "sub_objectives": [
+            "Describe the properties and interactions of a system.",
+            "Describe the location of a system’s center of mass with respect to the system’s constituent parts."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Forces and Free-Body Diagrams",
+          "sub_objectives": [
+            "Describe a force as an interaction between two objects or systems.",
+            "Describe the forces exerted on an object or system using a free-body diagram."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Newton’s Third Law",
+          "sub_objectives": [
+            "Describe the interaction of two objects using Newton’s third law and a representation of paired forces exerted on each object."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Newton’s First Law",
+          "sub_objectives": [
+            "Describe the conditions under which a system’s velocity remains constant."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Newton’s Second Law",
+          "sub_objectives": [
+            "Describe the conditions under which a system’s velocity changes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Gravitational Force",
+          "sub_objectives": [
+            "Describe the gravitational interaction between two objects or systems with mass.",
+            "Describe situations in which the gravitational force can be considered constant.",
+            "Describe the conditions under which the magnitude of a system’s apparent weight is different from the magnitude of the gravitational force exerted on that system.",
+            "Describe inertial and gravitational mass."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Kinetic and Static Friction",
+          "sub_objectives": [
+            "Describe kinetic friction between two surfaces",
+            "Describe static friction between two surfaces."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Spring Forces",
+          "sub_objectives": [
+            "Describe the force exerted on an object by an ideal spring"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Circular Motion",
+          "sub_objectives": [
+            "Describe the motion of an object traveling in a circular path.",
+            "Describe circular orbits using Kepler’s third law."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Work, Energy, and Power",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 18.0,
+      "weight_max": 23.0,
+      "weight_percent": 20.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Translational Kinetic Energy",
+          "sub_objectives": [
+            "Describe the translational kinetic energy of an object in terms of the object’s mass and velocity."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Work",
+          "sub_objectives": [
+            "Describe the work done on an object or system by a given force or collection of forces."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Potential Energy",
+          "sub_objectives": [
+            "Describe the potential energy of a system."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Conservation of Energy",
+          "sub_objectives": [
+            "Describe the energies present in a system.",
+            "Describe the behavior of a system using conservation of mechanical energy principles.",
+            "Describe how the selection of a system determines whether the energy of that system changes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Power",
+          "sub_objectives": [
+            "Describe the transfer of energy into, out of, or within a system in terms of power."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Systems of Particles and Linear Momentum",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Linear Momentum",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Linear Momentum",
+          "sub_objectives": [
+            "Describe the linear momentum of an object or system."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Change in Momentum and Impulse",
+          "sub_objectives": [
+            "Describe the impulse delivered to an object or system.",
+            "Describe the relationship between the impulse exerted on an object or a system and the change in momentum of the object or system."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Conservation of Linear Momentum",
+          "sub_objectives": [
+            "Describe the behavior of a system using conservation of linear momentum.",
+            "Describe how the selection of a system determines whether the momentum of that system changes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Elastic and Inelastic Collisions",
+          "sub_objectives": [
+            "Describe whether an interaction between objects is elastic or inelastic."
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Rotation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Torque and Rotational Dynamics",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Rotational Kinematics",
+          "sub_objectives": [
+            "Describe the rotation of a system with respect to time using angular displacement, angular velocity, and angular acceleration."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Connecting Linear and Rotational Motion",
+          "sub_objectives": [
+            "Describe the linear motion of a point on a rotating rigid system that corresponds to the rotational motion of that point, and vice versa."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Torque",
+          "sub_objectives": [
+            "Identify the torques exerted on a rigid system.",
+            "Describe the torques exerted on a rigid system."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rotational Inertia",
+          "sub_objectives": [
+            "Describe the rotational inertia of a rigid system relative to a given axis of rotation.",
+            "Describe the rotational inertia of a rigid system rotating about an axis that does not pass through the system’s center of mass."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form",
+          "sub_objectives": [
+            "Describe the conditions under which a system’s angular velocity remains constant."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Newton’s Second Law in Rotational Form",
+          "sub_objectives": [
+            "Describe the conditions under which a system’s angular velocity changes."
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
+      "id": "",
+      "name": "Energy and Momentum of Rotating Systems",
+      "weight_min": 5.0,
+      "weight_max": 8.0,
+      "weight_percent": 6.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Rotational Kinetic Energy",
+          "sub_objectives": [
+            "Describe the rotational kinetic energy of a rigid system in terms of the rotational inertia and angular velocity of that rigid system."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Torque and Work",
+          "sub_objectives": [
+            "Describe the work done on a rigid system by a given torque or collection of torques."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Angular Momentum and Angular Impulse",
+          "sub_objectives": [
+            "Describe the angular momentum of an object or rigid system.",
+            "Describe the angular impulse delivered to an object or rigid system by a torque.",
+            "Relate the change in angular momentum of an object or rigid system to the angular impulse given to that object or rigid system."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Conservation of Angular Momentum",
+          "sub_objectives": [
+            "Describe the behavior of a system using conservation of angular momentum.",
+            "Describe how the selection of a system determines whether the angular momentum of that system changes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rolling",
+          "sub_objectives": [
+            "Describe the kinetic energy of a system that has translational and rotational motion.",
+            "Describe the motion of a system that is rolling without slipping.",
+            "Describe the motion of a system that is rolling while slipping."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Motion of Orbiting Satellites",
+          "sub_objectives": [
+            "Describe the motions of a system consisting of two objects interacting only via gravitational forces."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Oscillations",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 5.0,
+      "weight_max": 8.0,
+      "weight_percent": 6.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Defining Simple Harmonic Motion (SHM)",
+          "sub_objectives": [
+            "Describe simple harmonic motion."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Frequency and Period of SHM",
+          "sub_objectives": [
+            "Describe the frequency and period of an object exhibiting SHM."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Representing and Analyzing SHM",
+          "sub_objectives": [
+            "Describe the displacement, velocity, and acceleration of an object exhibiting SHM."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Energy of Simple Harmonic Oscillators",
+          "sub_objectives": [
+            "Describe the mechanical energy of a system exhibiting SHM."
+          ]
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Torque and Rotational Motion",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Electric Charge and Electric Force",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "9",
-      "name": "DC Circuits",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "10",
-      "name": "Mechanical Waves and Sound",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fluids",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Internal Structure and Density",
+          "sub_objectives": [
+            "Describe the properties of a fluid."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pressure",
+          "sub_objectives": [
+            "Describe the pressure exerted on a surface by a given force.",
+            "Describe the pressure exerted by a fluid."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fluids and Newton’s Laws",
+          "sub_objectives": [
+            "Describe the conditions under which a fluid’s velocity changes.",
+            "Describe the buoyant force exerted on an object interacting with a fluid."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fluids and Conservation Laws",
+          "sub_objectives": [
+            "Describe the flow of an incompressible fluid through a cross-sectional area by using mass conservation.",
+            "Describe the flow of a fluid as a result of a difference in energy between two locations within the fluid–Earth system."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-1-course-and-exam-description.pdf",

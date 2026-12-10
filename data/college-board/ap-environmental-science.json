@@ -4,17 +4,17 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-environmental-science",
+  "version": "Effective Fall 2026",
+  "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-environmental-science-course-and-exam-description.pdf",
   "passing_score": 3,
-  "passing_score_scale": "1–5",
+  "passing_score_scale": "composite AP score on a 1–5 scale",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "multiple-choice questions",
+    "free-response questions"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
-  "duration_minutes": 195,
+  "exam_format": "administered digitally",
+  "duration_minutes": 160,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
   "voucher_url": null,
@@ -28,15 +28,28 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "A four-function, scientific, or graphing calculator is allowed on both sections of the exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Also desirable (but not necessary) is a course in earth science.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Students should have completed two years of high school laboratory science—one year of life science and one year of physical science (e.g., a year of biology and a year of chemistry).",
+      "is_required": true,
+      "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-environmental-science-course-and-exam-description.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Due to the quantitative analysis required in the course, students should also have taken at least one year of algebra.",
+      "is_required": true,
+      "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-environmental-science-course-and-exam-description.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -47,74 +60,578 @@
     {
       "id": "1",
       "name": "The Living World: Ecosystems",
-      "weight_percent": 7.0,
-      "objectives": [],
       "weight_min": 6.0,
-      "weight_max": 8.0
+      "weight_max": 8.0,
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to Ecosystems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Terrestrial Biomes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Aquatic Biomes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Carbon Cycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Nitrogen Cycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Phosphorus Cycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Hydrologic (Water) Cycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Primary Productivity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Trophic Levels",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy Flow and the 10% Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Food Chains and Food Webs",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "The Living World: Biodiversity",
-      "weight_percent": 7.0,
-      "objectives": [],
       "weight_min": 6.0,
-      "weight_max": 8.0
+      "weight_max": 8.0,
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to Biodiversity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ecosystem Services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Island Biogeography",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ecological Tolerance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Natural Disruptions to Ecosystems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Adaptations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ecological Succession",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Populations",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Generalist and Specialist Species",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "K-Selected r-Selected Species",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Survivorship Curves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Carrying Capacity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Population Growth and Resource Availability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Age Structure Diagrams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Total Fertility Rate",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Human Population Dynamics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demographic Transition",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Earth Systems and Resources",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Plate Tectonics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soil Formation and Erosion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soil Composition and Properties",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Earth's Atmosphere",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Global Wind Patterns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Watersheds",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solar Radiation and Earth's Seasons",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Earth's Geography and Climate",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "El Niño and La Niña",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Land and Water Use",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Tragedy of the Commons",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clearcutting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Green Revolution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impacts of Agricultural Practices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Irrigation Methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pest Control Methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Meat Production Methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impacts of Overfishing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impacts of Mining",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impacts of Urbanization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ecological Footprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Introduction to Sustainability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Methods to Reduce Urban Runoff",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrated Pest Management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sustainable Agriculture",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Aquaculture",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sustainable Forestry",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Energy Resources and Consumption",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Renewable and Nonrenewable Resources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Global Energy Consumption",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fuel Types and Uses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distribution of Natural Energy Resources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fossil Fuels",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nuclear Power",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy from Biomass",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solar Energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydroelectric Power",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Geothermal Energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydrogen Fuel Cell",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wind Energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy Conservation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Atmospheric Pollution",
-      "weight_percent": 8.5,
-      "objectives": [],
       "weight_min": 7.0,
-      "weight_max": 10.0
+      "weight_max": 10.0,
+      "weight_percent": 8.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to Air Pollution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Photochemical Smog",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thermal Inversion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Atmospheric CO2 and Particulates",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Indoor Air Pollutants",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reduction of Air Pollutants",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acid Rain",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Noise Pollution",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Aquatic and Terrestrial Pollution",
-      "weight_percent": 8.5,
-      "objectives": [],
       "weight_min": 7.0,
-      "weight_max": 10.0
+      "weight_max": 10.0,
+      "weight_percent": 8.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sources of Pollution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Human Impacts on Ecosystems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Endocrine Disruptors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Human Impacts on Wetlands and Mangroves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Eutrophication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thermal Pollution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Persistent Organic Pollutants (POPs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bioaccumulation and Biomagnification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solid Waste Disposal",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Waste Reduction Methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sewage Treatment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lethal Dose 50% (LD50)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dose Response Curve",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pollution and Human Health",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pathogens and Infectious Diseases",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Global Change",
-      "weight_percent": 17.5,
-      "objectives": [],
       "weight_min": 15.0,
-      "weight_max": 20.0
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Stratospheric Ozone Depletion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reducing Ozone Depletion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Greenhouse Effect",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Increases in the Greenhouse Gases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Global Climate Change",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ocean Warming",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ocean Acidification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Invasive Species",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Endangered Species",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Human Impacts on Biodiversity",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apstudents.collegeboard.org/courses/ap-environmental-science",

@@ -4,16 +4,16 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-research",
+  "version": "Effective Fall 2024",
+  "source_url": "https://apcentral.collegeboard.org/pdf/ap-research-course-and-exam-description.pdf",
   "passing_score": 3,
   "passing_score_scale": "1–5",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "Academic Paper",
+    "Presentation and Oral Defense"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
+  "exam_format": "one through-course performance task consisting of two distinct components",
   "duration_minutes": null,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge; assessment is through an academic paper and presentation/oral defense (no traditional timed exam)",
@@ -28,7 +28,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "The academic paper must be written for an educated, non-expert audience. Academic papers that fall outside the required word-count range are unlikely to earn a score of 3.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
@@ -38,73 +38,429 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "AP Seminar (part of AP Capstone diploma program)",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "students must first complete AP Seminar, including the end-of-course exam and all required performance tasks",
+      "is_required": true,
+      "source_url": "https://apcentral.collegeboard.org/courses/resources/ap-capstone-policies"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
     "max_attempts_total": null,
-    "notes": "AP exams are offered once per year in May. Students may retake the exam in a subsequent year; there is no same-year retake. Scores from all attempts are reported to colleges unless the student requests score cancellation."
+    "notes": "Students may retake AP Research; however, they may not resubmit the work they produced in previous AP Research courses as part of their through course-assessment(s). Students who retake AP Research must complete the Academic Paper and Presentation and Oral Defense, on a new research topic; individual component scores from previous years can’t be applied."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Question, Explore, and Wonder",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "id": "",
+      "name": "Question and Explore",
+      "objectives": [
+        {
+          "id": "",
+          "title": "LO 1.1A: Contextualizing and identifying the complexities of a problem or issue.",
+          "sub_objectives": [
+            "EK 1.1A1: Examining the perspectives and ideas of others often leads to questions for further investigation. Inquiry begins with narrowing scope of interest, identifying a problem or issue and its origins within that scope, and situating the problem or issue in a larger context."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.1B: Posing questions and seeking out answers that reflect multiple, divergent, or contradictory perspectives.",
+          "sub_objectives": [
+            "EK 1.1B1: Effective research questions lead to an examination taking into account the complexity of a problem or issue.",
+            "EK 1.1B2: The inquiry process allows one to draw upon curiosity and imagination to engage with ideas or explore approaches to complex issues."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.1C: Identifying a topic of inquiry.",
+          "sub_objectives": [
+            "EK 1.1C1: Topics of inquiry may come from personal interest, passion for a discipline/field, desire to better understand a topic, or desire to address an issue in the world.",
+            "EK 1.1C2: The inquiry process involves exploring the knowledge base associated with the topic of interest, including a variety of perspectives, and adjusting the scope of the topic to the parameters, requirements, and resources available for the project.",
+            "EK 1.1C3: Inquiry allows for the discovery of connections that can increase curiosity or understanding and lead to further questions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.1D: Articulating the purpose and significance of the scholarly inquiry.",
+          "sub_objectives": [
+            "EK 1.1D1: Scholars explore, explain, and create.",
+            "EK 1.1D2: The purpose of scholarly inquiry is to address various kinds of problems (e.g., practical, theoretical, interpretive, aesthetic) and/or corroborate, challenge, or extend an existing idea.",
+            "EK 1.1D3: Scholarly inquiry should be situated within a broader understanding of the scholarly community and of importance and relevance to that community."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.1E: Developing and revising a focused research question/project goal.",
+          "sub_objectives": [
+            "EK 1.1E1: A research question/project goal emerges from the scholar’s purpose (i.e., to explore, explain, and create).",
+            "EK 1.1E2: A research question/project goal often requires multiple revisions to ensure it is appropriate in terms of scope and feasibility (time, resources)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.2A: Retrieving, questioning, organizing, and using prior knowledge about a topic.",
+          "sub_objectives": [
+            "EK 1.2A1: Understanding comes not only through collection of information but also from a variety of other factors (e.g., experience, external sources, cultural context, assumptions).",
+            "EK 1.2A2: A variety of strategies (e.g., brainstorming, concept mapping, prewriting, exploration of space, drafting) can be used to illustrate, organize, and connect ideas.",
+            "EK 1.2A3: Inquiry confirms or challenges one’s existing understandings, assumptions, beliefs, and/or knowledge."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.3A: Accessing and managing information using effective strategies.",
+          "sub_objectives": [
+            "EK 1.3A1: Information used to address a problem may come from various secondary sources (e.g., articles, other studies, analyses, reports) and/or primary sources (e.g., original texts and works, material culture, or personally collected data such as from experiments, surveys, questionnaires, interviews, observations, personal narratives).",
+            "EK 1.3A2: Online databases (e.g., EBSCO, ProQuest, JSTOR, Google Scholar) and libraries catalog and house secondary and some primary sources.",
+            "EK 1.3A3: Advanced search tools, Boolean logic, and key words allow scholars to refine, focus, and/or limit their searches based on a variety of factors (e.g., date, peer-review status, type of publication).",
+            "EK 1.3A4: Consulting the bibliographies of other sources may provide additional ideas or resources.",
+            "EK 1.3A5: Social media may be used as a potential source of information, but an understanding of its limitations is necessary to maintain credibility.",
+            "EK 1.3A6: Software (e.g., Microsoft Word, EndNote) and online tools (e.g., citation generators, WorldCat) are used by scholars to manage and catalog sources and produce bibliographies.",
+            "EK 1.3A7: Software and online tools (e.g., SurveyMonkey, SPSS) can be used to survey participants and analyze large data sets."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.4A: Evaluating the relevance and credibility of the source of information and data in relation to the inquiry.",
+          "sub_objectives": [
+            "EK 1.4A1: The scope and purpose of one’s research and the credibility of sources affects the generalizability and the reliability of the conclusions.",
+            "EK 1.4A2: Credibility of evidence depends on use of sources and data that are relevant and reliable (current, authoritative).",
+            "EK 1.4A3: Determining the credibility of a source requires considering and evaluating the reputation and credentials of the author, publisher, site owner, and/or sponsor; understanding and evaluating the author’s perspective and research methods; and considering how others respond to their work. Scholarly articles are often peer-reviewed, meaning the research has been reviewed and accepted by disciplinary experts.",
+            "EK 1.4A4: When gathering data on individuals’ behaviors, attitudes, and preferences, the accuracy and validity of such data depends on the honesty, memory, and reliability of the respondents and/or observers as well as the design of the data collection instrument."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.5A: Identifying the information needed for the context of the inquiry.",
+          "sub_objectives": [
+            "EK 1.5A1: The way the problem is posed, situated, framed, or contextualized will guide the inquiry process and influence the type of information needed and appropriate method of gathering it."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.5B: Designing, planning, and implementing a scholarly inquiry.",
+          "sub_objectives": [
+            "EK 1.5B1: Methods for data collection, analysis, innovation, and/or interpretation should be aligned with the research question/project goal.",
+            "EK 1.5B2: Methods of inquiry may include research methods (e.g., qualitative, quantitative, or mixed) or artistic processes (e.g., generating, conceptualizing, testing, and then refining aesthetic approaches).",
+            "EK 1.5B3: Throughout the process of determining scope and feasibility, the scholar may, where appropriate, adjust the course of inquiry and/or develop different tools, methods, and processes.",
+            "EK 1.5B4: Artistic processes can include elements of research methods as well as the exploration and shaping/reshaping of media and form through activities such as workshopping, storyboarding, composing, choreographing, staging, and model-making.",
+            "EK 1.5B5: Based on the research question or project goal, methods of data or information collection may be qualitative (e.g., open-ended survey questions, interviews, observational notes, interpretation of texts); may be quantitative (e.g., precise measurements, modeling, using structured and validated data collection instruments and procedures); or could include a combination of both qualitative and quantitative (mixed).",
+            "EK 1.5B6: Scholars analyze data or information in a variety of ways appropriate to the inquiry.",
+            "EK 1.5B7: Scholars identify reasons for choosing a sample of information, a population, or artifacts and understand the limits of the inferences or conclusions made based on the sample chosen.",
+            "EK 1.5B8: Descriptive or inferential statistics can be used to display and/or analyze data.",
+            "EK 1.5B9: Scholars often organize and categorize (or code) data/information to identify patterns or themes.",
+            "EK 1.5B10: Scholars can combine qualitative and quantitative data/information to triangulate and corroborate trends, patterns, correlations, and/or themes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.5C: Demonstrating perseverance through setting goals, managing time, and working independently on a long-term project.",
+          "sub_objectives": [
+            "EK 1.5C1: Scholars carefully plan methods of inquiry, analysis, and other feasible research activities, taking into account deadlines, priorities, risks, setbacks, and the availability of others.",
+            "EK 1.5C2: Scholars learn that setbacks are inevitable; they need to focus on the essential goals of the inquiry or project and be prepared to try alternate approaches or look to other disciplines in order to achieve them.",
+            "EK 1.5C3: Experts in the field may provide guidance and/or discipline-specific knowledge or perspective. Scholars must understand how to seek advice while maintaining self-sufficiency."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 1.5D: Employing ethical research practices.",
+          "sub_objectives": [
+            "EK 1.5D1: Scholars have ethical and moral responsibilities when they conduct research.",
+            "EK 1.5D2: There are laws, rules, and guidelines that govern the conduct of researchers, in particular when studies involve humans and animals. Accordingly, scholars gain approval to conduct research with humans through an institutional review board (IRB).",
+            "EK 1.5D3: There are copyright and patent laws and guidelines that govern the use and reproduction of others’ instruments, work, personal information, and intellectual property."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Understand and Analyze",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "LO 2.1A: Employing appropriate reading strategies and reading critically for a specific purpose.",
+          "sub_objectives": [
+            "EK 2.1A1: Reading critically means reading closely to identify the main idea, tone, assumptions, context, perspective, line of reasoning, and evidence used.",
+            "EK 2.1A2: Strategies active readers use to preview and prioritize a written text include skimming, scanning, rereading, and questioning.",
+            "EK 2.1A3: Strategies active readers use to make meaning from texts include annotating, note-taking, highlighting, and reading aloud.",
+            "EK 2.1A4: Perspectives are shared through written, spoken, visual, or performance texts. A perspective includes the writer’s attitude/tone regarding the subject and is expressed through an argument."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 2.1B: Summarizing and explaining a text’s main idea or aim while avoiding faulty generalizations and oversimplification.",
+          "sub_objectives": [
+            "EK 2.1B1: The main idea of an argument is often expressed in the thesis statement, claim, or conclusion, or implied throughout a work.",
+            "EK 2.1B2: Artistic works (e.g., painting, film, music, dance) convey a perspective. Analysis of a work’s context, subject, structure, style, and aesthetic is critical to understanding its aims."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 2.2A: Explaining and analyzing the logic and line of reasoning of an argument.",
+          "sub_objectives": [
+            "EK 2.2A1: Authors use reasons to support their arguments. The line of reasoning is composed of one or more claims justified through evidence.",
+            "EK 2.2A2: An argument’s line of reasoning is organized based on the argument’s purpose (e.g., to show causality, to define, to propose a solution).",
+            "EK 2.2A3: Inductive reasoning uses specific observations and/or data points to identify trends, make generalizations, and draw conclusions. Deductive reasoning uses broad facts or generalizations to generate additional, more specific conclusions about a phenomenon.",
+            "EK 2.2A4: A lack of understanding of the complexities of an argument (tone, implications, limitations, nuance, context) can lead to oversimplification and/or generalization.",
+            "EK 2.2A5: Effective arguments acknowledge other arguments and/or respond to them with counterarguments (e.g., concession, refutation, rebuttal)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 2.2B: Evaluating the relevance and credibility of evidence used to support an argument, taking context into consideration.",
+          "sub_objectives": [
+            "EK 2.2B1: An argument’s context (time and purpose) and situation (in relation to other arguments) inform its interpretation.",
+            "EK 2.2B2: Writers use qualitative and/or quantitative evidence (e.g., facts, data, observations, predictions, analogies, explanations, opinions) to support their claims. Evidence has varying degrees of validity.",
+            "EK 2.2B3: Authors strategically include evidence to support their claims.",
+            "EK 2.2B4: Writers appeal to (or possibly manipulate) readers through a variety of strategies and techniques (e.g., language, authority, qualifiers, fallacies, emphasis).",
+            "EK 2.2B5: Evidence may be used to identify and explain relationships (comparative, causal, or correlational) and/or patterns and trends."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 2.2C: Evaluating the validity of an argument.",
+          "sub_objectives": [
+            "EK 2.2C1: An argument is valid when there is logical alignment between the line of reasoning and the conclusion.",
+            "EK 2.2C2: Validity is most often achieved when the presented evidence is aligned with the conclusions. The strength of an argument depends upon an author acknowledging and/or considering the limitations of his or her conclusions, opposing views or perspectives, and/or his or her own biases.",
+            "EK 2.2C3: Conclusions are contextual and their validity must be affirmed, qualified, or refuted."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 2.2D: Evaluating and critiquing others’ inquiries, studies, artistic works, and/or perspectives.",
+          "sub_objectives": [
+            "EK 2.2D1: Scholars analyze and evaluate others’ studies and artistic works in terms of internal coherence and alignment of the purposes, goals, and methods of inquiry."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 2.3A: Connecting an argument to broader issues by examining the implications of the author’s claim.",
+          "sub_objectives": [
+            "EK 2.3A1: The implications and consequences of arguments may be intended or unintended."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 2.3B: Evaluating potential resolutions, conclusions, or solutions to problems or issues raised by an argument.",
+          "sub_objectives": [
+            "EK 2.3B1: Arguments are significant and have real-world impact because they can influence behavior (e.g., call one to action, suggest logical next steps)."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Evaluate Multiple Perspectives",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "LO 3.1A: Identifying, comparing, and interpreting multiple perspectives on or arguments about an issue.",
+          "sub_objectives": [
+            "EK 3.1A1: An individual’s perspective is influenced by his or her background (e.g., experiences, culture, education), assumptions, and worldview, as well as by external sources.",
+            "EK 3.1A2: Perspectives are not always oppositional; they may be concurring, complementary, or competing.",
+            "EK 3.1A3: Some ideas/perspectives are ambiguous or not well defined. The process of identification and interpretation may not lead to a definitive answer."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 3.2A: Evaluating alternate, opposing, or competing perspectives or arguments, by considering their implications and limitations.",
+          "sub_objectives": [
+            "EK 3.2A1: Critical thinkers are aware that some arguments may appeal to emotions, core values, personal biases and assumptions, and logic.",
+            "EK 3.2A2: When evaluating multiple perspectives or arguments, consideration must be given to how one’s own personal biases and assumptions can influence one’s judgment."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Synthesize Ideas",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "LO 4.1A: Formulating a well-reasoned argument, taking the complexities of the problem or issue into consideration.",
+          "sub_objectives": [
+            "EK 4.1A1: Effective arguments use reason and evidence to convey a perspective, point of view, or some version of the truth that is stated or implied in the thesis and/or conclusion.",
+            "EK 4.1A2: Effective arguments are supported and unified by carefully chosen and connected claims, reasons, and evidence.",
+            "EK 4.1A3: Qualifiers place limits on how far a claim may be carried. Effective arguments acknowledge these limits, increasing credibility by reducing overgeneralization or oversimplification.",
+            "EK 4.1A4: Effective arguments may acknowledge other arguments and/or respond to them with counterarguments (e.g., concession, refutation, rebuttal).",
+            "EK 4.1A5: The line of reasoning is a clear, logical path leading the audience through the reasons to a conclusion.",
+            "EK 4.1A6: The logic and reasoning of an argument may be deductive (claim followed by evidence) or inductive (evidence leads to a conclusion).",
+            "EK 4.1A7: A line of reasoning is organized based on the argument’s purpose (e.g., to show causality, to evaluate, to define, to propose a solution).",
+            "EK 4.1A8: Claims and supporting evidence are arranged (e.g., spatially, chronologically, order of importance) to convey reasoning and relationship (e.g., comparative, causal, correlational).",
+            "EK 4.1A9: The same argument may be organized, arranged, or supported in multiple ways depending on audience and context.",
+            "EK 4.1A10: Whether developing an argument or conceptualizing an idea or work of art, scholars thoughtfully choose and implement a process aligned with the inquiry or project goal.",
+            "EK 4.1A11: Scholars need to articulate their choices, even when those choices deliberately or inadvertently result in ambiguity or lack of clarity.",
+            "EK 4.1A12: An aesthetic rationale is an argument in that it is a reasoned articulation of specific formal and stylistic choices made in the course of devising the artistic work."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 4.1B: Selecting and consistently applying an appropriate disciplinary or interdisciplinary approach to form a scholarly argument or aesthetic rationale.",
+          "sub_objectives": [
+            "EK 4.1B1: Each discipline has its own conventions and ways of knowing, questioning, and communicating.",
+            "EK 4.1B2: Scholars apply discipline-specific terminology in the analysis of scholarly works.",
+            "EK 4.1B3: The different disciplines and associated ways of knowing and valuing information are discovered in part through engaging with discipline-specific foundational texts and works.",
+            "EK 4.1B4: Disciplines may be broadly or narrowly defined. Disciplines can intersect or be combined to provide new understandings or perspectives."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 4.2A: Interpreting, using, and synthesizing qualitative and/or quantitative data/information from various perspectives and sources (e.g., primary, secondary, print, nonprint) to develop and support an argument.",
+          "sub_objectives": [
+            "EK 4.2A1: Evidence can be collected from print and nonprint sources (e.g., libraries, museums, archives), experts, or data gathered in the field (e.g., interviews, questionnaires, observations).",
+            "EK 4.2A2: Evidence is used to support the claims and reasoning of an argument. Compelling evidence is sufficient, accurate, relevant, current, and credible to support the conclusion.",
+            "EK 4.2A3: Evidence is strategically chosen based on context, purpose, and audience. Evidence may be used to align an argument with authority; to define a concept, illustrate a process, or clarify a statement; to set a mood; to provide an example; to amplify or qualify a point.",
+            "EK 4.2A4: The evidence selected and attributed contributes to establishing the credibility of one’s own argument."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 4.2B: Providing insightful and cogent commentary that links evidence with claims.",
+          "sub_objectives": [
+            "EK 4.2B1: Commentary connects the chosen evidence to the claim through interpretation or inference, identifying patterns, describing trends, and/or explaining relationships (e.g., comparative, causal, correlational)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 4.3A: Attributing knowledge and ideas accurately and ethically, using an appropriate citation style.",
+          "sub_objectives": [
+            "EK 4.3A1: Accurate and ethical attribution enhances one’s credibility.",
+            "EK 4.3A2: Plagiarism is a serious offense that occurs when a person presents another’s ideas or words as his or her own. Plagiarism may be avoided by acknowledging sources thoroughly and accurately.",
+            "EK 4.3A3: Source material should be introduced, integrated, or embedded into the text of an argument.",
+            "EK 4.3A4: Quoted and paraphrased material must be properly attributed, credited, and cited following a style manual. Quoting is using the exact words of others; paraphrasing is restating an idea in one’s own words.",
+            "EK 4.3A5: Academic disciplines use specific style guides for citing and attributing sources (e.g., APA, MLA, Chicago, AMA).",
+            "EK 4.3A6: Appropriation in works of art has potential legal and ethical implications that scholars need to consider (e.g., scholars must credit works that are used in visual/audio sampling, parody, choreography)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 4.4A: Extending an idea, question, process, or product to innovate or create new understandings.",
+          "sub_objectives": [
+            "EK 4.4A1: Innovative solutions and arguments identify and challenge assumptions, acknowledge the importance of content, imagine and explore alternatives, and engage in reflective skepticism."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 4.5A: Offering resolutions, conclusions, and/or solutions based on evidence considering limitations and implications.",
+          "sub_objectives": [
+            "EK 4.5A1: When making choices and proposing solutions, the advantages and disadvantages of the options should be weighed against the goal within its context."
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Team, Transform, and Transmit",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Written Academic Paper (5,000 words)",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Presentation and Oral Defense",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "LO 5.1A[R]: Planning and producing a cohesive academic paper, considering audience, context, and purpose.",
+          "sub_objectives": [
+            "EK 5.1A1[R]: Inquiries result in conclusions that can be presented in different formats and that typically have the following elements: • Introduction: provides background and contextualizes the research question/project goal, reviews previous work in the field related to the research question/project goal, and identifies the gap in the current field of knowledge to be addressed • Method, Process, or Approach: explains and provides justification for the chosen method, process, or approach • Results, Product, or Findings: presents the results, product, evidence, or findings • Discussion, Analysis, and/or Evaluation: interprets the significance of the results, product, or findings; explores connections to original research question/project goal; discusses the implications and limitations of the research or creative work • Conclusion and Future Directions: reflects on the process and how this project could impact the field; discusses possible next steps • Bibliography: provides a complete list of sources cited and consulted in the appropriate disciplinary style",
+            "EK 5.1A2: Coherence is achieved when the elements and ideas in an argument flow logically and smoothly. Transitions are used to move the audience from one element or idea to another by illustrating the relationship between the elements or ideas."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.1B: Adhering to established conventions of grammar, usage, style, and mechanics.",
+          "sub_objectives": [
+            "EK 5.1B1: A writer expresses tone or attitude about a topic through word choice, sentence structure, and imagery.",
+            "EK 5.1B2: Effective sentences create variety, emphasis, and interest through structure, agreement of elements, placement of modifiers, and consistency of tense.",
+            "EK 5.1B3: Precision in word choice reduces confusion, wordiness, and redundancy.",
+            "EK 5.1B4: Spelling and grammar errors detract from credibility."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.1C: Communicating information through appropriate media using effective techniques of design.",
+          "sub_objectives": [
+            "EK 5.1C1: Effective organizational and design elements (e.g., headings, layout, illustrations, pull quotes, captions, lists) may aid in audience engagement and understanding by calling attention to important information and/or creating emotional responses in the audience. Ineffective use or overuse of these elements disrupts audience engagement and understanding.",
+            "EK 5.1C2: Data and other information can be presented graphically (e.g., infographics, graphs, tables, models) to aid audience understanding and interpretation.",
+            "EK 5.1C3: Effective communication requires choosing appropriate media (e.g., essay, poster, oral presentation, documentary, research report/thesis) according to context, purpose, and audience."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.1D: Adapting an argument for context, purpose, and/or audience.",
+          "sub_objectives": [
+            "EK 5.1D1: Arguments can be adapted by strategically selecting and emphasizing information considering audience, situation, medium, and purpose.",
+            "EK 5.1D2: Scholars should articulate their choices and content in a language that is not discipline-specific to communicate effectively to nonexperts or people outside the discipline."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.1E: Engaging an audience by employing effective techniques of delivery or performance.",
+          "sub_objectives": [
+            "EK 5.1E1: Speakers vary elements of delivery (e.g., volume, tempo, movement, eye contact, vocal variety, energy) to emphasize information, convey tone, and engage their audience.",
+            "EK 5.1E2: Scholars present, perform, and/or produce their work in multiple ways. This may take discipline-specific forms (e.g., portfolios, exhibits, performances, showcases, premieres, posters), but may also cross disciplinary boundaries.",
+            "EK 5.1E3: Scholars present, perform, and/or produce their completed work after multiple revisions or rehearsals (e.g., responding to audience feedback, self-critique of recorded performance) and polishing."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.1F: Defending inquiry choices and final product with clarity, consistency, and conviction.",
+          "sub_objectives": [
+            "EK 5.1F1: Scholars effectively articulate the rationale for inquiry choices in relation to the completed work.",
+            "EK 5.1F2: Scholars engage thoughtfully with their audiences’ critiques and questions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.2A: Providing individual contributions to overall collaborative effort to accomplish a task or a goal.",
+          "sub_objectives": [
+            "EK 5.2A1: Knowing and communicating one’s strengths and challenges to a group allows one’s contributions to be more effective."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.2B: Fostering constructive team climate, resolving conflicts, and facilitating the contributions of all team members to address complex, open-ended problems.",
+          "sub_objectives": [
+            "EK 5.2B1: Teams are built around tasks. Low-risk teambuilding activities and simulations enhance a team’s performance.",
+            "EK 5.2B2: Teams function at their best when they understand the diversity of their social–cultural perspectives, talents, and skills.",
+            "EK 5.2B3: Teams function at their best when they practice effective interpersonal communication, consensus building, conflict resolution, and negotiation.",
+            "EK 5.2B4: Effective teams consider the use of online collaborative tools."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.3A: Reflecting on and revising their own writing, thinking, and creative processes.",
+          "sub_objectives": [
+            "EK 5.3A1: Reflection is an ongoing and recursive process in inquiry, often leading to changes in understanding. Strategies for reflection may include journal writing, self-questioning, drawing, exploration of space, and/or guided contemplation.",
+            "EK 5.3A2: Learning requires practice through an iterative process of thinking/rethinking, vision/revision, and writing/rewriting.",
+            "EK 5.3A3: Scholars are mindful of the rationale behind the chosen method for data collection, information gathering, analysis, production, and presentation.",
+            "EK 5.3A4: Scholars reflect on how the inquiry process helped them deepen their understanding, make important connections, and develop greater self-direction."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.3B: Reflecting on experiences of collaborative effort.",
+          "sub_objectives": [
+            "EK 5.3B1: Reflection acknowledges the impact of actions on both the group and individual contributions, noting the reasons for such actions, assumptions made, and whether or not such actions and assumptions hindered or helped the achievement of the group’s and individuals’ tasks."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.3C: Reflecting on the larger significance of engaging in the overall inquiry process and producing a completed scholarly work.",
+          "sub_objectives": [
+            "EK 5.3C1: Reflective scholars explore potential future directions for their inquiries and the development of their own scholarship or bodies of work.",
+            "EK 5.3C2: Reflective scholars acknowledge how their inquiry processes and resulting works can be transformational for their own and others’ understanding as well as for their personal identities as scholars."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.4A: Engaging in peer review to provide constructive responses to one another’s work, appropriate to the stage of a project’s development.",
+          "sub_objectives": [
+            "EK 5.4A1: Peer review should be based on guidelines and defined criteria appropriate to the work."
+          ]
+        },
+        {
+          "id": "",
+          "title": "LO 5.4B: Engaging in peer review to receive and consider responses to their work.",
+          "sub_objectives": [
+            "EK 5.4B1: Peer review is an effective way for scholars to strengthen their critical eye as well as strengthen their own work.",
+            "EK 5.4B2: Communities of scholars produce, present, and perform effectively when participants actively seek and provide feedback."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/pdf/ap-research-course-and-exam-description.pdf",

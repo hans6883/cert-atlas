@@ -4,17 +4,17 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-statistics",
+  "version": "Effective Fall 2026",
+  "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description.pdf",
   "passing_score": 3,
   "passing_score_scale": "1–5",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "multiple-choice questions",
+    "free-response questions"
   ],
   "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
-  "duration_minutes": 195,
+  "duration_minutes": 180,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
   "voucher_url": null,
@@ -28,15 +28,22 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "A graphing calculator with statistical capabilities is expected for both sections of the exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "any secondary school student",
+  "recommended_experience": "successfully completed a first-year algebra course",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "The AP Statistics course is an excellent option for any secondary school student who has successfully completed a first-year algebra course.",
+      "is_required": false,
+      "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -45,76 +52,479 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Exploring One-Variable Data",
-      "weight_percent": 19.0,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 23.0
+      "id": "",
+      "name": "Exploring One-Variable Data and Collecting Data",
+      "weight_min": 20.0,
+      "weight_max": 30.0,
+      "weight_percent": 25.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introducing Statistics: What Can We Learn from Data?",
+          "sub_objectives": [
+            "1.1.A Identify components within a statistical study."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Variables",
+          "sub_objectives": [
+            "1.2.A Identify observational units, variables, parameters, and statistics from a statistical study or data set.",
+            "1.2.B Identify types of variables."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tabular Representation and Summary Statistics for One Categorical Variable",
+          "sub_objectives": [
+            "1.3.A Construct categorical one-variable tabular representations.",
+            "1.3.B Describe categorical one-variable tabular representations with summary statistics."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Graphical Representations for One Categorical Variable",
+          "sub_objectives": [
+            "1.4.A Construct categorical one-variable graphical representations.",
+            "1.4.B Justify a claim using categorical one-variable graphical representations.",
+            "1.4.C Compare multiple categorical one-variable tabular and graphical representations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Graphical Representations for One Quantitative Variable",
+          "sub_objectives": [
+            "1.5.A Construct quantitative one-variable graphical representations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Descriptions for One Quantitative Variable Distributions",
+          "sub_objectives": [
+            "1.6.A Describe distributions of quantitative one-variable graphical representations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Summary Statistics for One Quantitative Variable",
+          "sub_objectives": [
+            "1.7.A Calculate measures of center and position for quantitative data."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Graphical Representations of Summary Statistics for One Quantitative Variable",
+          "sub_objectives": [
+            "1.8.A Construct quantitative one-variable graphical representations of summary statistics.",
+            "1.8.B Describe quantitative one-variable graphical representations of summary statistics based on the relationship of the mean and the median."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Comparisons of the Distributions for One Quantitative Variable",
+          "sub_objectives": [
+            "1.9.A Compare multiple quantitative one-variable graphical representations.",
+            "1.9.B Compare multiple quantitative one-variable graphical representations of summary statistics.",
+            "1.9.C Justify a claim using multiple quantitative one-variable graphical representations.",
+            "1.9.D Calculate z-scores with population parameters."
+          ]
+        },
+        {
+          "id": "",
+          "title": "The Investigative Question Revisited and Data Collection",
+          "sub_objectives": [
+            "1.10.A Determine the components of an investigative question within a statistical study.",
+            "1.10.B Identify a census."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Random Sampling",
+          "sub_objectives": [
+            "1.11.A Identify a sampling method given a description of a study."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Potential Problems with Sampling",
+          "sub_objectives": [
+            "1.12.A Identify potential sources of bias in sampling methods."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Experimental Design",
+          "sub_objectives": [
+            "1.13.A Identify elements of a well- designed experiment."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Exploring Two-Variable Data",
-      "weight_percent": 6.0,
-      "objectives": [],
-      "weight_min": 5.0,
-      "weight_max": 7.0
-    },
-    {
-      "id": "3",
-      "name": "Collecting Data",
-      "weight_percent": 13.5,
-      "objectives": [],
-      "weight_min": 12.0,
-      "weight_max": 15.0
-    },
-    {
-      "id": "4",
+      "id": "",
       "name": "Probability, Random Variables, and Probability Distributions",
-      "weight_percent": 15.0,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 20.0
+      "weight_min": 15.0,
+      "weight_max": 25.0,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+          "sub_objectives": [
+            "2.1.A Compare tabular and graphical representations for the relationship between two categorical variables.",
+            "2.1.B Justify a claim using tabular and graphical representations for the distributions of two categorical variables."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Summary Statistics for Two Categorical Variables",
+          "sub_objectives": [
+            "2.2.A Calculate summary statistics from two-way tables.",
+            "2.2.B Compare summary statistics for two categorical variables.",
+            "2.2.C Justify a claim using summary statistics for two categorical variables."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Estimating Probabilities Using Simulation",
+          "sub_objectives": [
+            "2.3.A Estimate probabilities using simulations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Introduction to Probability",
+          "sub_objectives": [
+            "2.4.A Calculate probabilities for events and their complements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Mutually Exclusive Events",
+          "sub_objectives": [
+            "2.5.A Justify why two events are mutually exclusive (or disjoint) using joint probability."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Conditional Probability",
+          "sub_objectives": [
+            "2.6.A Calculate conditional probabilities."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Independent Events and Unions of Events",
+          "sub_objectives": [
+            "2.7.A Calculate probabilities for independent events and for the union of two events."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Introduction to Random Variables and Probability Distributions",
+          "sub_objectives": [
+            "2.8.A Construct a probability distribution for a discrete random variable."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Parameters of Random Variables",
+          "sub_objectives": [
+            "2.9.A Calculate the mean and standard deviation for a discrete random variable.",
+            "2.9.B Interpret the mean and standard deviation for a discrete random variable."
+          ]
+        },
+        {
+          "id": "",
+          "title": "The Binomial Distribution",
+          "sub_objectives": [
+            "2.10.A Justify why a random variable is or is not a binomial random variable.",
+            "2.10.B Calculate the mean and standard deviation for a binomial distribution.",
+            "2.10.C Interpret the mean, standard deviation, and probabilities for a binomial distribution.",
+            "2.10.D Estimate probabilities of binomial random variables using data from a simulation.",
+            "2.10.E Calculate probabilities for a binomial distribution."
+          ]
+        },
+        {
+          "id": "",
+          "title": "The Normal Distribution",
+          "sub_objectives": [
+            "2.11.A Describe a normal distribution.",
+            "2.11.B Calculate the mean and standard deviation for a normal distribution."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sampling Distributions and the Central Limit Theorem",
+          "sub_objectives": [
+            "2.12.A Describe sampling distributions with simulations."
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Sampling Distributions",
-      "weight_percent": 9.5,
-      "objectives": [],
-      "weight_min": 7.0,
-      "weight_max": 12.0
-    },
-    {
-      "id": "6",
+      "id": "",
       "name": "Inference for Categorical Data: Proportions",
-      "weight_percent": 13.5,
-      "objectives": [],
-      "weight_min": 12.0,
-      "weight_max": 15.0
+      "weight_min": 15.0,
+      "weight_max": 25.0,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Estimators",
+          "sub_objectives": [
+            "3.1.A Justify why an estimator is or is not unbiased.",
+            "3.1.B Calculate estimates for a population parameter."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sampling Distributions for Sample Proportions",
+          "sub_objectives": [
+            "3.2.A Calculate the mean and standard deviation of a sampling distribution for a sample proportion.",
+            "3.2.B Justify the appropriateness of conditions for the sampling distribution of a sample proportion.",
+            "3.2.C Interpret the mean, standard deviation, and probabilities for a sampling distribution of a sample proportion."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constructing a Confidence Interval for a Population Proportion",
+          "sub_objectives": [
+            "3.3.A Identify an appropriate confidence interval procedure including the parameter for a population proportion.",
+            "3.3.B Justify the appropriateness of constructing a confidence interval for a population proportion by verifying conditions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+          "sub_objectives": [
+            "3.4.A Interpret a confidence interval in context for a population proportion.",
+            "3.4.B Justify a claim based on a confidence interval for a population proportion.",
+            "3.4.C Identify the relationships among sample size, confidence interval width, confidence level, and margin of error for a population proportion."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Setting Up a Test for a Population Proportion",
+          "sub_objectives": [
+            "3.5.A Identify an appropriate testing method for a population proportion including the parameter for the population proportion.",
+            "3.5.B Identify the null and alternative hypotheses for a population proportion."
+          ]
+        },
+        {
+          "id": "",
+          "title": "p-Values",
+          "sub_objectives": [
+            "3.6.A Interpret the p-value of a hypothesis test for a population proportion."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Carrying Out a Test for a Population Proportion",
+          "sub_objectives": [
+            "3.7.A Calculate an appropriate test statistic and p-value for testing a hypothesis about a population proportion.",
+            "3.7.B Justify a claim about the population based on the results of a hypothesis test for a population proportion."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Potential Errors When Performing Tests",
+          "sub_objectives": [
+            "3.8.A Identify Type I and Type II errors.",
+            "3.8.B Calculate the probability of Type I and Type II errors."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sampling Distributions for the Difference Between Sample Proportions",
+          "sub_objectives": [
+            "3.9.A Calculate the mean and standard deviation of the sampling distribution for the difference between two sample proportions.",
+            "3.9.B Justify the appropriateness of conditions for the sampling distribution for the difference between two sample proportions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+          "sub_objectives": [
+            "3.10.A Identify an appropriate confidence interval procedure including the parameters for the difference between two population proportions.",
+            "3.10.B Justify the appropriateness of constructing a confidence interval for the difference between two population proportions by verifying conditions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+          "sub_objectives": [
+            "3.11.A Interpret a confidence interval in context for the difference between two population proportions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+          "sub_objectives": [
+            "3.12.A Identify an appropriate testing method for the difference between population proportions including the parameters.",
+            "3.12.B Identify the null and alternative hypotheses for the difference between population proportions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+          "sub_objectives": [
+            "3.13.A Calculate an appropriate test statistic and p-value for testing a hypothesis for the difference between two population proportions.",
+            "3.13.B Interpret the p-value of a hypothesis test for the difference between two population proportions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+          "sub_objectives": [
+            "3.14.A Describe chi-square distributions.",
+            "3.14.B Identify an appropriate testing method for comparing distributions in two-way tables of categorical data including the populations and variables."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+          "sub_objectives": [
+            "3.15.A Calculate expected counts for two-way tables of categorical data.",
+            "3.15.B Calculate the appropriate test statistic and p-value for a chi- square test for homogeneity or independence."
+          ]
+        }
+      ]
     },
     {
-      "id": "7",
+      "id": "",
       "name": "Inference for Quantitative Data: Means",
-      "weight_percent": 14.0,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 18.0
+      "weight_max": 20.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sampling Distributions for Sample Means",
+          "sub_objectives": [
+            "4.1.A Calculate the mean and standard deviation of a sampling distribution of a sample mean.",
+            "4.1.B Justify the appropriateness of conditions for the sampling distribution of a sample mean."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference",
+          "sub_objectives": [
+            "4.2.A Describe t-distributions.",
+            "4.2.B Identify an appropriate confidence interval procedure including the parameter for a population mean or population mean difference."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
+          "sub_objectives": [
+            "4.3.A Interpret a confidence interval in context for a population mean or population mean difference."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
+          "sub_objectives": [
+            "4.4.A Identify an appropriate testing method and parameter for a population mean or population mean difference with unknown sigma .",
+            "4.4.B Identify the null and alternative hypotheses for a population mean or population mean difference with unknown sigma."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
+          "sub_objectives": [
+            "4.5.A Calculate an appropriate test statistic and p-value for testing a hypothesis about a population mean or population mean difference.",
+            "4.5.B Interpret the p-value of a hypothesis test for a population mean or population mean difference."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sampling Distributions for the Difference Between Two Sample Means",
+          "sub_objectives": [
+            "4.6.A Calculate the mean and standard deviation of a sampling distribution for the difference between two sample means.",
+            "4.6.B Justify the appropriateness of conditions for the sampling distribution of the difference between two sample means."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+          "sub_objectives": [
+            "4.7.A Identify an appropriate confidence interval procedure including the parameter for the difference between two population means.",
+            "4.7.B Justify the appropriateness of constructing a confidence interval for the difference between two population means by verifying conditions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+          "sub_objectives": [
+            "4.8.A Interpret a confidence interval in context for the difference between two population means."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Setting Up a Test for the Difference Between Two Population Means",
+          "sub_objectives": [
+            "4.9.A Identify an appropriate testing method for the difference between two population means including the parameters for the difference between the two population means.",
+            "4.9.B Identify the null and alternative hypotheses for the difference between two population means."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Carrying Out a Test for the Difference Between Two Population Means",
+          "sub_objectives": [
+            "4.10.A Calculate an appropriate test statistic and p-value for testing a hypothesis for the difference between two population means.",
+            "4.10.B Interpret the p-value of a hypothesis test for the difference between two population means."
+          ]
+        }
+      ]
     },
     {
-      "id": "8",
-      "name": "Inference for Categorical Data: Chi-Square",
-      "weight_percent": 3.5,
-      "objectives": [],
-      "weight_min": 2.0,
-      "weight_max": 5.0
-    },
-    {
-      "id": "9",
-      "name": "Inference for Quantitative Data: Slopes",
-      "weight_percent": 3.5,
-      "objectives": [],
-      "weight_min": 2.0,
-      "weight_max": 5.0
+      "id": "",
+      "name": "Regression Analysis",
+      "weight_min": 10.0,
+      "weight_max": 20.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Graphical Representations Between Two Quantitative Variables",
+          "sub_objectives": [
+            "5.1.A Construct scatterplots depicting the relationship between two quantitative variables.",
+            "5.1.B Describe the characteristics of a scatterplot."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Correlation",
+          "sub_objectives": [
+            "5.2.A Interpret the correlation for a linear relationship."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Linear Regression Models",
+          "sub_objectives": [
+            "5.3.A Calculate a predicted response value using a linear regression model."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Residuals",
+          "sub_objectives": [
+            "5.4.A Calculate the differences between the observed and predicted values.",
+            "5.4.B Interpret the differences between the observed and predicted values.",
+            "5.4.C Describe the form of association of bivariate data using residual plots."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Least-Squares Regression",
+          "sub_objectives": [
+            "5.5.A Calculate the coefficients for the least-squares regression line model.",
+            "5.5.B Interpret coefficients for the least-squares regression line model."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/pdf/ap-statistics-course-and-exam-description.pdf",
@@ -145,226 +555,6 @@
     "ap-statistics"
   ],
   "practice_url": "https://quizforge.ai/tests/ap-statistics-31cbmr",
-  "editorial": {
-    "meta_description": "AP Statistics exam by College Board covers one- and two-variable data, probability, sampling distributions, and inference for proportions, means, chi-square.",
-    "overview": "AP Statistics is a College Board exam that tests how students collect, analyze, and draw conclusions from data. It spans nine content areas, from one-variable data through inference for categorical and quantitative data, including chi-square and regression slopes. The exam is paper-based with multiple choice and free response sections, administered at school in May.",
-    "who_should_take": "High school students completing an AP Statistics course who want college credit or placement. It also suits homeschoolers and independent candidates preparing for a quantitative, evidence-based college path in the sciences, social sciences, business, or data-related fields.",
-    "skills_summary": [
-      "Summarize and visualize one-variable data",
-      "Explore relationships in two-variable data",
-      "Apply sampling methods and study design",
-      "Compute probability and work with random variables",
-      "Use sampling distributions for inference",
-      "Run inference for proportions and means",
-      "Conduct chi-square tests",
-      "Perform inference on regression slopes"
-    ],
-    "preparation_strategy": "Work through released AP Statistics free-response questions and grade your answers against official rubrics to build the writing habits the free response section rewards. Practice by hand drawing distributions, normal calculations, and confidence interval setups so the mechanics become automatic. Review the differences between inference for proportions, means, chi-square, and slopes so you can pick the correct procedure quickly under time pressure.",
-    "domain_guidance": [
-      {
-        "domain_id": "1",
-        "summary": "This 19% weighted domain focuses on describing a single variable using graphical displays, numerical summaries, and the shape, center, and spread of distributions. Students interpret data in context and distinguish categorical from quantitative variables.",
-        "study_focus": [
-          "Dotplots, stemplots, histograms, boxplots",
-          "Mean, median, standard deviation, IQR",
-          "Shape, center, spread, and outliers",
-          "Comparing distributions"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "2",
-        "summary": "Weighing 6%, this domain covers analyzing two variables together through scatterplots, correlation, and least-squares regression. Students interpret slope, intercept, residuals, and the coefficient of determination r-squared in context.",
-        "study_focus": [
-          "Scatterplots and correlation",
-          "Least-squares regression line",
-          "Residuals and residual plots",
-          "Coefficient of determination r-squared"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "3",
-        "summary": "At 13.5% of the exam, this domain addresses how data are gathered, including sampling methods, observational studies versus experiments, and sources of bias. Students distinguish random assignment from random sampling and identify confounding.",
-        "study_focus": [
-          "Simple random, stratified, cluster, systematic sampling",
-          "Observational studies vs experiments",
-          "Random assignment vs random sampling",
-          "Sources of bias and confounding"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide-2"
-        ]
-      },
-      {
-        "domain_id": "4",
-        "summary": "Carrying 15% of the weight, this domain introduces probability rules, random variables, and probability distributions including binomial and geometric. Students compute expected value and standard deviation for discrete random variables.",
-        "study_focus": [
-          "Addition and multiplication rules",
-          "Conditional probability and independence",
-          "Binomial and geometric distributions",
-          "Mean and standard deviation of a random variable"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide-3"
-        ]
-      },
-      {
-        "domain_id": "5",
-        "summary": "At 9.5% weight, this domain covers the sampling distributions of sample proportions and sample means. Students apply the Central Limit Theorem and use normal approximations when appropriate conditions are met.",
-        "study_focus": [
-          "Sampling distribution of a sample proportion",
-          "Sampling distribution of a sample mean",
-          "Central Limit Theorem conditions",
-          "Normal approximation guidelines"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide-3"
-        ]
-      },
-      {
-        "domain_id": "6",
-        "summary": "Weighing 13.5%, this domain covers confidence intervals and significance tests for a single proportion and for a difference between two proportions. Students check conditions, compute a z-statistic, and interpret p-values in context.",
-        "study_focus": [
-          "One-proportion z-interval and z-test",
-          "Two-proportion z-interval and z-test",
-          "Conditions: random, independent, large count",
-          "Type I and Type II errors, power"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "7",
-        "summary": "At 14% of the exam, this domain handles inference for one mean, for the difference between two mean, and for paired data using t-procedures. Students verify conditions and interpret t-intervals and t-tests in context.",
-        "study_focus": [
-          "One-sample t-interval and t-test",
-          "Two-sample t-interval and t-test",
-          "Matched-pairs t-procedures",
-          "Conditions for t-procedures"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide-4"
-        ]
-      },
-      {
-        "domain_id": "8",
-        "summary": "Carrying 3.5% of the weight, this domain covers chi-square goodness-of-fit tests and chi-square tests for homogeneity and independence. Students check expected count conditions and interpret the chi-square statistic in context.",
-        "study_focus": [
-          "Chi-square goodness-of-fit test",
-          "Test for independence and homogeneity",
-          "Expected counts condition",
-          "Degrees of freedom for chi-square"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "9",
-        "summary": "Weighing 3.5%, this domain covers inference for the slope of a least-squares regression line, including t-intervals and t-tests. Students verify conditions and interpret the slope in the original units of the variables.",
-        "study_focus": [
-          "t-interval and t-test for slope",
-          "Conditions: linear, independent, normal, equal spread",
-          "Standard error of the slope",
-          "Interpreting slope and p-value"
-        ],
-        "source_ids": [
-          "ap-statistics-exam_guide-4"
-        ]
-      }
-    ],
-    "exam_day_guidance": "Bring a calculator approved by College Board, several sharpened No. 2 pencils, and a black or blue pen for the free response section. Pace yourself across both sections of the 195-minute exam and budget writing time for each free-response question.",
-    "faq": [
-      {
-        "question_title": "How many questions are on the exam?",
-        "answer_text": "AP Statistics is a paper-based exam with two sections: multiple choice and free response. Each section contributes to the overall score on the 1–5 scale, and you should expect both item types when planning your pacing."
-      },
-      {
-        "question_title": "What is the passing score?",
-        "answer_text": "AP Statistics is scored on a 1–5 scale. A score of 3 or higher is generally considered passing and is the level many colleges accept for credit or placement, though policies vary by institution."
-      },
-      {
-        "question_title": "How long is the exam?",
-        "answer_text": "The AP Statistics exam runs 195 minutes total, combining the multiple choice section and the free response section in one sitting. The exam is administered at school in May."
-      },
-      {
-        "question_title": "How much does the exam cost?",
-        "answer_text": "AP Statistics costs $98 per exam, with a reduced fee of $55 for students who qualify for fee reductions. Students testing outside the United States and U.S. territories pay an additional $40 international surcharge."
-      },
-      {
-        "question_title": "Does the credential require renewal?",
-        "answer_text": "AP Statistics is a one-time subject exam; no renewal is required. Once you sit for the exam and receive a score, that result stays on your College Board record and does not expire."
-      },
-      {
-        "question_title": "How many content areas does the exam cover?",
-        "answer_text": "AP Statistics is organized into nine domains ranging from Exploring One-Variable Data at 19% to Inference for Categorical Data: Chi-Square and Inference for Quantitative Data: Slopes at 3.5% each, covering data exploration, probability, sampling distributions, and statistical inference."
-      }
-    ],
-    "methodology": {
-      "summary": "This page was assembled from College Board official exam documentation, with cross-references to introductory statistics textbooks for study framing. Each domain summary is grounded in the published domain weights and objectives.",
-      "source_ids": [
-        "ap-statistics-exam_guide",
-        "ap-statistics-exam_guide-2",
-        "ap-statistics-exam_guide-3",
-        "ap-statistics-exam_guide-4"
-      ]
-    },
-    "source_ids": [
-      "ap-statistics-exam_guide",
-      "ap-statistics-exam_guide-2",
-      "ap-statistics-exam_guide-3",
-      "ap-statistics-exam_guide-4"
-    ]
-  },
-  "sources": [
-    {
-      "id": "ap-statistics-exam_guide",
-      "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description.pdf",
-      "title": "College Board exam guide",
-      "publisher": "College Board",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:818f4f74986ebc05e2ed7014e6f74389a5e139a4b227e18100b8dc21659e0fe4"
-    },
-    {
-      "id": "ap-statistics-exam_guide-2",
-      "url": "https://apstudents.collegeboard.org/courses/ap-statistics",
-      "title": "AP Statistics – AP Students | College Board",
-      "publisher": "College Board",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:3ffc5ee28b958e09b49245b0756ae0ff2b4ebdacc08cb94388bb46e2422c9ed7"
-    },
-    {
-      "id": "ap-statistics-exam_guide-3",
-      "url": "https://apcentral.collegeboard.org/courses/ap-statistics",
-      "title": "AP Statistics Course – AP Central | College Board",
-      "publisher": "College Board",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:dc0ace5f11efd44fbc1cbacb549c56a031cde95537106080b7945a9ded120322"
-    },
-    {
-      "id": "ap-statistics-exam_guide-4",
-      "url": "https://apcentral.collegeboard.org/courses/ap-statistics/exam",
-      "title": "AP Statistics Exam – AP Central | College Board",
-      "publisher": "College Board",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:7134a0acec707048849302c0df0511e310b31ebf594eccb3511c49d208757e36"
-    }
-  ],
-  "content_quality": {
-    "status": "reviewed",
-    "publishable": true,
-    "reviewed_at": "2026-09-02T21:44:55+00:00"
-  },
   "lifecycle": {
     "status": "current",
     "summary": "Confirmed current on the issuer host on 2026-09-20: \"Your AP coordinator will tell you when and where the exam will be administered.\"",

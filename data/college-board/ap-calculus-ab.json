@@ -4,16 +4,16 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab",
+  "version": "2026-27 school year",
+  "source_url": "https://apcentral.collegeboard.org/courses/ap-calculus-ab",
   "passing_score": 3,
-  "passing_score_scale": "1–5",
+  "passing_score_scale": "composite AP score on a 1–5 scale",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "Multiple-choice questions",
+    "Free-response questions"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
+  "exam_format": "administered digitally",
   "duration_minutes": 195,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
@@ -28,15 +28,22 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "Specifically, the use of a graphing calculator is considered an integral part of the AP Calculus courses, and it is required on some portions of the AP Exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Before studying calculus, all students should complete the equivalent of four years of secondary mathematics designed for college-bound students",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "You should have successfully completed courses in which you studied algebra, geometry, trigonometry, analytic geometry, and elementary functions.",
+      "is_required": false,
+      "source_url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -47,66 +54,474 @@
     {
       "id": "1",
       "name": "Limits and Continuity",
-      "weight_percent": 11.0,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 12.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Introducing Calculus: Can Change Occur at an Instant?",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.2 Defining Limits and Using Limit Notation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.3 Estimating Limit Values from Graphs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.4 Estimating Limit Values from Tables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.5 Determining Limits Using Algebraic Properties of Limits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.6 Determining Limits Using Algebraic Manipulation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.7 Selecting Procedures for Determining Limits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.8 Determining Limits Using the Squeeze Theorem",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.9 Connecting Multiple Representations of Limits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.10 Exploring Types of Discontinuities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.11 Defining Continuity at a Point",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.12 Confirming Continuity over an Interval",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.13 Removing Discontinuities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.14 Connecting Infinite Limits and Vertical Asymptotes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.15 Connecting Limits at Infinity and Horizontal Asymptotes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.16 Working with the Intermediate Value Theorem (IVT)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Differentiation: Definition and Fundamental Properties",
-      "weight_percent": 11.0,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 12.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Defining Average and Instantaneous Rates of Change at a Point",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.2 Defining the Derivative of a Function and Using Derivative Notation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.3 Estimating Derivatives of a Function at a Point",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.4 Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.5 Applying the Power Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.6 Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.8 The Product Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.9 The Quotient Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.10 Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Differentiation: Composite, Implicit, and Inverse Functions",
-      "weight_percent": 11.0,
-      "objectives": [],
-      "weight_min": 9.0,
-      "weight_max": 13.0
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 The Chain Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.2 Implicit Differentiation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.3 Differentiating Inverse Functions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.4 Differentiating Inverse Trigonometric Functions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.5 Selecting Procedures for Calculating Derivatives",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.6 Calculating Higher-Order Derivatives",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Contextual Applications of Differentiation",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Interpreting the Meaning of the Derivative in Context",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.2 Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.3 Rates of Change in Applied Contexts Other Than Motion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.4 Introduction to Related Rates",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.5 Solving Related Rates Problems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.6 Approximating Values of a Function Using Local Linearity and Linearization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.7 Using L'Hospital's Rule for Determining Limits of Indeterminate Forms",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Analytical Applications of Differentiation",
-      "weight_percent": 16.5,
-      "objectives": [],
       "weight_min": 15.0,
-      "weight_max": 18.0
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Using the Mean Value Theorem",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.2 Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.3 Determining Intervals on Which a Function Is Increasing or Decreasing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.4 Using the First Derivative Test to Determine Relative (Local) Extrema",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.5 Using the Candidates Test to Determine Absolute (Global) Extrema",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.6 Determining Concavity of Functions over Their Domains",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.7 Using the Second Derivative Test to Determine Extrema",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.8 Sketching Graphs of Functions and Their Derivatives",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.9 Connecting a Function, Its First Derivative, and Its Second Derivative",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.10 Introduction to Optimization Problems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.11 Solving Optimization Problems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.12 Exploring Behaviors of Implicit Relations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Integration and Accumulation of Change",
-      "weight_percent": 18.5,
-      "objectives": [],
-      "weight_min": 17.0,
-      "weight_max": 20.0
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 Exploring Accumulations of Change",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.2 Approximating Areas with Riemann Sums",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.3 Riemann Sums, Summation Notation, and Definite Integral Notation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.4 The Fundamental Theorem of Calculus and Accumulation Functions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.5 Interpreting the Behavior of Accumulation Functions Involving Area",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.6 Applying Properties of Definite Integrals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.7 The Fundamental Theorem of Calculus and Definite Integrals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.8 Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.9 Integrating Using Substitution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.10 Integrating Functions Using Long Division and Completing the Square",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.14 Selecting Techniques for Antidifferentiation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Differential Equations",
-      "weight_percent": 9.0,
-      "objectives": [],
-      "weight_min": 6.0,
-      "weight_max": 12.0
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "7.1 Modeling Situations with Differential Equations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.2 Verifying Solutions for Differential Equations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.3 Sketching Slope Fields",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.4 Reasoning Using Slope Fields",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.6 Finding General Solutions Using Separation of Variables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.7 Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.8 Exponential Models with Differential Equations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Applications of Integration",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "8.1 Finding the Average Value of a Function on an Interval",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.2 Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.3 Using Accumulation Functions and Definite Integrals in Applied Contexts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.4 Finding the Area Between Curves Expressed as Functions of x",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.5 Finding the Area Between Curves Expressed as Functions of y",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.6 Finding the Area Between Curves That Intersect at More Than Two Points",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.7 Volumes with Cross Sections: Squares and Rectangles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.8 Volumes with Cross Sections: Triangles and Semicircles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.9 Volume with Disc Method: Revolving Around the x- or y-Axis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.10 Volume with Disc Method: Revolving Around Other Axes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.11 Volume with Washer Method: Revolving Around the x- or y-Axis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.12 Volume with Washer Method: Revolving Around Other Axes",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/media/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",

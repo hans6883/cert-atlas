@@ -4,16 +4,16 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-physics-2-algebra-based",
+  "version": "Effective Fall 2024",
+  "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-2-course-and-exam-description.pdf",
   "passing_score": 3,
-  "passing_score_scale": "1–5",
+  "passing_score_scale": "composite AP score on a 1–5 scale",
   "total_questions": null,
   "question_types": [
     "Multiple Choice",
     "Free Response"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
+  "exam_format": "administered digitally",
   "duration_minutes": 180,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
@@ -28,15 +28,22 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "A four-function, scientific, or graphing calculator is allowed on both sections of the exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Students should have completed AP Physics 1 or a comparable introductory physics course and should have taken or be concurrently taking precalculus or an equivalent course.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Students should have completed AP Physics 1 or a comparable introductory physics course and should have taken or be concurrently taking precalculus or an equivalent course.",
+      "is_required": false,
+      "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-2-course-and-exam-description.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -45,46 +52,297 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Fluids",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "2",
+      "id": "",
       "name": "Thermodynamics",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 15.0,
+      "weight_max": 18.0,
+      "weight_percent": 16.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "9.1 Kinetic Theory of Temperature and Pressure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.2 The Ideal Gas Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.3 Thermal Energy Transfer and Equilibrium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.4 The First Law of Thermodynamics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.5 Specific Heat and Thermal Conductivity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.6 Entropy and the Second Law of Thermodynamics",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Electric Force, Field, and Potential",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 15.0,
+      "weight_max": 18.0,
+      "weight_percent": 16.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "10.1 Electric Charge and Electric Force",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.2 Conservation of Electric Charge and the Process of Charging",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.3 Electric Fields",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.4 Electric Potential Energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.5 Electric Potential",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.6 Capacitors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.7 Conservation of Electric Energy",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Electric Circuits",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 15.0,
+      "weight_max": 18.0,
+      "weight_percent": 16.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "11.1 Electric Current",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.2 Simple Circuits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.3 Resistance, Resistivity, and Ohm's Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.4 Electric Power",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.5 Compound Direct Current (DC) Circuits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.6 Kirchhoff's Loop Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.7 Kirchhoff's Junction Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.8 Resistor-Capacitor (RC) Circuits",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Magnetism and Electromagnetic Induction",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Magnetism and Electromagnetism",
+      "weight_min": 12.0,
+      "weight_max": 15.0,
+      "weight_percent": 13.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "12.1 Magnetic Fields",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.2 Magnetism and Moving Charges",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.3 Magnetism and Current-Carrying Wires",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.4 Electromagnetic Induction and Faraday's Law",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Geometric and Physical Optics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Geometric Optics",
+      "weight_min": 12.0,
+      "weight_max": 15.0,
+      "weight_percent": 13.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "13.1 Reflection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "13.2 Images Formed by Mirrors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "13.3 Refraction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "13.4 Images Formed by Lenses",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Quantum, Atomic, and Nuclear Physics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Waves, Sound, and Physical Optics",
+      "weight_min": 12.0,
+      "weight_max": 15.0,
+      "weight_percent": 13.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "14.1 Properties of Wave Pulses and Waves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.2 Periodic Waves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.3 Boundary Behavior of Waves and Polarization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.4 Electromagnetic Waves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.5 The Doppler Effect",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.6 Wave Interference and Standing Waves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.7 Diffraction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.8 Double-Slit Interference and Diffraction Gratings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14.9 Thin-Film Interference",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Modern Physics",
+      "weight_min": 12.0,
+      "weight_max": 15.0,
+      "weight_percent": 13.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "15.1 Quantum Theory and Wave-Particle Duality",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "15.2 The Bohr Model of Atomic Structure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "15.3 Emission and Absorption Spectra",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "15.4 Blackbody Radiation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "15.5 The Photoelectric Effect",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "15.6 Compton Scattering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "15.7 Fission, Fusion, and Nuclear Decay",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "15.8 Types of Radioactive Decay",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apstudents.collegeboard.org/courses/ap-physics-2-algebra-based",

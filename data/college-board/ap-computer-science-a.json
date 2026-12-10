@@ -4,16 +4,16 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-computer-science-a",
+  "version": "Effective Fall 2025",
+  "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description.pdf",
   "passing_score": 3,
   "passing_score_scale": "1–5",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "Multiple-choice questions",
+    "Free-response questions"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
+  "exam_format": "fully digital exam",
   "duration_minutes": 180,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
@@ -28,15 +28,22 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "Students complete multiple-choice and free-response questions in the Bluebook testing app, with all responses automatically submitted at the end of the exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "AP Computer Science A is an introductory college-level computer science course.",
+  "recommended_experience": "AP Computer Science A builds upon a foundation of mathematical reasoning that should be acquired prior to taking this course.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "High school courses in English and algebra, and familiarity with functions and the concepts found in the uses of function notation",
+      "is_required": false,
+      "source_url": "https://apstudents.collegeboard.org/courses/ap-computer-science-a"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -45,64 +52,431 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Primitive Types",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Unit 1: Using Objects and Methods",
+      "weight_min": 15.0,
+      "weight_max": 25.0,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to Algorithms, Programming, and Compilers",
+          "sub_objectives": [
+            "1.1.A Represent patterns and algorithms found in everyday life using written language or diagrams.",
+            "1.1.B Explain the code compilation and execution process.",
+            "1.1.C Identify types of programming errors."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Variables and Data Types",
+          "sub_objectives": [
+            "1.2.A Identify the most appropriate data type category for a particular specification.",
+            "1.2.B Develop code to declare variables to store numbers and Boolean values."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Expressions and Output",
+          "sub_objectives": [
+            "1.3.A Develop code to generate output and determine the result that would be displayed.",
+            "1.3.B Develop code to utilize string literals and determine the result of using string literals.",
+            "1.3.C Develop code for arithmetic expressions and determine the result of these expressions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assignment Statements and Input",
+          "sub_objectives": [
+            "1.4.A Develop code for assignment statements with expressions and determine the value that is stored in the variable as a result of these statements.",
+            "1.4.B Develop code to read input."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Casting and Range of Variables",
+          "sub_objectives": [
+            "1.5.A Develop code to cast primitive values to different primitive types in arithmetic expressions and determine the value that is produced as a result.",
+            "1.5.B Describe conditions when an integer expression evaluates to a value out of range.",
+            "1.5.C Describe conditions that limit accuracy of expressions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compound Assignment Operators",
+          "sub_objectives": [
+            "1.6.A Develop code for assignment statements with compound assignment operators and determine the value that is stored in the variable as a result."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Application Program Interface (API) and Libraries",
+          "sub_objectives": [
+            "1.7.A Identify the attributes and behaviors of a class found in the libraries contained in an API."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Documentation with Comments",
+          "sub_objectives": [
+            "1.8.A Describe the functionality and use of code through comments."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Method Signatures",
+          "sub_objectives": [
+            "1.9.A Identify the correct method to call based on documentation and method signatures.",
+            "1.9.B Describe how to call methods."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Calling Class Methods",
+          "sub_objectives": [
+            "1.10.A Develop code to call class methods and determine the result of those calls."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Math Class",
+          "sub_objectives": [
+            "1.11.A Develop code to write expressions that incorporate calls to built-in mathematical libraries and determine the value that is produced as a result."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objects: Instances of Classes",
+          "sub_objectives": [
+            "1.12.A Explain the relationship between a class and an object.",
+            "1.12.B Develop code to declare variables to store reference types."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Object Creation and Storage (Instantiation)",
+          "sub_objectives": [
+            "1.13.A Identify, using its signature, the correct constructor being called.",
+            "1.13.B Develop code to declare variables of the correct types to hold object references.",
+            "1.13.C Develop code to create an object by calling a constructor."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Calling Instance Methods",
+          "sub_objectives": [
+            "1.14.A Develop code to call instance methods and determine the result of these calls."
+          ]
+        },
+        {
+          "id": "",
+          "title": "String Manipulation",
+          "sub_objectives": [
+            "1.15.A Develop code to create string objects and determine the result of creating and combining strings.",
+            "1.15.B Develop code to call methods on string objects and determine the result of calling these methods."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Using Objects",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Unit 2: Selection and Iteration",
+      "weight_min": 25.0,
+      "weight_max": 35.0,
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Algorithms with Selection and Repetition",
+          "sub_objectives": [
+            "2.1.A Represent patterns and algorithms that involve selection and repetition found in everyday life using written language or diagrams."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Boolean Expressions",
+          "sub_objectives": [
+            "2.2.A Develop code to create Boolean expressions with relational operators and determine the result of these expressions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "if Statements",
+          "sub_objectives": [
+            "2.3.A Develop code to represent branching logical processes by using selection statements and determine the result of these processes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Nested if Statements",
+          "sub_objectives": [
+            "2.4.A Develop code to represent nested branching logical processes and determine the result of these processes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compound Boolean Expressions",
+          "sub_objectives": [
+            "2.5.A Develop code to represent compound Boolean expressions and determine the result of these expressions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Comparing Boolean Expressions",
+          "sub_objectives": [
+            "2.6.A Compare equivalent Boolean expressions.",
+            "2.6.B Develop code to compare object references using Boolean expressions and determine the result of these expressions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "while Loops",
+          "sub_objectives": [
+            "2.7.A Identify when an iterative process is required to achieve a desired result.",
+            "2.7.B Develop code to represent iterative processes using while loops and determine the result of these processes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "for Loops",
+          "sub_objectives": [
+            "2.8.A Develop code to represent iterative processes using for loops and determine the result of these processes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementing Selection and Iteration Algorithms",
+          "sub_objectives": [
+            "2.9.A Develop code for standard and original algorithms (without data structures) and determine the result of these algorithms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementing String Algorithms",
+          "sub_objectives": [
+            "2.10.A Develop code for standard and original algorithms that involve strings and determine the result of these algorithms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Nested Iteration",
+          "sub_objectives": [
+            "2.11.A Develop code to represent nested iterative processes and determine the result of these processes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Informal Run-Time Analysis",
+          "sub_objectives": [
+            "2.12.A Calculate statement execution counts and informal run-time comparison of iterative statements."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Boolean Expressions and if Statements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Unit 3: Class Creation",
+      "weight_min": 10.0,
+      "weight_max": 18.0,
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Abstraction and Program Design",
+          "sub_objectives": [
+            "3.1.A Represent the design of a program by using natural language or creating diagrams that indicate the classes in the program and the data and procedural abstractions found in each class by including all attributes and behaviors."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Impact of Program Design",
+          "sub_objectives": [
+            "3.2.A Explain the social and ethical implications of computing systems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anatomy of a Class",
+          "sub_objectives": [
+            "3.3.A Develop code to designate access and visibility constraints to classes, data, constructors, and methods."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constructors",
+          "sub_objectives": [
+            "3.4.A Develop code to declare instance variables for the attributes to be initialized in the body of the constructors of a class."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Methods: How to Write Them",
+          "sub_objectives": [
+            "3.5.A Develop code to define behaviors of an object through methods written in a class using primitive values and determine the result of calling these methods."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Methods: Passing and Returning References of an Object",
+          "sub_objectives": [
+            "3.6.A Develop code to define behaviors of an object through methods written in a class using object references and determine the result of calling these methods."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Class Variables and Methods",
+          "sub_objectives": [
+            "3.7.A Develop code to define behaviors of a class through class methods.",
+            "3.7.B Develop code to declare the class variables that belong to the class."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Scope and Access",
+          "sub_objectives": [
+            "3.8.A Explain where variables can be used in the code."
+          ]
+        },
+        {
+          "id": "",
+          "title": "this Keyword",
+          "sub_objectives": [
+            "3.9.A Develop code for expressions that are self-referencing and determine the result of these expressions."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Iteration",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Writing Classes",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Array",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "ArrayList",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "2D Array",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "9",
-      "name": "Inheritance",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "10",
-      "name": "Recursion",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Unit 4: Data Collections",
+      "weight_min": 30.0,
+      "weight_max": 40.0,
+      "weight_percent": 35.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ethical and Social Issues Around Data Collection",
+          "sub_objectives": [
+            "4.1.A Explain the risks to privacy from collecting and storing personal data on computer systems.",
+            "4.1.B Explain the importance of recognizing data quality and potential issues when using a data set.",
+            "4.1.C Identify an appropriate data set to use in order to solve a problem or answer a specific question."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Introduction to Using Data Sets",
+          "sub_objectives": [
+            "4.2.A Represent patterns and algorithms that involve data sets found in everyday life using written language or diagrams."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Array Creation and Access",
+          "sub_objectives": [
+            "4.3.A Develop code used to represent collections of related data using one- dimensional (1D) array objects."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Array Traversals",
+          "sub_objectives": [
+            "4.4.A Develop code used to traverse the elements in a 1D array and determine the result of these traversals."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementing Array Algorithms",
+          "sub_objectives": [
+            "4.5.A Develop code for standard and original algorithms for a particular context or specification that involves arrays and determine the result of these algorithms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Using Text Files",
+          "sub_objectives": [
+            "4.6.A Develop code to read data from a text file."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapper Classes",
+          "sub_objectives": [
+            "4.7.A Develop code to use Integer and Double objects from their primitive counterparts and determine the result of using these objects."
+          ]
+        },
+        {
+          "id": "",
+          "title": "ArrayList Methods",
+          "sub_objectives": [
+            "4.8.A Develop code for collections of related objects using ArrayList objects and determine the result of calling methods on these objects."
+          ]
+        },
+        {
+          "id": "",
+          "title": "ArrayList Traversals",
+          "sub_objectives": [
+            "Develop code used to traverse the elements of an ArrayList and determine the results of these traversals."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementing ArrayList Algorithms",
+          "sub_objectives": [
+            "4.10.A Develop code for standard and original algorithms for a particular context or specification that involve ArrayList objects and determine the result of these algorithms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2D Array Creation and Access",
+          "sub_objectives": [
+            "4.11.A Develop code used to represent collections of related data using two- dimensional (2D) array objects."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2D Array Traversals",
+          "sub_objectives": [
+            "4.12.A Develop code used to traverse the elements in a 2D array and determine the result of these traversals."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementing 2D Array Algorithms",
+          "sub_objectives": [
+            "4.13.A Develop code for standard and original algorithms for a particular context or specification that involves 2D arrays and determine the result of these algorithms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Searching Algorithms",
+          "sub_objectives": [
+            "4.14.A Develop code used for linear search algorithms to search for specific information in a collection and determine the results of executing a search."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sorting Algorithms",
+          "sub_objectives": [
+            "4.15.A Determine the result of executing each step of sorting algorithms to sort the elements of a collection."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recursion",
+          "sub_objectives": [
+            "4.16.A Determine the result of calling recursive methods."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recursive Searching and Sorting",
+          "sub_objectives": [
+            "4.17.A Determine the result of executing recursive algorithms that use strings or collections.",
+            "4.17.B Determine the result of each iteration of a binary search algorithm used to search for information in a collection.",
+            "4.17.C Determine the result of each iteration of the merge sort algorithm when used to sort a collection."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/pdf/ap-computer-science-a-course-and-exam-description.pdf",
@@ -135,231 +509,6 @@
     "ap-computer-science-a"
   ],
   "practice_url": "https://quizforge.ai/tests/ap-computer-science-a-31pqiy",
-  "editorial": {
-    "meta_description": "AP Computer Science A is a current College Board exam that tests Java fundamentals: primitive types, objects, loops, classes, arrays and recursion.",
-    "overview": "The AP Computer Science A exam, administered by the College Board, evaluates students' ability to write Java programs that use primitive types, objects, control flow, loops, classes, arrays, ArrayLists, 2‑D arrays, inheritance and recursion. It is a paper‑based test with multiple‑choice and free‑response sections. The exam consists of 40 multiple‑choice questions and 4 free‑response problems, and scores are reported on a 1–5 scale.",
-    "who_should_take": "High‑school students who have completed first‑year algebra and are ready for an introductory college‑level computer‑science course should take this exam. It suits learners aiming for college credit or advanced placement in computer science programs.",
-    "skills_summary": [
-      "Primitive Types",
-      "Object Usage",
-      "Control Flow & Loops",
-      "Class Design",
-      "Array Manipulation",
-      "ArrayList Operations",
-      "2D Array Handling",
-      "Inheritance & Recursion"
-    ],
-    "preparation_strategy": "Review the official Java quick‑reference, then practice each domain with AP Classroom Progress Checks. Write code daily, focusing on syntax and problem‑solving patterns. Complete the required 20‑hour lab, review past free‑response questions, and time yourself for a full 180‑minute mock exam. Additionally, analyze released exam questions and annotate the exam guide to reinforce concepts.",
-    "domain_guidance": [
-      {
-        "domain_id": "1",
-        "summary": "Understand Java primitive data types, how to declare variables, use literals, and perform type casting. Master the range and precision of each type to avoid overflow and loss of data in calculations.",
-        "study_focus": [
-          "declare variables",
-          "use literals",
-          "apply casting",
-          "understand type ranges"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "2",
-        "summary": "Learn to create and manipulate objects, call methods, and work with constructors. Recognize reference variables and how objects interact within a program to model real‑world entities effectively in Java.",
-        "study_focus": [
-          "instantiate classes",
-          "invoke methods",
-          "understand reference variables",
-          "apply object interaction"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "3",
-        "summary": "Develop skill in forming boolean expressions, using relational operators, and controlling program flow with if, if‑else, and nested conditional statements. Evaluate complex logical conditions accurately for decision making in Java programs.",
-        "study_focus": [
-          "evaluate boolean expressions",
-          "write if‑else statements",
-          "combine conditions with && and ||",
-          "trace execution flow"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "4",
-        "summary": "Master iteration constructs such as for, while, and do‑while loops. Control loop counters, prevent infinite loops, and apply loops to process collections and repeated calculations, especially in algorithm design and data processing tasks.",
-        "study_focus": [
-          "write for loops",
-          "use while loops",
-          "apply loop counters",
-          "avoid infinite loops"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "5",
-        "summary": "Design and implement classes with appropriate fields, methods, and constructors. Apply access modifiers, encapsulation, and object‑oriented principles, including inheritance and interfaces, to build reusable code structures for scalable applications.",
-        "study_focus": [
-          "define class structure",
-          "implement constructors",
-          "declare fields and methods",
-          "apply encapsulation"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "6",
-        "summary": "Work with one‑dimensional arrays: declaration, initialization, indexing, and iteration. Perform common operations such as searching, sorting, and copying elements within an array, including binary search and merging, in practical scenarios.",
-        "study_focus": [
-          "declare arrays",
-          "access elements by index",
-          "traverse arrays",
-          "perform array operations"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "7",
-        "summary": "Utilize the java.util.ArrayList class for dynamic collections. Add, remove, retrieve, and iterate over elements, leveraging its methods to simplify list management for dynamic data handling across various program modules.",
-        "study_focus": [
-          "create ArrayList",
-          "add/remove elements",
-          "use get/set methods",
-          "iterate with for‑each"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "2",
-        "summary": "Explore two‑dimensional arrays as matrices. Understand row‑column indexing and use nested loops to traverse and manipulate grid‑based data structures, including matrix arithmetic and image processing, using nested loops for efficient computation.",
-        "study_focus": [
-          "declare 2D arrays",
-          "access row/column",
-          "nested loop traversal",
-          "process matrix data"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "9",
-        "summary": "Apply inheritance to create subclass relationships, use the super keyword, and override methods. Recognize polymorphic behavior and how it enables code reuse and extensibility across class hierarchies, to enable flexible code.",
-        "study_focus": [
-          "extend classes",
-          "use super",
-          "override methods",
-          "apply polymorphism"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "10",
-        "summary": "Design recursive methods with clear base cases and recursive steps. Analyze call stacks and solve problems such as factorial, Fibonacci, and tree traversals using recursion for solving complex problems in computer science curricula.",
-        "study_focus": [
-          "write recursive methods",
-          "identify base case",
-          "trace recursion",
-          "solve problems like factorial"
-        ],
-        "source_ids": [
-          "ap-computer-science-a-exam_guide"
-        ]
-      }
-    ],
-    "exam_day_guidance": "Arrive early, bring your admission ticket and photo ID, and have a #2 pencil ready. The paper‑based test lasts 180 minutes and includes both multiple‑choice and free‑response sections.",
-    "faq": [
-      {
-        "question_title": "How many questions are on the exam?",
-        "answer_text": "The AP Computer Science A exam consists of two sections administered on paper: a multiple‑choice portion and a free‑response portion. Both sections together assess the full range of Java programming concepts."
-      },
-      {
-        "question_title": "What is the passing score?",
-        "answer_text": "A score of 3 on the 1–5 AP scale is considered passing. Scores of 3, 4, or 5 are commonly accepted for college credit or advanced placement."
-      },
-      {
-        "question_title": "How long is the exam?",
-        "answer_text": "The exam is a 180‑minute, paper‑based assessment. It is scheduled in May and includes both multiple‑choice and free‑response components within that time frame for students."
-      },
-      {
-        "question_title": "How much does the exam cost?",
-        "answer_text": "The standard fee is $98 per each exam. Students who qualify for fee reductions pay $55, and an additional $40 surcharge applies for international test‑takers."
-      }
-    ],
-    "methodology": {
-      "summary": "This page was built by extracting verified facts and official exam guide excerpts, aligning each domain with concise study guidance, and drafting actionable preparation tips based on College Board resources.",
-      "source_ids": [
-        "ap-computer-science-a-exam_guide",
-        "ap-computer-science-a-exam_guide-2",
-        "ap-computer-science-a-exam_guide-3",
-        "ap-computer-science-a-landing"
-      ]
-    },
-    "source_ids": [
-      "ap-computer-science-a-exam_guide",
-      "ap-computer-science-a-exam_guide-2",
-      "ap-computer-science-a-exam_guide-3",
-      "ap-computer-science-a-landing"
-    ]
-  },
-  "sources": [
-    {
-      "id": "ap-computer-science-a-exam_guide",
-      "url": "https://apcentral.collegeboard.org/pdf/ap-computer-science-a-course-and-exam-description.pdf",
-      "title": "College Board exam guide",
-      "publisher": "College Board",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:c81501ad5a022c83f1ca51119cccd1907b1394e1416d8c2a01bd43a38ab16486"
-    },
-    {
-      "id": "ap-computer-science-a-exam_guide-2",
-      "url": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf",
-      "title": "College Board exam guide",
-      "publisher": "College Board",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:4d3c0d4d23cc87322f3a0c9aed959a3bd6b3580558f12acbb763595e0c6a45bd"
-    },
-    {
-      "id": "ap-computer-science-a-exam_guide-3",
-      "url": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description-clarification.pdf",
-      "title": "College Board exam guide",
-      "publisher": "College Board",
-      "source_type": "official_exam_guide",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:d39626653656bf0baa0127dc8c3fa50c5e7a41bc7b3747e43d997f69a2d18e56"
-    },
-    {
-      "id": "ap-computer-science-a-landing",
-      "url": "https://apstudents.collegeboard.org/courses/ap-computer-science-a",
-      "title": "AP Computer Science A – AP Students | College Board",
-      "publisher": "College Board",
-      "source_type": "official_certification_page",
-      "accessed": "2026-09-02",
-      "content_hash": "sha256:744706978cb42816a0b89567255174c1c8ade39811ed12effde4e3854292a724"
-    }
-  ],
-  "content_quality": {
-    "status": "reviewed",
-    "publishable": true,
-    "reviewed_at": "2026-09-02T21:44:53+00:00"
-  },
   "lifecycle": {
     "status": "current",
     "summary": "Confirmed current on the issuer host on 2026-09-20: \"Your AP coordinator will tell you when and where the exam will be administered.\"",

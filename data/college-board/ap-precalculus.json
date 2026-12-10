@@ -4,17 +4,17 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-precalculus",
+  "version": "Effective Fall 2026",
+  "source_url": "https://apcentral.collegeboard.org/media/pdf/ap-precalculus-course-and-exam-description.pdf",
   "passing_score": 3,
-  "passing_score_scale": "1–5",
+  "passing_score_scale": "1–5 scale",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "multiple-choice questions",
+    "free-response questions"
   ],
-  "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
-  "duration_minutes": 180,
+  "exam_format": "hybrid digital exam",
+  "duration_minutes": 175,
   "exam_price_usd": 98.0,
   "exam_price_notes": "$98 per exam; $55 for students with fee reductions; +$40 international surcharge",
   "voucher_url": null,
@@ -28,15 +28,22 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "A graphing calculator is required for the questions on this part of the exam. Make sure your calculator is in radian mode.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "In particular, you should be able to demonstrate proficiency with linear functions, polynomial addition and multiplication, factoring quadratic trinomials, using the quadratic formula, solving right triangle problems involving trigonometry, solving linear and quadratic equations and inequalities, algebraic manipulation of linear equations and expressions, and solving systems of equations in two and three variables.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "You should have successfully completed introductory algebra and geometry courses.",
+      "is_required": false,
+      "source_url": "https://apstudents.collegeboard.org/courses/ap-precalculus"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -47,32 +54,360 @@
     {
       "id": "1",
       "name": "Polynomial and Rational Functions",
-      "weight_percent": 35.0,
-      "objectives": [],
       "weight_min": 30.0,
-      "weight_max": 40.0
+      "weight_max": 40.0,
+      "weight_percent": 35.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Change in Tandem",
+          "sub_objectives": [
+            "1.1.A Describe how the input and output values of a function vary together by comparing function values.",
+            "1.1.B Construct a graph representing two quantities that vary with respect to each other in a contextual scenario."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 Rates of Change",
+          "sub_objectives": [
+            "1.2.A Compare the rates of change at two points using average rates of change near the points.",
+            "1.2.B Describe how two quantities vary together at different points and over different intervals of a function."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 Rates of Change in Linear and Quadratic Functions",
+          "sub_objectives": [
+            "1.3.A Determine the average rates of change for sequences and functions, including linear, quadratic, and other function types.",
+            "1.3.B Determine the change in the average rates of change for linear, quadratic, and other function types."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.4 Polynomial Functions and Rates of Change",
+          "sub_objectives": [
+            "1.4.A Identify key characteristics of polynomial functions related to rates of change."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.5 Polynomial Functions and Complex Zeros",
+          "sub_objectives": [
+            "1.5.A Identify key characteristics of a polynomial function related to its zeros when suitable factorizations are available or with technology.",
+            "1.5.B Determine if a polynomial function is even or odd."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.6 Polynomial Functions and End Behavior",
+          "sub_objectives": [
+            "1.6.A Describe end behaviors of polynomial functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.7 Rational Functions and End Behavior",
+          "sub_objectives": [
+            "1.7.A Describe end behaviors of rational functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.8 Rational Functions and Zeros",
+          "sub_objectives": [
+            "1.8.A Determine the zeros of rational functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.9 Rational Functions and Vertical Asymptotes",
+          "sub_objectives": [
+            "1.9.A Determine vertical asymptotes of graphs of rational functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.10 Rational Functions and Holes",
+          "sub_objectives": [
+            "1.10.A Determine holes in graphs of rational functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.11 Equivalent Representations of Polynomial and Rational Expressions",
+          "sub_objectives": [
+            "1.11.A Rewrite polynomial and rational expressions in equivalent forms.",
+            "1.11.B Determine the quotient of two polynomial functions using long division.",
+            "1.11.C Rewrite the repeated product of binomials using the binomial theorem."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.12 Transformations of Functions",
+          "sub_objectives": [
+            "1.12.A Construct a function that is an additive and/or multiplicative transformation of another function."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.13 Function Model Selection and Assumption Articulation",
+          "sub_objectives": [
+            "1.13.A Identify an appropriate function type to construct a function model for a given scenario.",
+            "1.13.B Describe assumptions and restrictions related to building a function model."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.14 Function Model Construction and Application",
+          "sub_objectives": [
+            "1.14.A Construct a linear, quadratic, cubic, quartic, polynomial of degree n, or related piecewise-defined function model.",
+            "1.14.B Construct a rational function model based on a context.",
+            "1.14.C Apply a function model to answer questions about a data set or contextual scenario."
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Exponential and Logarithmic Functions",
-      "weight_percent": 33.5,
-      "objectives": [],
-      "weight_min": 27.0,
-      "weight_max": 40.0
+      "weight_min": 25.0,
+      "weight_max": 40.0,
+      "weight_percent": 32.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Change in Arithmetic and Geometric Sequences",
+          "sub_objectives": [
+            "2.1.A Express arithmetic sequences found in mathematical and contextual scenarios as functions of the whole numbers.",
+            "2.1.B Express geometric sequences found in mathematical and contextual scenarios as functions of the whole numbers."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 Change in Linear and Exponential Functions",
+          "sub_objectives": [
+            "2.2.A Construct functions of the real numbers that are comparable to arithmetic and geometric sequences.",
+            "2.2.B Describe similarities and differences between linear and exponential functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Exponential Functions",
+          "sub_objectives": [
+            "2.3.A Identify key characteristics of exponential functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 Exponential Function Manipulation",
+          "sub_objectives": [
+            "2.4.A Rewrite exponential expressions in equivalent forms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.5 Exponential Function Context and Data Modeling",
+          "sub_objectives": [
+            "2.5.A Construct a model for situations involving proportional output values over equal-length input-value intervals.",
+            "2.5.B Apply exponential models to answer questions about a data set or contextual scenario."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.6 Competing Function Model Validation",
+          "sub_objectives": [
+            "2.6.A Construct linear, quadratic, and exponential models based on a data set.",
+            "2.6.B Validate a model constructed from a data set."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.7 Composition of Functions",
+          "sub_objectives": [
+            "2.7.A Evaluate the composition of two or more functions for given values.",
+            "2.7.B Construct a representation of the composition of two or more functions.",
+            "2.7.C Rewrite a given function as a composition of two or more functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.8 Inverse Functions",
+          "sub_objectives": [
+            "2.8.A Determine the input-output pairs of the inverse of a function.",
+            "2.8.B Determine the inverse of a function on an invertible domain."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.9 Logarithmic Expressions",
+          "sub_objectives": [
+            "2.9.A Evaluate logarithmic expressions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.10 Inverses of Exponential Functions",
+          "sub_objectives": [
+            "2.10.A Construct representations of the inverse of an exponential function with an initial value of 1."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.11 Logarithmic Functions",
+          "sub_objectives": [
+            "2.11.A Identify key characteristics of logarithmic functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.12 Logarithmic Function Manipulation",
+          "sub_objectives": [
+            "2.12.A Rewrite logarithmic expressions in equivalent forms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.13 Exponential and Logarithmic Equations and Inequalities",
+          "sub_objectives": [
+            "2.13.A Solve exponential and logarithmic equations and inequalities.",
+            "2.13.B Construct the inverse function for exponential and logarithmic functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.14 Logarithmic Function Context and Data Modeling",
+          "sub_objectives": [
+            "2.14.A Construct a logarithmic function model."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.15 Semi-log Plots",
+          "sub_objectives": [
+            "2.15.A Determine if an exponential model is appropriate by examining a semi-log plot of a data set.",
+            "2.15.B Construct the linearization of exponential data."
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Trigonometric and Polar Functions",
-      "weight_percent": 32.5,
-      "objectives": [],
       "weight_min": 30.0,
-      "weight_max": 35.0
-    },
-    {
-      "id": "4",
-      "name": "Functions Involving Parameters, Vectors, and Matrices",
-      "weight_percent": null,
-      "objectives": []
+      "weight_max": 35.0,
+      "weight_percent": 32.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Periodic Phenomena",
+          "sub_objectives": [
+            "3.1.A Construct graphs of periodic relationships based on verbal representations.",
+            "3.1.B Describe key characteristics of a periodic function based on a verbal representation."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Sine, Cosine, and Tangent",
+          "sub_objectives": [
+            "3.2.A Determine the sine, cosine, and tangent of an angle using the unit circle."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.3 Sine and Cosine Function Values",
+          "sub_objectives": [
+            "3.3.A Determine coordinates of points on a circle centered at the origin."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.4 Sine and Cosine Function Graphs",
+          "sub_objectives": [
+            "3.4.A Construct representations of the sine and cosine functions using the unit circle."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.5 Sinusoidal Functions",
+          "sub_objectives": [
+            "3.5.A Identify key characteristics of the sine and cosine functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.6 Sinusoidal Function Transformations",
+          "sub_objectives": [
+            "3.6.A Identify the amplitude, vertical shift, period, and phase shift of a sinusoidal function."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.7 Sinusoidal Function Context and Data Modeling",
+          "sub_objectives": [
+            "3.7.A Construct sinusoidal function models of periodic phenomena."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.8 The Tangent Function",
+          "sub_objectives": [
+            "3.8.A Construct representations of the tangent function using the unit circle.",
+            "3.8.B Describe key characteristics of the tangent function.",
+            "3.8.C Describe additive and multiplicative transformations involving the tangent function."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.9 Inverse Trigonometric Functions",
+          "sub_objectives": [
+            "3.9.A Construct analytical and graphical representations of the inverse of the sine, cosine, and tangent functions over a restricted domain."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.10 Trigonometric Equations and Inequalities",
+          "sub_objectives": [
+            "3.10.A Solve equations and inequalities involving trigonometric functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.11 The Secant, Cosecant, and Cotangent Functions",
+          "sub_objectives": [
+            "3.11.A Identify key characteristics of functions that involve quotients of the sine and cosine functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.12 Equivalent Representations of Trigonometric Functions",
+          "sub_objectives": [
+            "3.12.A Rewrite trigonometric expressions in equivalent forms with the Pythagorean identity",
+            "3.12.B Rewrite trigonometric expressions in equivalent forms with sine and cosine sum identities.",
+            "3.12.C Solve equations using equivalent analytic representations of trigonometric functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.13 Trigonometry and Polar Coordinates",
+          "sub_objectives": [
+            "3.13.A Determine the location of a point in the plane using both rectangular and polar coordinates."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.14 Polar Function Graphs",
+          "sub_objectives": [
+            "3.14.A Construct graphs of polar functions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.15 Rates of Change in Polar Functions",
+          "sub_objectives": [
+            "3.15.A Describe characteristics of the graph of a polar function."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/media/pdf/ap-precalculus-course-and-exam-description.pdf",
