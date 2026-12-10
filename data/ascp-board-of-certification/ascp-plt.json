@@ -1,112 +1,61 @@
 {
   "exam_id": "ascp-plt",
-  "exam_name": "Phlebotomy Technician (PLT)",
-  "exam_code": "PLT",
+  "exam_name": "Phlebotomy Technician (PBT)",
+  "exam_code": "PBT",
   "certifying_body": "ASCP Board of Certification",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.ascp.org/content/board-of-certification/get-credentialed/us-and-international-exam-catalog/phlebotomy-technician",
-  "passing_score": 400,
-  "passing_score_scale": "400/999 scaled score",
+  "certification_name": "PBT(ASCP)",
+  "source_url": "https://www.ascp.org/boc/explore-credentials/view-all-credentials/PBT",
   "total_questions": 80,
-  "question_types": [
-    "Multiple Choice (single best answer)"
-  ],
-  "exam_format": "Linear fixed-form computer-based examination (CBE)",
-  "duration_minutes": 100,
-  "exam_price_usd": 135.0,
-  "exam_price_notes": "$135 exam fee.",
-  "voucher_url": null,
-  "exam_registration_url": "https://www.ascp.org/content/board-of-certification/get-credentialed",
-  "testing_centers": [
-    {
-      "provider": "ASCP Online CBE Platform",
-      "scheduling_url": "https://www.ascp.org/content/board-of-certification/get-credentialed",
-      "notes": "ASCP administers exams through its own online computer-based examination (CBE) platform; not administered via Pearson VUE"
-    }
-  ],
-  "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match ASCP BOC registration exactly.",
-  "exam_rules": "Closed-book computer-based examination. On-screen calculator provided for applicable questions. Score scale 100–999; passing score is 400 for most credentials. Exams administered through ASCP's own online platform.",
+  "exam_format": "Computer adaptive testing (CAT)",
+  "duration_minutes": 120,
+  "exam_price_usd": 155,
+  "exam_price_notes": "Application fees are non-refundable",
+  "exam_registration_url": "https://apps.ascp.org/services/boc/BOC_Cert_RouteRequirement",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "3-year recertification cycle. Recertification requires 36 CE credits per 3-year cycle. CE must be in laboratory medicine or related clinical science. Recertification application submitted through ASCP BOC portal.",
-  "continuing_education_units": null,
-  "available_languages": [
-    "English"
-  ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [
-    {
-      "prerequisite_type": "education",
-      "description": "Completion of an accredited phlebotomy program or acceptable combination of education and clinical phlebotomy experience",
-      "is_required": true
-    }
-  ],
-  "retake_policy": {
-    "waiting_period_days": 90,
-    "max_attempts_per_year": null,
-    "max_attempts_total": 6,
-    "notes": "Candidates must wait 90 days between attempts. Maximum of 6 total attempts per credential. Full exam fee required for each attempt."
-  },
+  "renewal_options": "complete the Credential Maintenance Program (CMP) to maintain your certification",
   "domains": [
     {
       "id": "1",
-      "name": "Venipuncture Technique and Patient Preparation",
-      "weight_percent": 47.5,
-      "objectives": [],
-      "weight_min": 45.0,
-      "weight_max": 50.0
+      "name": "Circulatory System",
+      "objectives": [
+        "Published examination percentage: 5 - 10%"
+      ]
     },
     {
       "id": "2",
-      "name": "Specimen Handling and Processing",
-      "weight_percent": 17.5,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 20.0
+      "name": "Specimen Collection",
+      "objectives": [
+        "Published examination percentage: 45 - 50%"
+      ]
     },
     {
       "id": "3",
-      "name": "Anatomy and Physiology",
-      "weight_percent": 7.5,
-      "objectives": [],
-      "weight_min": 5.0,
-      "weight_max": 10.0
+      "name": "Specimen Handling, Transport, and Processing",
+      "objectives": [
+        "Published examination percentage: 15 - 20%"
+      ]
     },
     {
       "id": "4",
-      "name": "Infection Control and Safety",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Waived and Point-of-Care Testing (POCT)",
+      "objectives": [
+        "Published examination percentage: 5 - 10%"
+      ]
     },
     {
       "id": "5",
-      "name": "Professionalism and Communication",
-      "weight_percent": null,
-      "objectives": []
-    }
-  ],
-  "official_objectives_url": null,
-  "official_study_resources": [
-    {
-      "resource_type": "pdf",
-      "title": "ASCP BOC Exam Content Guidelines",
-      "url": "https://www.ascp.org/content/board-of-certification/get-credentialed",
-      "provider": "ASCP Board of Certification",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free content guidelines per credential available on ASCP BOC website"
+      "name": "Non-Blood Specimens",
+      "objectives": [
+        "Published examination percentage: 5 - 10%"
+      ]
     },
     {
-      "resource_type": "practice_exam",
-      "title": "ASCP BOC Practice Exams",
-      "url": "https://www.ascp.org/content/board-of-certification/prepare",
-      "provider": "ASCP Board of Certification",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official ASCP practice exams sold through ASCP marketplace"
+      "id": "6",
+      "name": "Laboratory Operations",
+      "objectives": [
+        "Published examination percentage: 15 - 20%"
+      ]
     }
   ],
   "aliases": [

@@ -1,39 +1,298 @@
 {
   "exam_id": "ardms-abdominal-sonography-specialty",
   "exam_name": "ARDMS: Abdominal Sonography Specialty",
-  "exam_code": "",
+  "exam_code": "AB",
   "certifying_body": "ARDMS (Inteleos)",
-  "version": null,
-  "source_url": "https://www.ardms.org/wp-content/uploads/pdf/Abdomen-Examination-Content-Outline.pdf",
-  "passing_score": "555/700",
+  "certification_name": "Registered Diagnostic Medical Sonographer",
+  "version": "Version: 24.1",
+  "source_url": "https://www.inteleos.org/wp-content/uploads/2026/05/AB-Content-Outline_v24.1.pdf",
+  "passing_score": 555,
+  "passing_score_scale": "pass/fail",
   "total_questions": 165,
+  "question_types": [
+    "Multiple choice",
+    "Hotspot questions"
+  ],
+  "exam_format": "administered on a computer in a secure Pearson test center",
   "duration_minutes": 180,
+  "exam_price_usd": 300,
+  "exam_price_notes": "All fees include a $100 non-refundable processing fee.",
+  "exam_registration_url": "https://www.inteleos.org/exam/abdomen/",
+  "testing_centers": [
+    {
+      "provider": "Pearson",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "exam_rules": "Test center policies are strictly enforced",
+  "target_audience": "every abdominal sonography professional",
+  "retake_policy": {
+    "waiting_period_days": 60,
+    "notes": "If you do not pass an exam, you must wait 60 days before you can retake the same exam. The 60-day waiting period cannot be waived. However, you are welcome to reapply after three days."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Anatomy, Perfusion, and Function",
       "weight_percent": 30.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Assess physical characteristics of anatomic structures (normal anatomy, anatomic variants, congenital anomalies)",
+          "sub_objectives": [
+            "Biliary system",
+            "Knowledge of normal anatomy, anatomic regions, and anatomic variants",
+            "Knowledge of sonographic appearance of anatomic structures",
+            "Ability to recognize and utilize anatomic landmarks in obtaining and documenting diagnostic images",
+            "Ability to recognize and apply proper scan technique in obtaining and documenting diagnostic images",
+            "Ability to recognize, evaluate and document congenital anomalies",
+            "Chest",
+            "Liver",
+            "Neck (including: thyroid, parathyroid, salivary glands, lymph nodes)",
+            "Pancreas",
+            "Penis",
+            "Peritoneal cavity (including: stomach, bowel, appendix)",
+            "Prostate",
+            "Retroperitoneum (including: great vessels & branches)",
+            "Scrotum",
+            "Spleen",
+            "Superficial structures (for example: abdominal wall & subcutaneous tissue)",
+            "Urinary system"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assess perfusion and function of anatomic structures",
+          "sub_objectives": [
+            "Biliary system",
+            "Knowledge of normal vascular anatomy and hemodynamics",
+            "Ability to recognize appearance of normal vascular flow patterns",
+            "Ability to recognize and utilize anatomic landmarks in evaluating and documenting perfusion and function",
+            "Ability to recognize and apply proper scan technique in evaluating and documenting perfusion and function",
+            "Chest",
+            "Liver",
+            "Neck (including: thyroid, parathyroid, salivary glands, lymph nodes)",
+            "Penis",
+            "Peritoneal cavity (including: stomach, bowel, appendix)",
+            "Prostate",
+            "Retroperitoneum (including: great vessels & branches)",
+            "Scrotum",
+            "Spleen",
+            "Superficial structures (for example: abdominal wall & subcutaneous tissue)",
+            "Urinary system"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Pathology, Vascular Abnormalities, Trauma, and Postoperative Anatomy",
       "weight_percent": 42.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Assess anatomic structures for pathology",
+          "sub_objectives": [
+            "Knowledge of etiology/pathophysiology of abnormal perfusion and function",
+            "Ability to recognize ultrasound findings related to abnormalities of anatomy, perfusion, and function in obtaining and documenting diagnostic images",
+            "Ability to recognize and apply proper scan technique in evaluating and documenting pathology",
+            "Ability to recognize foreign bodies, infection, fluid, masses, etc.",
+            "Knowledge of hernia types and their sonographic appearance",
+            "Abdominal wall for hernia (for example: ventral, inguinal, incisional)",
+            "Adrenal glands for masses, hemorrhage, etc.",
+            "Biliary system for infection, masses, metastatic disease, obstructions, etc.",
+            "Breast for infection, abscess, masses, etc.",
+            "Chest for fluid, masses, etc.",
+            "Gastrointestinal system for masses, obstruction, pyloric stenosis, intussusception, etc.",
+            "Joints for abnormalities (for example: fluid)",
+            "Liver for hepatitis, fatty infiltration, cirrhosis, neoplasm, abscess, cyst, etc.",
+            "Neck (including: thyroid, parathyroid, salivary glands, lymph nodes) for diffuse parenchymal disease, inflammation, masses, etc.",
+            "Pancreas for infection, masses, obstruction, etc.",
+            "Penis for abnormalities",
+            "Peritoneal cavity (including: stomach, bowel, appendix) for fluid",
+            "Popliteal fossa for abnormalities (for example: masses, fluid)",
+            "Prostate for parenchymal disease or masses (for example: benign prostatic hypertrophy)",
+            "Retroperitoneum (including: great vessels & branches) for fibrosis, lymphadenopathy, etc.",
+            "Scrotum for fluid, hernia, masses, infection, parenchymal disease, etc.",
+            "Spleen for splenomegaly, parenchymal changes, masses, etc.",
+            "Superficial structures (for example: abdominal wall, subcutaneous tissue) for foreign bodies, infection, fluid, masses, etc.",
+            "Urinary system for masses, obstruction, parenchymal disease, infection, etc."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assess anatomic structures for vascular abnormalities",
+          "sub_objectives": [
+            "Knowledge of anatomic and vascular changes associated with vascular abnormities",
+            "Knowledge of sonographic findings associated with vascular abnormalities",
+            "Ability to recognize and apply proper scan technique in evaluating and documenting vascular abnormalities",
+            "Liver for Budd-Chiari syndrome, arteriovenous fistula, portal vein thrombosis, collateralization, etc.",
+            "Retroperitoneum (including: great vessels and branches) for aneurysm, dissection, thrombus, etc.",
+            "Scrotum for torsion, varicocele, etc.",
+            "Spleen for infarction, hemangiomas, etc.",
+            "Urinary system for renal artery stenosis, arteriovenous fistulas, etc."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assess anatomic structures for trauma-related abnormalities",
+          "sub_objectives": [
+            "Knowledge of sonographic appearance as a result of trauma",
+            "Ability to rapidly prioritize and evaluate sonographic findings due to trauma",
+            "Ability to perform focused assessment for free fluid following a traumatic event",
+            "Ability to recognize and apply proper scan technique in evaluating and documenting trauma",
+            "Hepatic system",
+            "Penis",
+            "Scrotum",
+            "Spleen",
+            "Superficial structures (for example: abdominal wall, subcutaneous tissue)",
+            "Urinary system",
+            "Focused assessment for free fluid related to traumatic events"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assess aspects related to postoperative anatomy",
+          "sub_objectives": [
+            "Anatomy of transplanted organs",
+            "Knowledge of hemodynamics of transplanted organs",
+            "Knowledge of common causes of transplant failure",
+            "Ability to recognize signs of rejection",
+            "Perfusion and function of transplanted organs",
+            "Complications related to organ transplants",
+            "Abnormalities in postsurgical anatomy",
+            "Ability to adjust scan technique based on patient condition and surgical history",
+            "Ability to distinguish characteristics of common anastomosis sites",
+            "Ability to recognize fluid collections",
+            "Ability to interpret and integrate surgical history with sonographic findings",
+            "Knowledge of surgical procedures used in organ transplant",
+            "Knowledge of surgical zones of the neck",
+            "Ability to evaluate and document findings within surgical zones of the neck",
+            "Knowledge of patterns and sonographic appearance of disease recurrence",
+            "Ability to evaluate transjugular intrahepatic portosystemic shunts (TIPS)",
+            "Ability to recognize and apply proper scan technique in evaluating and documenting postsurgical findings",
+            "Abnormalities in postsurgical breast",
+            "Abnormalities (for example: recurrent disease, lymphadenopathy) in postsurgical neck",
+            "Implanted medical devices (for example: transjugular intrahepatic portosystemic shunt [TIPS])"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Abdominal Physics",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply concepts of equipment/image optimization",
+          "sub_objectives": [
+            "Ability to select the appropriate transducer and machine presets based on body habitus",
+            "Ability to use acoustic windows creatively to optimize visualization",
+            "Ability to adjust machine settings to maximize penetration while minimizing resolution loss",
+            "Knowledge of appropriate application of Doppler techniques",
+            "Ability to manipulate color, power, and pulsed wave settings to accurately display and measure blood flow",
+            "Use appropriate transducer (for example: curvilinear, linear, phased array)",
+            "Use two-dimensional, real-time, gray-scale imaging (for example: B-mode, compound, harmonic)",
+            "Use Doppler (for example: color, power, pulsed wave)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Apply concepts of imaging artifacts",
+          "sub_objectives": [
+            "Ability to recognize artifacts and correlate them with anatomy and pathology",
+            "Ability to manipulate machine settings to enhance or minimize artifacts",
+            "Assess artifacts of gray-scale imaging (for example: shadowing, resonance, comet tail)",
+            "Assess artifacts of Doppler imaging (for example: twinkle, spectral broadening)"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Clinical Care, Practice, and Quality Assurance",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Incorporate clinical data with performed study",
+          "sub_objectives": [
+            "Knowledge of appropriate indications and contraindications for a specific exam and/or procedure",
+            "Knowledge of potential effects of patient medications on an exam or procedure",
+            "Knowledge of lab values relevant to specific examinations",
+            "Assess indications for examination requested",
+            "Assess relevant clinical lab values for examination being performed",
+            "Assess relevant family history and patient signs/symptoms for examination being performed",
+            "Correlate ultrasound findings with previous imaging results",
+            "Ability to obtain and evaluate patient history relevant to the exam",
+            "Ability to assimilate patient's signs and symptoms and modify the exam/or describe the findings",
+            "Ability to modify the exam based on information from other modalities",
+            "Ability to localize pathology for sonographic correlation",
+            "Ability to modify the exam based on real-time findings",
+            "Knowledge of modalities associated with the exam being performed",
+            "Ability to utilize resources, such as physicians, literature, or peers",
+            "Evaluate images from other imaging modalities (for example: computed tomography, magnetic resonance imaging, nuclear medicine, x-ray)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Incorporate clinical standard/guidelines with performed study",
+          "sub_objectives": [
+            "Communicate effectively with the patient, physician, and others, including communication of findings that require immediate action",
+            "Ability to communicate with patient in a professional and appropriate manner to effectively explain procedures, deal with inappropriate behavior, and engage patient cooperation",
+            "Ability to communicate using appropriate medical terminology",
+            "Ability to modify exam preparation, patient position, and/or image acquisition based on patient condition and/or sonographic findings",
+            "Ability to recognize findings and/or situations that require immediate action and respond effectively",
+            "Knowledge of appropriate patient preparation for an exam and knowledge of factors that may affect patient preparation (for example: patient history, patient condition, sequencing requirements of multiple modality exams)",
+            "Knowledge of sonographer scope of practice and regulations regarding patient information and interactions",
+            "Inform patient or referring practitioner of examination preparations (for example: fasting for biliary imaging)",
+            "Maintain and protect patient confidentiality/privacy",
+            "Modify the examination based on patient condition and/or sonographic findings",
+            "Use multiple patient positions and scan planes to evaluate anatomic structures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Obtain accurate measurements",
+          "sub_objectives": [
+            "Obtain measurements of anatomic structures",
+            "Knowledge of normal measurement ranges",
+            "Knowledge of proper techniques for measuring anatomic structures",
+            "Knowledge of hemodynamics",
+            "Knowledge of normal and abnormal Doppler waveforms",
+            "Ability to analyze Doppler measurements",
+            "Ability to distinguish artifacts from actual blood flow",
+            "Ability to apply knowledge of measurement techniques (for example: Doppler and gray-scale)",
+            "Obtain measurements of Doppler waveforms"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assist/support during procedures",
+          "sub_objectives": [
+            "Obtain consent form and patient lab results prior to the procedure",
+            "Knowledge of sonographer's role in obtaining consent",
+            "Ability to verify and document patient consent",
+            "Ability to verify correct patient, side (laterality), and site",
+            "Knowledge of contraindications for specific procedures",
+            "Knowledge of proper safety precautions in interventional procedures",
+            "Knowledge of equipment and materials used for a specific procedure",
+            "Knowledge of interventional procedures and sonographer's role",
+            "Knowledge of protocols during surgical procedures, related to the sonographer's role",
+            "Ability to adapt protocol due to different circumstances",
+            "Ability to optimally display the needle path and tip",
+            "Ability to recognize implanted medical devices",
+            "Knowledge of potential post-procedural complications",
+            "Provide ultrasound guidance for procedures",
+            "Evaluate for post-procedural changes/complications"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.inteleos.org/wp-content/uploads/2026/05/AB-Content-Outline_v24.1.pdf",
   "aliases": [
     "ARDMS: Abdominal Sonography Specialty"
   ],

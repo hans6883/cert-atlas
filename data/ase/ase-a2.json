@@ -4,21 +4,20 @@
   "exam_code": "A2",
   "certifying_body": "ASE",
   "certification_name": null,
-  "version": null,
+  "version": "2026",
   "source_url": "https://ase.com/wp-content/uploads/ASE_Automobile_Study_Guide.pdf",
   "passing_score": null,
   "passing_score_scale": null,
-  "total_questions": "55 total / 45 scored (10 not counted for score)",
+  "total_questions": 55,
   "question_types": [
-    "Multiple Choice",
-    "Composite Vehicle Scenario (L-series)"
+    "multiple-choice"
   ],
   "exam_format": "Linear (computer-based)",
   "duration_minutes": 75,
-  "exam_price_usd": 50.0,
+  "exam_price_usd": 62,
   "exam_price_notes": "Test fee approximately $50 plus ASE registration fee (~$36). Fees vary by testing window.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.ase.com/tests-certifications",
+  "exam_registration_url": "https://ase.com/tests/register-now/",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -26,23 +25,25 @@
       "notes": "Computer-based testing at Prometric test centers and ASE-authorized locations."
     }
   ],
-  "online_proctoring_available": true,
+  "online_proctoring_available": false,
   "id_requirements": "One government-issued photo ID with full name. Name must match ASE registration exactly.",
   "exam_rules": "Closed-book. No notes or reference materials. ASE exams report Pass/Fail only — no numeric score is provided to the test-taker. Recertification required every 5 years by retaking the test.",
   "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "ASE certifications are valid for 5 years. Recertification is achieved by retaking and passing the current version of the test before the expiration date. No continuing education requirement — recertification is exam-only.",
+  "renewal_options": "Technicians must retest every five years to retain their certification.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Spanish"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Tests A1 through A9 are intended for technicians who perform vehicle repairs.",
+  "recommended_experience": "To become ASE Certified, you must pass an ASE test and have full-time, hands-on work experience (or a combination of formal training and experience).",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
-      "description": "2 years of hands-on working experience as an automotive technician",
-      "is_required": true
+      "description": "full-time, hands-on work experience (or a combination of formal training and experience)",
+      "is_required": true,
+      "source_url": "https://ase.com/tests/register-now/"
     }
   ],
   "retake_policy": {
@@ -56,19 +57,130 @@
       "id": "A",
       "name": "Transmission/Transaxle Diagnosis",
       "weight_percent": 58.0,
-      "question_count": 26
+      "question_count": 26,
+      "objectives": [
+        {
+          "id": "",
+          "title": "General Transmission/Transaxle",
+          "sub_objectives": [
+            "Identify transmission type -: torque converter automatic, dual-clutch automatic (DCT), continuously variable (CVT), and/or hybrid/electrified vehicle drive.",
+            "Verify concern; perform visual inspection; determine needed action.",
+            "Research applicable vehicle and service information, such as vehicle service history, service precautions, technical service bulletins, and service campaigns/recalls.",
+            "Determine fluid type and level; determine needed action.",
+            "Diagnose mechanical, electrical, and electronic problems with a digital multimeter (DMM), digital storage oscilloscope (DSO), and/or scan tool; determine needed action.",
+            "Research OBD II system operation; determine enable criteria for setting and clearing diagnostic trouble codes (DTCs) including permanent DTCs; determine malfunction indicator lamp (MIL) operation.",
+            "Clear diagnostic trouble codes (DTCs), run all OBD II monitors, and verify the repair."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Mechanical/Hydraulic Systems",
+          "sub_objectives": [
+            "Road test the vehicle to verify mechanical/hydraulic system problems based on driver’s concern; determine needed action.",
+            "Diagnose noise, vibration, harshness, and shift quality problems; determine needed action.",
+            "Diagnose fluid loss and condition problems; determine needed action.",
+            "Perform hydraulic pressure tests; determine needed action.",
+            "Diagnose torque converter stator/one-way clutch failure; determine needed action.",
+            "Perform torque converter clutch (lock-up converter) mechanical/hydraulic system tests; determine needed action.",
+            "Diagnose mechanical/hydraulic systems using appropriate test equipment, service information, technical service bulletins, flow charts, and hydraulic diagrams; determine needed action.",
+            "Diagnose the auxiliary transmission fluid pump(s) and/or pressure accumulator found in stop/start (idle stop)-adapted automatic transmissions; determine needed action."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Electronic Systems",
+          "sub_objectives": [
+            "Road test the vehicle to verify electronic system problems based on driver’s concern; research vehicle service history; determine needed action.",
+            "Diagnose hydraulic pressure problems on transmissions equipped with electronic pressure control; determine needed action.",
+            "Perform torque converter clutch (lock up converter) electronic system tests; determine needed action.",
+            "Diagnose electronic transmission control systems using appropriate test equipment, service information, technical service bulletins, diagrams, and schematics.",
+            "Diagnose problems in electrical/electronic circuits (including data communications); determine needed action.",
+            "Verify proper operation of charging system; check battery(s) (type, size, ratings, condition), sensors, connections, and power/ground circuits; determine needed action.",
+            "Differentiate between concerns related to the transmission/transaxle and concerns related to the powertrain, transfer case, ABS, ADAS, or other vehicle systems; determine needed action.",
+            "Diagnose shift quality problems resulting from problems in the electronic transmission control system; determine needed action.",
+            "Use scan tool data, bidirectional controls, and/or diagnostic trouble codes (DTCs) to diagnose electronic systems; interpret readings and determine needed action.",
+            "Inspect, test, and/or replace control modules (Transmission Control Module (TCM) , Shifter Control Module, Engine Control Module(ECM), Powertrain Control Module (TCM), etc.); program, reprogram, code, initialize, and/or setup as needed.",
+            "Use digital multimeter (DMM), or digital storage oscilloscope (DSO) to inspect or test sensors, solenoids, actuators, and circuits; determine needed action.",
+            "Measure and interpret voltage, voltage drop, amperage, and resistance using digital multimeter (DMM) readings.",
+            "Inspect, test operation, and repair or replace electronic shift selectors (driver controls), switches, displays, indicators, and circuits."
+          ]
+        }
+      ]
     },
     {
       "id": "B",
       "name": "In-Vehicle Transmission/Transaxle Maintenance and Repair",
       "weight_percent": 27.0,
-      "question_count": 12
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "In-Vehicle Transmission/Transaxle Maintenance and Repair",
+          "sub_objectives": [
+            "Inspect, adjust, and replace manual valve shift linkage, cables, bushings, and transmission range sensor/switch (inhibitor/neutral safety switch).",
+            "Inspect and replace external seals and gaskets.",
+            "Inspect and replace driveshaft yoke, drive axle joints, bushings, and seals.",
+            "Remove, inspect, and replace/reinstall pans and covers; determine needed action.",
+            "Check condition and operation of engine cooling system; inspect transmission cooler/warmer, thermostat(s), thermal bypass valve(s), control valves, lines, and fittings; determine needed action.",
+            "Inspect valve body mating surfaces, solenoids, bores, valves, springs, sleeves, retainers, brackets, check balls, screens, spacer plates, and gaskets; determine needed action.",
+            "Torque valve body fasteners to specification using the proper sequence.",
+            "Inspect accumulator and servo bores, pistons, seals, pins/pin bores, springs, and retainers; determine needed action.",
+            "Inspect, test, adjust, repair, or replace electrical/electronic components and circuits including control modules, solenoids, sensors, relays, terminals, connectors, switches, and harnesses.",
+            "Inspect, test, and verify control module inputs, outputs, and data communications.",
+            "Inspect, replace, and/or align powertrain mounts.",
+            "Replace fluid and filter(s); verify proper fluid level and type (for transmissions with, or without, a dipstick)."
+          ]
+        }
+      ]
     },
     {
       "id": "C",
       "name": "Transmission/Transaxle Unit Removal, Inspection, and Installation",
       "weight_percent": 15.0,
-      "question_count": 7
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Removal and Installation",
+          "sub_objectives": [
+            "Remove and install transmission/transaxle; inspect engine core plugs, rear crankshaft seal, transmission dowel pins, dowel pin holes, and mating surfaces; determine needed action.",
+            "Inspect flex (drive) plate, flex (drive) plate indexing/alignment, torque converter attaching bolts, torque converter pilot, crankshaft pilot bore, crankshaft end play, and torque converter pump drive surfaces; determine needed action.",
+            "Install torque converter and establish correct torque converter-to-pump engagement; ensure proper torque converter movement for pilot engagement during transmission installation; determine needed action.",
+            "Inspect, test, flush (when applicable), or replace transmission fluid cooler/warmer, thermostat, thermal bypass valve(s), and lines.",
+            "Inspect mounts, brackets, cables, linkage, wiring harnesses, connectors, fuel lines, heat shields, inspection covers, vents, cooler lines, brake lines, and related components for proper routing and installation; determine needed action.",
+            "Use scan tool to access, verify, and update software calibration settings and solenoid/valve body calibration identification numbers; perform control module re-learn and adaptation (basic settings) procedures as needed."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Disassembly and Assembly",
+          "sub_objectives": [
+            "Disassemble, clean, and inspect transmission, sub-assemblies, mating surfaces, and thread condition; determine needed action.",
+            "Inspect and measure fluid pump and drive components; determine needed action.",
+            "Check transaxle differential bearing(s) preload; determine needed action.",
+            "Check end play (includes input shaft and output shaft); determine needed action.",
+            "Inspect shafts (including shaft splines, lubrication feed holes, bushings, and journals); determine needed action.",
+            "Inspect bushings, thrust washers, and bearings; determine needed action.",
+            "Inspect components of the planetary gear assembly; determine needed action.",
+            "Inspect case bores, passages, bushings, vents, mating surfaces, and dowel pins; determine needed action.",
+            "Inspect valve body mating surfaces, bores, valves, solenoids, springs, sleeves, retainers, brackets, check balls, screens, spacer plates, and gaskets; determine needed action.",
+            "Inspect transmission/transaxle drive chains, sprockets, belts, pulleys/sheaves, and gears; determine needed action.",
+            "Inspect transaxle final drive components; determine needed action.",
+            "Install transmission/transaxle."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Friction and Reaction Units",
+          "sub_objectives": [
+            "Inspect components of the hydraulic clutch pack assembly; determine needed action.",
+            "Measure clutch pack clearance; determine needed action.",
+            "Air test the operation of clutch and servo assemblies; determine needed action.",
+            "Inspect components of one way clutch assemblies; determine needed action.",
+            "Inspect bands and drums (housings/cylinders); determine needed action."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://ase.com/wp-content/uploads/ASE_Automobile_Study_Guide.pdf",

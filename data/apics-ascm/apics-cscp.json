@@ -4,13 +4,13 @@
   "exam_code": "CSCP",
   "certifying_body": "APICS (ASCM)",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.ascm.org/certifications/cscp/",
+  "version": "APICS CSCP Content 5.0",
+  "source_url": "https://www.ascm.org/globalassets/ascm_website_assets/docs/ecm/ecm-cscp.pdf",
   "passing_score": 300,
-  "passing_score_scale": "Scaled score 200–350; 300 required to pass",
-  "total_questions": 200,
+  "passing_score_scale": "200 – 299: Fail 300 – 350: Pass",
+  "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
   "exam_format": "Linear",
   "duration_minutes": 230,
@@ -27,15 +27,15 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID with full name. Name must match ASCM registration exactly.",
-  "exam_rules": "Closed-book. No notes or study materials permitted. On-screen calculator provided. 3-year access to official study materials included with exam registration. 30-day waiting period required before retaking.",
+  "exam_rules": "Your score on the test will be based on the number of questions you answer correctly, with no penalty for incorrect answers; therefore, it is to your advantage to guess rather than not answer a question.",
   "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "Earn 75 PDCs (Professional Development Credits) every 5 years. PDCs earned through education, professional activities, and volunteering. Submit PDCs via the ASCM certification portal.",
+  "renewal_options": "CSCP-certified individuals are required to collect 75 certification maintenance points (or 100 points for CSCP Fellows)",
   "continuing_education_units": 75,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "professionals in supply chain management",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -52,25 +52,340 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Supply Chain Design",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "Forecast and Manage Demand",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Collect and Analyze Historical and Environmental Demand Data",
+          "sub_objectives": [
+            "Perform historical analysis",
+            "Competitive environment",
+            "Demand patterns",
+            "Perform environmental scan and market analysis",
+            "Perform product assessment"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Influence Demand Through Marketing Activities",
+          "sub_objectives": [
+            "Apply the Four Ps (product, price, place, and promotion)",
+            "Analyze product life cycles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C. Build the Forecast",
+          "sub_objectives": [
+            "Select appropriate forecasting methods",
+            "Qualitative",
+            "Quantitative",
+            "Extrinsic",
+            "Intrinsic",
+            "Measure forecast accuracy",
+            "Forecast error",
+            "Forecast bias"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D. Align Supply with Demand",
+          "sub_objectives": [
+            "Execute sales and operations planning (S&OP) process",
+            "Manage inputs and outputs",
+            "Perform reconciliation and analysis"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Supply Chain Planning and Execution",
-      "weight_percent": 35.0,
-      "objectives": []
+      "id": "",
+      "name": "Manage the Global Supply Chain Network and Information",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Define and Manage the Supply Chain Network",
+          "sub_objectives": [
+            "Design the supply chain network",
+            "Determine business requirements, information technology (IT) strategy, and cyber security",
+            "Flow of product, information, and funds",
+            "Design and manage end-to-end supply chain connectivity and visibility",
+            "Supply chain technology applications",
+            "Information sharing (examples include data, status, and documents)",
+            "Legal requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Manage Customer, Supplier, Product/Item, Engineering, and Logistics Master Data",
+          "sub_objectives": [
+            "Create data",
+            "Update data",
+            "Cleanse data",
+            "Retire data"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C. Develop and Maintain Reports, Analytics, and Metrics",
+          "sub_objectives": [
+            "Define financial metrics and reports",
+            "Define operational metrics and reports",
+            "Utilize dashboards and balanced scorecards",
+            "Incorporate Supply Chain Operations Reference (SCOR) metrics"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Supply Chain Improvement and Best Practices",
-      "weight_percent": 32.0,
-      "objectives": []
+      "id": "",
+      "name": "Source Products and Services",
+      "weight_percent": 17.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Align Sourcing Activities to Demand",
+          "sub_objectives": [
+            "Perform make-or-buy analysis",
+            "Manufacturing capabilities",
+            "Core competencies",
+            "Total cost of ownership (TCO)",
+            "Define sourcing requirements and timing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Manage Categories for Sourcing of Products and Services",
+          "sub_objectives": [
+            "Create segmented sourcing strategy",
+            "Conduct supply base analysis",
+            "Identify savings opportunities",
+            "Rationalize or right-size supply base",
+            "Influence product designs (for manufacturability, sustainability, transportation, or warehousing)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C. Evaluate and Select Suppliers",
+          "sub_objectives": [
+            "Manage initial supplier qualifications/evaluation (examples include financial stability and management of policies and performance)",
+            "Develop contracts",
+            "Negotiate terms and conditions, pricing, and delivery terms",
+            "Determine value-added services"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D. Manage Purchase Orders",
+          "sub_objectives": [
+            "Place orders (standard, blanket, and e-procurement)",
+            "Track, expedite/de-expedite, and process changes",
+            "Reconcile and approve invoice for payment",
+            "Analyze sourcing processes for automation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Manage Internal Operations and Inventory",
+      "weight_percent": 19.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Plan Operations",
+          "sub_objectives": [
+            "Develop master schedule",
+            "Determine material requirements",
+            "Evaluate capacity requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Manage Inventory",
+          "sub_objectives": [
+            "Align inventory requirements with demand",
+            "Develop replenishment strategy",
+            "Manage product disposition and obsolescence",
+            "Manage product traceability and chain of custody",
+            "Define and execute physical inventory and cycle counting",
+            "Manage maintenance, repair, and operating (MRO) supplies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C. Measure and Assess Performance",
+          "sub_objectives": [
+            "Compare operational performance against plan",
+            "Compare financial performance against plan",
+            "Evaluate inventory accuracy",
+            "Report against key performance indicators (KPIs) and other objectives"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D. Analyze and Utilize Applicable Continuous Improvement Philosophies (examples include lean principles, six sigma, total quality management (TQM), and theory of constraints (TOC))",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Manage Supply Chain Logistics",
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Define and Manage Distribution Network",
+          "sub_objectives": [
+            "Develop and execute the warehousing strategy",
+            "Develop and execute the transportation strategy",
+            "Develop and execute logistics planning and information systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Provide Distribution Services",
+          "sub_objectives": [
+            "Receive, put away, and store product",
+            "Pick, pack, and ship product",
+            "Select mode and transport providers",
+            "Provide value-added services (examples include installation, repacking, postponement, stocking, and final assembly)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C. Evaluate Trade Considerations",
+          "sub_objectives": [
+            "Comply with import/export regulations",
+            "Utilize Incoterms",
+            "Understand foreign/free trade zones/trading blocs",
+            "Provide appropriate documentation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D. Design and Manage Reverse Flow",
+          "sub_objectives": [
+            "Determine reverse logistics activities",
+            "Analyze costs and benefits",
+            "Determine use of warranties and disposition",
+            "Incorporate reduce, reuse, recycle, and recover waste hierarchy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Manage Customer and Supplier Relationships",
+      "weight_percent": 17.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Manage Customer Relations",
+          "sub_objectives": [
+            "Cultivate customer relationships",
+            "Interpret voice of the customer (VOC)",
+            "Design customer service offerings",
+            "Define measurements and key performance indicators (KPIs) with customer",
+            "Measure customer service, manage customer feedback, and resolve issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Manage Supplier Relations",
+          "sub_objectives": [
+            "Cultivate supplier relationships",
+            "Define measurements and KPIs with supplier (examples include quality, delivery, sustainability, and cost)",
+            "Establish supplier management programs and partnerships",
+            "Measure supplier performance and provide feedback",
+            "Perform periodic supplier evaluation or audit (examples include quality plan, financials, processes, and governance)",
+            "Establish supplier development and improvement programs",
+            "Execute supplier remediation plan",
+            "Manage quality cases or claims"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Manage Supply Chain Risk",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Identify Risks (examples include supply disruption, supplier compliance, financial, intellectual, and cyber risks)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Assess Impact, Timing, or Probability of Risks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Determine Response to Mitigate Risks",
+          "sub_objectives": [
+            "Perform contingency planning to minimize impact",
+            "Eliminate avoidable risks",
+            "Accept unavoidable risks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D. Execute and Evaluate Risk Response",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Evaluate and Optimize the Supply Chain",
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Optimize the Supply Chain Strategy",
+          "sub_objectives": [
+            "Evaluate existing supply chain strategy",
+            "Redesign strategy for optimization"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Optimize the Supply Chain Network and Processes",
+          "sub_objectives": [
+            "Evaluate existing supply chain network and processes",
+            "Redesign network and processes for optimization"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C. Embed Sustainability into the Supply Chain",
+          "sub_objectives": [
+            "Incorporate triple bottom line (TBL)",
+            "Follow United Nations (UN) Global Compact guidelines",
+            "Utilize the Global Reporting Initiative (GRI) Standards",
+            "Adhere to social, environmental, safety, and quality accreditations and certifications",
+            "Develop sustainability metrics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D. Consider Emerging Trends (examples include intelligent supply chain, Internet of Things (IoT), quantum computing, control towers, and blockchain)",
+          "sub_objectives": [
+            "Understand various emerging trends",
+            "Assess the impact on current practices",
+            "Incorporate changes as needed"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.ascm.org/globalassets/ascm_website_assets/docs/ecm/ecm-cscp.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",
