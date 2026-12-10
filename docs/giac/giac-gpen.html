@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -231,7 +233,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">1.1</span>Penetration Test Planning<div class="sub-objectives">The candidate will be able to demonstrate the fundamental concepts associated with pen-testing, and utilize a process-oriented approach to penetration testing and reporting.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Penetration Test Planning<ul class="sub-objectives"><li>The candidate will be able to demonstrate the fundamental concepts associated with pen-testing, and utilize a process-oriented approach to penetration testing and reporting.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -239,7 +241,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">2.1</span>Scanning and Host Discovery<div class="sub-objectives">The candidate will be able to use the appropriate technique to scan a network for potential targets, and to conduct port, operating system and service version scans and analyze the results.</div></li><li><span class="obj-id">2.2</span>Exploitation Fundamentals<div class="sub-objectives">The candidate will be able to demonstrate the fundamental concepts associated with the exploitation phase of a pentest.</div></li><li><span class="obj-id">2.3</span>Escalation and Exploitation<div class="sub-objectives">The candidate will be able to demonstrate the fundamental concepts of exploitation, data exfiltration from compromised hosts and pivoting to exploit other hosts within a target network.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Scanning and Host Discovery<ul class="sub-objectives"><li>The candidate will be able to use the appropriate technique to scan a network for potential targets, and to conduct port, operating system and service version scans and analyze the results.</li></ul></li><li><span class="obj-id">2.2</span>Exploitation Fundamentals<ul class="sub-objectives"><li>The candidate will be able to demonstrate the fundamental concepts associated with the exploitation phase of a pentest.</li></ul></li><li><span class="obj-id">2.3</span>Escalation and Exploitation<ul class="sub-objectives"><li>The candidate will be able to demonstrate the fundamental concepts of exploitation, data exfiltration from compromised hosts and pivoting to exploit other hosts within a target network.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -247,7 +249,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">3.1</span>Azure Overview, Attacks, and AD Integration<div class="sub-objectives">The candidate will demonstrate an understanding of Entra ID implementation fundamentals, common Entra ID attacks, and Azure authentication techniques.</div></li><li><span class="obj-id">3.2</span>Azure Applications and Attack Strategies<div class="sub-objectives">The candidate will demonstrate an understanding of Azure applications and the attacks against them including federated and single sign-on environments and Azure AD authentication protocols.</div></li><li><span class="obj-id">3.3</span>Password Attacks<div class="sub-objectives">The candidate will understand types of password attacks, formats, defenses, and the circumstances under which to use each password attack variation. The candidate will be able to conduct password guessing attacks.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Azure Overview, Attacks, and AD Integration<ul class="sub-objectives"><li>The candidate will demonstrate an understanding of Entra ID implementation fundamentals, common Entra ID attacks, and Azure authentication techniques.</li></ul></li><li><span class="obj-id">3.2</span>Azure Applications and Attack Strategies<ul class="sub-objectives"><li>The candidate will demonstrate an understanding of Azure applications and the attacks against them including federated and single sign-on environments and Azure AD authentication protocols.</li></ul></li><li><span class="obj-id">3.3</span>Password Attacks<ul class="sub-objectives"><li>The candidate will understand types of password attacks, formats, defenses, and the circumstances under which to use each password attack variation. The candidate will be able to conduct password guessing attacks.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -255,7 +257,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">4.1</span>Reconnaissance<div class="sub-objectives">The candidate will understand the fundamental concepts of reconnaissance and will understand how to obtain basic, high level information about the target organization and network, often considered information leakage, including but not limited to technical and non technical public contacts, IP address ranges, document formats, and supported systems.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Reconnaissance<ul class="sub-objectives"><li>The candidate will understand the fundamental concepts of reconnaissance and will understand how to obtain basic, high level information about the target organization and network, often considered information leakage, including but not limited to technical and non technical public contacts, IP address ranges, document formats, and supported systems.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -263,7 +265,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">5.1</span>Vulnerability Scanning<div class="sub-objectives">The candidate will be able to conduct vulnerability scans and analyze the results.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Vulnerability Scanning<ul class="sub-objectives"><li>The candidate will be able to conduct vulnerability scans and analyze the results.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -271,7 +273,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">6.1</span>Password Formats and Hashes<div class="sub-objectives">The candidate will demonstrate an understanding of common password hashes and formats for storing password data.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">6.1</span>Password Formats and Hashes<ul class="sub-objectives"><li>The candidate will demonstrate an understanding of common password hashes and formats for storing password data.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -279,7 +281,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">7.1</span>Advanced Password Attacks<div class="sub-objectives">The candidate will be able to use additional methods to attack password hashes and authenticate.</div></li><li><span class="obj-id">7.2</span>Attacking Password Hashes<div class="sub-objectives">The candidate will be able to obtain and attack password hashes and other password representations.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">7.1</span>Advanced Password Attacks<ul class="sub-objectives"><li>The candidate will be able to use additional methods to attack password hashes and authenticate.</li></ul></li><li><span class="obj-id">7.2</span>Attacking Password Hashes<ul class="sub-objectives"><li>The candidate will be able to obtain and attack password hashes and other password representations.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -287,7 +289,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">8.1</span>Command and Control (C2)<div class="sub-objectives">The candidate will demonstrate an understanding of the design, application, and use of Command and Control (C2) and common C2 Frameworks.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">8.1</span>Command and Control (C2)<ul class="sub-objectives"><li>The candidate will demonstrate an understanding of the design, application, and use of Command and Control (C2) and common C2 Frameworks.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -295,7 +297,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">9.1</span>Domain Escalation and Persistence Attacks<div class="sub-objectives">The candidate will demonstrate an understanding of common Windows privilege escalation attacks and Kerberos attack techniques that are used to consolidate and persist administrative access to Active Directory.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">9.1</span>Domain Escalation and Persistence Attacks<ul class="sub-objectives"><li>The candidate will demonstrate an understanding of common Windows privilege escalation attacks and Kerberos attack techniques that are used to consolidate and persist administrative access to Active Directory.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -303,7 +305,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">10.1</span>Kerberos Attacks<div class="sub-objectives">The candidate will demonstrate an understanding of attacks against Active Directory including Kerberos attacks.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">10.1</span>Kerberos Attacks<ul class="sub-objectives"><li>The candidate will demonstrate an understanding of attacks against Active Directory including Kerberos attacks.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -311,7 +313,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">11.1</span>Metasploit<div class="sub-objectives">The candidate will be able to use and configure the Metasploit Framework at an intermediate level.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">11.1</span>Metasploit<ul class="sub-objectives"><li>The candidate will be able to use and configure the Metasploit Framework at an intermediate level.</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Question Types</span><span class="info-value">Performance-Based</span></div><div class="info-row"><span class="info-label">Format</span><span class="info-value">Multiple Choice</span></div><div class="info-row"><span class="info-label">Online Proctoring</span><span class="info-value">Available</span></div><div class="info-row"><span class="info-label">ID Requirements</span><span class="info-value">Government-issued photo ID required. ID must match the name on the exam registration. Acceptable forms include passport, driver&#x27;s license, or national ID card.</span></div><div class="info-row"><span class="info-label">Renewal</span><span class="info-value">Required -- Certifications are valid for 4 years. Renewal requires 36 CPE (Continuing Professional Education) credits earned over the 4-year period, plus a $429 renewal fee. Alternatively, candidates may retake the current exam to renew.</span></div><div class="info-row"><span class="info-label">Prerequisites</span><span class="info-value">Security personnel responsible for assessing network and systems, Penetration testers, Ethical hackers, Red Team members, Blue Team members, Defenders, auditors, and forensic specialists who want to better understand offensive tactics</span></div><div class="info-row"><span class="info-label">Retake Policy</span><span class="info-value">Two free practice tests are included with each exam registration. Candidates have a 4-month window to take the exam after registration. Retake fees apply after the first failed attempt. Contact GIAC for specific retake waiting periods.</span></div><div class="info-row"><span class="info-label">Languages</span><span class="info-value">English</span></div></div></section>
 <section class="info"><h3>Official Study Resources</h3><div class="resources"><div class="resource-item"><span class="resource-type">online course</span><a href="https://www.sans.org/courses/" rel="nofollow">SANS Institute Training Courses</a></div><div class="resource-item"><span class="resource-type">practice exam</span><a href="https://www.giac.org/" rel="nofollow">GIAC Practice Tests (included with registration)</a> (free)</div></div></section>

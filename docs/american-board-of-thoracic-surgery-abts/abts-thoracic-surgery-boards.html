@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -227,7 +229,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">9 Acquired Heart Disease</span>
-<span class="domain-weight">30%</span>
+<span class="domain-weight">25-35%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:30.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Valvular heart disease</li><li><span class="obj-id"></span>CAD w/other combined disease</li><li><span class="obj-id"></span>Disease of great vessels, tumor, trauma, critical care</li></ul>
@@ -235,7 +237,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">10 Congenital Heart Disease</span>
-<span class="domain-weight">8%</span>
+<span class="domain-weight">5-10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:7.5%"></div></div>
 
@@ -243,7 +245,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">11 General Management</span>
-<span class="domain-weight">15%</span>
+<span class="domain-weight">10-20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:15.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Extracorp circulation/life support</li><li><span class="obj-id"></span>Infections/pacers/drug/myocardial protection</li><li><span class="obj-id"></span>Postop care/arrhythmia surgery</li><li><span class="obj-id"></span>Transplant/cardiomyopathy/ethics</li></ul>
@@ -251,7 +253,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">2 Lung</span>
-<span class="domain-weight">25%</span>
+<span class="domain-weight">20-30%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:25.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Anatomy/Physiology/Diagnosis</li><li><span class="obj-id"></span>Congenital/Infection/Trauma</li><li><span class="obj-id"></span>Neoplasms: Benign &amp; Malignant</li><li><span class="obj-id"></span>Special Operative Techniques</li><li><span class="obj-id"></span>Postop &amp; Critical Care/Complications</li><li><span class="obj-id"></span>Non-Operative Management</li></ul>
@@ -259,7 +261,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">3 Trachea/Bronchi</span>
-<span class="domain-weight">6%</span>
+<span class="domain-weight">3-10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:6.5%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Anatomy/Physiology/Diagnosis</li><li><span class="obj-id"></span>Congenital/Infection/Trauma</li><li><span class="obj-id"></span>Neoplasms: Benign &amp; Malignant</li><li><span class="obj-id"></span>Special Operative Techniques</li><li><span class="obj-id"></span>Postop &amp; Critical Care/Complications</li><li><span class="obj-id"></span>Non-Operative Management</li></ul>
@@ -267,7 +269,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">4 Pleura</span>
-<span class="domain-weight">8%</span>
+<span class="domain-weight">5-10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:7.5%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Anatomy/Physiology/Diagnosis</li><li><span class="obj-id"></span>Congenital/Infection/Trauma</li><li><span class="obj-id"></span>Neoplasms: Benign &amp; Malignant</li><li><span class="obj-id"></span>Special Operative Techniques</li><li><span class="obj-id"></span>Postop &amp; Critical Care/Complications</li><li><span class="obj-id"></span>Non-Operative Management</li></ul>
@@ -275,7 +277,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">5 Mediastinum</span>
-<span class="domain-weight">8%</span>
+<span class="domain-weight">5-10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:7.5%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Anatomy/Physiology/Diagnosis</li><li><span class="obj-id"></span>Congenital/Infection/Trauma</li><li><span class="obj-id"></span>Neoplasms: Benign &amp; Malignant</li><li><span class="obj-id"></span>Special Operative Techniques</li><li><span class="obj-id"></span>Postop &amp; Critical Care/Complications</li><li><span class="obj-id"></span>Non-Operative Management</li></ul>
@@ -283,7 +285,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">6 Esophagus</span>
-<span class="domain-weight">8%</span>
+<span class="domain-weight">5-10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:7.5%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Anatomy/Physiology/Diagnosis</li><li><span class="obj-id"></span>Congenital/Infection/Trauma</li><li><span class="obj-id"></span>Neoplasms: Benign &amp; Malignant</li><li><span class="obj-id"></span>Special Operative Techniques</li><li><span class="obj-id"></span>Postop &amp; Critical Care/Complications</li><li><span class="obj-id"></span>Non-Operative Management</li></ul>
@@ -291,7 +293,7 @@ footer a { color: var(--text-muted); }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">7 Chest Wall/Diaphragm</span>
-<span class="domain-weight">4%</span>
+<span class="domain-weight">1-8%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:4.5%"></div></div>
 <ul class="objectives"><li><span class="obj-id"></span>Anatomy/Physiology/Diagnosis</li><li><span class="obj-id"></span>Congenital/Infection/Trauma</li><li><span class="obj-id"></span>Neoplasms: Benign &amp; Malignant</li><li><span class="obj-id"></span>Special Operative Techniques</li><li><span class="obj-id"></span>Postop &amp; Critical Care/Complications</li><li><span class="obj-id"></span>Non-Operative Management</li></ul>

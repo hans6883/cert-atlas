@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -236,7 +238,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">13%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:13.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">1.1</span>Hardware setup<div class="sub-objectives">installing components like batteries, cameras, and Wi-Fi antennas.</div></li><li><span class="obj-id">1.2</span>Accessory options<div class="sub-objectives">configuring USB, Bluetooth, NFC, and docking stations.</div></li><li><span class="obj-id">1.3</span>Network setup<div class="sub-objectives">configuring Wi-Fi, Bluetooth, cellular data, and synchronization settings.</div></li><li><span class="obj-id">1.4</span>Troubleshooting<div class="sub-objectives">identifying and fixing hardware and connectivity issues.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Hardware setup<ul class="sub-objectives"><li>installing components like batteries, cameras, and Wi-Fi antennas.</li></ul></li><li><span class="obj-id">1.2</span>Accessory options<ul class="sub-objectives"><li>configuring USB, Bluetooth, NFC, and docking stations.</li></ul></li><li><span class="obj-id">1.3</span>Network setup<ul class="sub-objectives"><li>configuring Wi-Fi, Bluetooth, cellular data, and synchronization settings.</li></ul></li><li><span class="obj-id">1.4</span>Troubleshooting<ul class="sub-objectives"><li>identifying and fixing hardware and connectivity issues.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -244,7 +246,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">23%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:23.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">2.1</span>Protocols and ports<div class="sub-objectives">learning about networking protocols, ports, and wireless technologies.</div></li><li><span class="obj-id">2.2</span>SOHO networks<div class="sub-objectives">setting up small office/home office networks, including IP addressing and VPNs.</div></li><li><span class="obj-id">2.3</span>Networking tools<div class="sub-objectives">troubleshooting with crimpers, cable testers, and Wi-Fi analyzers.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Protocols and ports<ul class="sub-objectives"><li>learning about networking protocols, ports, and wireless technologies.</li></ul></li><li><span class="obj-id">2.2</span>SOHO networks<ul class="sub-objectives"><li>setting up small office/home office networks, including IP addressing and VPNs.</li></ul></li><li><span class="obj-id">2.3</span>Networking tools<ul class="sub-objectives"><li>troubleshooting with crimpers, cable testers, and Wi-Fi analyzers.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -252,7 +254,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">25%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:25.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">3.1</span>Component installation<div class="sub-objectives">setting up RAM, CPUs, and storage devices.</div></li><li><span class="obj-id">3.2</span>Cables and connectors<div class="sub-objectives">working with HDMI, Ethernet, and USB cables.</div></li><li><span class="obj-id">3.3</span>Peripheral devices<div class="sub-objectives">installing and maintaining printers, scanners, and other peripherals.</div></li><li><span class="obj-id">3.4</span>Motherboards and power<div class="sub-objectives">configuring motherboards, power supplies, and cooling solutions.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Component installation<ul class="sub-objectives"><li>setting up RAM, CPUs, and storage devices.</li></ul></li><li><span class="obj-id">3.2</span>Cables and connectors<ul class="sub-objectives"><li>working with HDMI, Ethernet, and USB cables.</li></ul></li><li><span class="obj-id">3.3</span>Peripheral devices<ul class="sub-objectives"><li>installing and maintaining printers, scanners, and other peripherals.</li></ul></li><li><span class="obj-id">3.4</span>Motherboards and power<ul class="sub-objectives"><li>configuring motherboards, power supplies, and cooling solutions.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -260,7 +262,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">11%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:11.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">4.1</span>Virtualization concepts<div class="sub-objectives">understanding virtual machines, hypervisors, and desktop virtualization.</div></li><li><span class="obj-id">4.2</span>Cloud models<div class="sub-objectives">learning about IaaS, SaaS, and PaaS.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Virtualization concepts<ul class="sub-objectives"><li>understanding virtual machines, hypervisors, and desktop virtualization.</li></ul></li><li><span class="obj-id">4.2</span>Cloud models<ul class="sub-objectives"><li>learning about IaaS, SaaS, and PaaS.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -268,7 +270,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">28%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:28.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">5.1</span>Diagnosing issues<div class="sub-objectives">identifying and fixing hardware, network, and connectivity problems.</div></li><li><span class="obj-id">5.2</span>Troubleshooting tools<div class="sub-objectives">using multimeters, cable testers, and loopback plugs.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Diagnosing issues<ul class="sub-objectives"><li>identifying and fixing hardware, network, and connectivity problems.</li></ul></li><li><span class="obj-id">5.2</span>Troubleshooting tools<ul class="sub-objectives"><li>using multimeters, cable testers, and loopback plugs.</li></ul></li></ul>
 </div></section>
 
 

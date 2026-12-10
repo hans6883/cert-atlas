@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -236,7 +238,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:20.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">1.1</span>Implement metrics, alarms, and filters by using AWS monitoring and logging services<div class="sub-objectives">Identify, collect, analyze, and export logs (for example, Amazon CloudWatch Logs, CloudWatch Logs Insights, AWS CloudTrail logs); Collect metrics and logs by using the CloudWatch agent; Create CloudWatch alarms; Create metric filters; Create CloudWatch dashboards; Configure notifications (for example, Amazon Simple Notification Service [Amazon SNS], Service Quotas, CloudWatch alarms, AWS Health events)</div></li><li><span class="obj-id">1.2</span>Remediate issues based on monitoring and availability metrics<div class="sub-objectives">Troubleshoot or take corrective actions based on notifications and alarms; Configure Amazon EventBridge rules to invoke actions; Use AWS Systems Manager Automation runbooks to take action based on AWS Config rules</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Implement metrics, alarms, and filters by using AWS monitoring and logging services<ul class="sub-objectives"><li>Identify, collect, analyze, and export logs (for example, Amazon CloudWatch Logs, CloudWatch Logs Insights, AWS CloudTrail logs)</li><li>Collect metrics and logs by using the CloudWatch agent</li><li>Create CloudWatch alarms</li><li>Create metric filters</li><li>Create CloudWatch dashboards</li><li>Configure notifications (for example, Amazon Simple Notification Service [Amazon SNS], Service Quotas, CloudWatch alarms, AWS Health events)</li></ul></li><li><span class="obj-id">1.2</span>Remediate issues based on monitoring and availability metrics<ul class="sub-objectives"><li>Troubleshoot or take corrective actions based on notifications and alarms</li><li>Configure Amazon EventBridge rules to invoke actions</li><li>Use AWS Systems Manager Automation runbooks to take action based on AWS Config rules</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">

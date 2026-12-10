@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -231,7 +233,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">1.1</span>Fundamentals of Computer Forensics<div class="sub-objectives">Understand the scope of computer forensics; Identify types of cybercrimes; Understand cyber attribution; Understand cybercrime investigation procedures; Understand the role of digital evidence; Understand sources of potential evidence; Understand federal rules of evidence; Understand forensic readiness and business continuity; Understand the incident response process flow; Understand the role of artificial intelligence in computer forensics; Understand forensic automation and orchestration; Understand the roles and responsibilities of a forensic investigator; Understand the code of ethics; Understand the challenges posed by cybercrimes to investigators; Understand ISO standards; Understand computer forensics and legal compliance</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Fundamentals of Computer Forensics<ul class="sub-objectives"><li>Understand the scope of computer forensics</li><li>Identify types of cybercrimes</li><li>Understand cyber attribution</li><li>Understand cybercrime investigation procedures</li><li>Understand the role of digital evidence</li><li>Understand sources of potential evidence</li><li>Understand federal rules of evidence</li><li>Understand forensic readiness and business continuity</li><li>Understand the incident response process flow</li><li>Understand the role of artificial intelligence in computer forensics</li><li>Understand forensic automation and orchestration</li><li>Understand the roles and responsibilities of a forensic investigator</li><li>Understand the code of ethics</li><li>Understand the challenges posed by cybercrimes to investigators</li><li>Understand ISO standards</li><li>Understand computer forensics and legal compliance</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -239,7 +241,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">2.1</span>Forensic Investigation Process and its Importance<div class="sub-objectives">Understand the phases involved in the computer forensics investigation process; Understand first response procedures; Understand the roles of first responders; Understand first response in different situations; Understand how to set up a computer forensics lab; Understand hardware and software requirements for a forensics lab; Understand how to build security content, scripts, tools, or methods to enhance forensic processes; Understand how to document the electronic crime scene; Understand search and seizure procedures; Understand evidence preservation techniques; Understand data acquisition methods; Understand case analysis procedures; Understand reporting procedures; Understand how to testify as an expert witness</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Forensic Investigation Process and its Importance<ul class="sub-objectives"><li>Understand the phases involved in the computer forensics investigation process</li><li>Understand first response procedures</li><li>Understand the roles of first responders</li><li>Understand first response in different situations</li><li>Understand how to set up a computer forensics lab</li><li>Understand hardware and software requirements for a forensics lab</li><li>Understand how to build security content, scripts, tools, or methods to enhance forensic processes</li><li>Understand how to document the electronic crime scene</li><li>Understand search and seizure procedures</li><li>Understand evidence preservation techniques</li><li>Understand data acquisition methods</li><li>Understand case analysis procedures</li><li>Understand reporting procedures</li><li>Understand how to testify as an expert witness</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -247,7 +249,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">3.1</span>Disk Drives and their Characteristics<div class="sub-objectives">Understand hard disk drive characteristics; Understand solid-state drive (SSD) characteristics; Understand disk interfaces; Understand the logical structure of disks; Understand the boot process of Windows, Linux, and macOS operating systems; Understand the file systems of Windows, Linux, and macOS operating systems; Understand file system analysis techniques; Understand storage systems; Understand encoding standards and hex editors; Analyze popular file formats</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Disk Drives and their Characteristics<ul class="sub-objectives"><li>Understand hard disk drive characteristics</li><li>Understand solid-state drive (SSD) characteristics</li><li>Understand disk interfaces</li><li>Understand the logical structure of disks</li><li>Understand the boot process of Windows, Linux, and macOS operating systems</li><li>Understand the file systems of Windows, Linux, and macOS operating systems</li><li>Understand file system analysis techniques</li><li>Understand storage systems</li><li>Understand encoding standards and hex editors</li><li>Analyze popular file formats</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -255,7 +257,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">4.1</span>Data Acquisition<div class="sub-objectives">Understand live acquisition techniques; Understand dead acquisition techniques; Understand data acquisition formats; Understand eDiscovery collection methodologies; Understand eDiscovery tools; Understand how to determine the data acquisition method; Understand how to select data acquisition tools; Understand how to sanitize target media; Understand how to acquire volatile data; Understand how to enable write protection on evidence media; Understand how to acquire non-volatile data; Understand contingency planning; Understand how to validate data acquisition; Understand how to prepare an image for examination; Understand digital forensic imaging tools</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Data Acquisition<ul class="sub-objectives"><li>Understand live acquisition techniques</li><li>Understand dead acquisition techniques</li><li>Understand data acquisition formats</li><li>Understand eDiscovery collection methodologies</li><li>Understand eDiscovery tools</li><li>Understand how to determine the data acquisition method</li><li>Understand how to select data acquisition tools</li><li>Understand how to sanitize target media</li><li>Understand how to acquire volatile data</li><li>Understand how to enable write protection on evidence media</li><li>Understand how to acquire non-volatile data</li><li>Understand contingency planning</li><li>Understand how to validate data acquisition</li><li>Understand how to prepare an image for examination</li><li>Understand digital forensic imaging tools</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -263,7 +265,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">5.1</span>Anti-Forensics Techniques<div class="sub-objectives">Understand the challenges posed by anti-forensics techniques; Understand data/file deletion techniques; Understand recycle bin forensics; Understand file carving techniques; Understand ways to recover evidence from deleted partitions; Understand password cracking/bypassing techniques; Understand steganography, hidden data in file system structures, trail obfuscation, and file extension mismatch; Understand artifact wiping techniques; Understand overwritten data/metadata detection techniques; Understand encryption techniques; Understand program packers and footprint minimizing techniques</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Anti-Forensics Techniques<ul class="sub-objectives"><li>Understand the challenges posed by anti-forensics techniques</li><li>Understand data/file deletion techniques</li><li>Understand recycle bin forensics</li><li>Understand file carving techniques</li><li>Understand ways to recover evidence from deleted partitions</li><li>Understand password cracking/bypassing techniques</li><li>Understand steganography, hidden data in file system structures, trail obfuscation, and file extension mismatch</li><li>Understand artifact wiping techniques</li><li>Understand overwritten data/metadata detection techniques</li><li>Understand encryption techniques</li><li>Understand program packers and footprint minimizing techniques</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -271,7 +273,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">6.1</span>Windows Forensics<div class="sub-objectives">Understand the methodology for Windows forensics; Understand how to collect volatile information; Understand how to collect non-volatile information; Understand how to collect Windows domain information; Understand how to examine compressed files; Understand Windows memory analysis techniques; Understand Windows registry analysis techniques; Understand Electron application analysis techniques; Understand web browser forensics techniques; Understand how to examine Windows files and metadata; Understand ShellBags, LNK files, and Jump Lists; Understand text-based logs and Windows event logs; Understand Windows forensics tools</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">6.1</span>Windows Forensics<ul class="sub-objectives"><li>Understand the methodology for Windows forensics</li><li>Understand how to collect volatile information</li><li>Understand how to collect non-volatile information</li><li>Understand how to collect Windows domain information</li><li>Understand how to examine compressed files</li><li>Understand Windows memory analysis techniques</li><li>Understand Windows registry analysis techniques</li><li>Understand Electron application analysis techniques</li><li>Understand web browser forensics techniques</li><li>Understand how to examine Windows files and metadata</li><li>Understand ShellBags, LNK files, and Jump Lists</li><li>Understand text-based logs and Windows event logs</li><li>Understand Windows forensics tools</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -279,7 +281,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">7.1</span>Linux and Mac Forensics<div class="sub-objectives">Understand how to collect volatile information in Linux; Understand how to collect non-volatile information in Linux; Understand Linux memory forensics techniques; Understand Mac forensics data; Understand Mac log files; Understand Mac directories; Understand Mac memory forensics techniques; Understand APFS analysis techniques; Understand how to parse metadata on Spotlight; Understand Mac forensics tools</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">7.1</span>Linux and Mac Forensics<ul class="sub-objectives"><li>Understand how to collect volatile information in Linux</li><li>Understand how to collect non-volatile information in Linux</li><li>Understand Linux memory forensics techniques</li><li>Understand Mac forensics data</li><li>Understand Mac log files</li><li>Understand Mac directories</li><li>Understand Mac memory forensics techniques</li><li>Understand APFS analysis techniques</li><li>Understand how to parse metadata on Spotlight</li><li>Understand Mac forensics tools</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -287,7 +289,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">8.1</span>Network Forensics<div class="sub-objectives">Understand postmortem and real-time analysis techniques; Understand types of network-based evidence; Understand types of event correlation; Understand event correlation approaches; Understand how to analyze firewall logs; Understand how to analyze IDS logs; Understand how to analyze honeypot logs; Understand how to analyze router logs; Understand how to analyze DHCP logs; Understand how to analyze Cisco switch logs; Understand how to analyze VPN logs; Understand how to analyze DNS server logs; Understand network log analysis tools; Understand how to analyze traffic for network attacks; Understand tools for investigating network traffic; Understand SIEM solutions; Understand how to examine network attacks; Understand types of wireless evidence; Understand wireless network forensics processes; Understand how to detect rogue access points; Understand how to analyze wireless packet captures; Understand how to analyze Wi-Fi spectrum; Understand tools for investigating wireless network traffic</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">8.1</span>Network Forensics<ul class="sub-objectives"><li>Understand postmortem and real-time analysis techniques</li><li>Understand types of network-based evidence</li><li>Understand types of event correlation</li><li>Understand event correlation approaches</li><li>Understand how to analyze firewall logs</li><li>Understand how to analyze IDS logs</li><li>Understand how to analyze honeypot logs</li><li>Understand how to analyze router logs</li><li>Understand how to analyze DHCP logs</li><li>Understand how to analyze Cisco switch logs</li><li>Understand how to analyze VPN logs</li><li>Understand how to analyze DNS server logs</li><li>Understand network log analysis tools</li><li>Understand how to analyze traffic for network attacks</li><li>Understand tools for investigating network traffic</li><li>Understand SIEM solutions</li><li>Understand how to examine network attacks</li><li>Understand types of wireless evidence</li><li>Understand wireless network forensics processes</li><li>Understand how to detect rogue access points</li><li>Understand how to analyze wireless packet captures</li><li>Understand how to analyze Wi-Fi spectrum</li><li>Understand tools for investigating wireless network traffic</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -295,7 +297,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">9.1</span>Malware Forensics<div class="sub-objectives">Understand different ways for malware to enter a system; Understand components of malware; Understand malware forensic artifacts; Understand how to set up a controlled malware analysis lab; Understand malware analysis tools; Understand types of malware analysis; Understand static malware analysis techniques; Understand system behavior analysis techniques; Understand network behavior analysis techniques; Understand ransomware analysis techniques</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">9.1</span>Malware Forensics<ul class="sub-objectives"><li>Understand different ways for malware to enter a system</li><li>Understand components of malware</li><li>Understand malware forensic artifacts</li><li>Understand how to set up a controlled malware analysis lab</li><li>Understand malware analysis tools</li><li>Understand types of malware analysis</li><li>Understand static malware analysis techniques</li><li>Understand system behavior analysis techniques</li><li>Understand network behavior analysis techniques</li><li>Understand ransomware analysis techniques</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -303,7 +305,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">10.1</span>Web Application Forensics<div class="sub-objectives">Understand indicators of a web attack; Understand OWASP Top 10 Application Security Risks (2021); Understand web attack investigation methodology; Understand IIS Web Server Architecture; Understand how to analyze IIS logs; Understand IIS log analysis tools; Understand Apache Web Server Logs; Understand Apache access logs; Understand Apache error logs; Understand Apache log analysis tools; Understand how to investigate cross-site scripting (XSS) attacks; Understand how to investigate SQL injection attacks; Understand how to investigate path/directory traversal attacks; Understand how to investigate command injection attacks; Understand how to investigate XML external entity (XXE) attacks; Understand how to investigate brute-force attacks</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">10.1</span>Web Application Forensics<ul class="sub-objectives"><li>Understand indicators of a web attack</li><li>Understand OWASP Top 10 Application Security Risks (2021)</li><li>Understand web attack investigation methodology</li><li>Understand IIS Web Server Architecture</li><li>Understand how to analyze IIS logs</li><li>Understand IIS log analysis tools</li><li>Understand Apache Web Server Logs</li><li>Understand Apache access logs</li><li>Understand Apache error logs</li><li>Understand Apache log analysis tools</li><li>Understand how to investigate cross-site scripting (XSS) attacks</li><li>Understand how to investigate SQL injection attacks</li><li>Understand how to investigate path/directory traversal attacks</li><li>Understand how to investigate command injection attacks</li><li>Understand how to investigate XML external entity (XXE) attacks</li><li>Understand how to investigate brute-force attacks</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -311,7 +313,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">11.1</span>Dark Web and Dark Web Forensics<div class="sub-objectives">Understand how to work with the Tor Browser; Understand dark web forensics; Understand how to identify Tor Browser artifacts; Understand Tor Browser forensics; Understand memory dump analysis techniques; Understand how to perform forensic analysis of memory dumps to examine email artifacts</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">11.1</span>Dark Web and Dark Web Forensics<ul class="sub-objectives"><li>Understand how to work with the Tor Browser</li><li>Understand dark web forensics</li><li>Understand how to identify Tor Browser artifacts</li><li>Understand Tor Browser forensics</li><li>Understand memory dump analysis techniques</li><li>Understand how to perform forensic analysis of memory dumps to examine email artifacts</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -319,7 +321,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">12.1</span>Cloud Forensics<div class="sub-objectives">Understand types of cloud computing services; Understand separation of responsibilities in the cloud; Understand OWASP Top 10 Cloud Security Risks; Understand uses of cloud forensics; Understand data storage in AWS; Understand logs in AWS; Understand forensic acquisition of Amazon EC2 instances; Understand data storage in Azure; Understand logs in Azure; Understand forensic acquisition of VMs in Azure; Understand data storage in Google Cloud; Understand logs in Google Cloud; Understand forensic acquisition of persistent disk volumes in GCP; Understand how to investigate Google Cloud security incidents; Understand how to investigate Google Cloud container security incidents; Understand how to investigate Google Cloud VM-based security incidents</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">12.1</span>Cloud Forensics<ul class="sub-objectives"><li>Understand types of cloud computing services</li><li>Understand separation of responsibilities in the cloud</li><li>Understand OWASP Top 10 Cloud Security Risks</li><li>Understand uses of cloud forensics</li><li>Understand data storage in AWS</li><li>Understand logs in AWS</li><li>Understand forensic acquisition of Amazon EC2 instances</li><li>Understand data storage in Azure</li><li>Understand logs in Azure</li><li>Understand forensic acquisition of VMs in Azure</li><li>Understand data storage in Google Cloud</li><li>Understand logs in Google Cloud</li><li>Understand forensic acquisition of persistent disk volumes in GCP</li><li>Understand how to investigate Google Cloud security incidents</li><li>Understand how to investigate Google Cloud container security incidents</li><li>Understand how to investigate Google Cloud VM-based security incidents</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -327,7 +329,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">13.1</span>Email Basics<div class="sub-objectives">Understand components involved in email communication; Understand parts of an email message; Understand steps to investigate email crimes; Understand U.S. laws against email crime; Understand social media crimes; Understand how to extract footage from social media platforms; Understand how to track social media user activities; Understand how to construct and analyze social network graphs; Understand social media forensics tools</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">13.1</span>Email Basics<ul class="sub-objectives"><li>Understand components involved in email communication</li><li>Understand parts of an email message</li><li>Understand steps to investigate email crimes</li><li>Understand U.S. laws against email crime</li><li>Understand social media crimes</li><li>Understand how to extract footage from social media platforms</li><li>Understand how to track social media user activities</li><li>Understand how to construct and analyze social network graphs</li><li>Understand social media forensics tools</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -335,7 +337,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">14.1</span>Mobile Device Forensics<div class="sub-objectives">Understand mobile device forensics; Understand OWASP Top 10 Mobile Risks; Understand Android OS architecture; Understand iOS architecture; Understand the mobile forensics process; Understand the Android forensics process; Understand the iOS forensics process; Understand cell site analysis; Understand Android file systems; Understand iOS file systems; Understand how to bypass locked Android devices; Understand how to access root files in Android; Understand how to jailbreak iOS devices; Understand logical acquisition techniques; Understand cloud data acquisition on Android and iOS devices; Understand physical acquisition techniques; Understand JTAG forensics; Understand flasher boxes; Understand static analysis and dynamic analysis of Android package kits (APK); Understand Android log analysis tools; Understand how to collect WhatsApp artifacts from Android devices; Understand how to analyze iOS Safari artifacts; Understand how to analyze iOS keychains; Understand iOS forensic analysis</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">14.1</span>Mobile Device Forensics<ul class="sub-objectives"><li>Understand mobile device forensics</li><li>Understand OWASP Top 10 Mobile Risks</li><li>Understand Android OS architecture</li><li>Understand iOS architecture</li><li>Understand the mobile forensics process</li><li>Understand the Android forensics process</li><li>Understand the iOS forensics process</li><li>Understand cell site analysis</li><li>Understand Android file systems</li><li>Understand iOS file systems</li><li>Understand how to bypass locked Android devices</li><li>Understand how to access root files in Android</li><li>Understand how to jailbreak iOS devices</li><li>Understand logical acquisition techniques</li><li>Understand cloud data acquisition on Android and iOS devices</li><li>Understand physical acquisition techniques</li><li>Understand JTAG forensics</li><li>Understand flasher boxes</li><li>Understand static analysis and dynamic analysis of Android package kits (APK)</li><li>Understand Android log analysis tools</li><li>Understand how to collect WhatsApp artifacts from Android devices</li><li>Understand how to analyze iOS Safari artifacts</li><li>Understand how to analyze iOS keychains</li><li>Understand iOS forensic analysis</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -343,7 +345,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">15.1</span>IoT Concepts<div class="sub-objectives">Understand IoT architecture; Understand IoT security problems; Understand OWASP Top 10 IoT Threats; Understand IoT forensics process; Understand IoT forensics challenges; Understand wearable IoT devices: smartwatches; Understand IoT device forensics: smart speakers—Amazon Echo; Understand hardware-level analysis: JTAG and chip-off forensics; Understand how to extract and analyze data from drones/UAVs; Understand IoT forensics tools</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">15.1</span>IoT Concepts<ul class="sub-objectives"><li>Understand IoT architecture</li><li>Understand IoT security problems</li><li>Understand OWASP Top 10 IoT Threats</li><li>Understand IoT forensics process</li><li>Understand IoT forensics challenges</li><li>Understand wearable IoT devices: smartwatches</li><li>Understand IoT device forensics: smart speakers—Amazon Echo</li><li>Understand hardware-level analysis: JTAG and chip-off forensics</li><li>Understand how to extract and analyze data from drones/UAVs</li><li>Understand IoT forensics tools</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Question Types</span><span class="info-value">Multiple Choice</span></div><div class="info-row"><span class="info-label">Format</span><span class="info-value">Linear</span></div><div class="info-row"><span class="info-label">Online Proctoring</span><span class="info-value">Available</span></div><div class="info-row"><span class="info-label">ID Requirements</span><span class="info-value">One valid, government-issued photo ID with full name and photo. ID must match the name used during registration.</span></div><div class="info-row"><span class="info-label">Renewal</span><span class="info-value">Required -- Earn 120 ECE (EC-Council Continuing Education) credits over 3-year cycle. ECE credits earned through courses, conferences, publications, or EC-Council activities.</span></div><div class="info-row"><span class="info-label">Retake Policy</span><span class="info-value">No official waiting period specified between retakes. Full exam fee required for each retake.</span></div><div class="info-row"><span class="info-label">Languages</span><span class="info-value">English</span></div></div></section>
 <section class="info"><h3>Official Study Resources</h3><div class="resources"><div class="resource-item"><span class="resource-type">online course</span><a href="https://www.eccouncil.org/train-certify/" rel="nofollow">EC-Council Official Courseware</a></div></div></section>

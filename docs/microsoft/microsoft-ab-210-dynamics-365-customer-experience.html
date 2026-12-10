@@ -148,7 +148,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -282,42 +284,42 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">1.0 Configure Dynamics 365 Sales core features for AI</span>
-<span class="domain-weight">18%</span>
+<span class="domain-weight">15-20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:17.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">1.1</span>Configure Sales<div class="sub-objectives">Evaluate prerequisites for deploying Sales; Configure mailboxes; Set up and configure business process flows; Configure the timeline; Evaluate options for importing and exporting data; Examine the Sales security model; Configure Microsoft 365 functionality, including Microsoft Teams, SharePoint, Outlook, and OneDrive</div></li><li><span class="obj-id">1.2</span>Create and manage the product catalog<div class="sub-objectives">Configure products and product families; Create and manage price lists, including currencies</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Configure Sales<ul class="sub-objectives"><li>Evaluate prerequisites for deploying Sales</li><li>Configure mailboxes</li><li>Set up and configure business process flows</li><li>Configure the timeline</li><li>Evaluate options for importing and exporting data</li><li>Examine the Sales security model</li><li>Configure Microsoft 365 functionality, including Microsoft Teams, SharePoint, Outlook, and OneDrive</li></ul></li><li><span class="obj-id">1.2</span>Create and manage the product catalog<ul class="sub-objectives"><li>Configure products and product families</li><li>Create and manage price lists, including currencies</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">2.0 Optimize AI-driven sales</span>
-<span class="domain-weight">22%</span>
+<span class="domain-weight">20-25%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:22.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">2.1</span>Design an AI-first sales strategy<div class="sub-objectives">Augment seller workflows by using Copilot and agents; Design the sales data model in Dataverse; Evaluate options for reporting and visualization; Differentiate features in Sales plans</div></li><li><span class="obj-id">2.2</span>Prepare to deploy agents<div class="sub-objectives">Configure prerequisites for deploying agents; Configure capacity, billing, and credits</div></li><li><span class="obj-id">2.3</span>Configure AI-powered intelligence and insights features<div class="sub-objectives">Configure the Sales accelerator; Configure work assignment and distribution; Set up conversational intelligence; Configure predictive scoring; Set up relationship intelligence; Configure Copilot features, including record summarization; Configure and use forecasts to help improve sales performance; Set up goals and goal metrics</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Design an AI-first sales strategy<ul class="sub-objectives"><li>Augment seller workflows by using Copilot and agents</li><li>Design the sales data model in Dataverse</li><li>Evaluate options for reporting and visualization</li><li>Differentiate features in Sales plans</li></ul></li><li><span class="obj-id">2.2</span>Prepare to deploy agents<ul class="sub-objectives"><li>Configure prerequisites for deploying agents</li><li>Configure capacity, billing, and credits</li></ul></li><li><span class="obj-id">2.3</span>Configure AI-powered intelligence and insights features<ul class="sub-objectives"><li>Configure the Sales accelerator</li><li>Configure work assignment and distribution</li><li>Set up conversational intelligence</li><li>Configure predictive scoring</li><li>Set up relationship intelligence</li><li>Configure Copilot features, including record summarization</li><li>Configure and use forecasts to help improve sales performance</li><li>Set up goals and goal metrics</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">3.0 Qualify and prioritize leads by using AI</span>
-<span class="domain-weight">18%</span>
+<span class="domain-weight">15-20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:17.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">3.1</span>Generate and nurture leads<div class="sub-objectives">Configure the lead and opportunity experience; Fine-tune the predictive scoring model</div></li><li><span class="obj-id">3.2</span>Automate lead qualification by using the Sales Qualification Agent<div class="sub-objectives">Evaluate use cases for Research-only mode configuration versus Research and engage mode configuration; Configure the Sales Qualification Agent; Interpret the actions of the Sales Qualification Agent; Monitor the Sales Qualification Agent</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Generate and nurture leads<ul class="sub-objectives"><li>Configure the lead and opportunity experience</li><li>Fine-tune the predictive scoring model</li></ul></li><li><span class="obj-id">3.2</span>Automate lead qualification by using the Sales Qualification Agent<ul class="sub-objectives"><li>Evaluate use cases for Research-only mode configuration versus Research and engage mode configuration</li><li>Configure the Sales Qualification Agent</li><li>Interpret the actions of the Sales Qualification Agent</li><li>Monitor the Sales Qualification Agent</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">4.0 Develop deals by using intelligent opportunity research</span>
-<span class="domain-weight">28%</span>
+<span class="domain-weight">25-30%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:27.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">4.1</span>Optimize opportunity management<div class="sub-objectives">Coordinate opportunity management with the Sales Close Agent; Add Opportunity Products, and configure pricing; Configure the opportunity pipeline view; Set up and configure the Sales Opportunity Agent</div></li><li><span class="obj-id">4.2</span>Automate deal closing by using the Sales Close Agent<div class="sub-objectives">Set up and configure the Sales Close Agent; Interpret the actions of the Sales Close Agent; Monitor the Sales Close Agent; Collaborate with the Sales Close Agent</div></li><li><span class="obj-id">4.3</span>Gather intelligence on sales deals by using the Sales Research Agent<div class="sub-objectives">Evaluate use cases for the Sales Research Agent; Configure the Sales Research Agent; Analyze sales performance by using research canvas</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Optimize opportunity management<ul class="sub-objectives"><li>Coordinate opportunity management with the Sales Close Agent</li><li>Add Opportunity Products, and configure pricing</li><li>Configure the opportunity pipeline view</li><li>Set up and configure the Sales Opportunity Agent</li></ul></li><li><span class="obj-id">4.2</span>Automate deal closing by using the Sales Close Agent<ul class="sub-objectives"><li>Set up and configure the Sales Close Agent</li><li>Interpret the actions of the Sales Close Agent</li><li>Monitor the Sales Close Agent</li><li>Collaborate with the Sales Close Agent</li></ul></li><li><span class="obj-id">4.3</span>Gather intelligence on sales deals by using the Sales Research Agent<ul class="sub-objectives"><li>Evaluate use cases for the Sales Research Agent</li><li>Configure the Sales Research Agent</li><li>Analyze sales performance by using research canvas</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">5.0 Extend and enhance Sales</span>
-<span class="domain-weight">12%</span>
+<span class="domain-weight">10-15%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">5.1</span>Configure supporting apps and services<div class="sub-objectives">Deploy and configure the Sales mobile app; Set up Teams calling; Configure an SMS channel</div></li><li><span class="obj-id">5.2</span>Expand the sales footprint by using Microsoft Power Platform<div class="sub-objectives">Create Power Automate flows; Embed Power Apps components and controls; Embed Power BI reports</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Configure supporting apps and services<ul class="sub-objectives"><li>Deploy and configure the Sales mobile app</li><li>Set up Teams calling</li><li>Configure an SMS channel</li></ul></li><li><span class="obj-id">5.2</span>Expand the sales footprint by using Microsoft Power Platform<ul class="sub-objectives"><li>Create Power Automate flows</li><li>Embed Power Apps components and controls</li><li>Embed Power BI reports</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Online Proctoring</span><span class="info-value">Available</span></div><div class="info-row"><span class="info-label">Languages</span><span class="info-value">English</span></div></div></section>
 

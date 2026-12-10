@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -231,15 +233,15 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">10-15%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">1.1</span>Design and implement traceability and flow of work<div class="sub-objectives">Design and implement a structure for the flow of work, including
-GitHub Flow; Design and implement a strategy for feedback cycles, including
-notifications and GitHub Issues; Design and implement integration for tracking work, including GitHub
-projects, Azure Boards, and repositories; Design and implement source, bug, and quality traceability</div></li><li><span class="obj-id">1.2</span>Design and implement appropriate metrics and queries for DevOps<div class="sub-objectives">Design and implement a dashboard, including flow of work, such as
-cycle times, time to recovery, and lead time; Design and implement appropriate metrics and queries for project
-planning; Design and implement appropriate metrics and queries for development; Design and implement appropriate metrics and queries for testing; Design and implement appropriate metrics and queries for security; Design and implement appropriate metrics and queries for delivery; Design and implement appropriate metrics and queries for operations</div></li><li><span class="obj-id">1.3</span>Configure collaboration and communication<div class="sub-objectives">Document a project by configuring wikis and process diagrams,
-including Markdown and Mermaid syntax; Configure release documentation, including release notes and API
-documentation; Automate creation of documentation from Git history; Configure integration by using webhooks; Configure integration between Azure Boards and GitHub repositories; Configure integration between GitHub or Azure DevOps and Microsoft
-Teams</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Design and implement traceability and flow of work<ul class="sub-objectives"><li>Design and implement a structure for the flow of work, including
+GitHub Flow</li><li>Design and implement a strategy for feedback cycles, including
+notifications and GitHub Issues</li><li>Design and implement integration for tracking work, including GitHub
+projects, Azure Boards, and repositories</li><li>Design and implement source, bug, and quality traceability</li></ul></li><li><span class="obj-id">1.2</span>Design and implement appropriate metrics and queries for DevOps<ul class="sub-objectives"><li>Design and implement a dashboard, including flow of work, such as
+cycle times, time to recovery, and lead time</li><li>Design and implement appropriate metrics and queries for project
+planning</li><li>Design and implement appropriate metrics and queries for development</li><li>Design and implement appropriate metrics and queries for testing</li><li>Design and implement appropriate metrics and queries for security</li><li>Design and implement appropriate metrics and queries for delivery</li><li>Design and implement appropriate metrics and queries for operations</li></ul></li><li><span class="obj-id">1.3</span>Configure collaboration and communication<ul class="sub-objectives"><li>Document a project by configuring wikis and process diagrams,
+including Markdown and Mermaid syntax</li><li>Configure release documentation, including release notes and API
+documentation</li><li>Automate creation of documentation from Git history</li><li>Configure integration by using webhooks</li><li>Configure integration between Azure Boards and GitHub repositories</li><li>Configure integration between GitHub or Azure DevOps and Microsoft
+Teams</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -247,12 +249,12 @@ Teams</div></li></ul>
 <span class="domain-weight">10-15%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">2.1</span>Design and implement branching strategies for the source code<div class="sub-objectives">Design a branch strategy, including trunk-based, feature branch, and
-release branch; Design and implement a pull request workflow by using branch policies
-and branch protection rules; Implement branch merging restrictions by using branch policies and
-branch protection rules</div></li><li><span class="obj-id">2.2</span>Configure and manage repositories<div class="sub-objectives">Design and implement a strategy for managing large files, including
-Git Large File Storage (LFS) and git-fat; Design a strategy for scaling and optimizing a Git repository,
-including Scalar and cross-repository sharing; Configure permissions in the source control repository; Configure tags to organize the source control repository; Recover specific data by using Git commands; Remove specific data from source control</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Design and implement branching strategies for the source code<ul class="sub-objectives"><li>Design a branch strategy, including trunk-based, feature branch, and
+release branch</li><li>Design and implement a pull request workflow by using branch policies
+and branch protection rules</li><li>Implement branch merging restrictions by using branch policies and
+branch protection rules</li></ul></li><li><span class="obj-id">2.2</span>Configure and manage repositories<ul class="sub-objectives"><li>Design and implement a strategy for managing large files, including
+Git Large File Storage (LFS) and git-fat</li><li>Design a strategy for scaling and optimizing a Git repository,
+including Scalar and cross-repository sharing</li><li>Configure permissions in the source control repository</li><li>Configure tags to organize the source control repository</li><li>Recover specific data by using Git commands</li><li>Remove specific data from source control</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -260,35 +262,35 @@ including Scalar and cross-repository sharing; Configure permissions in the sour
 <span class="domain-weight">50-55%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:52.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">3.1</span>Design and implement a package management strategy<div class="sub-objectives">Recommend package management tools including GitHub Packages and Azure
-Artifacts; Design and implement package feeds and views for local and upstream
-packages; Design and implement a dependency versioning strategy for code assets
+<ul class="objectives"><li><span class="obj-id">3.1</span>Design and implement a package management strategy<ul class="sub-objectives"><li>Recommend package management tools including GitHub Packages and Azure
+Artifacts</li><li>Design and implement package feeds and views for local and upstream
+packages</li><li>Design and implement a dependency versioning strategy for code assets
 and packages, including semantic versioning (SemVer) and date-based
-(CalVer); Design and implement a versioning strategy for pipeline artifacts</div></li><li><span class="obj-id">3.2</span>Design and implement a testing strategy for pipelines<div class="sub-objectives">Design and implement quality and release gates, including security and
-governance; Design a comprehensive testing strategy, including local tests, unit
-tests, integration tests, and load tests; Implement tests in a pipeline, including configuring test tasks,
-configuring test agents, and integration of test results; Implement code coverage analysis</div></li><li><span class="obj-id">3.3</span>Design and implement pipelines<div class="sub-objectives">Select a deployment automation solution, including GitHub Actions and
-Azure Pipelines; Design and implement a GitHub runner or Azure DevOps agent
+(CalVer)</li><li>Design and implement a versioning strategy for pipeline artifacts</li></ul></li><li><span class="obj-id">3.2</span>Design and implement a testing strategy for pipelines<ul class="sub-objectives"><li>Design and implement quality and release gates, including security and
+governance</li><li>Design a comprehensive testing strategy, including local tests, unit
+tests, integration tests, and load tests</li><li>Implement tests in a pipeline, including configuring test tasks,
+configuring test agents, and integration of test results</li><li>Implement code coverage analysis</li></ul></li><li><span class="obj-id">3.3</span>Design and implement pipelines<ul class="sub-objectives"><li>Select a deployment automation solution, including GitHub Actions and
+Azure Pipelines</li><li>Design and implement a GitHub runner or Azure DevOps agent
 infrastructure, including cost, tool selection, licenses,
-connectivity, and maintainability; Design and implement integration between GitHub repositories and Azure
-Pipelines; Develop and implement pipeline trigger rules; Develop pipelines by using YAML; Design and implement a strategy for job execution order, including
-parallelism and multi-stage pipelines; Develop and implement complex pipeline scenarios, such as hybrid
-pipelines, VM templates, and self-hosted runners or agents; Create reusable pipeline elements, including YAML templates, task
-groups, variables, and variable groups; Design and implement checks and approvals by using YAML-based
-environments</div></li><li><span class="obj-id">3.4</span>Design and implement deployments<div class="sub-objectives">Design a deployment strategy, including blue-green, canary, ring,
-progressive exposure, feature flags, and A/B testing; Design a pipeline to ensure that dependency deployments are reliably
-ordered; Plan for minimizing downtime during deployments by using load
-balancing, rolling deployments, and deployment slot usage and swap; Design a hotfix path plan for responding to high-priority code fixes; Design and implement a resiliency strategy for deployment; Implement feature flags by using Azure App Configuration Feature
-Manager; Implement application deployment by using containers, binaries, and
-scripts; Implement a deployment that includes database tasks</div></li><li><span class="obj-id">3.5</span>Design and implement infrastructure as code (IaC)<div class="sub-objectives">Recommend a configuration management technology for application
-infrastructure; Implement a configuration management strategy for application
-infrastructure; Define an IaC strategy, including source control and automation of
-testing and deployment; Design and implement desired state configuration for environments,
+connectivity, and maintainability</li><li>Design and implement integration between GitHub repositories and Azure
+Pipelines</li><li>Develop and implement pipeline trigger rules</li><li>Develop pipelines by using YAML</li><li>Design and implement a strategy for job execution order, including
+parallelism and multi-stage pipelines</li><li>Develop and implement complex pipeline scenarios, such as hybrid
+pipelines, VM templates, and self-hosted runners or agents</li><li>Create reusable pipeline elements, including YAML templates, task
+groups, variables, and variable groups</li><li>Design and implement checks and approvals by using YAML-based
+environments</li></ul></li><li><span class="obj-id">3.4</span>Design and implement deployments<ul class="sub-objectives"><li>Design a deployment strategy, including blue-green, canary, ring,
+progressive exposure, feature flags, and A/B testing</li><li>Design a pipeline to ensure that dependency deployments are reliably
+ordered</li><li>Plan for minimizing downtime during deployments by using load
+balancing, rolling deployments, and deployment slot usage and swap</li><li>Design a hotfix path plan for responding to high-priority code fixes</li><li>Design and implement a resiliency strategy for deployment</li><li>Implement feature flags by using Azure App Configuration Feature
+Manager</li><li>Implement application deployment by using containers, binaries, and
+scripts</li><li>Implement a deployment that includes database tasks</li></ul></li><li><span class="obj-id">3.5</span>Design and implement infrastructure as code (IaC)<ul class="sub-objectives"><li>Recommend a configuration management technology for application
+infrastructure</li><li>Implement a configuration management strategy for application
+infrastructure</li><li>Define an IaC strategy, including source control and automation of
+testing and deployment</li><li>Design and implement desired state configuration for environments,
 including Azure Automation State Configuration, Azure Resource
-Manager, Bicep, and Azure Machine Configuration; Design and implement Azure Deployment Environments for on-demand
-self-deployment</div></li><li><span class="obj-id">3.6</span>Maintain pipelines<div class="sub-objectives">Monitor pipeline health, including failure rate, duration, and flaky
-tests; Optimize a pipeline for cost, time, performance, and reliability; Optimize pipeline concurrency for performance and cost; Design and implement a retention strategy for pipeline artifacts and
-dependencies; Migrate a pipeline from classic to YAML in Azure Pipelines</div></li></ul>
+Manager, Bicep, and Azure Machine Configuration</li><li>Design and implement Azure Deployment Environments for on-demand
+self-deployment</li></ul></li><li><span class="obj-id">3.6</span>Maintain pipelines<ul class="sub-objectives"><li>Monitor pipeline health, including failure rate, duration, and flaky
+tests</li><li>Optimize a pipeline for cost, time, performance, and reliability</li><li>Optimize pipeline concurrency for performance and cost</li><li>Design and implement a retention strategy for pipeline artifacts and
+dependencies</li><li>Migrate a pipeline from classic to YAML in Azure Pipelines</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -296,19 +298,19 @@ dependencies; Migrate a pipeline from classic to YAML in Azure Pipelines</div></
 <span class="domain-weight">10-15%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">4.1</span>Design and implement authentication and authorization methods<div class="sub-objectives">Choose between Microsoft Entra service principals and managed
-identities for Azure resources (system-assigned and user-assigned); Implement and manage GitHub authentication, including GitHub Apps,
-GITHUB_TOKEN, and personal access tokens; Implement and manage Azure DevOps service connections and personal
-access tokens; Design and implement permissions and roles in GitHub; Design and implement permissions and security groups in Azure DevOps; Recommend appropriate access levels, including stakeholder access in
-Azure DevOps and outside collaborator access in GitHub; Configure projects and teams in Azure DevOps</div></li><li><span class="obj-id">4.2</span>Design and implement a strategy for managing sensitive information in automation<div class="sub-objectives">Implement and manage secrets, keys, and certificates by using Azure
-Key Vault; Implement and manage secrets and secretless authentication (for
+<ul class="objectives"><li><span class="obj-id">4.1</span>Design and implement authentication and authorization methods<ul class="sub-objectives"><li>Choose between Microsoft Entra service principals and managed
+identities for Azure resources (system-assigned and user-assigned)</li><li>Implement and manage GitHub authentication, including GitHub Apps,
+GITHUB_TOKEN, and personal access tokens</li><li>Implement and manage Azure DevOps service connections and personal
+access tokens</li><li>Design and implement permissions and roles in GitHub</li><li>Design and implement permissions and security groups in Azure DevOps</li><li>Recommend appropriate access levels, including stakeholder access in
+Azure DevOps and outside collaborator access in GitHub</li><li>Configure projects and teams in Azure DevOps</li></ul></li><li><span class="obj-id">4.2</span>Design and implement a strategy for managing sensitive information in automation<ul class="sub-objectives"><li>Implement and manage secrets, keys, and certificates by using Azure
+Key Vault</li><li>Implement and manage secrets and secretless authentication (for
 example, workload identity federation/OpenID Connect) in GitHub
-Actions and Azure Pipelines; Design and implement a strategy for managing sensitive files during
-deployment, including Azure Pipelines secure files; Design pipelines to prevent leakage of sensitive information</div></li><li><span class="obj-id">4.3</span>Automate security and compliance scanning<div class="sub-objectives">Design a strategy for security and compliance scanning, including
-dependency, code, secret, and licensing scanning; Configure Microsoft Defender for Cloud DevOps Security; Configure GitHub Advanced Security for GitHub and GitHub Advanced
-Security for Azure DevOps; Integrate GitHub Advanced Security with Microsoft Defender for Cloud; Automate container scanning, including scanning container images and
-configuring an action to run CodeQL analysis in a container; Automate analysis of vulnerabilities of open-source components by
-using Dependabot alerts</div></li></ul>
+Actions and Azure Pipelines</li><li>Design and implement a strategy for managing sensitive files during
+deployment, including Azure Pipelines secure files</li><li>Design pipelines to prevent leakage of sensitive information</li></ul></li><li><span class="obj-id">4.3</span>Automate security and compliance scanning<ul class="sub-objectives"><li>Design a strategy for security and compliance scanning, including
+dependency, code, secret, and licensing scanning</li><li>Configure Microsoft Defender for Cloud DevOps Security</li><li>Configure GitHub Advanced Security for GitHub and GitHub Advanced
+Security for Azure DevOps</li><li>Integrate GitHub Advanced Security with Microsoft Defender for Cloud</li><li>Automate container scanning, including scanning container images and
+configuring an action to run CodeQL analysis in a container</li><li>Automate analysis of vulnerabilities of open-source components by
+using Dependabot alerts</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -316,14 +318,14 @@ using Dependabot alerts</div></li></ul>
 <span class="domain-weight">5-10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:7.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">5.1</span>Configure monitoring for a DevOps environment<div class="sub-objectives">Configure Azure Monitor and Azure Monitor Logs to integrate with
-DevOps tools; Configure collection of telemetry by using Azure Monitor Application
+<ul class="objectives"><li><span class="obj-id">5.1</span>Configure monitoring for a DevOps environment<ul class="sub-objectives"><li>Configure Azure Monitor and Azure Monitor Logs to integrate with
+DevOps tools</li><li>Configure collection of telemetry by using Azure Monitor Application
 Insights, Azure VM Insights, Azure Container Insights, Azure Monitor
-for Storage, and Azure Monitor for Networks; Configure monitoring in GitHub, including enabling insights and
-creating and configuring charts; Configure alerts for events in GitHub Actions and Azure Pipelines</div></li><li><span class="obj-id">5.2</span>Analyze metrics from instrumentation<div class="sub-objectives">Inspect infrastructure performance indicators, including CPU, memory,
-disk, and network; Analyze metrics by using collected telemetry, including usage and
-application performance; Inspect distributed tracing by using Azure Monitor Application
-Insights; Interrogate logs using basic Kusto Query Language (KQL) queries</div></li></ul>
+for Storage, and Azure Monitor for Networks</li><li>Configure monitoring in GitHub, including enabling insights and
+creating and configuring charts</li><li>Configure alerts for events in GitHub Actions and Azure Pipelines</li></ul></li><li><span class="obj-id">5.2</span>Analyze metrics from instrumentation<ul class="sub-objectives"><li>Inspect infrastructure performance indicators, including CPU, memory,
+disk, and network</li><li>Analyze metrics by using collected telemetry, including usage and
+application performance</li><li>Inspect distributed tracing by using Azure Monitor Application
+Insights</li><li>Interrogate logs using basic Kusto Query Language (KQL) queries</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Online Proctoring</span><span class="info-value">Available</span></div><div class="info-row"><span class="info-label">Renewal</span><span class="info-value">Required -- Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.</span></div><div class="info-row"><span class="info-label">Prerequisites</span><span class="info-value">Experience administering and developing in Azure, with strong skills in GitHub and Azure DevOps solutions (recommended)</span></div><div class="info-row"><span class="info-label">Retake Policy</span><span class="info-value">After the first failure, wait 24 hours. Wait 14 days between later attempts. At most five attempts in the 12 months starting with the first attempt; after five failures, wait until that period ends. Retake fees apply. See Microsoft&#x27;s policy for exceptions.</span></div></div></section>
 <section class="info"><h3>Official Study Resources</h3><div class="resources"><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/credentials/certifications/exams/az-400#two-ways-to-prepare" rel="nofollow">Choose from self-paced learning paths and modules or take an instructor-led course</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/devops/" rel="nofollow">DevOps resource center</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/azure/devops/?view=azure-devops" rel="nofollow">Azure DevOps documentation</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/azure/devops/boards/" rel="nofollow">Azure Boards</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/azure/key-vault/general/about-keys-secrets-certificates" rel="nofollow">Azure Key Vault Keys, Secrets, and Certificates Overview</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/" rel="nofollow">Azure Monitor</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/azure/devops/pipelines/" rel="nofollow">Azure Pipelines</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/azure/devops/repos/" rel="nofollow">Azure Repos</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/azure/developer/github/integrate-azure-devops" rel="nofollow">Work with Azure DevOps and GitHub</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/answers/products/" rel="nofollow">Microsoft Q&amp;A | Microsoft Docs</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/shows/exam-readiness-zone/" rel="nofollow">Exam Readiness Zone</a></div><div class="resource-item"><span class="resource-type">official documentation</span><a href="https://learn.microsoft.com/en-us/shows/browse" rel="nofollow">Microsoft Learn Shows</a></div></div></section><section class="info"><h2>Source review and study planning</h2><p>Source checked 2026-09-04. Objectives effective 2026-07-27.</p><p>Official-source reconciliation with automated hierarchy checks; not an endorsement by Microsoft.</p><ul><li>Reconciled domain ranges and objective hierarchy against the dated official guide; local objective numbers are navigation aids.</li><li>Corrected first and subsequent retake waiting periods; removed the unsupported score threshold.</li><li>Removed unsupported fixed question count, duration, price, language list and testing rules. Consult the official exam page for booking details; the audience profile describes recommended experience, not mandatory prerequisites.</li></ul><p><a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400">Official objectives</a> | <a href="https://learn.microsoft.com/en-us/credentials/support/retake-policy">Official retake policy</a></p><h3>Plan against this version</h3><ul><li><a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400#change-log">Check the official revision history before planning study</a>: Compare the effective date with your exam language and appointment. Use changed objectives to revisit earlier preparation.</li><li><a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400#study-resources">Use the guide&#x27;s learning and documentation map</a>: For each objective, record a task you can perform and the official reference used. Prioritize gaps; the published ranges are not predicted question counts.</li><li><a href="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400#skills-at-a-glance">Atlas study exercise: Review a delivery pipeline</a>: Sketch the path from a source change to production. Mark artifact handling, secrets, approvals and feedback. Explain one failure at each stage and the signal that would reveal it; map gaps to the pipeline and instrumentation objectives. This is a study aid, not an official exam question or a prediction of your result.</li></ul></section>

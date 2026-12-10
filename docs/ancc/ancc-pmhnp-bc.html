@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -231,7 +233,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">22%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:22.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id"></span>Knowledge<div class="sub-objectives">Advanced pathophysiology; Advanced pharmacology (e.g., contraindications, interactions, adverse effects); Advanced psychopharmacology (e.g., pharmacokinetics, pharmacodynamics, extrapyramidal symptoms [EPS], neuroleptic malignant syndrome [NMS]); Neurodevelopment; Neuroanatomy; Neurophysiology; Psychopharmacogenomics (e.g., gene-drug interactions, heritability)</div></li><li><span class="obj-id"></span>Skill<div class="sub-objectives">Advanced physical assessment</div></li></ul>
+<ul class="objectives"><li><span class="obj-id"></span>Knowledge<ul class="sub-objectives"><li>Advanced pathophysiology</li><li>Advanced pharmacology (e.g., contraindications, interactions, adverse effects)</li><li>Advanced psychopharmacology (e.g., pharmacokinetics, pharmacodynamics, extrapyramidal symptoms [EPS], neuroleptic malignant syndrome [NMS])</li><li>Neurodevelopment</li><li>Neuroanatomy</li><li>Neurophysiology</li><li>Psychopharmacogenomics (e.g., gene-drug interactions, heritability)</li></ul></li><li><span class="obj-id"></span>Skill<ul class="sub-objectives"><li>Advanced physical assessment</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -239,7 +241,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">27%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:27.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id"></span>Skill<div class="sub-objectives">Clinical interviewing (e.g., open-ended questions, nonverbal communication, motivational interviewing); Health promotion and disease prevention (e.g., models, strategies); Mental health screening tool selection and interpretation (e.g., PHQ-9, GAD-7, Vanderbilt ADHD); Mental status exam; Psychiatric emergency management (e.g., suicidal ideation, homicidal ideation); Psychoeducation (e.g., presentation method, topic selection); Recovery and resilience promotion; Risk assessment; Substance use screening tool selection and interpretation (e.g., Alcohol Use Disorders Identification Test [AUDIT], Drug Abuse Screening Test [DAST], Clinical Institute Withdrawal Assessment Alcohol Scale [CIWA], Clinical Opiate Withdrawal Scale [COWS])</div></li></ul>
+<ul class="objectives"><li><span class="obj-id"></span>Skill<ul class="sub-objectives"><li>Clinical interviewing (e.g., open-ended questions, nonverbal communication, motivational interviewing)</li><li>Health promotion and disease prevention (e.g., models, strategies)</li><li>Mental health screening tool selection and interpretation (e.g., PHQ-9, GAD-7, Vanderbilt ADHD)</li><li>Mental status exam</li><li>Psychiatric emergency management (e.g., suicidal ideation, homicidal ideation)</li><li>Psychoeducation (e.g., presentation method, topic selection)</li><li>Recovery and resilience promotion</li><li>Risk assessment</li><li>Substance use screening tool selection and interpretation (e.g., Alcohol Use Disorders Identification Test [AUDIT], Drug Abuse Screening Test [DAST], Clinical Institute Withdrawal Assessment Alcohol Scale [CIWA], Clinical Opiate Withdrawal Scale [COWS])</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -247,7 +249,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">22%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:22.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id"></span>Knowledge<div class="sub-objectives">DSM-5-TR diagnostic criteria; Complementary and alternative treatments</div></li><li><span class="obj-id"></span>Skill<div class="sub-objectives">Diagnostic and laboratory test selection and interpretation; Diagnosis (including differentials); Evidence-based practice (e.g., medication dosing, off-label use, psychotherapy selection); Psychopharmacotherapeutic management (e.g., selection, monitoring); Pharmacotherapeutic management (e.g., selection, monitoring)</div></li></ul>
+<ul class="objectives"><li><span class="obj-id"></span>Knowledge<ul class="sub-objectives"><li>DSM-5-TR diagnostic criteria</li><li>Complementary and alternative treatments</li></ul></li><li><span class="obj-id"></span>Skill<ul class="sub-objectives"><li>Diagnostic and laboratory test selection and interpretation</li><li>Diagnosis (including differentials)</li><li>Evidence-based practice (e.g., medication dosing, off-label use, psychotherapy selection)</li><li>Psychopharmacotherapeutic management (e.g., selection, monitoring)</li><li>Pharmacotherapeutic management (e.g., selection, monitoring)</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -255,7 +257,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">11%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:11.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id"></span>Knowledge<div class="sub-objectives">Psychotherapy principles (e.g., cognitive behavioral therapy, humanistic, interpersonal, behavioral); Change theories (e.g., Transtheoretical Model, Lewin&#x27;s Change Theory); Developmental theories; Family theories (e.g., structural, narrative)</div></li><li><span class="obj-id"></span>Skill<div class="sub-objectives">Therapeutic alliance development and management (e.g., empathy, boundaries, psychotherapy facilitation, trauma-informed approach)</div></li></ul>
+<ul class="objectives"><li><span class="obj-id"></span>Knowledge<ul class="sub-objectives"><li>Psychotherapy principles (e.g., cognitive behavioral therapy, humanistic, interpersonal, behavioral)</li><li>Change theories (e.g., Transtheoretical Model, Lewin&#x27;s Change Theory)</li><li>Developmental theories</li><li>Family theories (e.g., structural, narrative)</li></ul></li><li><span class="obj-id"></span>Skill<ul class="sub-objectives"><li>Therapeutic alliance development and management (e.g., empathy, boundaries, psychotherapy facilitation, trauma-informed approach)</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -263,7 +265,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">17%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:17.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id"></span>Knowledge<div class="sub-objectives">Patient&#x27;s Bill of Rights (e.g., informed consent, treatment options); Scope of confidentiality (e.g., release of information, duty to warn); ANA Scope and Standards of Practice: Psychiatric-Mental Health Nursing</div></li><li><span class="obj-id"></span>Skill<div class="sub-objectives">Cultural and spiritual competence (e.g., differences in belief systems, existentialism, social determinants of mental health, risk factors, barriers); Equity, diversity, and inclusion (e.g., specific populations, sexual orientation, gender identity); Ethics in clinical decision making (e.g., involuntary treatment, least restrictive care, decision making capacity, bioethical principles); Patient advocacy (e.g., educational accommodations, disabilities accommodations, FMLA)</div></li></ul>
+<ul class="objectives"><li><span class="obj-id"></span>Knowledge<ul class="sub-objectives"><li>Patient&#x27;s Bill of Rights (e.g., informed consent, treatment options)</li><li>Scope of confidentiality (e.g., release of information, duty to warn)</li><li>ANA Scope and Standards of Practice: Psychiatric-Mental Health Nursing</li></ul></li><li><span class="obj-id"></span>Skill<ul class="sub-objectives"><li>Cultural and spiritual competence (e.g., differences in belief systems, existentialism, social determinants of mental health, risk factors, barriers)</li><li>Equity, diversity, and inclusion (e.g., specific populations, sexual orientation, gender identity)</li><li>Ethics in clinical decision making (e.g., involuntary treatment, least restrictive care, decision making capacity, bioethical principles)</li><li>Patient advocacy (e.g., educational accommodations, disabilities accommodations, FMLA)</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Question Types</span><span class="info-value">multiple-choice</span></div><div class="info-row"><span class="info-label">Format</span><span class="info-value">computer-based test</span></div><div class="info-row"><span class="info-label">Online Proctoring</span><span class="info-value">Not available</span></div><div class="info-row"><span class="info-label">ID Requirements</span><span class="info-value">Your identiﬁcation must be valid (unexpired) and contain both your signature and a recent (no 
 more than 10 years old) photograph. All identiﬁcation must be in English and signed in 

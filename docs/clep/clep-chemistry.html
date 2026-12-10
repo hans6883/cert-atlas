@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -231,7 +233,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:20.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">1.1</span>Atomic theory and atomic structure<div class="sub-objectives">Evidence for the atomic theory; Atomic number and mass number; isotopes and mass spectroscopy; Electron energy levels: atomic spectra and atomic orbitals; Periodic relationships; Nuclear chemistry</div></li><li><span class="obj-id">1.2</span>Chemical bonding<div class="sub-objectives">Binding forces; Types of bonds; Polarity of bonds and electronegativities; VSEPR theory and Lewis electron-dot diagrams; Hybridization of orbitals; Geometry of molecules; Resonance; Sigma and pi bonds; Dipole moments of molecules; Relation of properties to structure</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Atomic theory and atomic structure<ul class="sub-objectives"><li>Evidence for the atomic theory</li><li>Atomic number and mass number; isotopes and mass spectroscopy</li><li>Electron energy levels: atomic spectra and atomic orbitals</li><li>Periodic relationships</li><li>Nuclear chemistry</li></ul></li><li><span class="obj-id">1.2</span>Chemical bonding<ul class="sub-objectives"><li>Binding forces</li><li>Types of bonds</li><li>Polarity of bonds and electronegativities</li><li>VSEPR theory and Lewis electron-dot diagrams</li><li>Hybridization of orbitals</li><li>Geometry of molecules</li><li>Resonance</li><li>Sigma and pi bonds</li><li>Dipole moments of molecules</li><li>Relation of properties to structure</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -239,7 +241,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">19%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:19.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">2.1</span>Gases<div class="sub-objectives">Laws of ideal gases; The mole concept; Kinetic-molecular theory; Interpretation of ideal gas laws; Deviations from ideal gas laws</div></li><li><span class="obj-id">2.2</span>Liquids and solids<div class="sub-objectives">Liquids and solids from the kinetic-molecular viewpoint; Phase diagrams; Changes of state and critical phenomena</div></li><li><span class="obj-id">2.3</span>Solutions<div class="sub-objectives">Types of solutions and factors affecting solubility; Methods of expressing concentration; Colligative properties</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Gases<ul class="sub-objectives"><li>Laws of ideal gases</li><li>The mole concept</li><li>Kinetic-molecular theory</li><li>Interpretation of ideal gas laws</li><li>Deviations from ideal gas laws</li></ul></li><li><span class="obj-id">2.2</span>Liquids and solids<ul class="sub-objectives"><li>Liquids and solids from the kinetic-molecular viewpoint</li><li>Phase diagrams</li><li>Changes of state and critical phenomena</li></ul></li><li><span class="obj-id">2.3</span>Solutions<ul class="sub-objectives"><li>Types of solutions and factors affecting solubility</li><li>Methods of expressing concentration</li><li>Colligative properties</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -247,7 +249,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">12%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">3.1</span>Acid-base reactions<div class="sub-objectives">Concepts of Arrhenius, Brønsted-Lowry, and Lewis; Amphoterism</div></li><li><span class="obj-id">3.2</span>Reactions involving coordination complexes</li><li><span class="obj-id">3.3</span>Precipitation reactions</li><li><span class="obj-id">3.4</span>Oxidation-reduction reactions<div class="sub-objectives">Oxidation number; The role of the electron in oxidation-reduction; Electrochemistry; Standard half-cell potentials</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Acid-base reactions<ul class="sub-objectives"><li>Concepts of Arrhenius, Brønsted-Lowry, and Lewis</li><li>Amphoterism</li></ul></li><li><span class="obj-id">3.2</span>Reactions involving coordination complexes</li><li><span class="obj-id">3.3</span>Precipitation reactions</li><li><span class="obj-id">3.4</span>Oxidation-reduction reactions<ul class="sub-objectives"><li>Oxidation number</li><li>The role of the electron in oxidation-reduction</li><li>Electrochemistry</li><li>Standard half-cell potentials</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -255,7 +257,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:10.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">4.1</span>Ionic and molecular species<div class="sub-objectives">Net-ionic equations; Stoichiometry; Balancing of equations</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Ionic and molecular species<ul class="sub-objectives"><li>Net-ionic equations</li><li>Stoichiometry</li><li>Balancing of equations</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -263,7 +265,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">7%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:7.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">5.1</span>Concept of dynamic equilibrium<div class="sub-objectives">LeChâtelier&#x27;s principle; Equilibrium constants; Equilibrium constants for gaseous reactions; Equilibrium constants for reactions in solutions; Solubility product constants</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Concept of dynamic equilibrium<ul class="sub-objectives"><li>LeChâtelier&#x27;s principle</li><li>Equilibrium constants</li><li>Equilibrium constants for gaseous reactions</li><li>Equilibrium constants for reactions in solutions</li><li>Solubility product constants</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -271,7 +273,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">4%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:4.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">6.1</span>Concept of rate of reaction<div class="sub-objectives">Order of reaction and rate constant; Effect of temperature change on rates; Activation energy and the role of catalysts; Rate-determining step and reaction mechanism</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">6.1</span>Concept of rate of reaction<ul class="sub-objectives"><li>Order of reaction and rate constant</li><li>Effect of temperature change on rates</li><li>Activation energy and the role of catalysts</li><li>Rate-determining step and reaction mechanism</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -279,7 +281,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">5%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:5.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">7.1</span>State functions<div class="sub-objectives">First law; Heat of formation; Heat of reaction; Second law; Free energy of formation; Free energy of reaction; Relationship of change in free energy to equilibrium constants and electrode potentials</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">7.1</span>State functions<ul class="sub-objectives"><li>First law</li><li>Heat of formation</li><li>Heat of reaction</li><li>Second law</li><li>Free energy of formation</li><li>Free energy of reaction</li><li>Relationship of change in free energy to equilibrium constants and electrode potentials</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -287,7 +289,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">14%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:14.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">8.1</span>Chemical reactivity and products<div class="sub-objectives">Relationships in the periodic table; Chemistry of the main groups and transition elements; Organic chemistry</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">8.1</span>Chemical reactivity and products<ul class="sub-objectives"><li>Relationships in the periodic table</li><li>Chemistry of the main groups and transition elements</li><li>Organic chemistry</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -295,7 +297,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">9%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:9.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">9.1</span>Laboratory experiments<div class="sub-objectives">Equipment used; Observations made; Calculations performed; Interpretation of the results</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">9.1</span>Laboratory experiments<ul class="sub-objectives"><li>Equipment used</li><li>Observations made</li><li>Calculations performed</li><li>Interpretation of the results</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Question Types</span><span class="info-value">multiple_choice</span></div><div class="info-row"><span class="info-label">Format</span><span class="info-value">Multiple-choice (computer-based)</span></div><div class="info-row"><span class="info-label">Prerequisites</span><span class="info-value">Completion of a one-year general chemistry course</span></div><div class="info-row"><span class="info-label">Retake Policy</span><span class="info-value">Each institution reserves the right to set its own credit-granting policy.</span></div><div class="info-row"><span class="info-label">Languages</span><span class="info-value">English</span></div></div></section>
 <section class="info"><h3>Official Study Resources</h3><div class="resources"><div class="resource-item"><span class="resource-type">official study guide</span>CLEP Chemistry Examination Guide ($10)</div></div></section>

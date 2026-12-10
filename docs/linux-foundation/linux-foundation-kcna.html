@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -231,7 +233,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">44%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:44.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">Kubernetes Core Concepts</span>Kubernetes Core Concepts<div class="sub-objectives">Administration; Scheduling; Containerization; Container Orchestration</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">Kubernetes Core Concepts</span>Kubernetes Core Concepts<ul class="sub-objectives"><li>Administration</li><li>Scheduling</li><li>Containerization</li><li>Container Orchestration</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -239,7 +241,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">28%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:28.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">Security</span>Security<div class="sub-objectives">Troubleshooting; Storage</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">Security</span>Security<ul class="sub-objectives"><li>Troubleshooting</li><li>Storage</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -247,7 +249,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">16%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:16.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">Application Delivery</span>Application Delivery<div class="sub-objectives">Debugging; Cloud Native Architecture</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">Application Delivery</span>Application Delivery<ul class="sub-objectives"><li>Debugging</li><li>Cloud Native Architecture</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -255,7 +257,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">12%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">Cloud Native Ecosystem and Principles</span>Cloud Native Ecosystem and Principles<div class="sub-objectives">Cloud Native Community and Collaboration</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">Cloud Native Ecosystem and Principles</span>Cloud Native Ecosystem and Principles<ul class="sub-objectives"><li>Cloud Native Community and Collaboration</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Question Types</span><span class="info-value">Performance-Based (hands-on tasks in live Kubernetes/Linux environment)</span></div><div class="info-row"><span class="info-label">Format</span><span class="info-value">Performance-Based / Practical</span></div><div class="info-row"><span class="info-label">Online Proctoring</span><span class="info-value">Available</span></div><div class="info-row"><span class="info-label">ID Requirements</span><span class="info-value">One valid, government-issued photo ID. Name must match registration. Must show ID to proctor via webcam.</span></div><div class="info-row"><span class="info-label">Renewal</span><span class="info-value">Required -- Retake the exam before the certification expires.</span></div><div class="info-row"><span class="info-label">Retake Policy</span><span class="info-value">One free retake included with exam registration. No waiting period between attempts. After 2 attempts, full repurchase required.</span></div><div class="info-row"><span class="info-label">Languages</span><span class="info-value">English</span></div></div></section>
 <section class="info"><h3>Official Study Resources</h3><div class="resources"><div class="resource-item"><span class="resource-type">online course</span><a href="https://training.linuxfoundation.org/" rel="nofollow">Linux Foundation Training</a></div></div></section>

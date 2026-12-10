@@ -148,7 +148,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -281,7 +283,7 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">1.0 Survival Models for Contingent Cash Flows</span>
-<span class="domain-weight">15%</span>
+<span class="domain-weight">10-20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:15.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id">1.1</span>Understand and explain features of typical mortality curves and heterogeneities in mortality.</li><li><span class="obj-id">1.2</span>Apply Markov multiple state models to state-contingent life and long-term health insurance benefits, and Continuing Care Retirement Communities (CCRCs).</li><li><span class="obj-id">1.3</span>Understand and critique the assumptions underlying Markov multiple state models for long-term insurance benefits.</li><li><span class="obj-id">1.4</span>Derive and apply Kolmogorov’s forward equations for continuous time Markov multiple state models.</li><li><span class="obj-id">1.5</span>Calculate state-dependent probabilities for continuous time Markov models.</li><li><span class="obj-id">1.6</span>Apply the Chapman-Kolmogorov equations to calculate discrete time transition probabilities in the Markov model.</li><li><span class="obj-id">1.7</span>Construct and deconstruct multiple decrement tables using the associated single decrement models and appropriate fractional age assumptions.</li><li><span class="obj-id">1.8</span>Calculate maximum likelihood estimates of transition intensities and probabilities for multiple state and multiple decrement models, assuming piecewise constant transition intensities.</li><li><span class="obj-id">1.9</span>Calculate approximate confidence intervals for the estimators in Topic 1(h), using asymptotic properties of the maximum likelihood estimators.</li></ul>
@@ -289,7 +291,7 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">2.0 Premium and Policy Valuation for Long-Term State-Dependent Coverages</span>
-<span class="domain-weight">16%</span>
+<span class="domain-weight">12-20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:16.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id">2.1</span>Define and interpret state-dependent insurance and annuity present value random variables and identify and calculate their expected values.</li><li><span class="obj-id">2.2</span>Derive and apply two-term and three-term Woolhouse approximations for calculating expected present values of state-dependent cash flows.</li><li><span class="obj-id">2.3</span>Calculate premiums for state-dependent life insurance, long-term health insurance, and CCRCs using the equivalence principle.</li><li><span class="obj-id">2.4</span>Calculate policy values for state-dependent life insurance, long-term health insurance, and CCRCs.</li><li><span class="obj-id">2.5</span>Identify and apply Thiele’s differential equation in a single life or multiple state setting.</li></ul>
@@ -297,7 +299,7 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">3.0 Joint Life Insurance and Annuities</span>
-<span class="domain-weight">12%</span>
+<span class="domain-weight">8-16%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id">3.1</span>Understand how joint-life mortality can be modelled using (i) a time-to-status-failure random variable, and (ii) a multiple state model.</li><li><span class="obj-id">3.2</span>Understand the implications of independence or dependence of future lifetimes in both versions of the joint life model from 3(a). Identify sources of dependence and understand how they are accommodated in the models.</li><li><span class="obj-id">3.3</span>Calculate premiums for insurance and annuities on joint lives using the equivalence principle.</li><li><span class="obj-id">3.4</span>Calculate policy values for insurance and annuities on joint lives.</li></ul>
@@ -305,7 +307,7 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">4.0 Profit Analysis</span>
-<span class="domain-weight">15%</span>
+<span class="domain-weight">10-20%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:15.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id">4.1</span>Calculate and interpret expected profit and actual profit.</li><li><span class="obj-id">4.2</span>Analyze and interpret gains by source.</li><li><span class="obj-id">4.3</span>Calculate and interpret profit signature, profit vector, net present value, internal rate of return, profit margin, and discounted payback period for long-term life and health insurance, and annuity contracts.</li><li><span class="obj-id">4.4</span>Calculate premiums for long-term life and health insurance and annuity contracts based on a specified profit objective.</li><li><span class="obj-id">4.5</span>Calculate reserves for long-term life and health insurance and annuity contracts using profit testing.</li></ul>
@@ -313,7 +315,7 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">5.0 Pension Plans and Retirement Benefits</span>
-<span class="domain-weight">14%</span>
+<span class="domain-weight">10-18%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:14.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id">5.1</span>Calculate replacement ratios for Defined Contribution (DC), and Defined Benefit (DB) plans, including final average salary (FAS), career average earnings (CAE), and career average revalued earnings (CARE) plans.</li><li><span class="obj-id">5.2</span>Calculate the required contribution rate to meet a target replacement ratio for a DC plan participant, using a deterministic approach.</li><li><span class="obj-id">5.3</span>Identify, interpret, and apply service table and salary scale functions for pension plan valuation.</li><li><span class="obj-id">5.4</span>For a DB plan, calculate and interpret accrued benefits, including benefits on early exit from the plan.</li><li><span class="obj-id">5.5</span>For a DB plan, calculate and interpret the actuarial accrued liability and the normal cost for benefits payable on age retirement or early exit using the projected unit credit (PUC) and traditional unit credit (TUC) valuation methods.</li></ul>
@@ -321,7 +323,7 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">6.0 Universal Life Insurance</span>
-<span class="domain-weight">14%</span>
+<span class="domain-weight">10-18%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:14.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id">6.1</span>Understand the cashflows and calculate account values and benefits under Type A and Type B Universal Life policies.</li><li><span class="obj-id">6.2</span>Calculate reserves for no-lapse guarantees.</li><li><span class="obj-id">6.3</span>Use deterministic profit testing to calculate premiums or reserves, and assess emerging surplus for Universal Life insurance, including profit signature, profit vector, net present value, internal rate of return, profit margin, and discounted payback periods, under best estimate or stress test assum</li></ul>
@@ -329,7 +331,7 @@ details.faq-item p { margin: 0 0 14px; }
 <div class="domain">
 <div class="domain-header">
 <span class="domain-name">7.0 Embedded Options in Life Insurance and Annuity Products</span>
-<span class="domain-weight">14%</span>
+<span class="domain-weight">10-18%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:14.0%"></div></div>
 <ul class="objectives"><li><span class="obj-id">7.1</span>Define and calculate payoffs under each of the following options embedded in insurance and annuity contracts: Guaranteed minimum death benefit; Guaranteed minimum maturity benefit; Guaranteed minimum income benefit; Guaranteed minimum withdrawal benefit.</li><li><span class="obj-id">7.2</span>Value the following options embedded in insurance and annuity contracts, using the Black-Scholes model: Guaranteed minimum death benefit; Guaranteed minimum accumulation/maturity benefit.</li><li><span class="obj-id">7.3</span>Construct a replicating portfolio for the options in 7(b) using delta-hedging.</li><li><span class="obj-id">7.4</span>Understand and evaluate the costs associated with discrete-time rebalancing.</li><li><span class="obj-id">7.5</span>Use deterministic profit testing to assess emerging surplus for equity-linked life insurance cash flows, including profit signature, profit vector, net present value, internal rate of return, profit margin, and discounted payback periods, under best estimate or stress test assumptions.</li></ul>

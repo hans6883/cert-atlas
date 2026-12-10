@@ -148,7 +148,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -289,7 +291,7 @@ details.faq-item p { margin: 0 0 14px; }
 <span class="domain-weight">10%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:10.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">1.1</span>Configure the Customer Insights - Journeys app<div class="sub-objectives">Configure forms, including adding columns to forms and changing form layouts; Configure views, including adding columns to views; Configure the model-driven app; Create and configure columns in tables; Configure organization settings; Configure domain authentication; Configure SMS providers, including Microsoft Azure Communication Services; Configure marketing settings; Configure form matching strategies; Configure compliance profiles; Configure brand profiles; Configure UTM tracking; Configure audiences; Configure frequency capping</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Configure the Customer Insights - Journeys app<ul class="sub-objectives"><li>Configure forms, including adding columns to forms and changing form layouts</li><li>Configure views, including adding columns to views</li><li>Configure the model-driven app</li><li>Create and configure columns in tables</li><li>Configure organization settings</li><li>Configure domain authentication</li><li>Configure SMS providers, including Microsoft Azure Communication Services</li><li>Configure marketing settings</li><li>Configure form matching strategies</li><li>Configure compliance profiles</li><li>Configure brand profiles</li><li>Configure UTM tracking</li><li>Configure audiences</li><li>Configure frequency capping</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -297,7 +299,7 @@ details.faq-item p { margin: 0 0 14px; }
 <span class="domain-weight">18%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:17.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">2.1</span>Create and manage segments<div class="sub-objectives">Create segments by using Copilot Query Assist; Combine segments by using union, exclude, or intersect logic; Create a segment within a customer journey; Describe table relationships; Describe Customer Insights - Data tables</div></li><li><span class="obj-id">2.2</span>Manage preference centers<div class="sub-objectives">Create and manage preference centers; Describe how consent is managed and enforced for email and text messages; Configure opt-in and double opt-in; Describe consent purposes and topics; Import consent records; Describe multi-brand preference centers</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Create and manage segments<ul class="sub-objectives"><li>Create segments by using Copilot Query Assist</li><li>Combine segments by using union, exclude, or intersect logic</li><li>Create a segment within a customer journey</li><li>Describe table relationships</li><li>Describe Customer Insights - Data tables</li></ul></li><li><span class="obj-id">2.2</span>Manage preference centers<ul class="sub-objectives"><li>Create and manage preference centers</li><li>Describe how consent is managed and enforced for email and text messages</li><li>Configure opt-in and double opt-in</li><li>Describe consent purposes and topics</li><li>Import consent records</li><li>Describe multi-brand preference centers</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -305,7 +307,7 @@ details.faq-item p { margin: 0 0 14px; }
 <span class="domain-weight">3%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:3.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">3.1</span>Manage leads<div class="sub-objectives">Create leads; Manage the leads lifecycle; Create and manage lead scoring models</div></li><li><span class="obj-id">3.2</span>Create and manage accounts and contacts<div class="sub-objectives">Create and manage accounts; Create and manage contacts; Create and manage activities and activity templates</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Manage leads<ul class="sub-objectives"><li>Create leads</li><li>Manage the leads lifecycle</li><li>Create and manage lead scoring models</li></ul></li><li><span class="obj-id">3.2</span>Create and manage accounts and contacts<ul class="sub-objectives"><li>Create and manage accounts</li><li>Create and manage contacts</li><li>Create and manage activities and activity templates</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -313,7 +315,7 @@ details.faq-item p { margin: 0 0 14px; }
 <span class="domain-weight">28%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:27.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">4.1</span>Create marketing emails<div class="sub-objectives">Create a marketing email; Describe the HTML editor feature in a marketing email; Create and use reusable content blocks; Define mandatory fields for email; Add dynamic content to email; Add conditional content to email; Validate email content for compliance by using the Accessibility Checker; Check spam scores for email content by using Spam checker; Personalize email content; Describe the content ideas copilot; Use specialized links; Include iCalendar files and documents from the asset library</div></li><li><span class="obj-id">4.2</span>Distribute marketing emails<div class="sub-objectives">Define message requirements; Validate and publish email messages; Send emails without building a journey; Prevent duplicate sends</div></li><li><span class="obj-id">4.3</span>Create and manage other channels<div class="sub-objectives">Create outbound text messages; Add SMS keywords to a text message; Personalize text messages; Manage SMS keywords; Configure push notifications; Include Customer Voice surveys in messages; Create and manage forms; Manage form templates; Create and manage forms; Embed forms in external websites; Implement form capture for externally managed forms; Review form submissions; Describe form hosting options; Describe use cases for extending forms by using JavaScript; Configure form validation rules</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Create marketing emails<ul class="sub-objectives"><li>Create a marketing email</li><li>Describe the HTML editor feature in a marketing email</li><li>Create and use reusable content blocks</li><li>Define mandatory fields for email</li><li>Add dynamic content to email</li><li>Add conditional content to email</li><li>Validate email content for compliance by using the Accessibility Checker</li><li>Check spam scores for email content by using Spam checker</li><li>Personalize email content</li><li>Describe the content ideas copilot</li><li>Use specialized links</li><li>Include iCalendar files and documents from the asset library</li></ul></li><li><span class="obj-id">4.2</span>Distribute marketing emails<ul class="sub-objectives"><li>Define message requirements</li><li>Validate and publish email messages</li><li>Send emails without building a journey</li><li>Prevent duplicate sends</li></ul></li><li><span class="obj-id">4.3</span>Create and manage other channels<ul class="sub-objectives"><li>Create outbound text messages</li><li>Add SMS keywords to a text message</li><li>Personalize text messages</li><li>Manage SMS keywords</li><li>Configure push notifications</li><li>Include Customer Voice surveys in messages</li><li>Create and manage forms</li><li>Manage form templates</li><li>Create and manage forms</li><li>Embed forms in external websites</li><li>Implement form capture for externally managed forms</li><li>Review form submissions</li><li>Describe form hosting options</li><li>Describe use cases for extending forms by using JavaScript</li><li>Configure form validation rules</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -321,7 +323,7 @@ details.faq-item p { margin: 0 0 14px; }
 <span class="domain-weight">22%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:22.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">5.1</span>Configure journey orchestration<div class="sub-objectives">Create a journey by using a segment; Configure a journey by using a trigger; Configure A/B testing and review test results; Configure a business goal and measure progress; Add journey reminders; Define journey exit conditions; Add channel optimization to a journey; Manage journey triggers; Describe trigger types; Describe custom triggers; Create a trigger for a Dataverse record change; Use a custom trigger to run a Power Automate flow; Use conditions in triggers; Move custom triggers between environments; Explore insights and analytics; Analyze marketing outcomes; Track campaigns by using UTM codes</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Configure journey orchestration<ul class="sub-objectives"><li>Create a journey by using a segment</li><li>Configure a journey by using a trigger</li><li>Configure A/B testing and review test results</li><li>Configure a business goal and measure progress</li><li>Add journey reminders</li><li>Define journey exit conditions</li><li>Add channel optimization to a journey</li><li>Manage journey triggers</li><li>Describe trigger types</li><li>Describe custom triggers</li><li>Create a trigger for a Dataverse record change</li><li>Use a custom trigger to run a Power Automate flow</li><li>Use conditions in triggers</li><li>Move custom triggers between environments</li><li>Explore insights and analytics</li><li>Analyze marketing outcomes</li><li>Track campaigns by using UTM codes</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -329,7 +331,7 @@ details.faq-item p { margin: 0 0 14px; }
 <span class="domain-weight">12%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:12.5%"></div></div>
-<ul class="objectives"><li><span class="obj-id">6.1</span>Create and configure events and webinars<div class="sub-objectives">Create an event; Configure an event as a Microsoft Teams webinar; Configure an event as a Microsoft Teams Live event; Configure event agenda, including sessions and tracks; Manage speakers and event team members; Create and manage event forms; Manage events; Manage event registrations, including attendee check-in and cancellations; Manage registration, waitlists, and attendees; Configure event capacity and passes; Describe the event management dashboard and event analytics</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">6.1</span>Create and configure events and webinars<ul class="sub-objectives"><li>Create an event</li><li>Configure an event as a Microsoft Teams webinar</li><li>Configure an event as a Microsoft Teams Live event</li><li>Configure event agenda, including sessions and tracks</li><li>Manage speakers and event team members</li><li>Create and manage event forms</li><li>Manage events</li><li>Manage event registrations, including attendee check-in and cancellations</li><li>Manage registration, waitlists, and attendees</li><li>Configure event capacity and passes</li><li>Describe the event management dashboard and event analytics</li></ul></li></ul>
 </div></section>
 
 

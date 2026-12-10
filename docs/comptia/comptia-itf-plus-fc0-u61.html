@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -237,7 +239,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">13%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:13.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">1.1</span>Computing basics<div class="sub-objectives">input, processing, output, and storage fundamentals</div></li><li><span class="obj-id">1.2</span>Notational systems<div class="sub-objectives">binary, hexadecimal, decimal, and octal systems</div></li><li><span class="obj-id">1.3</span>Units of measure<div class="sub-objectives">storage (bit, byte, KB, GB, TB), speed (MHz, GHz), and throughput (bps, Mbps, Gbps)</div></li><li><span class="obj-id">1.4</span>Troubleshooting methodology<div class="sub-objectives">identifying problems, testing theories, implementing solutions, and documenting findings</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Computing basics<ul class="sub-objectives"><li>input, processing, output, and storage fundamentals</li></ul></li><li><span class="obj-id">1.2</span>Notational systems<ul class="sub-objectives"><li>binary, hexadecimal, decimal, and octal systems</li></ul></li><li><span class="obj-id">1.3</span>Units of measure<ul class="sub-objectives"><li>storage (bit, byte, KB, GB, TB), speed (MHz, GHz), and throughput (bps, Mbps, Gbps)</li></ul></li><li><span class="obj-id">1.4</span>Troubleshooting methodology<ul class="sub-objectives"><li>identifying problems, testing theories, implementing solutions, and documenting findings</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -245,7 +247,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">24%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:24.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">2.1</span>Computing devices<div class="sub-objectives">smartphones, tablets, laptops, servers, IoT devices, and gaming consoles</div></li><li><span class="obj-id">2.2</span>Internal components<div class="sub-objectives">motherboard, CPU, RAM, storage (HDD, SSD, NVMe), NIC, and GPU</div></li><li><span class="obj-id">2.3</span>Storage types<div class="sub-objectives">volatile vs. non-volatile, local, network, and cloud storage</div></li><li><span class="obj-id">2.4</span>Peripheral setup<div class="sub-objectives">printers, scanners, monitors, and driver installation</div></li><li><span class="obj-id">2.5</span>Device interfaces<div class="sub-objectives">USB, HDMI, Ethernet, Bluetooth, and NFC</div></li><li><span class="obj-id">2.6</span>Virtualization and cloud<div class="sub-objectives">hypervisors, SaaS, PaaS, IaaS, hybrid, and on-premises models</div></li><li><span class="obj-id">2.7</span>Networking basics<div class="sub-objectives">LAN vs. WAN, IP/MAC addresses, routers, switches, and firewalls</div></li><li><span class="obj-id">2.8</span>Wireless networks<div class="sub-objectives">802.11 standards, speed, and interference considerations</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>Computing devices<ul class="sub-objectives"><li>smartphones, tablets, laptops, servers, IoT devices, and gaming consoles</li></ul></li><li><span class="obj-id">2.2</span>Internal components<ul class="sub-objectives"><li>motherboard, CPU, RAM, storage (HDD, SSD, NVMe), NIC, and GPU</li></ul></li><li><span class="obj-id">2.3</span>Storage types<ul class="sub-objectives"><li>volatile vs. non-volatile, local, network, and cloud storage</li></ul></li><li><span class="obj-id">2.4</span>Peripheral setup<ul class="sub-objectives"><li>printers, scanners, monitors, and driver installation</li></ul></li><li><span class="obj-id">2.5</span>Device interfaces<ul class="sub-objectives"><li>USB, HDMI, Ethernet, Bluetooth, and NFC</li></ul></li><li><span class="obj-id">2.6</span>Virtualization and cloud<ul class="sub-objectives"><li>hypervisors, SaaS, PaaS, IaaS, hybrid, and on-premises models</li></ul></li><li><span class="obj-id">2.7</span>Networking basics<ul class="sub-objectives"><li>LAN vs. WAN, IP/MAC addresses, routers, switches, and firewalls</li></ul></li><li><span class="obj-id">2.8</span>Wireless networks<ul class="sub-objectives"><li>802.11 standards, speed, and interference considerations</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -253,7 +255,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">18%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:18.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">3.1</span>Operating systems<div class="sub-objectives">mobile, desktop, server, embedded systems</div></li><li><span class="obj-id">3.2</span>OS components<div class="sub-objectives">file systems (NTFS, FAT32), interfaces (GUI, command line), utilities, and drivers</div></li><li><span class="obj-id">3.3</span>Software types<div class="sub-objectives">productivity tools, collaboration apps, web browsers, and remote support</div></li><li><span class="obj-id">3.4</span>Web browser features<div class="sub-objectives">private browsing, add-ons, password management, and cache clearing</div></li><li><span class="obj-id">3.5</span>Artificial intelligence<div class="sub-objectives">chatbots, assistants, and generative AI for content and predictions</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Operating systems<ul class="sub-objectives"><li>mobile, desktop, server, embedded systems</li></ul></li><li><span class="obj-id">3.2</span>OS components<ul class="sub-objectives"><li>file systems (NTFS, FAT32), interfaces (GUI, command line), utilities, and drivers</li></ul></li><li><span class="obj-id">3.3</span>Software types<ul class="sub-objectives"><li>productivity tools, collaboration apps, web browsers, and remote support</li></ul></li><li><span class="obj-id">3.4</span>Web browser features<ul class="sub-objectives"><li>private browsing, add-ons, password management, and cache clearing</li></ul></li><li><span class="obj-id">3.5</span>Artificial intelligence<ul class="sub-objectives"><li>chatbots, assistants, and generative AI for content and predictions</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -261,7 +263,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">13%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:13.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">4.1</span>Programming languages<div class="sub-objectives">interpreted, compiled, scripting, markup, and assembly</div></li><li><span class="obj-id">4.2</span>Data types<div class="sub-objectives">char, strings, numbers (integers, floats), and Boolean</div></li><li><span class="obj-id">4.3</span>Programming concepts<div class="sub-objectives">variables, constants, arrays, functions, and objects</div></li><li><span class="obj-id">4.4</span>Organizational techniques<div class="sub-objectives">pseudocode, flowcharts, object-oriented methods, branching, looping</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Programming languages<ul class="sub-objectives"><li>interpreted, compiled, scripting, markup, and assembly</li></ul></li><li><span class="obj-id">4.2</span>Data types<ul class="sub-objectives"><li>char, strings, numbers (integers, floats), and Boolean</li></ul></li><li><span class="obj-id">4.3</span>Programming concepts<ul class="sub-objectives"><li>variables, constants, arrays, functions, and objects</li></ul></li><li><span class="obj-id">4.4</span>Organizational techniques<ul class="sub-objectives"><li>pseudocode, flowcharts, object-oriented methods, branching, looping</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -269,7 +271,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">13%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:13.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">5.1</span>Value of data<div class="sub-objectives">data-driven decisions, reporting, and monetization</div></li><li><span class="obj-id">5.2</span>Database concepts<div class="sub-objectives">relational vs. non-relational, tables, rows, fields, primary/foreign keys</div></li><li><span class="obj-id">5.3</span>Database use<div class="sub-objectives">queries, reports, scalability, cloud vs. local storage</div></li><li><span class="obj-id">5.4</span>Backup concepts<div class="sub-objectives">file and system backups, local vs. cloud storage</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Value of data<ul class="sub-objectives"><li>data-driven decisions, reporting, and monetization</li></ul></li><li><span class="obj-id">5.2</span>Database concepts<ul class="sub-objectives"><li>relational vs. non-relational, tables, rows, fields, primary/foreign keys</li></ul></li><li><span class="obj-id">5.3</span>Database use<ul class="sub-objectives"><li>queries, reports, scalability, cloud vs. local storage</li></ul></li><li><span class="obj-id">5.4</span>Backup concepts<ul class="sub-objectives"><li>file and system backups, local vs. cloud storage</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -277,7 +279,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight">19%</span>
 </div>
 <div class="domain-bar"><div class="domain-bar-fill" style="width:19.0%"></div></div>
-<ul class="objectives"><li><span class="obj-id">6.1</span>Security concepts<div class="sub-objectives">confidentiality, integrity, availability, authentication, and authorization</div></li><li><span class="obj-id">6.2</span>Device security<div class="sub-objectives">anti-malware, firewalls, patching, physical security, safe browsing</div></li><li><span class="obj-id">6.3</span>Password practices<div class="sub-objectives">length, complexity, privacy, reuse, and password managers</div></li><li><span class="obj-id">6.4</span>Encryption<div class="sub-objectives">data at rest, data in transit, HTTPS, VPNs, mobile devices</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">6.1</span>Security concepts<ul class="sub-objectives"><li>confidentiality, integrity, availability, authentication, and authorization</li></ul></li><li><span class="obj-id">6.2</span>Device security<ul class="sub-objectives"><li>anti-malware, firewalls, patching, physical security, safe browsing</li></ul></li><li><span class="obj-id">6.3</span>Password practices<ul class="sub-objectives"><li>length, complexity, privacy, reuse, and password managers</li></ul></li><li><span class="obj-id">6.4</span>Encryption<ul class="sub-objectives"><li>data at rest, data in transit, HTTPS, VPNs, mobile devices</li></ul></li></ul>
 </div></section>
 
 

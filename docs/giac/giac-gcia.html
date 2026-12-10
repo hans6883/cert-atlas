@@ -147,7 +147,9 @@ section.domains h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px so
 .objectives { list-style: none; padding-left: 0; }
 .objectives li { padding: 4px 0 4px 16px; font-size: 14px; border-left: 2px solid var(--border); margin-bottom: 4px; }
 .obj-id { color: var(--text-muted); font-weight: 600; margin-right: 6px; font-size: 13px; }
-.sub-objectives { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+.sub-objectives { font-size: 13px; color: var(--text-muted); margin: 4px 0 2px; padding-left: 18px; list-style: disc; }
+.objectives .sub-objectives li { border-left: none; padding: 1px 0; margin: 0; font-size: 13px; }
+.sub-children { padding-left: 18px; list-style: circle; margin: 1px 0; }
 
 section.info { margin: 32px 0; }
 section.info h3 { font-size: 20px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
@@ -231,7 +233,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">1.1</span>Application Protocols<div class="sub-objectives">Demonstrate knowledge and skill relating to application layer protocol dissection and analysis.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">1.1</span>Application Protocols<ul class="sub-objectives"><li>Demonstrate knowledge and skill relating to application layer protocol dissection and analysis.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -239,7 +241,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">2.1</span>IDS Fundamentals and Network Architecture<div class="sub-objectives">Demonstrate knowledge of fundamental IDS concepts, such as network architecture options and benefits/weaknesses of common IDS systems.</div></li><li><span class="obj-id">2.2</span>Intrusion Detection System Rules<div class="sub-objectives">Create effective IDS rules to detect varied types of malicious activity.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">2.1</span>IDS Fundamentals and Network Architecture<ul class="sub-objectives"><li>Demonstrate knowledge of fundamental IDS concepts, such as network architecture options and benefits/weaknesses of common IDS systems.</li></ul></li><li><span class="obj-id">2.2</span>Intrusion Detection System Rules<ul class="sub-objectives"><li>Create effective IDS rules to detect varied types of malicious activity.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -247,7 +249,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">3.1</span>Network Forensics and Traffic Analysis<div class="sub-objectives">Demonstrate competence in analyzing data from multiple sources (e.g., full packet capture, netflow, log files) to identify normal and malicious behaviors.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">3.1</span>Network Forensics and Traffic Analysis<ul class="sub-objectives"><li>Demonstrate competence in analyzing data from multiple sources (e.g., full packet capture, netflow, log files) to identify normal and malicious behaviors.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -255,7 +257,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">4.1</span>Concepts of TCP/IP and the Link Layer<div class="sub-objectives">Demonstrate understanding of the TCP/IP communications model and link layer operations.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">4.1</span>Concepts of TCP/IP and the Link Layer<ul class="sub-objectives"><li>Demonstrate understanding of the TCP/IP communications model and link layer operations.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -263,7 +265,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">5.1</span>Fragmentation<div class="sub-objectives">Demonstrate understanding of how fragmentation works, and how to identify fragmentation and fragmentation-based attacks in packet captures.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">5.1</span>Fragmentation<ul class="sub-objectives"><li>Demonstrate understanding of how fragmentation works, and how to identify fragmentation and fragmentation-based attacks in packet captures.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -271,7 +273,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">6.1</span>IP Headers<div class="sub-objectives">Demonstrate the ability to dissect IP packet headers and analyze them for normal and anomalous values that may point to security issues.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">6.1</span>IP Headers<ul class="sub-objectives"><li>Demonstrate the ability to dissect IP packet headers and analyze them for normal and anomalous values that may point to security issues.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -279,7 +281,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">7.1</span>IPv6<div class="sub-objectives">Demonstrate knowledge of IPv6 and how it differs from IPv4.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">7.1</span>IPv6<ul class="sub-objectives"><li>Demonstrate knowledge of IPv6 and how it differs from IPv4.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -287,7 +289,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">8.1</span>Packet Engineering<div class="sub-objectives">Demonstrate knowledge relating to packet crafting and manipulation.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">8.1</span>Packet Engineering<ul class="sub-objectives"><li>Demonstrate knowledge relating to packet crafting and manipulation.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -295,7 +297,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">9.1</span>SiLK and Other Traffic Analysis Tools<div class="sub-objectives">Demonstrate an understanding of SiLK and other tools to perform network traffic and flow analysis.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">9.1</span>SiLK and Other Traffic Analysis Tools<ul class="sub-objectives"><li>Demonstrate an understanding of SiLK and other tools to perform network traffic and flow analysis.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -303,7 +305,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">10.1</span>TCP<div class="sub-objectives">Demonstrate understanding of the TCP protocol and the ability to discern between typical and anomalous behavior.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">10.1</span>TCP<ul class="sub-objectives"><li>Demonstrate understanding of the TCP protocol and the ability to discern between typical and anomalous behavior.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -311,7 +313,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">11.1</span>Tcpdump Filters<div class="sub-objectives">Demonstrate ability to craft tcpdump filters that match on given criteria.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">11.1</span>Tcpdump Filters<ul class="sub-objectives"><li>Demonstrate ability to craft tcpdump filters that match on given criteria.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -319,7 +321,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">12.1</span>UDP and ICMP<div class="sub-objectives">Demonstrate understanding of the UDP and ICMP protocols and the ability to discern between typical and anomalous behavior.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">12.1</span>UDP and ICMP<ul class="sub-objectives"><li>Demonstrate understanding of the UDP and ICMP protocols and the ability to discern between typical and anomalous behavior.</li></ul></li></ul>
 </div>
 <div class="domain">
 <div class="domain-header">
@@ -327,7 +329,7 @@ footer a { color: var(--text-muted); }
 <span class="domain-weight weight-na">Weight not published</span>
 </div>
 
-<ul class="objectives"><li><span class="obj-id">13.1</span>Wireshark Fundamentals<div class="sub-objectives">Demonstrate ability to use Wireshark to analyze typical and malicious network traffic.</div></li></ul>
+<ul class="objectives"><li><span class="obj-id">13.1</span>Wireshark Fundamentals<ul class="sub-objectives"><li>Demonstrate ability to use Wireshark to analyze typical and malicious network traffic.</li></ul></li></ul>
 </div></section>
 <section class="info"><h3>Exam Details</h3><div class="info-grid"><div class="info-row"><span class="info-label">Question Types</span><span class="info-value">performance-based</span></div><div class="info-row"><span class="info-label">Format</span><span class="info-value">Multiple Choice</span></div><div class="info-row"><span class="info-label">Online Proctoring</span><span class="info-value">Available</span></div><div class="info-row"><span class="info-label">ID Requirements</span><span class="info-value">Government-issued photo ID required. ID must match the name on the exam registration. Acceptable forms include passport, driver&#x27;s license, or national ID card.</span></div><div class="info-row"><span class="info-label">Renewal</span><span class="info-value">Required -- Certifications are valid for 4 years. Renewal requires 36 CPE (Continuing Professional Education) credits earned over the 4-year period, plus a $429 renewal fee. Alternatively, candidates may retake the current exam to renew.</span></div><div class="info-row"><span class="info-label">Prerequisites</span><span class="info-value">Hands-on experience in intrusion detection, network monitoring, traffic analysis, and intrusion detection systems.</span></div><div class="info-row"><span class="info-label">Retake Policy</span><span class="info-value">Two free practice tests are included with each exam registration. Candidates have a 4-month window to take the exam after registration. Retake fees apply after the first failed attempt. Contact GIAC for specific retake waiting periods.</span></div><div class="info-row"><span class="info-label">Languages</span><span class="info-value">English</span></div></div></section>
 <section class="info"><h3>Official Study Resources</h3><div class="resources"><div class="resource-item"><span class="resource-type">online course</span><a href="https://www.sans.org/courses/" rel="nofollow">SANS Institute Training Courses</a></div><div class="resource-item"><span class="resource-type">practice exam</span><a href="https://www.giac.org/" rel="nofollow">GIAC Practice Tests (included with registration)</a> (free)</div></div></section>
