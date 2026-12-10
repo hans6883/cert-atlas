@@ -37,12 +37,17 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": "Requires a good knowledge of Python. It is better taken after an introductory deep learning course, such as fast.ai’s Practical Deep Learning for Coders or one of the programs developed by DeepLearning.AI.",
+  "target_audience": "Individuals interested in large language models (LLMs) and natural language processing (NLP) using Hugging Face libraries",
+  "recommended_experience": "Good knowledge of Python and an introductory deep learning course",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
-      "description": "Requires a good knowledge of Python. It is better taken after an introductory deep learning course, such as fast.ai’s Practical Deep Learning for Coders or one of the programs developed by DeepLearning.AI.",
+      "description": "Good knowledge of Python",
+      "is_required": true
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Introductory deep learning course (e.g., fast.ai’s Practical Deep Learning for Coders or DeepLearning.AI programs)",
       "is_required": true
     }
   ],
@@ -54,48 +59,176 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Transformer Architecture and Attention",
+      "id": "1.0",
+      "name": "Understanding NLP and LLMs",
       "weight_percent": null,
       "weight_min": null,
       "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "1.1",
+          "title": "Distinguish between NLP and LLMs",
+          "sub_objectives": [
+            "Define NLP and its applications",
+            "Define LLMs and their applications"
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Understand the evolution of NLP to LLMs",
+          "sub_objectives": [
+            "Explain the differences between NLP and LLMs",
+            "Describe the impact of LLMs on the field of NLP"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Using the Transformers Library",
+      "id": "2.0",
+      "name": "Introduction to the 🤗 Transformers Library",
       "weight_percent": null,
       "weight_min": null,
       "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "2.1",
+          "title": "Use the pipeline() function for NLP tasks",
+          "sub_objectives": [
+            "Implement text generation using the pipeline() function",
+            "Implement text classification using the pipeline() function"
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Understand the Transformer architecture",
+          "sub_objectives": [
+            "Explain the components of the Transformer architecture",
+            "Describe the attention mechanism"
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Distinguish between encoder, decoder, and encoder-decoder architectures",
+          "sub_objectives": [
+            "Explain the use cases for encoder-only models",
+            "Explain the use cases for decoder-only models",
+            "Explain the use cases for encoder-decoder models"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Fine-tuning and Transfer Learning",
+      "id": "3.0",
+      "name": "Basics of 🤗 Datasets and 🤗 Tokenizers",
       "weight_percent": null,
       "weight_min": null,
       "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "3.1",
+          "title": "Use 🤗 Datasets for data loading and processing",
+          "sub_objectives": [
+            "Load datasets from the Hugging Face Hub",
+            "Process datasets using 🤗 Datasets"
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "Use 🤗 Tokenizers for text tokenization",
+          "sub_objectives": [
+            "Tokenize text using 🤗 Tokenizers",
+            "Understand different tokenization strategies"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Datasets, Tokenizers, and Evaluation",
+      "id": "4.0",
+      "name": "Classic NLP Tasks and LLM Techniques",
       "weight_percent": null,
       "weight_min": null,
       "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "4.1",
+          "title": "Tackle common NLP tasks",
+          "sub_objectives": [
+            "Implement sentiment analysis",
+            "Implement named entity recognition",
+            "Implement machine translation"
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Apply LLM techniques",
+          "sub_objectives": [
+            "Fine-tune LLMs on specific tasks",
+            "Use LLMs for text generation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.0",
+      "name": "Building and Sharing Demos on the 🤗 Hub",
+      "weight_percent": null,
+      "weight_min": null,
+      "weight_max": null,
+      "objectives": [
+        {
+          "id": "5.1",
+          "title": "Build and share demos on the 🤗 Hub",
+          "sub_objectives": [
+            "Create a demo using 🤗 Transformers",
+            "Share the demo on the 🤗 Hub"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.0",
+      "name": "Advanced LLM Topics",
+      "weight_percent": null,
+      "weight_min": null,
+      "weight_max": null,
+      "objectives": [
+        {
+          "id": "6.1",
+          "title": "Fine-tune LLMs for specific tasks",
+          "sub_objectives": [
+            "Understand the process of fine-tuning LLMs",
+            "Implement fine-tuning using 🤗 Transformers"
+          ]
+        },
+        {
+          "id": "6.2",
+          "title": "Curate high-quality datasets",
+          "sub_objectives": [
+            "Identify high-quality datasets for LLM training",
+            "Process datasets for LLM training"
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "Build reasoning models",
+          "sub_objectives": [
+            "Understand the principles of reasoning models",
+            "Implement reasoning models using LLMs"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://huggingface.co/learn/nlp-course",
   "official_study_resources": [
     {
-      "resource_type": "online_course",
+      "resource_type": "official_study_guide",
       "title": "The Hugging Face Course",
       "url": "https://huggingface.co/course",
       "provider": "Hugging Face",
       "is_official": true,
       "price_usd": null,
-      "notes": "The course is released under the permissive Apache 2 license."
+      "notes": "Completely free and without ads."
     }
   ],
   "aliases": [
