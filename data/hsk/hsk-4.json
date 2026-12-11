@@ -4,8 +4,8 @@
   "exam_code": null,
   "certifying_body": "HSK",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.chinesetest.cn/gosyllabus.do",
+  "version": "新汉语水平考试（HSK）",
+  "source_url": "https://www.chinesetest.cn/userfiles/file/dagang/HSK4.pdf",
   "passing_score": 180,
   "passing_score_scale": null,
   "total_questions": 100,
@@ -15,31 +15,32 @@
   "exam_price_usd": 50.0,
   "exam_price_notes": "~$50–65 USD; varies by country and test centre",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.chinesetest.cn",
   "testing_centers": [
     {
-      "provider": "Confucius Institutes and Authorised HSK Test Centres (worldwide)",
-      "scheduling_url": "https://www.chinesetest.cn/",
+      "provider": "test centers worldwide",
+      "scheduling_url": null,
       "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Valid government-issued photo ID required (passport recommended for international candidates). Registration name must exactly match the ID presented on test day.",
-  "exam_rules": "Available in both paper-based (PBT) and internet-based (IBT) formats. No dictionaries, notes, or electronic devices permitted during the written exam. HSKK is computer-based with audio recording; candidates speak into a microphone. Candidates must arrive at least 15 minutes before the scheduled start time.",
+  "id_requirements": "Candidates are required to prepare valid registration documents in advance, which include a passport or original resident identity card. Candidates registering at test centers outside their home country must use a passport for registration, while those registering at test centers in their home country may use either a passport or an original resident identity card.",
+  "exam_rules": "Candidates must arrive at the test center 30 minutes before the exam start time indicated on the admission ticket.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [
-    "Mandarin Chinese (Simplified Characters)"
+    "汉语"
   ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "HSK 3 or equivalent; ~600 vocabulary items; ability to discuss a wide range of topics",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "掌握1200 个常用词语",
+      "is_required": false,
+      "source_url": "https://www.chinesetest.cn/userfiles/file/dagang/HSK4.pdf"
     }
   ],
   "retake_policy": {
@@ -50,25 +51,31 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Listening Comprehension (听力)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "听力",
+      "question_count": 45,
+      "objectives": [],
+      "weight_percent": 45.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Reading Comprehension (阅读)",
-      "weight_percent": 34.0,
-      "objectives": []
+      "id": "",
+      "name": "阅读",
+      "question_count": 40,
+      "objectives": [],
+      "weight_percent": 40.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Writing (书写)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "书写",
+      "question_count": 15,
+      "objectives": [],
+      "weight_percent": 15.0,
+      "weight_basis": "question_count"
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.chinesetest.cn/userfiles/file/dagang/HSK4.pdf",
   "official_study_resources": [
     {
       "resource_type": "syllabus",

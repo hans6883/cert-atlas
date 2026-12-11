@@ -3,64 +3,133 @@
   "exam_name": "HiSET Science",
   "exam_code": "SCI",
   "certifying_body": "HiSET",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://hiset.ets.org/requirements/subtests/",
+  "certification_name": "high school equivalency credential",
+  "version": "Test at a Glance (TAAG)",
+  "source_url": "https://hiset.org/wp-content/uploads/2025/05/taag.pdf",
   "passing_score": 8,
-  "passing_score_scale": null,
+  "passing_score_scale": "scale of 1–20",
   "total_questions": 60,
   "question_types": [],
-  "exam_format": "Multiple-choice (computer or paper-based) + essay for ELA Writing",
+  "exam_format": "Multiple-choice questions",
   "duration_minutes": 80,
   "exam_price_usd": 15.25,
-  "exam_price_notes": "$15.25/subtest computer; $10.75/subtest paper. Price varies by state.",
+  "exam_price_notes": "Test costs vary by state/territory and test site. Check the state requirement page for your state's fees.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
-  "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "online_proctoring_available": true,
+  "id_requirements": "You must present ONE valid, government-issued photo ID that includes your signature and has not expired. Your registered name must match your ID exactly (first and last name).",
+  "exam_rules": "Any test taker seen giving or receiving assistance on a test, found with prohibited items, or displaying prohibited behavior or violating any security regulations will have his or her test terminated, will be asked to surrender all test materials, and will have their score cancelled by PSI.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "test takers who have performed at a level consistent with high school equivalency",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Not enrolled in high school; minimum age varies by state (typically 16-18).",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "In most cases, you must be unenrolled in high school to take the HiSET exam.",
+      "is_required": true,
+      "source_url": "https://hiset.org/get-started/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": null
+    "notes": "As part of the test fees, you will receive two free retests (retakes) within a 12-month period of your original subtest purchase date."
   },
   "domains": [
     {
       "id": "1",
       "name": "Life Science",
-      "weight_percent": 45.0,
-      "objectives": []
-    },
-    {
-      "id": "2",
-      "name": "Earth Science",
-      "weight_percent": 20.0,
-      "objectives": []
+      "weight_percent": 49.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand organisms, their environments, and their life cycles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the interdependence of organisms (e.g., interpret interactions among organisms, such as predation, mutualism, and competition)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize the relationships between structure and function in living systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the human body systems including the role of DNA, chromosomes, and specialized cells (e.g., compare the structures of different types of biomolecules, such as carbohydrates, lipids, and proteins)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Physical Science",
-      "weight_percent": 35.0,
-      "objectives": []
+      "weight_percent": 28.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Recognize physical properties such as volume, mass, color, and temperature",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize concepts relating to the position and motion of objects (e.g., investigate how an object’s motion changes when a net force is applied)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand principles of light, heat, electricity, and magnetism (e.g., demonstrate that moving electric charges produce magnetic forces)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the principles of matter and atomic structure (e.g., understand that the properties of elements are based on the patterns of electrons in the outermost energy level of atoms)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the principles of chemical reactions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Earth Science",
+      "weight_percent": 23.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Recognize the properties of earth materials and the usefulness of some earth materials to humans",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand Earth’s systems, processes, geologic structures, and time (e.g., analyze the effects on areas impacted by natural events, such as tectonic movement or flooding)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand Earth’s movements and position in the solar system",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the sun, other stars, and the solar system (e.g., interpret data to identify the stages in the life cycle of a star)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://hiset.org/wp-content/uploads/2025/05/taag.pdf",
   "official_study_resources": [],
   "aliases": [
     "hiset sci",

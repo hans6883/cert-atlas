@@ -5,69 +5,221 @@
   "certifying_body": "HSPT",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ststesting.com/hspt.html",
+  "source_url": "https://www.ststesting.com/hp_int_sts.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 298,
-  "question_types": [],
-  "exam_format": "Paper-based; five required sections plus optional Religion and Mechanical Aptitude; no penalty for wrong answers",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "school-administered test",
   "duration_minutes": 150,
   "exam_price_usd": 30.0,
-  "exam_price_notes": "~$25-50, paid through the school administering the test. No centralized registration — apply directly to each high school.",
+  "exam_price_notes": "Testing materials and Standard Scoring Service are included in the lease/score price (per student scored).",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": false,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "Calculators, phones and other forms of technology are not permitted for use with the HSPT. Students may write in their booklets or use scratch paper.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "dual-language (English/Spanish)"
+  ],
+  "target_audience": "8th graders entering high school",
+  "recommended_experience": "Get a good night's sleep the night before the exam and eat a healthy breakfast on the test day.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "8th graders applying to participating Catholic and private high schools; registration through individual schools",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "Please contact the school where you plan on taking the HSPT for details regarding their registration process.",
+      "is_required": true,
+      "source_url": "https://ststesting.com/hspt/"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "notes": "The HSPT is meant to be taken only once during the student´s 8th grade school year."
+  },
   "domains": [
     {
-      "id": "1",
-      "name": "Verbal Skills (Vocabulary, Analogies, Antonyms, Logic, Verbal Classification)",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Verbal Skills",
+      "question_count": 60,
+      "objectives": [
+        {
+          "id": "",
+          "title": "synonyms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "antonyms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "verbal analogies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "verbal classifications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "logical reasoning",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Quantitative Skills (Number Series, Geometric Comparison, Non-Verbal Reasoning)",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Quantitative Skills",
+      "question_count": 52,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Number series",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "number manipulations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "nongeometric quantitative comparison items",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 17.4,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Reading (Comprehension and Vocabulary)",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Reading",
+      "question_count": 62,
+      "objectives": [
+        {
+          "id": "",
+          "title": "remember important ideas and significant details",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "recognizing central thought or purpose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "making logical inferences",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "interpreting literary elements and techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "understanding vocabulary in context",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.8,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Mathematics (Concepts/Problem Solving + Computation)",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Mathematics",
+      "question_count": 64,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Computation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "problem-solving skills",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "numbers & numeration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "measurements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "geometry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "algebra",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "statistics",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 21.5,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Language Skills (Punctuation, Capitalization, Usage, Spelling, Composition)",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Language",
+      "question_count": 60,
+      "objectives": [
+        {
+          "id": "",
+          "title": "punctuation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "capitalization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "spelling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "grammar",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "usage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "composition",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.1,
+      "weight_basis": "question_count"
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.ststesting.com/hp_int_sts.pdf",
   "official_study_resources": [],
   "aliases": [
     "catholic high school test",

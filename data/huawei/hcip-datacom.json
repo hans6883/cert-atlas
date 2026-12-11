@@ -3,9 +3,9 @@
   "exam_name": "HCIP-Datacom-Core Technology",
   "exam_code": "H12-821",
   "certifying_body": "Huawei",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://e.huawei.com/en/talent/#/cert/product-list",
+  "certification_name": "HCIP-Datacom-Advanced Routing & Switching Technology",
+  "version": "HCIP-Datacom-Core Technology V1.0",
+  "source_url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/2e95f85dc2d84ccab7d3d68f37622339/M1T1A669N723556651875254273/_202204_Huawei%20Career%20Certification%20Brochure%20in%202022.pdf",
   "passing_score": 60,
   "passing_score_scale": "Scaled score 0–1000; 600 (60%) passing for HCIA and HCIP written exams",
   "total_questions": 60,
@@ -16,9 +16,9 @@
     "Lab/Practical (HCIE only)"
   ],
   "exam_format": "Linear (written); Hands-on lab (HCIE level only)",
-  "duration_minutes": 120,
+  "duration_minutes": 90,
   "exam_price_usd": 300.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "US$300",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -29,73 +29,113 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted during the written exam. HCIE lab exams test hands-on configuration skills on real Huawei equipment. Lab exam duration and format varies by track; candidates must pass both written and lab components to earn HCIE certification.",
+  "id_requirements": "Bring two valid photo identity documents (photocopies are not accepted).",
+  "exam_rules": "Personal items are not allowed in the testing rooms. This includes but is not limited to all bags, books not authorized by the sponsor, notes, phones, pagers, watches, and wallets.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Certifications are valid for 3 years. Recertification requires passing the current version of the same exam or a higher-level exam in the same track within the validity period. Alternatively, candidates may accumulate Huawei continuing education credits.",
+  "renewal_options": "Examinees can update the validity date of the certificate in any of the following cases before the certificate expires: • Pass any exam of the current certification. • pass any exam of the higher level certification which from the same technical direction of the current certification. • pass any exam of the same or higher level certification which from the ICT Infrastructure category.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English",
+    "Chinese"
+  ],
+  "target_audience": "Those who want to achieve HCIP-Datacom-Advanced Routing & Switching Technology. Those who want to be datacom senior engineer.",
+  "recommended_experience": "It is recommended that you learn HCIA-Datacom in advance.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "HCIA-Datacom recommended",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "It is recommended that you learn HCIA-Datacom in advance.",
+      "is_required": false,
+      "source_url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/2e95f85dc2d84ccab7d3d68f37622339/M1T1A669N723556651875254273/_202204_Huawei%20Career%20Certification%20Brochure%20in%202022.pdf"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 7,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between failed written exam attempts. HCIE lab retakes may have additional scheduling constraints. Full exam fee applies for each retake attempt."
+    "notes": "Retake exams can only be scheduled at least 7 calendar days after a failed exam, or 30 calendar days after a passed exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "OSI Reference Model and TCP/IP",
-      "weight_percent": null,
+      "id": "",
+      "name": "routing basics",
+      "weight_percent": 3.0,
       "objectives": []
     },
     {
-      "id": "2",
-      "name": "Ethernet and Switching",
-      "weight_percent": null,
+      "id": "",
+      "name": "OSPF",
+      "weight_percent": 16.0,
       "objectives": []
     },
     {
-      "id": "3",
-      "name": "IP Routing (OSPF, BGP)",
-      "weight_percent": null,
+      "id": "",
+      "name": "IS-IS",
+      "weight_percent": 8.0,
       "objectives": []
     },
     {
-      "id": "4",
-      "name": "Network Security Fundamentals",
-      "weight_percent": null,
+      "id": "",
+      "name": "BGP",
+      "weight_percent": 17.0,
       "objectives": []
     },
     {
-      "id": "5",
-      "name": "Huawei VRP Configuration",
-      "weight_percent": null,
+      "id": "",
+      "name": "routing and traffic control",
+      "weight_percent": 10.0,
       "objectives": []
     },
     {
-      "id": "6",
-      "name": "WAN Technologies",
-      "weight_percent": null,
+      "id": "",
+      "name": "Ethernet switching technology",
+      "weight_percent": 7.0,
       "objectives": []
     },
     {
-      "id": "7",
-      "name": "SDN and NFV",
-      "weight_percent": null,
+      "id": "",
+      "name": "multicast",
+      "weight_percent": 9.0,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "IPv6",
+      "weight_percent": 3.0,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "network security",
+      "weight_percent": 9.0,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "network reliability",
+      "weight_percent": 8.0,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "network service and management",
+      "weight_percent": 2.0,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "WLAN",
+      "weight_percent": 6.0,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "network solutions",
+      "weight_percent": 2.0,
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/2e95f85dc2d84ccab7d3d68f37622339/M1T1A669N723556651875254273/_202204_Huawei%20Career%20Certification%20Brochure%20in%202022.pdf",
   "official_study_resources": [
     {
       "resource_type": "study_guide",
