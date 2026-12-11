@@ -3,46 +3,84 @@
   "exam_name": "Certified Welding Engineer (CWEng)",
   "exam_code": "CWEng",
   "certifying_body": "AWS - American Welding Society",
-  "certification_name": null,
+  "certification_name": "Certified Welding Engineer (CWEng)",
   "version": null,
   "source_url": "https://www.aws.org/certification",
-  "passing_score": null,
-  "passing_score_scale": "Pass/fail; specific passing thresholds not publicly disclosed",
+  "passing_score": 70,
+  "passing_score_scale": "percent",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Open-book Multiple Choice (Codes section)"
+    "multiple choice",
+    "written examination",
+    "open-book problem-solving tasks"
   ],
-  "exam_format": "Linear (computer-based at AWS approved sites or Pearson VUE test centers)",
+  "exam_format": "computer-based testing (CBT)",
   "duration_minutes": null,
   "exam_price_usd": 1195.0,
-  "exam_price_notes": "$1,195 (member) / $1,495 (non-member). Verify current fees at aws.org.",
+  "exam_price_notes": "CERTIFIED WELDING ENGINEER (CWEng) MEMBER NON-MEMBER Part 1 & 2 Exam $665 $755 Part 3 & 4 Exam $705 $795 PE Exception $480 $745 Retest Part 1 & 2 (per part) $345 $430 Retest Part 1 & 2 $705 $790 Retest Part 3 & 4 (per part) $365 $450 Retest Part 3 & 4 $745 $830 Renewal $605 $870",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "AWS Approved Exam Sites and Pearson VUE",
-      "scheduling_url": "https://www.aws.org/certification",
-      "notes": "AWS approved exam sites and Pearson VUE test centers for computer-based portions. Practical and hands-on assessments conducted at AWS-approved facilities."
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": "Government-issued photo ID required.",
   "exam_rules": "CWI Fundamentals: closed-book. Practical Application: closed-book. Codes and Standards: open-book (current code book required). No electronic devices except CWI-approved calculators. All 3 CWI parts must be passed within 1 year of first passing attempt.",
-  "certification_validity_years": 6,
+  "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "3-year renewal cycle. 80 hours of welding-related work activity required for renewal. No exam required for routine renewal — activity-based renewal only. Renewal through aws.org certification portal.",
-  "continuing_education_units": null,
+  "renewal_options": "To renew, CWEng professionals must demonstrate successful completion of continued education every five years, totaling 80 contact hours or a combination of contact hours and continuing education units related to the functions defined in AWS B5.16.",
+  "continuing_education_units": 80,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "The AWS Certified Welding Engineer credential is intended for professionals working in welding engineering, metallurgy, inspection, manufacturing, or quality assurance who wish to validate their technical expertise and advance their professional standing through an internationally recognized certification.",
+  "recommended_experience": "Relevant experience can be in areas such as design, manufacturing, fabrication, construction, research and development, and training.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "4-year engineering degree plus 5 years welding engineering experience, OR 10 years experience without degree.",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "Individuals with a Baccalaureate of Science (B.Sc.) degree in engineering shall have a minimum of one (1) year of related experience.",
+      "is_required": true,
+      "source_url": "https://pubs.aws.org/content/free_downloads/AWS_B5.16_SPECIFICATION_FOR_THE_QUALIFICATION_OF_WELDING_ENGINEERS_2006.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Individuals with a Baccalaureate of Science (B.Sc.) degree in engineering technology shall have a minimum of two (2) years of related experience.",
+      "is_required": true,
+      "source_url": "https://pubs.aws.org/content/free_downloads/AWS_B5.16_SPECIFICATION_FOR_THE_QUALIFICATION_OF_WELDING_ENGINEERS_2006.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Individuals with other related Baccalaureate of Science (B.Sc.) degrees shall have a minimum of five (5) years of related experience.",
+      "is_required": true,
+      "source_url": "https://pubs.aws.org/content/free_downloads/AWS_B5.16_SPECIFICATION_FOR_THE_QUALIFICATION_OF_WELDING_ENGINEERS_2006.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Individuals with an Associate in Applied Science (A.A.S.) degree shall have a minimum of ten (10) years of related experience.",
+      "is_required": true,
+      "source_url": "https://pubs.aws.org/content/free_downloads/AWS_B5.16_SPECIFICATION_FOR_THE_QUALIFICATION_OF_WELDING_ENGINEERS_2006.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Individuals who have successfully completed high school or an equivalent program shall have a mini- mum fifteen (15) years of related experience.",
+      "is_required": true,
+      "source_url": "https://pubs.aws.org/content/free_downloads/AWS_B5.16_SPECIFICATION_FOR_THE_QUALIFICATION_OF_WELDING_ENGINEERS_2006.pdf"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "individuals possessing a State Pro- fessional Engineering License in Welding Engineering shall be qualified in accordance with this specification without further evaluation of education, experience, or examination.",
+      "is_required": true,
+      "source_url": "https://pubs.aws.org/content/free_downloads/AWS_B5.16_SPECIFICATION_FOR_THE_QUALIFICATION_OF_WELDING_ENGINEERS_2006.pdf"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "International Welding Engineer, IIW, or European Welding Engineer, EWF, shall have a minimum of one (1) year of experience (may be obtained before, or after the diploma)",
+      "is_required": true,
+      "source_url": "https://pubs.aws.org/content/free_downloads/AWS_B5.16_SPECIFICATION_FOR_THE_QUALIFICATION_OF_WELDING_ENGINEERS_2006.pdf"
     }
   ],
   "retake_policy": {
