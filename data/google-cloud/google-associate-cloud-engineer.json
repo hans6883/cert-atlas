@@ -5,7 +5,7 @@
   "certifying_body": "Google Cloud",
   "certification_name": "Associate Cloud Engineer",
   "version": "new version of the Associate Cloud Engineer standard exam guide",
-  "source_url": "https://services.google.com/fh/files/misc/associate_cloud_engineer_exam_guide_english.pdf",
+  "source_url": "https://services.google.com/fh/files/misc/063026_associate_cloud_engineer_exam_guide_english.pdf",
   "question_types": [
     "multiple choice and multiple select"
   ],
@@ -35,27 +35,197 @@
   "domains": [
     {
       "id": "1",
-      "name": "Section 1: Setting up a cloud solution environment",
-      "weight_percent": 23.0,
-      "objectives": []
+      "name": "Setting up a cloud solution environment",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Setting up cloud projects and accounts. Considerations include:",
+          "sub_objectives": [
+            "Creating a resource hierarchy",
+            "Applying organizational policies to the resource hierarchy",
+            "Granting members Identity and Access Management (IAM) roles within a project",
+            "Managing users and groups in Cloud Identity (manually and automated)",
+            "Enabling APIs within projects",
+            "Provisioning and setting up products in Google Cloud Observability",
+            "Assessing quotas and requesting increases",
+            "Setting up standalone organizations",
+            "Setting up cloud networking",
+            "Verifying product availability across geographical locations (e.g., regions, zones)",
+            "Configuring Cloud Asset Inventory and using Gemini Cloud Assist to analyze resources",
+            "Configuring Workforce Identity Federation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 Managing billing configuration. Considerations include:",
+          "sub_objectives": [
+            "Creating one or more billing accounts",
+            "Linking projects to a billing account",
+            "Establishing billing budgets and alerts",
+            "Setting up billing exports"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "Section 2: Planning and implementing a cloud solution",
+      "name": "Planning and implementing a cloud solution",
       "weight_percent": 30.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Planning and implementing compute resources. Considerations include:",
+          "sub_objectives": [
+            "Selecting appropriate compute choices for a given workload (e.g., Compute Engine, Google Kubernetes Engine [GKE], Cloud Run, Cloud Run functions, Agent Runtime on Gemini Enterprise Agent Platform [formerly Vertex AI Agent Engine])",
+            "Launching a compute instance (e.g., availability policy, SSH keys)",
+            "Choosing the appropriate storage for Compute Engine (e.g., zonal Persistent Disk, regional Persistent Disk, Google Cloud Hyperdisk)",
+            "Creating an autoscaled managed instance group by using an instance template",
+            "Configuring OS Login",
+            "Configuring VM Manager",
+            "Using Spot VM instances and custom machine types",
+            "Installing and configuring the command-line interface (CLI) for Kubernetes (kubectl)",
+            "Deploying a GKE cluster with different configurations (e.g., GKE Autopilot, regional clusters, private clusters)",
+            "Deploying a containerized application to GKE",
+            "Deploying an application to serverless compute platforms, including for the processing of Google Cloud events (e.g., Pub/Sub events, Cloud Storage object change notification events, Eventarc)",
+            "Identifying whether to use GPUs or TPUs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 Planning and implementing storage and data solutions. Considerations include:",
+          "sub_objectives": [
+            "Choosing and deploying data products (e.g., Cloud SQL, BigQuery, Firestore, Spanner, Bigtable, AlloyDB, Dataflow, Pub/Sub, Google Cloud Managed Service for Apache Kafka, Memorystore)",
+            "Choosing and deploying storage products (e.g., Cloud Storage, Filestore, Google Cloud NetApp Volumes, Google Cloud Managed Lustre) and Cloud Storage options (e.g., Standard, Nearline, Coldline, Archive)",
+            "Loading data (e.g., command-line upload, load data from Cloud Storage, Storage Transfer Service)",
+            "Maintaining multi-region redundancy across data solutions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Planning and implementing networking resources. Considerations include:",
+          "sub_objectives": [
+            "Creating a VPC with subnets (e.g., custom mode VPC, Shared VPC, VPC Network Peering)",
+            "Creating and applying VPC firewalls rules and Cloud Next Generation Firewall (Cloud NGFW) policies with ingress and egress rules and attributes (e.g., action, source, destination, targets, protocols, ports)",
+            "Using Tags (e.g., secure Tags) and service accounts in Cloud NGFW policy rules",
+            "Establishing network connectivity (e.g., Cloud VPN, VPC Network Peering, Cloud Interconnect)",
+            "Choosing and deploying load balancers",
+            "Differentiating Network Service Tiers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 Planning and implementing resources using tooling. Considerations include:",
+          "sub_objectives": [
+            "Infrastructure as Code tooling (e.g., Fabric FAST, Config Connector, Terraform, Helm)",
+            "AI-assisted planning and implementation (e.g., Gemini CLI, Google Antigravity, Gemini Cloud Assist, Application Design Center)"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Section 3: Ensuring successful operation of a cloud solution",
-      "weight_percent": 27.0,
-      "objectives": []
+      "name": "Ensuring the successful operation of a cloud solution",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Managing compute resources. Considerations include:",
+          "sub_objectives": [
+            "Remotely connecting to a Compute Engine instance",
+            "Viewing current running Compute Engine instances",
+            "Working with snapshots and images (e.g., create, view, and delete images or snapshots; schedule a snapshot)",
+            "Viewing current running GKE cluster inventory (e.g., nodes, Pods, Services)",
+            "Configuring GKE to access Artifact Registry",
+            "Working with GKE node pools (e.g., add, edit, or remove a node pool; autoscaling node pool)",
+            "Working with Kubernetes resources (e.g., Pods, Services, StatefulSets)",
+            "Managing horizontal and vertical Pod autoscaling configurations",
+            "Managing GKE Autopilot Pod resource requests",
+            "Deploying new versions of a Cloud Run application",
+            "Adjusting application traffic splitting parameters (e.g., Cloud Run, Cloud Run functions, GKE)",
+            "Configuring autoscaling for a Cloud Run application",
+            "Attaching GPUs and TPUs",
+            "Deploying an agent to Agent Runtime on Gemini Enterprise Agent Platform (formerly Vertex AI Agent Engine)",
+            "Managing notebooks in Gemini Enterprise Agent Platform Workbench (formerly Vertex AI Workbench) and BigQuery",
+            "Managing developer environments (e.g., Cloud Workstations)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Managing storage and data solutions. Considerations include:",
+          "sub_objectives": [
+            "Managing and securing objects in Cloud Storage buckets",
+            "Setting object lifecycle management policies for Cloud Storage buckets",
+            "Executing queries to retrieve data from data instances (e.g., Cloud SQL, BigQuery, Bigtable, Spanner, Firestore, AlloyDB)",
+            "Estimating costs of data storage resources",
+            "Backing up and restoring database instances (e.g., Cloud SQL, Firestore, Spanner, AlloyDB, Bigtable)",
+            "Reviewing job status (e.g., Dataflow, BigQuery)",
+            "Using Database Center to manage the Google Cloud database fleet",
+            "Configuring customer-managed encryption keys (CMEK)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.3 Managing networking resources. Considerations include:",
+          "sub_objectives": [
+            "Resizing a subnet’s IPv4 address range",
+            "Reserving static external or internal IP addresses",
+            "Adding custom static routes in a VPC",
+            "Using Cloud DNS and Cloud NAT",
+            "Managing VPC firewall rules and Cloud NGFW policies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.4 Monitoring and logging. Considerations include:",
+          "sub_objectives": [
+            "Creating Cloud Monitoring alerts based on resource metrics",
+            "Creating and ingesting Cloud Monitoring custom metrics (e.g., from applications or logs)",
+            "Configuring audit logs (e.g., VPC Flow Logs, audit logs, firewall logs)",
+            "Exporting logs to external systems (e.g., on-premises, BigQuery)",
+            "Configuring log buckets, log analytics, and log routers",
+            "Viewing and filtering logs in Cloud Logging",
+            "Viewing specific log message details in Cloud Logging",
+            "Using cloud diagnostic tools (e.g., Cloud Trace, Cloud Profiler, Query Insights, index advisor) to investigate an application issue",
+            "Viewing the Personalized Service Health dashboard",
+            "Configuring and deploying Ops Agent",
+            "Deploying Google Cloud Managed Service for Prometheus",
+            "Using Gemini Cloud Assist for Cloud Monitoring",
+            "Using Active Assist to optimize resource utilization",
+            "Using Cloud Hub to monitor active events and application health data"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "Section 4: Configuring access and security",
+      "name": "Configuring access and security",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Managing IAM. Considerations include:",
+          "sub_objectives": [
+            "Viewing and creating IAM policies",
+            "Attaching roles and policy inheritance in the Organization hierarchy",
+            "Managing the various role types and defining custom IAM roles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 Managing service accounts. Considerations include:",
+          "sub_objectives": [
+            "Creating service accounts, including Google-managed service accounts",
+            "Using service accounts in IAM policies with minimum permissions",
+            "Assigning service accounts to resources",
+            "Managing IAM permissions of a service account",
+            "Managing service account impersonation",
+            "Creating and managing short-lived service account credentials",
+            "Using a Google Cloud service account with a GKE application",
+            "Provisioning Workload Identity Federation"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://services.google.com/fh/files/misc/associate_cloud_engineer_exam_guide_english.pdf",
@@ -77,7 +247,7 @@
     "domain_guidance": [
       {
         "domain_id": "1",
-        "summary": "This domain focuses intensely on setting up a cloud solution environment, accounting for 23.0 percent of the official exam content and covering all initial configuration tasks required by administrators.",
+        "summary": "This domain focuses intensely on setting up a cloud solution environment, accounting for 20.0 percent of the official exam content and covering all initial configuration tasks required by administrators.",
         "study_focus": [
           "Project and billing setup",
           "IAM configuration",
@@ -101,7 +271,7 @@
       },
       {
         "domain_id": "3",
-        "summary": "This domain addresses ensuring successful operation of a cloud solution, making up 27.0 percent of the exam and focusing heavily on daily management, resource monitoring, logging configurations, and backup tasks.",
+        "summary": "This domain addresses ensuring successful operation of a cloud solution, making up 30.0 percent of the exam and focusing heavily on daily management, resource monitoring, logging configurations, and backup tasks.",
         "study_focus": [
           "Resource monitoring",
           "Logging configuration",

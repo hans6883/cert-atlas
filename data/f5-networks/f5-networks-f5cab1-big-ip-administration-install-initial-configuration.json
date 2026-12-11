@@ -5,7 +5,7 @@
   "certifying_body": "F5 Networks",
   "certification_name": "F5 Certified Administrator, BIG-IP (F5-CA, BIG-IP)",
   "version": "F5-CAB.0425",
-  "source_url": "https://support.education.f5.com/hc/en-us/articles/35052524386075-BIG-IP-Administration-Install-Initial-Configuration-and-Upgrade-F5CAB1-exam",
+  "source_url": "https://support.education.f5.com/hc/en-us/article_attachments/44571045437467",
   "passing_score": 245,
   "passing_score_scale": "Scaled Scoring",
   "total_questions": 30,
@@ -49,36 +49,87 @@
   },
   "domains": [
     {
-      "id": "1.0",
-      "name": "Install, Initial Configuration, and Upgrade",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
+      "id": "securing-big-ip",
+      "name": "Securing BIG-IP",
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Secure BIG-IP",
-          "sub_objectives": []
-        },
+          "id": "",
+          "title": "Securing BIG-IP",
+          "sub_objectives": [
+            "Securing Management-IP",
+            "Port lockdown",
+            "Firewall Rules for Self-IPs",
+            "Configure DDOS Vectors",
+            "Secure Password Policies",
+            "SSHD ACLs",
+            "HTTPd ACLs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "identify-management-connectivity-configurations",
+      "name": "Identify management connectivity configurations",
+      "objectives": [
         {
-          "id": "1.2",
-          "title": "Identify management connectivity and configurations",
-          "sub_objectives": []
-        },
+          "id": "",
+          "title": "Identify management connectivity configurations",
+          "sub_objectives": [
+            "Identify the configured management-IP address",
+            "Interpret port lockdown settings to Self-IP",
+            "Show remote connectivity to the BIG-IP Management interface",
+            "Explain management IP connectivity issue",
+            "Identify HTTP/SSH access list to management-IP address"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explain-the-processes-of-licensing-license-react",
+      "name": "Explain the processes of licensing, license reactivation, and license modification",
+      "objectives": [
         {
-          "id": "1.3",
-          "title": "Explain licensing",
-          "sub_objectives": []
-        },
+          "id": "",
+          "title": "Explain the processes of licensing, license reactivation, and license modification",
+          "sub_objectives": [
+            "Show where to license (activate.F5.com)",
+            "Identify license issues",
+            "Identify Service Check Date (upgrade)",
+            "Show provisioned modules – CLI/config/TMUI",
+            "Report modules which are licensed for – CLI/config/TMUI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apply-procedural-concepts-required-to-manage-sof",
+      "name": "Apply procedural concepts required to manage software images",
+      "objectives": [
         {
-          "id": "1.4",
-          "title": "Manage software images",
-          "sub_objectives": []
-        },
+          "id": "",
+          "title": "Apply procedural concepts required to manage software images",
+          "sub_objectives": [
+            "Given an HA pair, describe the appropriate strategy for deploying a new software image",
+            "Perform procedure to upload new software image",
+            "Show currently configured boot location",
+            "Demonstrate creating new volume for software images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "identify-which-modules-are-licensed-and-or-provi",
+      "name": "Identify which modules are licensed and/or provisioned",
+      "objectives": [
         {
-          "id": "1.5",
+          "id": "",
           "title": "Identify which modules are licensed and/or provisioned",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Show provisioned modules",
+            "Report modules which are licensed",
+            "Show resource utilization of provisioned modules",
+            "Report modules which are provisioned but not licensed"
+          ]
         }
       ]
     }
@@ -99,18 +150,61 @@
       "Secure BIG-IP",
       "Identify management connectivity and configurations",
       "Explain licensing",
-      "Perform system installations and upgrades"
+      "Manage software images"
     ],
     "preparation_strategy": "Review official F5 Networks documentation regarding initial setup procedures, automated and manual license activation methods, and rSeries configuration tasks. Practice configuring management IP addresses, DNS settings, NTP synchronization, and security parameters across your BIG-IP lab environment to ensure complete readiness before test day arrives for the certification program.",
     "domain_guidance": [
       {
-        "domain_id": "1.0",
-        "summary": "This essential domain covers initial system installation, system upgrades, software licensing procedures, management connectivity setup, and advanced security implementation for various supported BIG-IP platforms during administration deployment tasks.",
+        "domain_id": "securing-big-ip",
+        "summary": "This domain covers securing BIG-IP. Study the security measures an administrator applies to a BIG-IP deployment and be prepared to describe how each measure protects the system.",
         "study_focus": [
-          "Secure BIG-IP",
-          "Identify management connectivity and configurations",
-          "Explain licensing",
-          "Perform system installations and upgrades"
+          "BIG-IP security measures",
+          "Administrator security tasks"
+        ],
+        "source_ids": [
+          "f5-networks-f5cab1-big-ip-administration-install-initial-configuration-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "identify-management-connectivity-configurations",
+        "summary": "This domain covers identifying management connectivity configurations. Study how the settings that define management connectivity are recognized, and practice reading a configuration to determine which management access path it describes.",
+        "study_focus": [
+          "Management connectivity settings",
+          "Recognizing configuration types"
+        ],
+        "source_ids": [
+          "f5-networks-f5cab1-big-ip-administration-install-initial-configuration-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "explain-the-processes-of-licensing-license-react",
+        "summary": "This domain covers explaining the processes of licensing, license reactivation, and license modification. Prepare to describe each of the three processes in order and to distinguish reactivation from modification when a scenario asks for one.",
+        "study_focus": [
+          "Licensing process",
+          "License reactivation",
+          "License modification"
+        ],
+        "source_ids": [
+          "f5-networks-f5cab1-big-ip-administration-install-initial-configuration-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "apply-procedural-concepts-required-to-manage-sof",
+        "summary": "This domain covers applying procedural concepts required to manage software images. Study the procedures involved in managing software images and be ready to apply them in sequence rather than simply naming the steps.",
+        "study_focus": [
+          "Software image management",
+          "Procedural concepts"
+        ],
+        "source_ids": [
+          "f5-networks-f5cab1-big-ip-administration-install-initial-configuration-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "identify-which-modules-are-licensed-and-or-provi",
+        "summary": "This domain covers identifying which modules are licensed and/or provisioned. Practice determining, for a given system, which modules are licensed, which are provisioned, and how those two states differ.",
+        "study_focus": [
+          "Licensed modules",
+          "Provisioned modules"
         ],
         "source_ids": [
           "f5-networks-f5cab1-big-ip-administration-install-initial-configuration-exam_guide"

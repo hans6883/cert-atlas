@@ -69,25 +69,127 @@
       "id": "1",
       "name": "Governance",
       "weight_percent": 26.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "A—ORGANIZATIONAL GOVERNANCE",
+          "sub_objectives": [
+            "Strategy, Goals, and Objectives",
+            "Organizational Structure, Roles, and Responsibilities",
+            "Organizational Culture and Ethics",
+            "Policies and Standards",
+            "Business Processes and Resilience (e.g., DRP, BCP)",
+            "Organizational Asset Management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B—RISK GOVERNANCE",
+          "sub_objectives": [
+            "Enterprise Risk Management (ERM)",
+            "Lines of Defense",
+            "Risk Profile",
+            "Risk Appetite and Risk Tolerance",
+            "Risk Frameworks, Legal, Regulatory, and Contractual Requirements"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "IT Risk Assessment",
-      "weight_percent": 20.0,
-      "objectives": []
+      "name": "Risk Assessment",
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A—RISK IDENTIFICATION",
+          "sub_objectives": [
+            "Risk Events",
+            "Threat Modeling and Threat Landscape",
+            "Vulnerability Management",
+            "Risk Scenario Development and Evaluation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B—RISK ANALYSIS",
+          "sub_objectives": [
+            "Risk Assessment Concepts and Standards",
+            "Business Impact Analysis (BIA)",
+            "Risk Register",
+            "Risk Analysis Methodologies",
+            "Inherent and Residual Risk"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Risk Response and Reporting",
       "weight_percent": 32.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "A—RISK RESPONSE",
+          "sub_objectives": [
+            "Risk Response Options",
+            "Risk and Control Ownership",
+            "Vendor/Supply Chain Risk Management",
+            "Issues, Findings, Exceptions and Exemptions Management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B—CONTROL DESIGN AND IMPLEMENTATION",
+          "sub_objectives": [
+            "Control Frameworks, Types, and Standards",
+            "Control Design, Selection, Implementation, and Analysis",
+            "Control Testing Methodologies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C—RISK MONITORING AND REPORTING",
+          "sub_objectives": [
+            "Risk Action Plans",
+            "Data Collection, Aggregation, Analysis, and Validation",
+            "Risk and Control Metrics (e.g., KRIs, KCIs, KPIs)",
+            "Risk and Control Monitoring Techniques",
+            "Risk and Control Reporting Techniques (e.g., heatmap, scorecards, dashboards)",
+            "Monitoring and Reporting of Emerging Risks"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "Information Technology and Security",
-      "weight_percent": 22.0,
-      "objectives": []
+      "name": "Technology and Security",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A—Technology and Security",
+          "sub_objectives": [
+            "Technology Principles",
+            "Technology Roadmaps and Enterprise Architecture (EA)",
+            "Operations Management (e.g., change management, assets, DevOps, problems, incidents)",
+            "System Development Life Cycle (SDLC)",
+            "Data Lifecycle Management",
+            "Portfolio and Project Management (e.g. Agile)",
+            "Technology Resilience and Disaster Response/Recovery",
+            "Emerging Technologies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B—INFORMATION SECURITY PRINCIPLES",
+          "sub_objectives": [
+            "Security Concepts, Frameworks, and Standards",
+            "Security/Risk Awareness and Training",
+            "Data Privacy and Data Protection Principles"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline",
@@ -119,8 +221,8 @@
   ],
   "practice_url": "https://quizforge.ai/tests/isaca-crisc-certified-risk-information-systems-control",
   "editorial": {
-    "meta_description": "Prepare for the CRISC certification with ISACA. Master governance, IT risk assessment, risk response, reporting, security, and enterprise risk management.",
-    "overview": "The Certified in Risk and Information Systems Control credential is an esteemed designation administered by ISACA. It evaluates professional competence across four distinct domains, covering governance, information technology risk assessment, risk response, reporting, and information technology security to support organizational operations and essential assets throughout their enterprise lifecycle and operations.",
+    "meta_description": "Prepare for the CRISC certification with ISACA. Master governance, risk assessment, risk response, reporting, security, and enterprise risk management.",
+    "overview": "The Certified in Risk and Information Systems Control credential is an esteemed designation administered by ISACA. It evaluates professional competence across four distinct domains, covering governance, risk assessment, risk response, reporting, and technology and security to support organizational operations and essential assets throughout their enterprise lifecycle and operations.",
     "who_should_take": "This credential suits risk management professionals, information security managers, system analysts, and internal auditors seeking to validate their ability to identify, assess, and manage enterprise-wide information technology risks.",
     "preparation_strategy": "Review ISACA study materials, official guides, and practice questions carefully to prepare for the assessment. Focus your study time on the four distinct domains, paying close attention to complex risk management frameworks and IT governance principles to ensure you master every single topic tested on the exam.",
     "domain_guidance": [
@@ -194,9 +296,9 @@
     ],
     "skills_summary": [
       "Governance",
-      "IT Risk Assessment",
+      "Risk Assessment",
       "Risk Response and Reporting",
-      "Information Technology and Security"
+      "Technology and Security"
     ],
     "methodology": {
       "summary": "This detailed informational page was systematically built using official ISACA documentation, exam content outlines, and available standard references regarding risk assessment frameworks.",
