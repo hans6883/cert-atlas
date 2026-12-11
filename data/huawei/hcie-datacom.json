@@ -1,23 +1,21 @@
 {
   "exam_id": "hcie-datacom",
   "exam_name": "HCIE-Datacom V1.0",
-  "exam_code": "H12-831",
+  "exam_code": "H12-891",
   "certifying_body": "Huawei",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "HCIE-Datacom",
+  "version": "HCIE-Datacom V1.0",
   "source_url": "https://e.huawei.com/en/talent/#/cert/product-list",
   "passing_score": 60,
   "passing_score_scale": "Scaled score 0–1000; 600 (60%) passing for HCIA and HCIP written exams",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "True/False",
-    "Lab/Practical (HCIE only)"
+    "Written",
+    "Lab"
   ],
   "exam_format": "Linear (written); Hands-on lab (HCIE level only)",
-  "duration_minutes": null,
-  "exam_price_usd": 900.0,
+  "duration_minutes": 90,
+  "exam_price_usd": 300,
   "exam_price_notes": null,
   "voucher_url": null,
   "exam_registration_url": null,
@@ -29,27 +27,37 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted during the written exam. HCIE lab exams test hands-on configuration skills on real Huawei equipment. Lab exam duration and format varies by track; candidates must pass both written and lab components to earn HCIE certification.",
-  "certification_validity_years": 3,
+  "id_requirements": "Bring two valid photo identity documents (photocopies are not accepted).",
+  "exam_rules": "Personal items are not allowed in the testing rooms. This includes but is not limited to all bags, books not authorized by the sponsor, notes, phones, pagers, watches, and wallets.",
+  "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 3 years. Recertification requires passing the current version of the same exam or a higher-level exam in the same track within the validity period. Alternatively, candidates may accumulate Huawei continuing education credits.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English",
+    "Chinese"
+  ],
+  "target_audience": "Those who wants to be datacom network expert, Those who wants to achieve HCIE-Datacom certification.",
+  "recommended_experience": "Five years relevant work experience is suggested.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "HCIP-Datacom recommended; significant hands-on experience required",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "It is recommended that you learn HCIP-Datacom-Core Technology in advance.",
+      "is_required": false,
+      "source_url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/2e95f85dc2d84ccab7d3d68f37622339/M1T1A669N723556651875254273/_202204_Huawei%20Career%20Certification%20Brochure%20in%202022.pdf"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Five years relevant work experience is suggested.",
+      "is_required": false,
+      "source_url": "https://e.huawei.com/marketingcloud/pep/asset/20000001/Material/2e95f85dc2d84ccab7d3d68f37622339/M1T1A669N723556651875254273/_202204_Huawei%20Career%20Certification%20Brochure%20in%202022.pdf"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 7,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between failed written exam attempts. HCIE lab retakes may have additional scheduling constraints. Full exam fee applies for each retake attempt."
+    "notes": "Retake exams can only be scheduled at least 7 calendar days after a failed exam, or 30 calendar days after a passed exam."
   },
   "domains": [
     {

@@ -5,88 +5,160 @@
   "certifying_body": "ETS",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ets.org/gre/subject/about/",
+  "source_url": "https://www.ets.org/pdfs/gre/fact-sheet-physics.pdf",
   "passing_score": null,
   "passing_score_scale": null,
-  "total_questions": 100,
+  "total_questions": 70,
   "question_types": [
-    "Multiple Choice",
-    "Select All That Apply",
-    "Numeric Entry",
-    "Essay (constructed response)"
+    "multiple-choice"
   ],
-  "exam_format": "Paper-based (linear); Prometric test centers only",
-  "duration_minutes": 170,
+  "exam_format": "computer-delivered format",
+  "duration_minutes": 120,
   "exam_price_usd": 150.0,
   "exam_price_notes": "$150 USD; paper-based only. Offered 3 times per year.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/test-takers/search/ets",
-      "notes": "GRE General, TOEFL iBT, and Praxis exams available at Prometric centers worldwide. GRE Subject Tests are paper-based and available at fewer locations. TOEFL iBT and GRE General also available as at-home proctored exams."
+      "provider": "test centers worldwide",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required for all ETS exams. Name on ID must exactly match the name used during registration. A second form of ID may be required at some centers.",
-  "exam_rules": "No personal items, notes, books, or electronic devices permitted in the testing room. ETS ScoreSelect option available for GRE: choose which scores to send to institutions. For at-home GRE and TOEFL: must be alone in a quiet room, no second monitors, must use ETS-approved browser with lockdown software installed. Scratch paper provided at test centers; online whiteboard provided for at-home.",
+  "id_requirements": "You are responsible for having valid and acceptable identification each time you test. Your ID requirements depend on your country of citizenship and where you plan to test, It is your responsibility to ensure that your ID documents are up-to-date and available on the day of the test.",
+  "exam_rules": "The GRE Subject Tests do not include a break during the test.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "ETS exam scores are not certifications requiring renewal. GRE scores are valid for 5 years from the test date. TOEFL iBT scores are valid for 2 years from the test date. Candidates may retake exams to obtain more recent scores.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "students who have an undergraduate major or extensive background in one of the following disciplines",
+  "recommended_experience": "Most test questions can be answered on the basis of a mastery of the first 3 years of undergraduate physics.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "assume undergraduate majors or extensive background in those disciplines",
+      "is_required": false,
+      "source_url": "https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-info-bulletin.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 21,
+    "waiting_period_days": 14,
     "max_attempts_per_year": 5,
     "max_attempts_total": null,
-    "notes": "GRE General: once every 21 days, maximum 5 times in any continuous rolling 12-month period. GRE Subject Tests: offered only 3 times per year (Sep, Oct, Apr); one attempt per administration. TOEFL iBT: once every 3 days; unlimited attempts. Praxis: retake policies vary by state; typically a 21-28 day waiting period after a failed attempt."
+    "notes": "You can take a GRE Subject Test once every 14 days. This applies even if you canceled your scores on a test taken previously."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Classical Mechanics",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as kinematics, Newton’s laws, work and energy, oscillatory motion, rotational motion about a fixed axis, dynamics of systems of particles, central forces and celestial mechanics, three-dimensional particle dynamics, Lagrangian and Hamiltonian formalism, non-inertial reference frames, elementary topics in fluid dynamics)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Electromagnetism",
       "weight_percent": 18.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as electrostatics, currents and DC circuits, magnetic fields in free space, Lorentz force, induction, Maxwell’s equations and their applications, electromagnetic waves, AC circuits, magnetic and electric fields in matter)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Quantum Mechanics and Atomic Physics",
-      "weight_percent": 12.0,
-      "objectives": []
+      "id": "",
+      "name": "Optics and Wave Phenomena",
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as wave properties, superposition, interference, diffraction, geometrical optics, polarization, Doppler effect)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Thermodynamics and Statistical Mechanics",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as the laws of thermodynamics, thermodynamic processes, equations of state, ideal gases, kinetic theory, ensembles, statistical concepts and calculation of thermodynamic quantities, thermal expansion and heat transfer)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Special Relativity, Optics, Wave Phenomena",
-      "weight_percent": 9.0,
-      "objectives": []
+      "id": "",
+      "name": "Quantum Mechanics",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as fundamental concepts, solutions of the Schrödinger equation [including square wells, harmonic oscillators and hydrogenic atoms], spin, angular momentum, wave function symmetry, elementary perturbation theory)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
+      "id": "",
+      "name": "Atomic Physics",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as properties of electrons, Bohr model, energy quantization, atomic structure, atomic spectra, selection rules, black-body radiation, x-rays, atoms in electric and magnetic fields)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Special Relativity",
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as introductory concepts, time dilation, length contraction, simultaneity, energy and momentum, four-vectors and Lorentz transformation, velocity addition)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Laboratory Methods",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "(such as data and error analysis, electronics, instrumentation, radiation detection, counting statistics, interaction of charged particles with matter, lasers and optical interferometers, dimensional analysis, fundamental applications of probability and statistics)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Specialized Topics (nuclear, particle, solid state)",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Specialized Topics",
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Nuclear and Particle physics (such as nuclear properties, radioactive decay, fission and fusion, reactions, fundamental properties of elementary particles), Condensed Matter (such as crystal structure, x-ray diffraction, thermal properties, electron theory of metals, semiconductors, superconductors), Miscellaneous (such as astrophysics, mathematical methods, computer applications)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.ets.org/gre/test-takers/subject-tests/about/content-structure.html",
