@@ -3,17 +3,17 @@
   "exam_name": "New Hampshire Driver's License Knowledge Test",
   "exam_code": null,
   "certifying_body": "DMV / State Driver Licensing",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "operator, non-commercial, driver's license",
+  "version": "DSMV 360: Drivers Manual (Rev. 11/25)",
   "source_url": "https://www.nh.gov/safety/divisions/dmv/driver-licensing/",
   "passing_score": 80,
   "passing_score_scale": "Percentage",
   "total_questions": 40,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
-  "duration_minutes": null,
+  "exam_format": "administered on a touch screen monitor",
+  "duration_minutes": 40,
   "exam_price_usd": 50.0,
   "exam_price_notes": "$50 new driver's license fee",
   "voucher_url": null,
@@ -26,18 +26,34 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "id_requirements": "Proof of identity and residency.  Please visit our website for a complete list of required documents at www.nh.gov/dmv.",
+  "exam_rules": "If more than 8 questions are answered incorrectly, the test will automatically end.",
   "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
+  "renewal_options": "The reminder will include instructions on how to renew the driver’s license in person, or if the applicant is eligible, how to renew online. Applicants are encouraged to renew online, if they are eligible.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English",
+    "American Sign Language (ASL)",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Arabic",
+    "Farsi",
+    "Mandarin Chinese"
+  ],
+  "target_audience": "a person who is learning how to drive",
+  "recommended_experience": "training and practice out on the road with a driver education instructor or a licensed, responsible adult age 25 years or older",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "all individuals 16 or 17 years of age wishing to apply for a driver’s license, to have first completed an approved driver education program",
+      "is_required": true,
+      "source_url": "https://www.dmv.nh.gov/sites/g/files/ehbemt416/files/inline-documents/nhdm.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 1,
+    "waiting_period_days": 10,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
     "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
@@ -74,7 +90,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.dmv.nh.gov/sites/g/files/ehbemt416/files/inline-documents/nhdm.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",

@@ -6,18 +6,18 @@
   "certification_name": null,
   "version": null,
   "source_url": "https://www.ok.gov/dps/Driver_License_Division/",
-  "passing_score": 80,
-  "passing_score_scale": "Percentage",
-  "total_questions": 50,
+  "passing_score": 15,
+  "passing_score_scale": "15 out of 20 questions",
+  "total_questions": 20,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
   "exam_format": "Computer-based or paper test at DMV office; closed-book",
-  "duration_minutes": null,
+  "duration_minutes": 60,
   "exam_price_usd": 21.5,
-  "exam_price_notes": "$21.50 new driver's license fee",
+  "exam_price_notes": "No, there is no extra fee for taking the Written Exam online.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://service.ok.gov/writtentest",
   "testing_centers": [
     {
       "provider": "State DMV Office",
@@ -26,21 +26,30 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "id_requirements": "Enter your personal information to register, then answer the verification questions to proceed.",
+  "exam_rules": "You will have 60 minutes to complete the test. If you exit the test due to a technical error, you may return to the test within the allotted time frame.",
   "certification_validity_years": 4,
   "renewal_required": true,
   "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Don’t take your test unprepared — study first!",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Must not have a suspended license in Oklahoma or any other state",
+      "is_required": true,
+      "source_url": "https://service.ok.gov/writtentest"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
+    "notes": "While the Written Exam can be taken as many times as needed, you may take the Written Exam online two times. After two fails on the online version, you will need to come see us in person for further attempts."
   },
   "domains": [
     {
@@ -74,7 +83,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://oklahoma.gov/content/dam/service-oklahoma/Documents/OklahomaDriverManual.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",

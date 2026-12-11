@@ -4,77 +4,488 @@
   "exam_code": "WI",
   "certifying_body": "DMV / State Driver Licensing",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.dot.wisconsin.gov/drivers/drivers/apply/newdriver.htm",
-  "passing_score": 80,
-  "passing_score_scale": "Percentage",
+  "version": "2026",
+  "source_url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
+  "passing_score": 40,
+  "passing_score_scale": "80%",
   "total_questions": 50,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
-  "duration_minutes": null,
+  "exam_format": "administered via touch screen computer at most DMV customer service centers",
+  "duration_minutes": 45,
   "exam_price_usd": 36.0,
-  "exam_price_notes": "$36 new driver's license fee",
+  "exam_price_notes": "Tests in a DMV customer service center is free.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV Office",
-      "scheduling_url": "https://www.dmv.org/",
-      "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
+      "provider": "DMV customer service center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "exam_rules": "Knowledge tests are conducted on a walk-in basis. The DMV does not schedule appointments for knowledge tests.",
   "certification_validity_years": 8,
   "renewal_required": true,
   "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English",
+    "American Sign Language",
+    "Burmese",
+    "Chinese",
+    "Croatian",
+    "Hmong",
+    "Polish",
+    "Russian",
+    "Serbian",
+    "Somali",
+    "Spanish"
+  ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 1,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 5,
     "max_attempts_total": null,
-    "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
+    "notes": "If you do not pass the required test(s) in five attempts, you must get special permission from DMV staff prior to taking the test again."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Traffic Laws and Regulations",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Driving Test Requirements",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Vision Screening",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Highway Signs Test",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge Test",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Skills Test",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Road Signs and Signals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Progression of Licenses",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sponsorship",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Instruction Permit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Probationary License",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Regular Driver License",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Out of State Transfers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "REAL ID",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Safe Driving Practices",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "The Basics",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Right-Of-Way",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understanding Vehicle Speed",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Intersections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stopping",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sight Distance Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Space Between Vehicles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Turning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Passing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Backing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Parking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communication",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Right-of-Way Rules",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Signs",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Warning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Regulatory",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Construction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Destination",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Service",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mile Marker",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Route Number",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Railroad Crossing",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Speed Limits and Distances",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Signals, Pavement Markings and Lane Controls",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Traffic Signals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Types of Line Markings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Special Lanes",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Driving Situations",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Roundabouts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Metered Ramps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diverging Diamond Interchange (DDI)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Stops",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Watch for Deer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Funeral Processions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Driving Conditions",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Reduced Visibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Severe Weather",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Winter",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Farm Safety/Rural Driving",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Handling Emergencies",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Avoiding Crashes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Crashes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Roadside Emergencies",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Dangerous Driving Behaviors",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Alcohol, Drugs and Driving",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distracted Driving",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Drowsy Driving",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Sharing the Road",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pedestrians",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency Vehicles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "School Buses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Motorcycles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bicycles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "No-Zones",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Your Driving Privilege",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Point System",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Habitual Traffic Offender",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Occupational License",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reinstating a Revoked or Suspended License",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Other Important Information",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Accessibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Medical Conditions to Report",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "ID Card for Voting – Petition Process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Seat Belts (Safety Belts)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Insurance Requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Save Fuel and Your Vehicle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Driver Education Grant Program",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Organ Donation Program",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Website Page Links",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Website pages",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Practice Quiz",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Questions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Answers",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",

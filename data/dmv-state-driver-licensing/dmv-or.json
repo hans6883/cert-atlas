@@ -3,75 +3,444 @@
   "exam_name": "Oregon Driver's License Knowledge Test",
   "exam_code": null,
   "certifying_body": "DMV / State Driver Licensing",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.oregon.gov/odot/dmv/pages/driverid/licenseget.aspx",
-  "passing_score": 80,
-  "passing_score_scale": "Percentage",
+  "certification_name": "Class C non-commercial driving privilege",
+  "version": "2026-2027 Oregon Driver Manual",
+  "source_url": "https://www.oregon.gov/odot/Forms/DMV/37.pdf",
+  "passing_score": 28,
+  "passing_score_scale": "28 questions correctly",
   "total_questions": 35,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
+  "exam_format": "Online: Go to DMV2U.Oregon.gov, at any time; or at a DMV office, either standby service or with an appointment",
   "duration_minutes": null,
   "exam_price_usd": 8.5,
-  "exam_price_notes": "$8.50 new driver's license fee",
+  "exam_price_notes": "Every time you take a test, you must first pay the test fee and present proof of identity, date of birth, and current residence address",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV Office",
-      "scheduling_url": "https://www.dmv.org/",
-      "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
+      "provider": "DMV office",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "online_proctoring_available": true,
+  "id_requirements": "present proof of identity, date of birth, and current residence address",
+  "exam_rules": "You cannot use a DMV manual, electronic devices or any notes to help you answer test questions. With permission, you may use a paper foreign language translation dictionary",
   "certification_validity_years": 8,
   "renewal_required": true,
   "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "several languages"
+  ],
+  "target_audience": "drivers",
+  "recommended_experience": "get useful instruction and plenty of practice",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
+    "notes": "If you fail a knowledge test, you may test again the same day, depending on the DMV office testing resource availability"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Traffic Laws and Regulations",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Signs & Traffic Signals",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Signs",
+          "sub_objectives": [
+            "Regulatory Signs—Prohibitive",
+            "Regulatory Signs – Other",
+            "Warning Signs",
+            "Route, Guide, and Information Signs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Traffic Signals",
+          "sub_objectives": [
+            "Steady Circular Red",
+            "Flashing Red or Dark Signal",
+            "Red Arrow",
+            "Steady Circular Yellow",
+            "Flashing Yellow",
+            "Yellow Arrow",
+            "Flashing Yellow Arrow",
+            "Steady Circular Green",
+            "Green Arrow"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Road Signs and Signals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Lane Travel",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Speed Regulations",
+          "sub_objectives": [
+            "Speed Limits",
+            "Variable Speed Signs",
+            "The Basic Rule Law",
+            "Slow Drivers",
+            "Racing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pavement Markings",
+          "sub_objectives": [
+            "Yellow Markings",
+            "White Markings",
+            "Red markings"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Maintaining a Space Cushion",
+          "sub_objectives": [
+            "Following Distance",
+            "Side Space Cushion",
+            "Space Cushion Behind",
+            "Backing Up",
+            "Stopping Distances"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Curves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Changing Lanes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Passing",
+          "sub_objectives": [
+            "No Passing",
+            "Passing on the Right",
+            "Being Passed"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Freeway Driving",
+          "sub_objectives": [
+            "Entering a Freeway",
+            "Leaving a Freeway",
+            "Vehicle Trouble"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Driving a Large Vehicle or Towing",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Safe Driving Practices",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Turns & Intersections",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Turn Signals",
+          "sub_objectives": [
+            "Hand-and-arm signals"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Turns",
+          "sub_objectives": [
+            "Right Turns",
+            "Left Turns",
+            "Left Turn: One-Way Road to One-Way Road",
+            "Left or Right Turn: Two-Way Road to One-Way Road",
+            "Left Turn: One-Way Road to Two-Way Road",
+            "Dual Left or Right Turn Lanes",
+            "Turning Errors",
+            "U-Turns"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Intersections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Roundabouts",
+          "sub_objectives": [
+            "Approach",
+            "Enter",
+            "Proceed",
+            "Exit",
+            "Multi-lane Roundabouts",
+            "Emergency Vehicles in Roundabouts"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Right-of-Way Rules",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Sharing the Road",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pedestrians",
+          "sub_objectives": [
+            "White Canes and Guide Dogs",
+            "Children at Play"
+          ]
+        },
+        {
+          "id": "",
+          "title": "School Zones",
+          "sub_objectives": [
+            "School Zone Signs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bicycles",
+          "sub_objectives": [
+            "Bike Boxes",
+            "Sharrow"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Motorcycles and Mopeds",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Large Vehicles",
+          "sub_objectives": [
+            "Pilot Vehicles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "School, Places of Worship or Worker and Public Transit Buses",
+          "sub_objectives": [
+            "School Buses",
+            "Places of Worship or Worker Buses",
+            "Public Transit Buses"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other Vehicles",
+          "sub_objectives": [
+            "Slow Moving Vehicles",
+            "Over-Length and Over-Width Loads",
+            "Funeral Processions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Approaching Stopped Vehicles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency Vehicles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Police Stops",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work Zones",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Speed Limits and Distances",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Railroad Crossings, Light Rail & Street Cars",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Railroad Crossings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Travelling Around Streetcars & Light Rail Trains",
+          "sub_objectives": [
+            "Let Streetcars and Trains Go First",
+            "Do Not Block Tracks",
+            "Be Careful at Intersections and Making Turns",
+            "Watch for Pedestrians",
+            "Check Before Changing Lanes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Parking & Stopping",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Parallel Parking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Angle Parking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Parking on Hills",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Parking Spaces for Persons with Disabilities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "No Parking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency Parking",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Safe & Responsible Driving",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Defensive Driving",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safety Belts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communicating With Other Drivers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Avoiding a Collision",
+          "sub_objectives": [
+            "Stopping quickly",
+            "Turning quickly",
+            "Speeding up",
+            "Driving Off the Road",
+            "Oncoming Traffic",
+            "Animals"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hazardous Conditions",
+          "sub_objectives": [
+            "Using Lights",
+            "Night Driving",
+            "Fog, Dust and Smoke",
+            "Rain",
+            "Snow and Ice",
+            "Skidding",
+            "Chains and Traction Tires"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Dangerous Driving Behaviors",
+          "sub_objectives": [
+            "Distracted Driving",
+            "Road Rage",
+            "Fatigue and Drowsy Driving",
+            "Health and Hearing",
+            "Impaired Driving",
+            "External Passengers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Vehicle Equipment Failures",
+          "sub_objectives": [
+            "Blowouts",
+            "Brakes Fail",
+            "Headlights Go Out",
+            "Power Steering Fails",
+            "Accelerator Sticks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fuel Saving Techniques",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Other Important Information",
+      "objectives": [
+        {
+          "id": "",
+          "title": "How to Apply",
+          "sub_objectives": [
+            "Proof of Identity and Date of Birth",
+            "Proof of Current Residence Address"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Additional Services",
+          "sub_objectives": [
+            "Organ, Eye, and Tissue Donation",
+            "Veteran Designation",
+            "Deaf or Hard of Hearing Designation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Mandatory Insurance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Collisions",
+          "sub_objectives": [
+            "Your Responsibilities",
+            "Unattended Vehicles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Loss of Driving Privileges",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.oregon.gov/odot/dmv/pages/online_manual/testing.aspx",

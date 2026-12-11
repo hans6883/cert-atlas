@@ -10,7 +10,7 @@
   "passing_score_scale": "Percentage",
   "total_questions": 30,
   "question_types": [
-    "Multiple Choice"
+    "Select the alternative (a, b or c)"
   ],
   "exam_format": "Computer-based or paper test at DMV office; closed-book",
   "duration_minutes": null,
@@ -20,22 +20,35 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV Office",
-      "scheduling_url": "https://www.dmv.org/",
-      "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
+      "provider": "SCDMV branch",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "id_requirements": "you must provide to any branch office original documents showing proof of your US citizenship, identity, date and place of birth, social security number, and SC address",
+  "exam_rules": "Manuals or other testing aids cannot be used while you take the knowledge test",
   "certification_validity_years": 8,
   "renewal_required": true,
-  "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
+  "renewal_options": "you may choose to renew your driver's license online for an eight-year license",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "If you have never had a driver’s license, you must start with a beginner’s permit",
+  "recommended_experience": "If you are 15 or 16, you must practice driving for at least 40 hours, including ten hours of night driving",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "You must be at least 15 years old",
+      "is_required": true,
+      "source_url": "https://www.scdmvonline.com/sites/scdmv/files/2026-01/Drivers%20Manual.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "You must pass the vision and knowledge test",
+      "is_required": true,
+      "source_url": "https://www.scdmvonline.com/sites/scdmv/files/2026-01/Drivers%20Manual.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,

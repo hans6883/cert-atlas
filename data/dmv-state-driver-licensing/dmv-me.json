@@ -4,15 +4,15 @@
   "exam_code": null,
   "certifying_body": "DMV / State Driver Licensing",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.maine.gov/sos/bmv/licenses/obtaining.html",
+  "version": "Revisión 11/23",
+  "source_url": "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/motorist-handbook",
   "passing_score": 80,
   "passing_score_scale": "Percentage",
   "total_questions": 30,
   "question_types": [
-    "Multiple Choice"
+    "written test"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
+  "exam_format": "Written exams and visual screenings are offered on a scheduled basis at all Motor Vehicle branch offices.",
   "duration_minutes": null,
   "exam_price_usd": 35.0,
   "exam_price_notes": "$35 new driver's license fee",
@@ -20,22 +20,41 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV Office",
-      "scheduling_url": "https://www.dmv.org/",
-      "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
+      "provider": "Motor Vehicle branch offices",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "id_requirements": "Two forms of identification are required. An example, for instance, could be a birth certificate and social security card.",
+  "exam_rules": "The written test measures your understanding and knowledge of traffic laws, regulations, driving skills and vehicle handling, as well as your ability to identify and understand highway signs. Special emphasis is placed on understanding Maine's drinking and driving laws.",
   "certification_validity_years": 6,
   "renewal_required": true,
-  "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
+  "renewal_options": "About 45 days before a driver's license expires, a renewal notice is mailed to the driver's most recent address on file at the Bureau of Motor Vehicles.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "Arabic",
+    "French",
+    "Portuguese",
+    "Somali",
+    "Spanish"
+  ],
+  "target_audience": "Any resident of the State who wishes to operate a motor vehicle in Maine.",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Be at least 16 years of age and have completed an approved driver education course.",
+      "is_required": true,
+      "source_url": "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/motorist-handbook"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age if you have not completed an approved driver education course.",
+      "is_required": true,
+      "source_url": "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/motorist-handbook"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
@@ -44,34 +63,491 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Traffic Laws and Regulations",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Your Driver's License",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acquiring a Maine Driver's License",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Required Non-Commercial License Tests",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Out of State License or Driving on an Existing License",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Driver License Renewal",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Loss of Driving Privileges",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 1 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Road Signs and Signals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "State Laws and Rules",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Titling Your Motor Vehicle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Registering Your Motor Vehicle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Insuring Your Motor Vehicle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inspecting Your Motor Vehicle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintaining Your Motor Vehicle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tools and Supplies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Excessive Sound System Noise",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 2 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Safe Driving Practices",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Ready to Drive",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Vision and Hearing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fatigue",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Driver Distractions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Aggressive Driving",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Keeping Fit to Drive (Alcohol & Drugs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emotions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Your Health",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 3 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Right-of-Way Rules",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Before You Drive",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adjusting Your Seat and Mirrors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Using Safety Belts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Air Bags",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Keeping Children Safe",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 4 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Speed Limits and Distances",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Getting Started",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Starting the Engine",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Moving Forward",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stopping",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Steering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Backing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conservation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 5 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Rules of the Road",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Operating a Motor Vehicle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Yielding Right-of-Way",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Controls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Signals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Signs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pavement Markings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use of Lanes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Other Lane Controls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 6 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "General Driving",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Turning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Intersections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Circles and Roundabouts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Changing Lanes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Expressway Driving",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Passing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rules for School Buses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Parking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Turning Around",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 7 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Managing Time and Space",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Seeing What's Critical",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Look to the Sides",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Look Behind",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Managing Speed",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stopping Distance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Speed Limits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Managing Space",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communicating",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 8 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Avoiding Crashes",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Emergencies and Avoiding Crashes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vehicle Problems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 9 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Sharing the Road",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pedestrians",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bicycles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Motorcycles of Mopeds",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Large Vehicles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency Vehicles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Police/Traffic Stops",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Move-Over Laws",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Slow Moving Vehicles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 10 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Special Driving Challenges",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Night Driving",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work Zones",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rural Roads",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hazardous Driving Conditions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wildlife Safety",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Carrying Passengers and Freight",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Section 11 Practice Questions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Test Your Knowledge",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Appendix A",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide",

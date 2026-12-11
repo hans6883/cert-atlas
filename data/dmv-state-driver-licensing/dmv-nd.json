@@ -4,18 +4,18 @@
   "exam_code": null,
   "certifying_body": "DMV / State Driver Licensing",
   "certification_name": null,
-  "version": null,
+  "version": "2025-2027",
   "source_url": "https://www.dot.nd.gov/divisions/driverslicense/gettingalicense.htm",
   "passing_score": 80,
   "passing_score_scale": "Percentage",
   "total_questions": 25,
   "question_types": [
-    "Multiple Choice"
+    "knowledge test"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
+  "exam_format": "knowledge test",
   "duration_minutes": null,
-  "exam_price_usd": 15.0,
-  "exam_price_notes": "$15 new driver's license fee",
+  "exam_price_usd": 5,
+  "exam_price_notes": "Knowledge Test: $5 per attempt (one attempt allowed per day)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -25,22 +25,43 @@
       "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
+  "online_proctoring_available": true,
+  "id_requirements": "Proof of legal presence, current name and date of birth. See list of acceptable forms of identification on page 5.",
   "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
   "certification_validity_years": 4,
   "renewal_required": true,
-  "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
+  "renewal_options": "You may renew your license 10 months prior to expiration without losing any time remaining on the old license.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English",
+    "Arabic",
+    "Spanish",
+    "Somali",
+    "Russian",
+    "Vietnamese",
+    "Turkish",
+    "Swahili",
+    "Serbo-Croatian",
+    "French",
+    "Pashto",
+    "Dari",
+    "Chinese"
+  ],
+  "target_audience": "all drivers",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "All applicants must be at least 14 years of age.",
+      "is_required": true,
+      "source_url": "https://www.dot.nd.gov/sites/www/files/documents/Drivers%20-%20documents/noncommercial-manual.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
+    "notes": "Knowledge Test: $5 per attempt (one attempt allowed per day)"
   },
   "domains": [
     {
