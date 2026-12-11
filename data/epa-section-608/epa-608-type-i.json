@@ -3,9 +3,9 @@
   "exam_name": "EPA 608 Type I — Small Appliances",
   "exam_code": null,
   "certifying_body": "EPA Section 608",
-  "certification_name": null,
+  "certification_name": "Section 608 Technician Certification",
   "version": null,
-  "source_url": "https://www.epa.gov/section608/section-608-technician-certification-0",
+  "source_url": "https://www.epa.gov/section608/test-topics",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for each section)",
   "total_questions": 25,
@@ -45,47 +45,95 @@
       "notes": "Full list of approved testing organizations available on the EPA website. Not administered through Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on organization."
     }
   ],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Photo ID required at testing site. Requirements vary by testing organization.",
-  "exam_rules": "Administered by EPA-approved testing organizations only — not Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on testing organization. Candidates must pass each type section they attempt with a 70% or higher score. Universal certification requires passing Core plus all three Type sections.",
+  "exam_rules": "Tests must be administered by an EPA-approved certifying organization. Section 608 Technician Certification credentials do not expire. Core tests taken as an open book exam cannot be used to get your Universal Certification. The core test must be taken as a proctored exam in order to attain Universal Certification.",
   "certification_validity_years": null,
   "renewal_required": false,
-  "renewal_options": "EPA Section 608 certification does not expire. It is a lifetime certification. No renewal or continuing education is required by the EPA.",
+  "renewal_options": "Section 608 Technician Certification credentials do not expire.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "Spanish"
+  ],
+  "target_audience": "technicians who maintain, service, repair, or dispose of equipment that could release refrigerants into the atmosphere",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Apprentices are exempt from certification requirements provided they are closely and continually supervised by a certified technician.",
+      "is_required": false,
+      "source_url": "https://www.epa.gov/section608/section-608-technician-certification-requirements"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake policy set by individual approved testing organizations. Contact your chosen testing org for specific retake rules and fees."
+    "notes": "If you have no documentation of your certification, you will need to make arrangements with an approved Section 608 program to retake the exam in order to receive a valid card."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Type I: Small Appliances (hermetically sealed systems)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Recovery Requirements",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Definition of \"small appliance\"",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evacuation requirements for small appliances with and without working compressors using recovery equipment manufactured before November 15, 1993",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evacuation requirements for small appliances with and without working compressors using recovery equipment manufactured after November 15, 1993",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Recovery from Small Appliances",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Recovery Techniques",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use of pressure and temperature to identify refrigerants and detect noncondensables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Methods to recover refrigerant from small appliances with inoperative compressors using a system-dependent or \"passive\" recovery device (e.g., heat and sharply strike the compressor, use a vacuum pump with non-pressurized recovery container)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to install both high and low side access valves when recovering refrigerant from small appliances with inoperative compressors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to operate operative compressors when recovering refrigerant with a system-dependent (\"passive\") recovery device",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Should remove solderless access fittings at conclusion of service",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Refrigerants Used in Small Appliances",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Leak Detection and Repair",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Safety",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Decomposition products of refrigerants at high temperatures",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.epa.gov/section608/section-608-technician-certification-requirements",

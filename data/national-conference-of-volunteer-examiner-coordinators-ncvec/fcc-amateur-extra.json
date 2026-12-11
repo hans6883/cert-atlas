@@ -3,72 +3,356 @@
   "exam_name": "FCC Amateur Extra Class License Exam",
   "exam_code": "Element 4",
   "certifying_body": "National Conference of Volunteer Examiner Coordinators (NCVEC)",
-  "version": null,
+  "version": "2024-2028 Extra Class",
   "source_url": "https://ncvec.org/downloads/2024-2028%20Extra%20Class%20Question%20Pool%20and%20Syllabus%20Public%20Release%20December%207%202023.pdf",
   "passing_score": "37/50",
   "total_questions": 50,
+  "question_types": [
+    "multiple choice"
+  ],
   "domains": [
-    {
-      "id": "1",
-      "name": "SAFETY",
-      "weight_percent": null,
-      "objectives": []
-    },
     {
       "id": "2",
       "name": "COMMISSION RULES",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Frequency privileges; signal frequency range; automatic message forwarding; stations aboard ships or aircraft; power restriction on 630- and 2200-meter bands",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Station restrictions and special operations: restrictions on station location; general operating restrictions; spurious emissions; antenna structure restrictions; RACES operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Automatic and remote control; band-specific regulations; operating in and communicating with foreign countries; spurious emission standards; HF modulation index limit; band-specific rules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Amateur Space and Earth stations; telemetry and telecommand rules; identification of balloon transmissions; one-way communications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Volunteer examiner program: definitions; qualifications; preparation and administration of exams; reimbursement; accreditation; question pools; documentation requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Miscellaneous rules: external RF power amplifiers; prohibited communications; spread spectrum; auxiliary stations; Canadian amateurs operating in the US; special temporary authority",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 12.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "OPERATING PROCEDURES",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Amateur radio in space: amateur satellites; orbital mechanics; frequencies and modes; satellite hardware; satellite operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Television practices: fast-scan television standards and techniques; slow scan television standards and techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Contest and DX operating; remote operation techniques; log data format; contact confirmation; RF network systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operating methods: digital modes and procedures for VHF and UHF; APRS; EME procedures; meteor scatter procedures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operating methods: digital modes and procedures for HF",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "RADIO WAVE PROPAGATION",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Electromagnetic Waves and Specialized Propagation: Earth-Moon-Earth (EME) communications; meteor scatter; microwave tropospheric and scatter propagation; auroral propagation; daily variation of ionospheric propagation; circular polarization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transequatorial propagation; long-path propagation; ordinary and extraordinary waves; chordal hop; sporadic-E mechanisms; ground-wave propagation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Propagation prediction and reporting: radio horizon; effects of space-weather phenomena",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 6.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "AMATEUR PRACTICES",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Test equipment: analog and digital instruments; spectrum analyzers; antenna analyzers; oscilloscopes; RF measurements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Measurement technique and limitations: instrument accuracy and performance limitations; probes; techniques to minimize errors; measurement of Q; instrument calibration; S parameters; vector network analyzers; RF signals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Receiver performance: phase noise, noise floor, image rejection, minimum detectable signal (MDS), increasing signal-to-noise ratio and dynamic range, noise figure, reciprocal mixing; selectivity; SDR non-linearity; use of attenuators at low frequencies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Receiver performance characteristics: dynamic range; intermodulation and cross-modulation interference; third-order intercept; desensitization; preselector; sensitivity; link margin",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Noise and interference: external RF interference; electrical and computer noise; line noise; DSP filtering and noise reduction; common-mode current; surge protectors; single point ground panel",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "ELECTRICAL PRINCIPLES",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 4,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Resonance and Q: characteristics of resonant circuits; series and parallel resonance; definitions and effects of Q; half-power bandwidth",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Time constants and phase relationships: RL and RC time constants; phase angle in reactive circuits and components; admittance and susceptance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coordinate systems and phasors in electronics: rectangular coordinates; polar coordinates; phasors; logarithmic axes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "RF effects in components and circuits: skin effect; real and reactive power; electrical length of conductors",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "CIRCUIT COMPONENTS",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Semiconductor materials and devices: semiconductor materials; bipolar junction transistors; operation and types of field-effect transistors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diodes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Digital ICs: families of digital ICs; gates; programmable logic devices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inductors and piezoelectricity: permeability, core material and configuration; transformers; piezoelectric devices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Semiconductor materials and packages for RF use",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electro-optical technology: photoconductivity; photovoltaic devices; optical sensors and encoders; optically isolated switching",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 12.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "8",
       "name": "PRACTICAL CIRCUITS",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Digital circuits: digital circuit principles and logic circuits; classes of logic elements; positive and negative logic; frequency dividers; truth tables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Amplifiers: class of operation; vacuum tube and solid-state circuits; distortion and intermodulation; spurious and parasitic suppression; switching-type amplifiers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Filters and matching networks: types of networks; types of filters; filter applications; filter characteristics; impedance matching",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Power supplies and voltage regulators; solar array charge controllers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modulation and demodulation: reactance, phase, and balanced modulators; detectors; mixers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Software defined radio fundamentals: digital signal processing (DSP) filtering, modulation, and demodulation; analog-digital conversion; digital filters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operational amplifiers: characteristics and applications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Oscillators and signal sources: types of oscillators; synthesizers and phase-locked loops; direct digital synthesizers; stabilizing thermal drift; microphonics; high-accuracy oscillators",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 16.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "9",
       "name": "SIGNALS AND EMISSIONS",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 4,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fourier analysis; RMS measurements; average RF power and peak envelope power (PEP); analog/digital conversion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modulation and demodulation: modulation methods; modulation index and deviation ratio; frequency- and time-division multiplexing; orthogonal frequency-division multiplexing (OFDM)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Digital signals: digital communication modes; information rate vs. bandwidth; error correction; constellation diagrams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Keying defects and overmodulation of digital signals; digital codes; spread spectrum",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "10",
       "name": "ANTENNAS AND TRANSMISSION LINES",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic antenna parameters: radiation resistance, gain, beamwidth, efficiency; effective radiated power (ERP) and effective isotropic radiated power (EIRP)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Antenna patterns and designs: azimuth and elevation patterns; gain as a function of pattern; antenna modeling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Practical wire antennas; folded dipoles; phased arrays; effects of ground near antennas",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Yagi antennas; parabolic reflectors; feed point impedance and loading of electrically short antennas; antenna Q; RF grounding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impedance matching: matching antennas to feed lines; phasing lines; power dividers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transmission lines: characteristics of open and shorted feed lines; coax versus open wire; velocity factor; electrical length; coaxial cable dielectrics; microstrip",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Smith chart",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Receiving antennas: radio direction finding (RDF) techniques; Beverage antennas; single- and multiple-turn loops",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 16.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "1",
+      "name": "SAFETY",
+      "question_count": 1,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Safety: RF radiation hazards; hazardous materials; grounding",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 2.0,
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://ncvec.org/index.php/2024-2028-extra-class-question-pool-release",
   "aliases": [
     "FCC Amateur Extra Class License Exam"
   ],
@@ -276,6 +560,5 @@
     "examination": true,
     "verified_at": "2026-09-20T02:27:31Z",
     "evidence_url": "https://ncvec.org/index.php/2024-2028-extra-class-question-pool-release"
-  },
-  "official_objectives_url": "https://ncvec.org/index.php/2024-2028-extra-class-question-pool-release"
+  }
 }

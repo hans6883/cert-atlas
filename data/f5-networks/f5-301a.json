@@ -3,9 +3,9 @@
   "exam_name": "F5 Certified Technology Specialist — LTM (301a)",
   "exam_code": "301a",
   "certifying_body": "F5 Networks",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.f5.com/company/training/certifications/technology-specialist-ltm",
+  "certification_name": "Certified! F5 Technology Specialist, LTM",
+  "version": "V2-2017",
+  "source_url": "https://cdn.studio.f5.com/files/k6fem79d/production/9d2cbb800257d1efc765f2cb627cce35758a0b8f.pdf",
   "passing_score": 245,
   "passing_score_scale": null,
   "total_questions": 80,
@@ -37,13 +37,14 @@
     "English",
     "Japanese"
   ],
-  "target_audience": null,
+  "target_audience": "Individuals who pass this exam possess an of underlying principles – from SSL-based VPN implementation to symmetric and asymmetric acceleration – and can draw on that insight to integrate BIG-IP Local Traffic Manager (LTM) into existing networks as well as new implementations.",
   "recommended_experience": null,
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "F5 201 BIG-IP Administrator required",
-      "is_required": true
+      "description": "F5 Certified BIG-IP Administrator (F5-CA)",
+      "is_required": true,
+      "source_url": "https://cdn.studio.f5.com/files/k6fem79d/production/9d2cbb800257d1efc765f2cb627cce35758a0b8f.pdf"
     }
   ],
   "retake_policy": {
@@ -54,34 +55,282 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Advanced LTM Configuration",
-      "weight_percent": 30.0,
-      "objectives": []
+      "id": "",
+      "name": "Architect and Deploy Applications",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given an expected traffic volume, determine the appropriate SNAT configuration",
+          "sub_objectives": [
+            "Explain when SNAT is required",
+            "Describe the benefit of using SNAT pools",
+            "Describe the difference of SNAT object types"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, determine the minimum profiles for an application",
+          "sub_objectives": [
+            "Explain security options available for the application",
+            "Explain how to use LTM as a service proxy",
+            "Describe how a given service is deployed on an LTM"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given an application configuration, determine which functions can be offloaded to the LTM device",
+          "sub_objectives": [
+            "Explain how to offload HTTP servers for SSL compression and caching",
+            "Explain how to configure LTM to handle SSL offload"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given an iRule functionality, determine the profiles and configuration options necessary to implement the iRule.",
+          "sub_objectives": [
+            "Explain how to create an HTTP configuration to handle an HTTP server error"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given application requirements, determine the appropriate profile and persistence settings.",
+          "sub_objectives": [
+            "Explain how to create an HTTP configuration for mobile clients",
+            "Explain how to create an HTTP configuration to optimize WAN connectivity",
+            "Determine when connection mirroring is required"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the steps necessary to configure AVR",
+          "sub_objectives": [
+            "Explain the steps necessary to configure the AVR",
+            "Explain how to create an AVR profile and options"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a set of reporting requirements, determine the AVR metrics and entities to collect",
+          "sub_objectives": [
+            "Explain the sizing implications of AVR on the LTM device",
+            "Explain the logging and notifications options of AVR",
+            "Explain the uses of the collected metrics and entities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, determine the appropriate monitor type and parameters to use",
+          "sub_objectives": [
+            "Explain how to create an application specific monitor",
+            "Given a desired outcome, determine where to apply health monitors",
+            "Determine under which circumstances an external monitor is required"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a set of parameters, predict an outcome of a monitor status on other LTM device objects",
+          "sub_objectives": [
+            "Determine the effect of a monitor on the virtual server status",
+            "Determine the effect of active versus inline monitors on the application status or on the LTM device"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a health monitor configuration and pool member response predict the resulting status of the pool member",
+          "sub_objectives": [
+            "Given a set of parameters, predict an outcome of a monitor status on other LTM objects",
+            "Determine the effect of a monitor on the status of a node, pool member, pool and/or virtual server"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a set of application SSL requirements, determine the appropriate profiles and profile options",
+          "sub_objectives": [
+            "Describe the difference between client and server SSL profiles and functionality",
+            "Explain how to configure the different SSL profile settings",
+            "Describe the process to update expired SSL certificates"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario determine the steps required to maintain SSL certificates",
+          "sub_objectives": [
+            "Describe the process to update expired SSL certificates",
+            "Explain how to implement SSL chain certificate"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a set of application requirements, determine the appropriate virtual server type to use",
+          "sub_objectives": [
+            "Describe the relationship between profiles and virtual servers",
+            "Describe which steps are necessary to complete prior to creating the virtual server",
+            "Describe the security features when creating a virtual server",
+            "Explain the effect of changing different virtual server types"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a set of application requirements, determine the appropriate virtual server configuration settings",
+          "sub_objectives": [
+            "Explain the effect of changing different virtual server options: types, configuration settings, and/or resource settings",
+            "Differentiate between client side and server side settings"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the matching order of multiple virtual servers",
+          "sub_objectives": [
+            "Explain how to configure source addresses from which virtual servers can accept traffic"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, determine the appropriate load balancing method(s)",
+          "sub_objectives": [
+            "Differentiate different load balancing methods",
+            "Explain how to perform outbound load balancing",
+            "Explain how persistence and pool member status effects load balancing decisions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, describe how to configure or modify pool settings",
+          "sub_objectives": [
+            "Describe priority group activation within a pool",
+            "Describe the effects of Slow Ramp Time",
+            "Describe how an iRule can effect the persistence behavior",
+            "Explain how load balancing decisions are impacted by the statistics of nodes or pool members",
+            "Explain the effects of action on service-now"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the effect of configuration options and resource health on load balancing decisions",
+          "sub_objectives": [
+            "Determine the effect that virtual server traffic and/or resource status will have on load balancing decisions",
+            "Given a scenario, determine the appropriate load balancing methods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe how to deploy and modify applications using existing and/or updated iApp application templates",
+          "sub_objectives": [
+            "Identify use cases for deploying application templates",
+            "Describe how to locate, retrieve, and import new updated application templates",
+            "Describe how to update an existing application that was created from an iApp"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "iRules and Traffic Manipulation",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Application Acceleration",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "SSL Offloading and Security",
-      "weight_percent": 15.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Performance Tuning",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Set-up, administer, and secure LTM devices",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Distinguish between the management interface configuration and application traffic interface configuration",
+          "sub_objectives": [
+            "Explain the requirements for management of the LTM devices",
+            "Explain the differences between the flow of management and application traffic",
+            "Explain how to configure management connectivity options: AOM, serial console, USB & Management Ethernet Port"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a network diagram, determine the appropriate network and system settings (i.e., VLANs, self-IPs, trunks, routes, NTP servers, DNS servers, SNMP receivers and syslog servers)",
+          "sub_objectives": [
+            "Explain the requirements for self-IPs (including port lockdown)",
+            "Explain routing requirements for management and application traffic (including route domains and IPv6)",
+            "Explain the effect of system time on LTM devices"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain how to configure remote authentication and multiple administration roles on the LTM device",
+          "sub_objectives": [
+            "Explain the mapping between remote users and remote role groups",
+            "Explain the options for partition access and terminal access"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the uses of administrative partitions",
+          "sub_objectives": [
+            "Explain the relationship between route domains, user roles and administrative partitions",
+            "Explain the options for partition access and terminal access"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, determine an appropriate high availability configuration (i.e., failsafe, failover and timers)",
+          "sub_objectives": [
+            "Explain how the score is calculated for HA groups",
+            "Explain the required objects on an HA pair",
+            "Explain how to configure device trust"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, describe the steps necessary to set up a device group, traffic group and HA group",
+          "sub_objectives": [
+            "Explain how to set up sync-only and sync-failover device service cluster",
+            "Explain how to configure HA groups",
+            "Explain how to assign virtual servers to traffic groups"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Predict the behavior of an LTM device group or traffic groups in a given failure scenario",
+          "sub_objectives": [
+            "Compare and contrast network and serial failovers",
+            "Compare and contrast failover unicast and multicast"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Determine the effect of LTM features and/or modules on LTM device performance and/or memory",
+          "sub_objectives": [
+            "Determine the effect of iRules on performance",
+            "Determine the effect of RAM cache on performance and memory",
+            "Determine the effect of compression on performance",
+            "Determine the effect of modules on performance and memory"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Determine the effect of traffic levels on LTM device performance",
+          "sub_objectives": [
+            "Explain how to use traffic groups to maximize capacity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Determine the effect of virtual server settings on LTM device performance.",
+          "sub_objectives": [
+            "Determine the effect of connection mirroring on performance"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe how to deploy or upgrade vCMP guests and how the resources are distributed.",
+          "sub_objectives": [
+            "Identify the performance impact of vCMP guests on other guests",
+            "Understand that the vCMP guest license is inherited from the host",
+            "Describe how to deploy and/or upgrade vCMP guests and related dependency on host version"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Determine the appropriate LTM device security configuration to protect against a security threat",
+          "sub_objectives": [
+            "Explain the implications of SNAT versus NAT on unintended access",
+            "Explain the implications of forwarding virtual servers on the environment security",
+            "Explain how to set up and enable SNMP device traps on the LTM device",
+            "Describe the implications of port lockdown settings"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://education.f5.com/exams/big-ip-ltm-specialist-architect-setup-and-deploy-301a",

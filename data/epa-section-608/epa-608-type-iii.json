@@ -3,9 +3,9 @@
   "exam_name": "EPA 608 Type III — Low-Pressure Systems",
   "exam_code": null,
   "certifying_body": "EPA Section 608",
-  "certification_name": null,
+  "certification_name": "Section 608 Technician Certification",
   "version": null,
-  "source_url": "https://www.epa.gov/section608/section-608-technician-certification-0",
+  "source_url": "https://www.epa.gov/section608/test-topics",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for each section)",
   "total_questions": 25,
@@ -45,17 +45,26 @@
       "notes": "Full list of approved testing organizations available on the EPA website. Not administered through Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on organization."
     }
   ],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Photo ID required at testing site. Requirements vary by testing organization.",
-  "exam_rules": "Administered by EPA-approved testing organizations only — not Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on testing organization. Candidates must pass each type section they attempt with a 70% or higher score. Universal certification requires passing Core plus all three Type sections.",
+  "exam_rules": "Tests must be administered by an EPA-approved certifying organization.",
   "certification_validity_years": null,
   "renewal_required": false,
-  "renewal_options": "EPA Section 608 certification does not expire. It is a lifetime certification. No renewal or continuing education is required by the EPA.",
+  "renewal_options": "Section 608 Technician Certification credentials do not expire.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "Spanish"
+  ],
+  "target_audience": "technicians who maintain, service, repair, or dispose of equipment that could release refrigerants into the atmosphere",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "Apprentices are exempt from certification requirements provided they are closely and continually supervised by a certified technician.",
+      "is_required": false,
+      "source_url": "https://www.epa.gov/section608/section-608-technician-certification-requirements"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
@@ -64,28 +73,171 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Type III: Low-Pressure Systems (R-11, R-113, R-123)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Leak Detection",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Order of preference of leak test pressurization methods for low-pressure systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hot water method or built-in system heating/pressurization device such Prevac",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nitrogen",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Signs of leakage into a low-pressure system (e.g., excessive purging)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maximum leak test pressure for low-pressure centrifugal chillers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leak inspection requirements for appliances that exceed the leak rate",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reporting for chronically leaking appliances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leak repair requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allowable annual leak rate for commercial and industrial process refrigeration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allowable annual leak rate for other appliances containing more than 50 pounds of refrigerant",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Recovery from Low-Pressure Chillers",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Recovery Techniques",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Recovering liquid at beginning of recovery process speeds up process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to recover vapor in addition to liquid",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to heat oil to 130°F before removing it to minimize refrigerant release",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to circulate or remove water from chiller during refrigerant evacuation to prevent freezing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "High-pressure cut-out level of recovery devices used with low-pressure appliances",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Purge Units and Pressure Control",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Recharging Techniques",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Need to introduce vapor before liquid to prevent freezing of water in the tubes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to charge centrifugals through evaporator charging valve",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Refrigerant Handling and Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Recovery Requirements",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evacuation requirements for low-pressure appliances in each of the following situations:",
+          "sub_objectives": [
+            "Disposal",
+            "Major versus non-major repairs",
+            "Leaky versus non-leaky appliances",
+            "Appliance (or component) containing less versus more than 200 pounds",
+            "Recovery/recycling equipment built before versus after November 15, 1993"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Definitions of \"major\" and \"non-major\" repairs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allowable methods for pressurizing a low-pressure system for a non-major repair (controlled hot water and system heating/pressurization device such as Prevac)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to wait a few minutes after reaching required recovery vacuum to see if system pressure rises (indicating that there is still liquid refrigerant in the system or in the oil)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Refrigeration",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Purpose of purge unit in low-pressure systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pressure-temperature relationships of low-pressure refrigerants",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Safety",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Equipment room requirements under ASHRAE Standard 15 (oxygen deprivation sensor with all refrigerants)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Under ASHRAE Standard 15, need to have equipment room refrigerant sensor for R-123",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.epa.gov/section608/test-topics",

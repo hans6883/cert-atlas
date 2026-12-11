@@ -3,10 +3,57 @@
   "exam_name": "NREMT National Registry EMT-Paramedic Certification",
   "exam_code": null,
   "certifying_body": "NREMT",
-  "version": null,
+  "certification_name": "National Paramedic Certification",
+  "version": "National Registry Paramedic Examination Specifications",
   "source_url": "https://www.nremt.org/getmedia/0e883e26-17df-4f8c-8a3f-a7ad581cf714/Paramedic-Test-Plan_public_final",
-  "passing_score": "Passing standard determined through standard-setting study; no fixed numeric score published",
+  "passing_score": 950,
+  "passing_score_scale": "scale from 100-1500",
+  "question_types": [
+    "Multiple-choice",
+    "Multiple-response",
+    "Build List",
+    "Drag-and-Drop",
+    "Options Box",
+    "Graphical",
+    "Scenario-Based"
+  ],
+  "exam_format": "Computerized Adaptive Testing (CAT)",
   "duration_minutes": 210,
+  "exam_price_usd": 175,
+  "exam_price_notes": "The Paramedic Certification Examination fee is $175 (previously $160).",
+  "exam_registration_url": "https://home.pearsonvue.com/nremt",
+  "testing_centers": [
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "id_requirements": "Before scheduling your examination, confirm that the name on your ATT matches your unexpired, government-issued ID.",
+  "exam_rules": "All National Registry examinations are copyrighted. You may not copy or record any material from the examination in any way.",
+  "certification_validity_years": 2,
+  "renewal_required": true,
+  "renewal_options": "Recertification can be accomplished by either taking the certification examination or by completing continuing education.",
+  "target_audience": "EMS professionals at this provider level",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "Current National Registry certification or state license at the EMT level, or higher",
+      "is_required": true,
+      "source_url": "https://www.nremt.org/Document/Paramedic-Full-Education-Program-Pathway"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Successful completion of a CAAHEP-accredited Paramedic education program (or an education program that has been issued a CoAEMSP \"Letter of Review\") that meets or exceeds the National Emergency Medical Services Education Standards for Paramedic.",
+      "is_required": true,
+      "source_url": "https://www.nremt.org/Document/Paramedic-Full-Education-Program-Pathway"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 15,
+    "max_attempts_total": 6,
+    "notes": "If you fail three times, we require you to complete remedial education."
+  },
   "domains": [
     {
       "id": "1",
@@ -45,6 +92,7 @@
       "objectives": []
     }
   ],
+  "official_objectives_url": "https://nremt.org/getmedia/1f27af23-e889-4edc-8041-55d1854d66ed/Paramedic-Test-Plan_1July2024",
   "aliases": [
     "NREMT National Registry EMT-Paramedic Certification"
   ],
@@ -219,6 +267,5 @@
     "examination": true,
     "verified_at": "2026-09-18T19:01:51Z",
     "evidence_url": "https://www.nremt.org/Handbooks/Paramedic/About-The-Examination"
-  },
-  "official_objectives_url": "https://nremt.org/getmedia/1f27af23-e889-4edc-8041-55d1854d66ed/Paramedic-Test-Plan_1July2024"
+  }
 }

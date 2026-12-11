@@ -3,9 +3,9 @@
   "exam_name": "EPA 608 Type II — High-Pressure Systems",
   "exam_code": "EPA-608-II",
   "certifying_body": "EPA Section 608",
-  "certification_name": null,
+  "certification_name": "Section 608 Technician Certification",
   "version": null,
-  "source_url": "https://www.epa.gov/section608/section-608-technician-certification-0",
+  "source_url": "https://www.epa.gov/section608/test-topics",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for each section)",
   "total_questions": 25,
@@ -25,34 +25,21 @@
       "notes": "EPA-approved testing organization. Paper and computer-based exams."
     },
     {
-      "provider": "HVAC Excellence",
-      "scheduling_url": "https://www.hvacexcellence.org/",
-      "notes": "EPA-approved testing organization."
-    },
-    {
       "provider": "Ferris State University",
       "scheduling_url": "https://www.ferris.edu/",
       "notes": "EPA-approved testing organization."
-    },
-    {
-      "provider": "National Comfort Institute (NCI)",
-      "scheduling_url": "https://www.nationalcomfortinstitute.com/",
-      "notes": "EPA-approved testing organization."
-    },
-    {
-      "provider": "Various EPA-Approved Organizations",
-      "scheduling_url": "https://www.epa.gov/section608/section-608-technician-certification-0",
-      "notes": "Full list of approved testing organizations available on the EPA website. Not administered through Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on organization."
     }
   ],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Photo ID required at testing site. Requirements vary by testing organization.",
-  "exam_rules": "Administered by EPA-approved testing organizations only — not Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on testing organization. Candidates must pass each type section they attempt with a 70% or higher score. Universal certification requires passing Core plus all three Type sections.",
+  "exam_rules": "Tests must be administered by an EPA-approved certifying organization.",
   "certification_validity_years": null,
   "renewal_required": false,
-  "renewal_options": "EPA Section 608 certification does not expire. It is a lifetime certification. No renewal or continuing education is required by the EPA.",
+  "renewal_options": "Section 608 Technician Certification credentials do not expire.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "Spanish"
+  ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [],
@@ -64,31 +51,143 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Type II: High-Pressure Systems (R-22, R-410A, R-404A)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Leak Detection",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Signs of leakage in high-pressure systems (excessive superheat, traces of oil for hermetics)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to leak test before charging or recharging equipment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leak repair requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allowable leak rate for commercial and industrial process refrigeration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allowable leak rate for other appliances containing more than 50 pounds of refrigerant",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leak repair recordkeeping",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Extensions to the timeframe to repair leaks that exceed the threshold leak rate",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Recovery Equipment and Techniques",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Recovery Techniques",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Recovering liquid at beginning of recovery process speeds up process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Other methods for speeding recovery (chilling recovery vessel, heating appliance or vessel from which refrigerant is being recovered)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Methods for reducing cross-contamination and emissions when recovery or recycling machine is used with a new refrigerant",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Need to wait a few minutes after reaching required recovery vacuum to see if system pressure rises (indicating that there is still liquid refrigerant in the system or in the oil)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Leak Inspection and Repair Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Recovery Requirements",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evacuation requirements for high-pressure appliances in each of the following situations:",
+          "sub_objectives": [
+            "Disposal",
+            "Major versus non-major repairs",
+            "Leaky versus non-leaky appliances",
+            "Appliance (or component) containing less versus more than 200 pounds",
+            "Recovery/recycling equipment built before versus after November 15, 1993"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Definition of \"major\" repairs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prohibition on using system-dependent recovery equipment on systems containing more than 15 pounds of refrigerant",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Refrigerant Handling and Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Refrigeration",
+      "objectives": [
+        {
+          "id": "",
+          "title": "How to identify refrigerant in appliances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pressure-temperature relationships of common high-pressure refrigerants [may use standard temperature-pressure chart--be aware of need to add 14.7 to translate pounds per square inch gauge (psig) to pounds per square inch absolute (psia)]",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Components of high-pressure appliances (receiver, evaporator, accumulator, etc.) and state of refrigerant (vapor versus liquid) in them",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The idea that hydrocarbons are not approved for retrofits",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Safety",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Shouldn't energize hermetic compressors under vacuum",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Equipment room requirements under American Society of Heating, Refrigerating, and Air-Conditioning Engineers (ASHRAE) Standard 15 (oxygen deprivation sensor with all refrigerants)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.epa.gov/section608/test-topics",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",

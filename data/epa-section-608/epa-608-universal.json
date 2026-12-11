@@ -5,14 +5,14 @@
   "certifying_body": "EPA Section 608",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.epa.gov/section608",
+  "source_url": "https://www.epa.gov/section608/test-topics",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for each section)",
   "total_questions": 100,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Paper-based or computer-based at approved testing sites",
+  "exam_format": "closed book, secure, proctored conditions",
   "duration_minutes": null,
   "exam_price_usd": 20.0,
   "exam_price_notes": null,
@@ -45,59 +45,300 @@
       "notes": "Full list of approved testing organizations available on the EPA website. Not administered through Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on organization."
     }
   ],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Photo ID required at testing site. Requirements vary by testing organization.",
-  "exam_rules": "Administered by EPA-approved testing organizations only — not Pearson VUE or Prometric. Exams may be paper-based or computer-based depending on testing organization. Candidates must pass each type section they attempt with a 70% or higher score. Universal certification requires passing Core plus all three Type sections.",
+  "exam_rules": "Core tests taken as an open book exam cannot be used to get your Universal Certification. The core test must be taken as a proctored exam in order to attain Universal Certification.",
   "certification_validity_years": null,
   "renewal_required": false,
-  "renewal_options": "EPA Section 608 certification does not expire. It is a lifetime certification. No renewal or continuing education is required by the EPA.",
+  "renewal_options": "Section 608 Technician Certification credentials do not expire.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "Spanish"
+  ],
+  "target_audience": "technicians who maintain, service, repair, or dispose of equipment that could release refrigerants into the atmosphere",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Apprentices are exempt from certification requirements provided they are closely and continually supervised by a certified technician.",
+      "is_required": false,
+      "source_url": "https://www.epa.gov/section608/section-608-technician-certification-requirements"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake policy set by individual approved testing organizations. Contact your chosen testing org for specific retake rules and fees."
+    "notes": "If you have no documentation of your certification, you will need to make arrangements with an approved Section 608 program to retake the exam in order to receive a valid card."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Core Refrigerant Handling and Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Core",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Environmental Impacts",
+          "sub_objectives": [
+            "Destruction of ozone by chlorine",
+            "Understanding of the atmospheric effects from the types of refrigerants",
+            "Health and environmental effects of stratospheric ozone depletion",
+            "Evidence of stratospheric ozone depletion and role of CFCs and HCFCs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Clean Air Act and Montreal Protocol",
+          "sub_objectives": [
+            "CFC phaseout date",
+            "R-22 phaseout date",
+            "Venting prohibition at servicing",
+            "Venting prohibition at disposal",
+            "Venting prohibition on substitute refrigerants",
+            "Maximum penalty under the Clean Air Act"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Section 608 Regulations",
+          "sub_objectives": [
+            "Definition/identification of high and low-pressure refrigerants",
+            "Definition of system-dependent versus self-contained recovery/recycling equipment",
+            "Identification of equipment covered by the rule (all air-conditioning and refrigeration equipment containing CFCs or HCFCs except motor vehicle air conditioners)",
+            "Need for third-party certification of recycling and recovery equipment",
+            "Standard for reclaimed refrigerant [Air Conditioning, Heating, and Refrigeration Institute (AHRI) Standard 700-2016]",
+            "The sales restriction",
+            "The Clean Air Act prohibition on venting"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Substitute Refrigerants and oils",
+          "sub_objectives": [
+            "Absence of \"drop-in\" replacements",
+            "Incompatibility of substitute refrigerants with many lubricants used with CFC and HCFC refrigerants and incompatibility of CFC and HCFC refrigerants with many new lubricants (includes identification of lubricants for given refrigerants, such as esters with R-134; alkylbenzenes for HCFCs)",
+            "Fractionation problem--tendency of different components of blends to leak at different rates"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Refrigeration",
+          "sub_objectives": [
+            "Refrigerant states (vapor versus liquid) and pressures at different points of refrigeration cycle; how/when cooling occurs",
+            "Refrigeration gauges (color codes, ranges of different types, proper use)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Leak Detection",
+          "sub_objectives": [
+            "Three R Definitions",
+            "Recover",
+            "Recycle",
+            "Reclaim"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recovery Techniques",
+          "sub_objectives": [
+            "Need to avoid mixing refrigerants",
+            "Factors affecting speed of recovery (ambient temperature, size of recycling or recovery equipment, hose length and diameter, etc.)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Dehydration Evacuation",
+          "sub_objectives": [
+            "Need to evacuate system to eliminate air and moisture at the end of service"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Safety",
+          "sub_objectives": [
+            "Risks of exposure to refrigerant (e.g., oxygen deprivation, cardiac effects, frost bite, long-term hazards)",
+            "Personal protective equipment [gloves, goggles, self-contained breathing apparatus (SCBA)-in extreme cases, etc.]",
+            "Reusable (or \"recovery\") cylinders versus disposable cylinders [ensure former Department of Transportation (DOT) approved, know former's yellow and gray color code, never refill latter]",
+            "Risks of filling cylinders more than 80 percent full",
+            "Use of nitrogen rather than oxygen or compressed air for leak detection",
+            "Use of pressure regulator and relief valve with nitrogen"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Shipping",
+          "sub_objectives": [
+            "Labels required for refrigerant cylinders (refrigerant identification, DOT classification tag)"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Type I: Small Appliances (hermetically sealed)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Type 1 (Small Appliances)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Recovery Requirements",
+          "sub_objectives": [
+            "Definition of \"small appliance\"",
+            "Evacuation requirements for small appliances with and without working compressors using recovery equipment manufactured before November 15, 1993",
+            "Evacuation requirements for small appliances with and without working compressors using recovery equipment manufactured after November 15, 1993"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recovery Techniques",
+          "sub_objectives": [
+            "Use of pressure and temperature to identify refrigerants and detect noncondensables",
+            "Methods to recover refrigerant from small appliances with inoperative compressors using a system-dependent or \"passive\" recovery device (e.g., heat and sharply strike the compressor, use a vacuum pump with non-pressurized recovery container)",
+            "Need to install both high and low side access valves when recovering refrigerant from small appliances with inoperative compressors",
+            "Need to operate operative compressors when recovering refrigerant with a system-dependent (\"passive\") recovery device",
+            "Should remove solderless access fittings at conclusion of service"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Safety",
+          "sub_objectives": [
+            "Decomposition products of refrigerants at high temperatures"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Type II: High-Pressure Systems (R-22, R-410A)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Type 2 (High-Pressure)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Leak Detection",
+          "sub_objectives": [
+            "Signs of leakage in high-pressure systems (excessive superheat, traces of oil for hermetics)",
+            "Need to leak test before charging or recharging equipment",
+            "Leak repair requirements",
+            "Allowable leak rate for commercial and industrial process refrigeration",
+            "Allowable leak rate for other appliances containing more than 50 pounds of refrigerant",
+            "Leak repair recordkeeping",
+            "Extensions to the timeframe to repair leaks that exceed the threshold leak rate"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recovery Techniques",
+          "sub_objectives": [
+            "Recovering liquid at beginning of recovery process speeds up process",
+            "Other methods for speeding recovery (chilling recovery vessel, heating appliance or vessel from which refrigerant is being recovered)",
+            "Methods for reducing cross-contamination and emissions when recovery or recycling machine is used with a new refrigerant",
+            "Need to wait a few minutes after reaching required recovery vacuum to see if system pressure rises (indicating that there is still liquid refrigerant in the system or in the oil)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recovery Requirements",
+          "sub_objectives": [
+            "Evacuation requirements for high-pressure appliances in each of the following situations:",
+            "Disposal",
+            "Major versus non-major repairs",
+            "Leaky versus non-leaky appliances",
+            "Appliance (or component) containing less versus more than 200 pounds",
+            "Recovery/recycling equipment built before versus after November 15, 1993",
+            "Definition of \"major\" repairs",
+            "Prohibition on using system-dependent recovery equipment on systems containing more than 15 pounds of refrigerant"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Refrigeration",
+          "sub_objectives": [
+            "How to identify refrigerant in appliances",
+            "Pressure-temperature relationships of common high-pressure refrigerants [may use standard temperature-pressure chart--be aware of need to add 14.7 to translate pounds per square inch gauge (psig) to pounds per square inch absolute (psia)]",
+            "Components of high-pressure appliances (receiver, evaporator, accumulator, etc.) and state of refrigerant (vapor versus liquid) in them",
+            "The idea that hydrocarbons are not approved for retrofits"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Safety",
+          "sub_objectives": [
+            "Shouldn't energize hermetic compressors under vacuum",
+            "Equipment room requirements under American Society of Heating, Refrigerating, and Air-Conditioning Engineers (ASHRAE) Standard 15 (oxygen deprivation sensor with all refrigerants)"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Type III: Low-Pressure Systems (R-11, R-113)",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Clean Air Act Regulations",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Refrigerant Recovery Procedures",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Type 3 (Low-pressure)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Leak Detection",
+          "sub_objectives": [
+            "Order of preference of leak test pressurization methods for low-pressure systems",
+            "Hot water method or built-in system heating/pressurization device such Prevac",
+            "Nitrogen",
+            "Signs of leakage into a low-pressure system (e.g., excessive purging)",
+            "Maximum leak test pressure for low-pressure centrifugal chillers",
+            "Leak inspection requirements for appliances that exceed the leak rate",
+            "Reporting for chronically leaking appliances",
+            "Leak repair requirements",
+            "Allowable annual leak rate for commercial and industrial process refrigeration",
+            "Allowable annual leak rate for other appliances containing more than 50 pounds of refrigerant"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recovery Techniques",
+          "sub_objectives": [
+            "Recovering liquid at beginning of recovery process speeds up process",
+            "Need to recover vapor in addition to liquid",
+            "Need to heat oil to 130°F before removing it to minimize refrigerant release",
+            "Need to circulate or remove water from chiller during refrigerant evacuation to prevent freezing",
+            "High-pressure cut-out level of recovery devices used with low-pressure appliances"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recharging Techniques",
+          "sub_objectives": [
+            "Need to introduce vapor before liquid to prevent freezing of water in the tubes",
+            "Need to charge centrifugals through evaporator charging valve"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recovery Requirements",
+          "sub_objectives": [
+            "Evacuation requirements for low-pressure appliances in each of the following situations:",
+            "Disposal",
+            "Major versus non-major repairs",
+            "Leaky versus non-leaky appliances",
+            "Appliance (or component) containing less versus more than 200 pounds",
+            "Recovery/recycling equipment built before versus after November 15, 1993",
+            "Definitions of \"major\" and \"non-major\" repairs",
+            "Allowable methods for pressurizing a low-pressure system for a non-major repair (controlled hot water and system heating/pressurization device such as Prevac)",
+            "Need to wait a few minutes after reaching required recovery vacuum to see if system pressure rises (indicating that there is still liquid refrigerant in the system or in the oil)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Refrigeration",
+          "sub_objectives": [
+            "Purpose of purge unit in low-pressure systems",
+            "Pressure-temperature relationships of low-pressure refrigerants"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Safety",
+          "sub_objectives": [
+            "Equipment room requirements under ASHRAE Standard 15 (oxygen deprivation sensor with all refrigerants)",
+            "Under ASHRAE Standard 15, need to have equipment room refrigerant sensor for R-123"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.epa.gov/section608/test-topics",

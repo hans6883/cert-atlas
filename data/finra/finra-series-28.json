@@ -5,19 +5,19 @@
   "certifying_body": "FINRA",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series28",
-  "passing_score": 70,
-  "passing_score_scale": null,
-  "total_questions": 110,
+  "source_url": "https://www.finra.org/sites/default/files/Series_28_Outline.pdf",
+  "passing_score": 69,
+  "passing_score_scale": "69%",
+  "total_questions": 95,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 195,
+  "exam_format": "administered via computer",
+  "duration_minutes": 120,
   "exam_price_usd": 130.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams",
+  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series28",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -27,7 +27,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Two forms of ID required: one government-issued photo ID (primary) and one secondary ID. Name on ID must match FINRA registration exactly.",
-  "exam_rules": "Closed-book. No personal items in exam room. On-screen calculator provided. Scratch paper provided. No phones or electronic devices. Monitored by proctor.",
+  "exam_rules": "Candidates are not permitted to bring any reference material to their testing session.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "FINRA licenses remain active as long as registered with a member firm. Regulatory Element continuing education required within 120 days of 2-year anniversary, then every 3 years. Firm Element CE also required annually. If registration lapses, must retake exam after 2+ years of inactivity.",
@@ -35,13 +35,14 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "entry-level Introducing Broker-Dealer Financial and Operations Principals",
+  "recommended_experience": "It is recommended that candidates refer to the content outline as part of their preparation to take the exam.",
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Must be sponsored by a FINRA member firm",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "The candidate must be associated with and sponsored by a FINRA member firm to be eligible to take the Series 28 exam.",
+      "is_required": true,
+      "source_url": "https://www.finra.org/sites/default/files/Series_28_Outline.pdf"
     }
   ],
   "retake_policy": {
@@ -52,22 +53,227 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Financial Responsibility",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Financial Reporting",
+      "question_count": 16,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Prepare and review accuracy of financial statements",
+          "sub_objectives": [
+            "General accounting requirements [e.g., generally accepted accounting principles (GAAP)] including relevant Financial Accounting Standards Board (FASB) statements (e.g., valuation, mark to market, revenue recognition, fair value measurement, accruals, categorizing assets and liabilities)",
+            "Preparation and maintenance of general ledger and sub-ledgers",
+            "Preparation of trial balance",
+            "Risk assessment [including Material Associated Persons (MAPs)]",
+            "Reporting of financing transactions",
+            "Financial statement disclosures",
+            "Affiliate transactions and expense sharing agreements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compile, review and file FOCUS and supplemental reports",
+          "sub_objectives": [
+            "Regulatory classification and recognition of specific assets and liabilities, revenue and expenses",
+            "Timing and method of filing FOCUS reports",
+            "Form custody"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage, complete and file audited financials and other reports with appropriate regulatory bodies and jurisdictions",
+          "sub_objectives": [
+            "Internal control structure including compliance over the financial responsibility rules",
+            "SEC reporting and filing requirements",
+            "Role of external auditors",
+            "Timing of filing of audited financial statements and other reports",
+            "SIPC filing requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "File regulatory notifications as necessary",
+          "sub_objectives": [
+            "Specific regulatory notifications (e.g., capital infusions, withdrawals, early warning notifications, hindsight deficiencies, change of external auditors, independent public accountants, books and records not current, electronic filings)",
+            "Appropriate response to regulatory inquiries (e.g., audits, market movement)",
+            "Timing and method of filing regulatory notifications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Disclose regulatory and operational impact of material or unusual transactions",
+          "sub_objectives": [
+            "Market, liquidity and credit risks",
+            "Trade and settlement requirements (e.g., marketability)",
+            "Identification of unexpected gains/losses on transactions, trading above limits",
+            "Financial statement disclosures (e.g., contingencies, guarantees, off-balance sheet items)"
+          ]
+        }
+      ],
+      "weight_percent": 16.8,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Customer Funds and Securities",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Operations, General Securities Industry Regulations, and Preservation of Books and Records",
+      "question_count": 30,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manage and review general operations functions",
+          "sub_objectives": [
+            "Clearance, settlement and delivery processes",
+            "Confirmations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Prepare and preserve financial records to ensure accuracy and completeness of internal financial documents",
+          "sub_objectives": [
+            "General ledger and sub-ledgers",
+            "Trade blotters",
+            "Central repository for records",
+            "Business continuity plans",
+            "Reconciling to third-party statements",
+            "Records management policy",
+            "Records documenting internal risk management controls"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate understanding of fundamental regulatory and industry knowledge",
+          "sub_objectives": [
+            "Qualifications and registration requirements",
+            "Business conduct",
+            "Gifts and gratuities rules",
+            "Anti-money laundering",
+            "Arbitration and hearing procedures",
+            "Supervisory responsibilities",
+            "Insider trading regulations"
+          ]
+        }
+      ],
+      "weight_percent": 31.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Regulatory Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Net Capital",
+      "question_count": 31,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine minimum net capital requirement",
+          "sub_objectives": [
+            "Net capital requirements of brokers and dealers (e.g., introducing, carrying)",
+            "Basic method vs. alternative method",
+            "Treatment of different products (e.g., stocks, bonds, derivatives, reverse repurchase agreements)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Calculate aggregate indebtedness",
+          "sub_objectives": [
+            "Distinction between cash liabilities and deferrals",
+            "Exclusions from aggregate indebtedness (e.g., approved subordinated loans)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Review trial balance to determine allowable and non-allowable assets",
+          "sub_objectives": [
+            "Assets not readily convertible into cash",
+            "Nonmarketable securities",
+            "Aging and collateralization of receivables"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Determine adjustments to net worth",
+          "sub_objectives": [
+            "Deferred taxes",
+            "Discretionary liabilities",
+            "Guarantees of loans",
+            "Subordinated liabilities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Review operational reports to determine other deductions",
+          "sub_objectives": [
+            "Unsecured customer balances",
+            "Secured financing charges (e.g., repurchase transactions)",
+            "Other charges (e.g., fidelity bond deductible, unconfirmed trades)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Apply the appropriate haircut deduction to individual products",
+          "sub_objectives": [
+            "Product knowledge for applicable haircut charges",
+            "Ready market, undue concentration",
+            "Open contractual commitments",
+            "Definitions under the Securities Exchange Act of 1934 (e.g., exempt securities, banks, broker, government securities, municipal securities)",
+            "Control or restricted securities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compute net capital in compliance with SEA Rule 15c3-1",
+          "sub_objectives": [
+            "Moment-to-moment compliance",
+            "Ratios for withdrawals of capital",
+            "Consolidations with subsidiaries and affiliates",
+            "Business curtailment"
+          ]
+        }
+      ],
+      "weight_percent": 32.6,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Customer Protection, Funding and Cash Management",
+      "question_count": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine and monitor claim for exemption under the Customer Protection Rule",
+          "sub_objectives": [
+            "Exemptions",
+            "Proper transmission of customer assets",
+            "Privacy and confidential treatment of customer information"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage and review margin activity, excesses and deficits",
+          "sub_objectives": [
+            "Margin requirements (e.g., Regulation T, SRO and industry rules)",
+            "Margin calls",
+            "Processing customer checks and securities",
+            "Day-trading requirements",
+            "Repurchases and reverse repurchases",
+            "Responsibilities of clearing and introducing firms",
+            "Maintenance of credit",
+            "Liquidation of accounts",
+            "Restrictions of the withdrawals of cash and/or securities from an account",
+            "Concentration of margin debits",
+            "Corporate actions and reorganizations",
+            "Reconciliation of processing accounts (e.g., money and control location account, dividend reinvestments, mutual funds processing)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assess a firm’s regulatory funding for business operations",
+          "sub_objectives": [
+            "Subordinations",
+            "Secured demand notes"
+          ]
+        }
+      ],
+      "weight_percent": 18.9,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.finra.org/sites/default/files/Series_28_Outline.pdf",

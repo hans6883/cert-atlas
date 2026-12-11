@@ -3,16 +3,16 @@
   "exam_name": "FAA Parachute Rigger Knowledge Test",
   "exam_code": "RIG",
   "certifying_body": "FAA Aviation Maintenance",
-  "certification_name": null,
+  "certification_name": "Parachute Rigger Certificate",
   "version": null,
   "source_url": "https://www.faa.gov/mechanics/become/",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for all knowledge tests)",
+  "passing_score_scale": "70 percent",
   "total_questions": 50,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based at PSI/CATS testing centers)",
+  "exam_format": "airman knowledge written test",
   "duration_minutes": null,
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
@@ -20,9 +20,9 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "PSI Exams (CATS — Computer Assisted Testing Service)",
-      "scheduling_url": "https://faa.psiexams.com/",
-      "notes": "All FAA Airman Knowledge Tests administered at PSI/CATS authorized testing centers. No online proctoring available. Schedule at faa.psiexams.com or call PSI at 1-800-211-2753."
+      "provider": "designated FAA airman knowledge testing centers",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
@@ -32,15 +32,24 @@
   "renewal_required": false,
   "renewal_options": "FAA AMT/A&P certificates do not expire. Mechanics must stay current with aircraft they maintain; training and currency requirements apply per 14 CFR Part 65 and employer requirements.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "individuals who are preparing for the parachute rigger airman knowledge test",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "the applicant’s logbook, and any other necessary identification",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/prh_change1.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 14,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period required after a failed attempt. No limit on total number of attempts."
+    "notes": "before 30 days have expired if the applicant presents a signed statement from an airman holding the certificate and rating sought by the applicant certifying that the airman has given the applicant additional instruction in each of the subjects failed and that the airman considers the applicant ready for retesting"
   },
   "domains": [
     {

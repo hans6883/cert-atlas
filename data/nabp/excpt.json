@@ -3,18 +3,16 @@
   "exam_name": "ExCPT (Exam for the Certification of Pharmacy Technicians)",
   "exam_code": "ExCPT",
   "certifying_body": "NABP",
-  "certification_name": null,
+  "certification_name": "Certified Pharmacy Technician (CPhT)",
   "version": null,
   "source_url": "https://www.nhanow.com/certifications/pharmacy-technician",
   "passing_score": 390,
-  "passing_score_scale": "Scaled scores; NAPLEX scale 0–150 (passing 75), MPJE scale 0–100 (passing 75)",
+  "passing_score_scale": "Scaled scores range from 200 to 500",
   "total_questions": 110,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Computer-Adaptive (NAPLEX)"
+    "multiple choice"
   ],
-  "exam_format": "Computer-based at Pearson VUE (NAPLEX is computer-adaptive)",
+  "exam_format": "Computer–based testing is available at all authorized locations and all testing centers.",
   "duration_minutes": 120,
   "exam_price_usd": 105.0,
   "exam_price_notes": null,
@@ -22,33 +20,36 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/nabp",
-      "notes": "NAPLEX, MPJE, and FPGEE are administered at Pearson VUE testing centers. Schedule online at home.pearsonvue.com/nabp. ExCPT is administered separately by NHA at PSI or NHA testing sites."
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name must match NABP e-Profile exactly. Two forms of ID may be required at some testing sites.",
-  "exam_rules": "No personal items, notes, phones, or reference materials permitted in testing room. NABP e-Profile enrollment required before registering for NAPLEX, MPJE, or FPGEE. State board eligibility confirmation required before scheduling NAPLEX and MPJE. NAPLEX score is valid for one year from test date for licensure purposes.",
+  "online_proctoring_available": true,
+  "id_requirements": "You must have identification verified with a current government-issued photo ID before entering the examination room.",
+  "exam_rules": "All exams must be completed within a single, continuous session. You may not stop your exam administration and return to review your answers or continue the exam(s) at a later date or time.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Pharmacist licensure renewal requirements vary by state. ExCPT (NHA) requires renewal every 2 years with continuing education. NAPLEX score itself does not expire for most states (check individual state board rules).",
-  "continuing_education_units": null,
-  "available_languages": [],
+  "renewal_options": "During each two-year certification cycle, you are required to complete and submit to NHA appropriate documentation evidencing the completion of a minimum of twenty (20) continuing education (CE) hours.",
+  "continuing_education_units": 20,
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "High school diploma or GED; no prior pharmacy experience required",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "Possess, or be within no more than 60 days of possessing, a high school diploma or the equivalent",
+      "is_required": true,
+      "source_url": "https://www.nhanow.com/docs/default-source/test-plans/candidate_handbook.pdf?sfvrsn=523d64d7_38"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
-    "max_attempts_total": 5,
-    "notes": "30-day waiting period between NAPLEX attempts. Maximum of 5 total NAPLEX attempts; 6th or subsequent attempts require individual state board approval. MPJE retake waiting period and limits vary by state board. FPGEE has its own eligibility window; consult NABP for retake rules."
+    "max_attempts_total": 3,
+    "notes": "For each repeated failure after the third attempt, you are required to wait one (1) year before attempting to take the exam again."
   },
   "domains": [
     {
@@ -76,7 +77,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://info.nhanow.com/hubfs/Test%20Plans/2023%20ExCPT%20Test%20Plan.pdf",
   "official_study_resources": [
     {
       "resource_type": "candidate_handbook",
