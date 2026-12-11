@@ -4,22 +4,24 @@
   "exam_code": null,
   "certifying_body": "DSST",
   "certification_name": null,
-  "version": null,
+  "version": "Rev 09/2026",
   "source_url": "https://www.prometric.com/dsst",
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "internet or paper-based, multiple choice formats",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification",
+  "exam_rules": "The use of a nonprogrammable calculator is permitted during this exam.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -28,7 +30,10 @@
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
       "id": "1",

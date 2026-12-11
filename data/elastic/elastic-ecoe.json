@@ -12,10 +12,10 @@
   "question_types": [
     "Hands-on Practical Tasks"
   ],
-  "exam_format": "Hands-on practical (live Elasticsearch environment, remote proctored)",
+  "exam_format": "performance-based, meaning that you must successfully complete tasks in real time on an Elastic cluster while a proctor watches both you and your screen remotely",
   "duration_minutes": 180,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 500,
+  "exam_price_notes": "Certification exam attempts vary per test. After you purchase an exam attempt, you have one year to use your exam attempt.",
   "voucher_url": null,
   "exam_registration_url": "https://www.elastic.co/training/certification",
   "testing_centers": [
@@ -26,11 +26,11 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required.",
+  "id_requirements": "you will need a non-expired government issued photo ID (i.e. driver's license, passport) that matches your TrueAbility enrollment details",
   "exam_rules": "Hands-on practical exam — performed in a live Elasticsearch environment. Open documentation (elastic.co docs only allowed). No other resources. Remote proctored.",
-  "certification_validity_years": 3,
+  "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 3 years. Renew by retaking the exam.",
+  "renewal_options": "Prior to your exam expiring, you will need to take and pass any of the Elastic Certification exams available. Upon passing, an active certification will be extended by two years, and your new certification will be valid for two years.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
@@ -39,16 +39,17 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Experience with Elastic Stack for observability use cases; ECE recommended",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "Training attendance is not mandatory, but we highly recommend you attend our instructor-led training courses.",
+      "is_required": false,
+      "source_url": "https://www.elastic.co/training/certification/faq"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": null,
+    "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake fee is $400. No waiting period specified."
+    "notes": "No, reattempts are not offered at a discounted rate."
   },
   "domains": [
     {

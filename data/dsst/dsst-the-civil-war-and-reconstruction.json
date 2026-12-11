@@ -9,17 +9,19 @@
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "internet or paper-based, multiple choice formats",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification",
+  "exam_rules": "Only test takers should be permitted into the testing room. Unauthorized visitors are not permitted in the testing room at any time.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -27,8 +29,18 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": null,
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "This exam was developed to enable schools to award credit to students for knowledge equivalent to that learned by students taking the course.",
+      "is_required": false,
+      "source_url": "http://getcollegecredit.com/wp-content/uploads/2022/09/TheCivilWarAndReconstruction.pdf"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
       "id": "1",

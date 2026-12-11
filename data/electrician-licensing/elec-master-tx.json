@@ -3,19 +3,21 @@
   "exam_name": "Texas Master Electrician Exam",
   "exam_code": null,
   "certifying_body": "Electrician Licensing",
-  "certification_name": null,
+  "certification_name": "Master Electrician",
   "version": null,
   "source_url": "https://www.tdlr.texas.gov/electricians/",
   "passing_score": 70,
-  "passing_score_scale": null,
+  "passing_score_scale": "70% Correct to Pass",
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Computer-based at testing center; most states allow NEC codebook reference.",
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "The examination will be administered via computer.",
   "duration_minutes": null,
-  "exam_price_usd": 75.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 78,
+  "exam_price_notes": "The Master Electrician examination fee is $78 for both portions.  If you fail a portion or both portions, the retake examination fee is $78.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://test-takers.psiexams.com/tdlnrp",
   "testing_centers": [
     {
       "provider": "PSI Exams and Pearson VUE authorized centers; some state DOL offices",
@@ -24,21 +26,31 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": null,
+  "id_requirements": "You must provide 1 form of identification.  The identification must be a VALID form of government-issued identification for example, driver’s license*, state ID, or passport, which bears your printed name, photograph, signature or fingerprint, date of birth, and expiration date.",
   "exam_rules": "Open-book for NEC code book in most states; approved calculator permitted; government-issued photo ID required.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "License renewal every 2-3 years; continuing education hours required (typically 8-16 hours per renewal cycle); NEC code updates every 3 years may require re-examination.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English",
+    "Spanish"
+  ],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "You must have held a journeyman electrician’s license for at least two years. You must have at least 12,000 hours of on-the-job training under the supervision of a master electrician prior to taking the exam.",
+      "is_required": true,
+      "source_url": "https://www.tdlr.texas.gov/electricians/forms/elc-lic-007-master-electrician-application.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Varies by state; typically 30-day wait between attempts, maximum 3-5 attempts per year depending on state."
+    "notes": "You may retake each exam as many times as needed until you successfully pass the examination, however you may be responsible for paying additional examination fees with each attempt."
   },
   "domains": [
     {
@@ -90,7 +102,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.tdlr.texas.gov/electricians/pdf/Candidate-Information-Bulletin.pdf",
   "official_study_resources": [],
   "aliases": [
     "elec-master-tx",

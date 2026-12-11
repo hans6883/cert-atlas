@@ -9,8 +9,10 @@
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "The exam consists of two parts. Students must pass both parts of the exam in order to receive credit",
   "duration_minutes": 120,
   "exam_price_usd": 85.0,
   "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
@@ -19,7 +21,7 @@
   "testing_centers": [],
   "online_proctoring_available": null,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "No reference materials, papers or study materials are allowed at the testing center. If test takers are found with these or any other aids, they will not be allowed to continue the exam, their answers will not be scored and there are no refunds for the examination",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -28,7 +30,9 @@
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 90
+  },
   "domains": [
     {
       "id": "1",

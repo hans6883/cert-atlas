@@ -3,7 +3,7 @@
   "exam_name": "Dynatrace Associate",
   "exam_code": null,
   "certifying_body": "Dynatrace",
-  "certification_name": null,
+  "certification_name": "Dynatrace Associate Certification",
   "version": null,
   "source_url": "https://www.dynatrace.com/services-support/university/certification/dynatrace-associate/",
   "passing_score": 65,
@@ -13,37 +13,50 @@
     "Multiple Choice",
     "Multiple Select"
   ],
-  "exam_format": "Linear (online, self-administered)",
-  "duration_minutes": 60,
+  "exam_format": "remote (online), proctored exam, provided by ProctorU",
+  "duration_minutes": 180,
   "exam_price_usd": 0.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "Each attempt is subject to the applicable exam fees.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.dynatrace.com/services-support/university/certification/",
+  "exam_registration_url": "https://university.dynatrace.com/learn/courses/8/dynatrace-associate-certification-exam",
   "testing_centers": [
     {
-      "provider": "Online (Dynatrace University)",
-      "scheduling_url": "https://www.dynatrace.com/services-support/university/certification/",
-      "notes": "All exams taken online through Dynatrace University platform. No external proctoring required for most exams."
+      "provider": "ProctorU",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "Dynatrace account required. No external ID verification for standard assessments.",
+  "online_proctoring_available": true,
+  "id_requirements": "You will need to confirm your identity with the proctor, by providing an officially issued ID and answering security questions set during account creation.",
   "exam_rules": "Online self-administered. Open to all with a Dynatrace University account. Closed-book unless otherwise specified.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renew by retaking the current version of the exam through Dynatrace University.",
+  "renewal_options": "You can maintain your level of certification by retaking the exam for the highest level you have been certified for, before your certification expires.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "an observability and security practitioner",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "There are no official certification prerequisites for the Associate Certification.",
+      "is_required": false,
+      "source_url": "https://learn.university.dynatrace.com/assets/lms/exam-guides/How+to+Prepare+for+Dynatrace+Certification+-+Associate.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Completion of the Dynatrace Essentials Learning Path and any related knowledge checks is recommended.",
+      "is_required": false,
+      "source_url": "https://learn.university.dynatrace.com/assets/lms/exam-guides/How+to+Prepare+for+Dynatrace+Certification+-+Associate.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 1,
-    "max_attempts_per_year": null,
+    "waiting_period_days": 14,
+    "max_attempts_per_year": 4,
     "max_attempts_total": null,
-    "notes": "Wait 24 hours between attempts. Exams are free; no cost for retakes."
+    "notes": "After your fourth attempt, the next availability will be 12 months from the date of your first attempt within the 12 - month window."
   },
   "domains": [
     {
@@ -71,7 +84,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://learn.university.dynatrace.com/assets/lms/exam-guides/How+to+Prepare+for+Dynatrace+Certification+-+Associate.pdf",
   "official_study_resources": [
     {
       "resource_type": "online_course",

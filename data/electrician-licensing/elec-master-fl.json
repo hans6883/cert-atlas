@@ -3,34 +3,39 @@
   "exam_name": "Florida Electrical Contractor Exam",
   "exam_code": null,
   "certifying_body": "Electrician Licensing",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.myfloridalicense.com/",
-  "passing_score": null,
-  "passing_score_scale": null,
+  "certification_name": "Certified Electrical Contractor",
+  "version": "Effective February 2026",
+  "source_url": "https://www2.myfloridalicense.com/servop/testing/documents/eleccib.pdf",
+  "passing_score": 75,
+  "passing_score_scale": "percentage score",
   "total_questions": null,
-  "question_types": [],
-  "exam_format": "Computer-based at testing center; most states allow NEC codebook reference.",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "computer-based exam",
   "duration_minutes": 240,
-  "exam_price_usd": 209.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 123.75,
+  "exam_price_notes": "There will be a fee of $123.75 paid directly to the examination vendor when you schedule to take the examination.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://home.pearsonvue.com/fl/dbpr",
   "testing_centers": [
     {
-      "provider": "PSI Exams and Pearson VUE authorized centers; some state DOL offices",
-      "scheduling_url": "https://candidate.psiexams.com/",
-      "notes": "Most state electrician exams are administered at PSI Exams or Pearson VUE authorized testing centers. Some states administer exams at Department of Labor offices. Online proctoring is not available."
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": "Open-book for NEC code book in most states; approved calculator permitted; government-issued photo ID required.",
+  "id_requirements": "Two forms of valid signature identification, one of which is government issued: driver’s license, state identification card, passport or military identification card.",
+  "exam_rules": "The examination materials, documents, or memoranda of any kind are not to be taken from the examination room.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "License renewal every 2-3 years; continuing education hours required (typically 8-16 hours per renewal cycle); NEC code updates every 3 years may require re-examination.",
-  "continuing_education_units": null,
-  "available_languages": [],
+  "renewal_options": "Complete the continuing education requirement; and Pay the renewal fee",
+  "continuing_education_units": 11,
+  "available_languages": [
+    "English",
+    "Spanish"
+  ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [],
@@ -38,56 +43,188 @@
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Varies by state; typically 30-day wait between attempts, maximum 3-5 attempts per year depending on state."
+    "notes": "Each time a candidate fails the technical/safety section s/he must reapply to the department to receive a new authorization to test."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "National Electrical Code (NEC) — Wiring Methods and Materials",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Maintaining Cash Flow",
+      "question_count_min": 3,
+      "question_count_max": 5,
+      "objectives": [],
+      "weight_percent": 2.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "National Electrical Code — Overcurrent Protection and Grounding",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Estimating and Bidding a Job",
+      "question_count_min": 5,
+      "question_count_max": 7,
+      "objectives": [],
+      "weight_percent": 4.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "National Electrical Code — Services, Feeders, and Branch Circuits",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Interpretation of Contracts and Agreements",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [],
+      "weight_percent": 3.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Electrical Theory (Ohm's Law, AC/DC circuits)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Purchasing Control",
+      "question_count_min": 0,
+      "question_count_max": 2,
+      "objectives": [],
+      "weight_percent": 0.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Motor Controls and Industrial Wiring",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Contract Scheduling",
+      "question_count_min": 3,
+      "question_count_max": 5,
+      "objectives": [],
+      "weight_percent": 2.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
-      "name": "Residential Wiring",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Obtaining Insurance and Bonding",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [],
+      "weight_percent": 3.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "7",
-      "name": "Conduit Installation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Complying with Contracting Laws and Rules",
+      "question_count_min": 5,
+      "question_count_max": 7,
+      "objectives": [],
+      "weight_percent": 4.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "8",
-      "name": "Safety and OSHA Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Personnel Management",
+      "question_count_min": 3,
+      "question_count_max": 5,
+      "objectives": [],
+      "weight_percent": 2.7,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Complying with Payroll and Sales Tax Laws",
+      "question_count_min": 6,
+      "question_count_max": 8,
+      "objectives": [],
+      "weight_percent": 4.7,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Interpretation of Financial Statements and Reports",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [],
+      "weight_percent": 3.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Management Accounting",
+      "question_count_min": 2,
+      "question_count_max": 4,
+      "objectives": [],
+      "weight_percent": 2.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "General Theory and Electrical Principles",
+      "question_count_min": 19,
+      "question_count_max": 21,
+      "objectives": [],
+      "weight_percent": 13.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Plan and Specification Reading and Interpretation",
+      "question_count_min": 7,
+      "question_count_max": 9,
+      "objectives": [],
+      "weight_percent": 5.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Wiring and Protection",
+      "question_count_min": 13,
+      "question_count_max": 15,
+      "objectives": [],
+      "weight_percent": 9.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Wiring Methods and Materials",
+      "question_count_min": 11,
+      "question_count_max": 13,
+      "objectives": [],
+      "weight_percent": 8.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Special Occupancies and Situations",
+      "question_count_min": 13,
+      "question_count_max": 15,
+      "objectives": [],
+      "weight_percent": 9.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "OSHA, Safety, Procedures for Testing and Use of Tools and Equipment",
+      "question_count_min": 8,
+      "question_count_max": 10,
+      "objectives": [],
+      "weight_percent": 6.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Life Safety and Americans with Disabilities Act",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [],
+      "weight_percent": 3.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Electrical Signs, Outline Lighting, and Structural Considerations",
+      "question_count_min": 2,
+      "question_count_max": 4,
+      "objectives": [],
+      "weight_percent": 2.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Alarms/ Limited Energy",
+      "question_count_min": 14,
+      "question_count_max": 16,
+      "objectives": [],
+      "weight_percent": 10.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www2.myfloridalicense.com/servop/testing/documents/eleccib.pdf",

@@ -3,7 +3,7 @@
   "exam_name": "Elastic Certified Analyst (ECA)",
   "exam_code": null,
   "certifying_body": "Elastic",
-  "certification_name": null,
+  "certification_name": "Elastic Certified Analyst",
   "version": null,
   "source_url": "https://www.elastic.co/training/elastic-certified-analyst-exam",
   "passing_score": null,
@@ -12,77 +12,186 @@
   "question_types": [
     "Hands-on Practical Tasks"
   ],
-  "exam_format": "Hands-on practical (live Elasticsearch environment, remote proctored)",
+  "exam_format": "performance-based, meaning that you must successfully complete tasks in real time on an Elastic cluster while a proctor watches both you and your screen remotely",
   "duration_minutes": 180,
   "exam_price_usd": 400.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "Elastic Certified Analyst: $400 USD per attempt",
   "voucher_url": null,
   "exam_registration_url": "https://www.elastic.co/training/certification",
   "testing_centers": [
     {
-      "provider": "Online (Elastic proctored)",
-      "scheduling_url": "https://www.elastic.co/training/certification",
-      "notes": "Hands-on practical exams. Remote proctored — performed in a live Elasticsearch cluster environment."
+      "provider": "Honorlock",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required.",
+  "id_requirements": "When you login to attempt your exam, you will need a non-expired government issued photo ID (i.e. driver's license, passport) that matches your TrueAbility enrollment details.",
   "exam_rules": "Hands-on practical exam — performed in a live Elasticsearch environment. Open documentation (elastic.co docs only allowed). No other resources. Remote proctored.",
-  "certification_validity_years": 3,
+  "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 3 years. Renew by retaking the exam.",
+  "renewal_options": "Prior to your exam expiring, you will need to take and pass any of the Elastic Certification exams available. Upon passing, an active certification will be extended by two years, and your new certification will be valid for two years.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "The Elastic Certified Analyst exam is designed for anyone using Kibana to search, visualize and analyze their data in Elasticsearch.",
+  "recommended_experience": "In preparation of the Elastic Certified Analyst Exam, Elastic highly encourages candidates to attend the following training course: Data Analysis with Kibana",
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Kibana and data analysis experience recommended",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "The Certified Analyst exam does not have requirements.",
+      "is_required": false,
+      "source_url": "https://www.elastic.co/training/elastic-certified-analyst-exam"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": null,
+    "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake fee is $400. No waiting period specified."
+    "notes": "No, reattempts are not offered at a discounted rate."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Kibana UI and Navigation",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Searching Data",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define a data view with or without a Time Filter field",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Set the time filter to a specified date or time range",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Kibana Query Language (KQL) to display only documents that match a specified criteria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and pin a filter based on a search criteria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply a search criteria to a visualization or dashboard",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Data Visualization and Dashboards",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Visualizing Data",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create a visualization that displays pipeline aggregations (eg moving average) or custom formulas (eg filter ratio)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Customize the format and colors of a Lens visualization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create maps satisfying a given criteria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a table using Lens with columns, conditional coloring, and summary rows",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a Dashboard with visualization panels",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define and use spaces in Kibana",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create permalink to share dashboards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create interactive dashboards with input controls, text, and drilldowns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Discover to save searches and add a document table to a dashboard",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create Lens visualization with layers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create Lens visualization of a specified visualization type",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add reference lines and annotations to a Lens visualization",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Discover and Search",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Canvas and Maps",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Alerting and Reporting",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Analyzing Data",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Answer questions about a given dataset using search and visualizations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Machine Learning tools to detect anomalies in a dataset",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define a single metric, multi-metric, population, or categorizationAnomaly Detection job",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define and use runtime fields",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define an alert using Kibana Alerts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a data frame analytics job to detect outliers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a transform that generates an entity-centric index",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.elastic.co/training/elastic-certified-analyst-exam",
   "official_study_resources": [
     {
       "resource_type": "online_course",
