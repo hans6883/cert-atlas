@@ -5,60 +5,80 @@
   "certifying_body": "ISEE",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.erblearn.org/families/isee/middle/",
+  "source_url": "https://cdn.erblearn.org/www/20260801_E3n_ISEE_QuickFacts_DIGITAL.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 161,
-  "question_types": [],
-  "exam_format": "Multiple-choice (Verbal Reasoning, Quantitative Reasoning, Reading Comprehension, Math Achievement) + Essay (unscored); no guessing penalty",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "online or paper test",
   "duration_minutes": 160,
   "exam_price_usd": 119.0,
   "exam_price_notes": "$119 per registration for home/family registration.",
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": true,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "No books, rulers, calculators (unless a student has an ISEE \napproved accommodation for calculator use), smart devices \n(including wearables), or mobile devices of any kind (unless \nregistered for the ISEE Online at Home where a mobile device is \nauthorized for the second camera or due to a student's medical \ndiagnosis) may be brought into the testing room by candidates.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "students applying to Grades 7-8",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Grades 6-7 (applying to grades 7-8)",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "Middle Level is for students applying to Grades 7-8",
+      "is_required": true,
+      "source_url": "https://cdn.erblearn.org/www/20260801_E3n_ISEE_QuickFacts_DIGITAL.pdf"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "max_attempts_per_year": 3,
+    "notes": "Students may register to take the ISEE once per testing season. \nThere are three testing seasons:"
+  },
   "domains": [
     {
       "id": "1",
       "name": "Verbal Reasoning",
+      "question_count": 40,
+      "objectives": [],
       "weight_percent": 25.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Quantitative Reasoning",
-      "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 37,
+      "objectives": [],
+      "weight_percent": 23.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Reading Comprehension",
-      "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 36,
+      "objectives": [],
+      "weight_percent": 22.5,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Mathematics Achievement",
-      "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 47,
+      "objectives": [],
+      "weight_percent": 29.4,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://cdn.erblearn.org/www/20260801_E3n_ISEE_QuickFacts_DIGITAL.pdf",

@@ -3,55 +3,298 @@
   "exam_name": "CGRC Certified in Governance Risk and Compliance",
   "exam_code": "",
   "certifying_body": "ISC2",
+  "certification_name": "Certified in Governance, Risk and Compliance (CGRC)",
   "version": null,
   "source_url": "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
-  "passing_score": "700 out of 1000 points",
+  "passing_score": 700,
+  "passing_score_scale": "700 out of 1000 points",
   "total_questions": 125,
+  "question_types": [
+    "Multiple choice and advanced item types"
+  ],
+  "exam_format": "Multiple choice and advanced item types",
   "duration_minutes": 180,
+  "testing_centers": [
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "IT, information security and information assurance practitioners who work in Governance, Risk and Compliance (GRC) roles and have a need to understand, apply and/or implement a risk management program for IT systems within an organization",
+  "recommended_experience": "minimum of two years cumulative work experience in one or more of the seven domains of the CGRC CBK",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "minimum of two years cumulative work experience in one or more of the seven domains of the CGRC CBK",
+      "is_required": true,
+      "source_url": "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "Security and Privacy Governance, Risk Management, and Compliance Program",
       "weight_percent": 16.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 - Demonstrate knowledge in security and privacy governance, risk management, and compliance program",
+          "sub_objectives": [
+            "Principles of governance, risk management, and compliance",
+            "Risk management and compliance frameworks using national and international standards and guidelines for security and privacy requirements (e.g., National Institute of Standards and Technology (NIST), cybersecurity framework, Control Objectives for Information and Related Technology (COBIT), International Organization for Standardization/International Electrotechnical Commission (ISO/IEC))",
+            "System Development Life Cycle (SDLC) (e.g., requirements gathering, design, development, testing, and operations/maintenance/disposal)",
+            "Information lifecycle for each data type processed, stored, or transmitted (e.g., retaining, disposal/destruction, data flow, marking)",
+            "Confidentiality, integrity, availability, non-repudiation, and privacy concepts",
+            "System assets and boundary descriptions",
+            "Security and privacy controls and requirements",
+            "Roles and responsibilities for compliance activities and associated frameworks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 - Demonstrate knowledge in security and privacy governance, risk management and compliance program processes",
+          "sub_objectives": [
+            "Establishment of compliance program for the applicable framework 1.3 - Understand regulatory and legal requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 - Demonstrate knowledge of compliance frameworks, regulations, privacy, and security requirements",
+          "sub_objectives": [
+            "Familiarity with compliance frameworks (e.g., International Organization for Standardization/International Electrotechnical Commission (ISO/IEC), Federal Risk and Authorization Management Program (FedRAMP), Payment Card Industry Data Security Standard (PCI-DSS), Cybersecurity Maturity Model Certification)",
+            "Familiarity with other national and international laws and requirements for security and privacy (e.g., Federal Information Security Modernization Act (FISMA), Health Insurance Portability and Accountability Act (HIPAA), executive orders, General Data Protection Regulation (GDPR))"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Scope of the System",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 - Describe the system",
+          "sub_objectives": [
+            "System name and scope documented",
+            "System purpose and functionality"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 - Determine security compliance required",
+          "sub_objectives": [
+            "Information types processed, stored, or transmitted",
+            "Security objectives outlined for each information type based on national and international security and privacy compliance requirements (e.g., Federal Information Processing Standards (FIPS), International Organization for Standardization/International Electrotechnical Commission (ISO/IEC), data protection impact assessment)",
+            "Risk impact level determined for system based on the selected framework"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Selection and Approval of Framework, Security, and Privacy Controls",
       "weight_percent": 14.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 - Identify and document baseline and inherited controls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.2 - Select and tailor controls",
+          "sub_objectives": [
+            "Determination of applicable baseline and/or inherited controls",
+            "Determination of appropriate control enhancements (e.g., security practices, overlays, mitigating controls)",
+            "Specific data handling/marking requirements identified",
+            "Control selection documentation",
+            "Continued compliance strategy (e.g., continuous monitoring, vulnerability management)",
+            "Control allocation and stakeholder agreement"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Implementation of Security and Privacy Controls",
       "weight_percent": 17.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 - Develop implementation strategy (e.g., resourcing, funding, timeline, effectiveness)",
+          "sub_objectives": [
+            "Control implementation aligned with organizational expectations, national or international requirements, and compliance for security and privacy controls",
+            "Identification of control types (e.g., management, technical, common, operational control)",
+            "Frequency established for compliance documentation reviews and training"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 - Implement selected controls",
+          "sub_objectives": [
+            "Control implementation consistent with compliance requirements",
+            "Compensating or alternate security controls implemented"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.3 - Document control implementation",
+          "sub_objectives": [
+            "Residual security risk or planned implementations documented (e.g., Plan of Action and Milestones (POA&M), risk register)",
+            "Implemented controls documented consistent with the organization's purpose, scope, and risk profile (e.g., policies, procedures, plans)"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Assessment/Audit of Security and Privacy Controls",
       "weight_percent": 16.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 - Prepare for assessment/audit",
+          "sub_objectives": [
+            "Stakeholder roles and responsibilities established",
+            "Objectives, scope, resources, schedule, deliverables, and logistics outlined",
+            "Assets, methods, and level of effort scoped",
+            "Evidence for demonstration of compliance audited (e.g., previous assessments/audits, system documentation, policies)",
+            "Assessment/audit plan finalized"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.2 - Conduct assessment/audit",
+          "sub_objectives": [
+            "Compliance capabilities verified using appropriate assessment methods: interview, examine, test (e.g., penetration, control, vulnerability scanning)",
+            "Evidence verified and validated"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.3 - Prepare the initial assessment/audit report",
+          "sub_objectives": [
+            "Risks identified during the assessment/audit provided",
+            "Risk mitigation summaries outlined",
+            "Preliminary findings recorded"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.4 - Review initial assessment/audit report and plan risk response actions",
+          "sub_objectives": [
+            "Risk response assigned (e.g., avoid, accept, share, mitigate, transfer) based on identified vulnerabilities or deficiencies",
+            "Risk response collaborated with stakeholders",
+            "Non-compliant findings with newly applied corrective actions reassessed and validated"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.5 - Develop final assessment/audit report",
+          "sub_objectives": [
+            "Final compliance documented (e.g., compliant, non-compliant, not applicable)",
+            "Recommendations documented when appropriate",
+            "Assessment report finalized"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.6 - Develop risk response plan",
+          "sub_objectives": [
+            "Residual risks and deficiencies identified",
+            "Risk prioritized",
+            "Required resources identified (e.g., financial, personnel, and technical) to determine time required to mitigate risk"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "System Compliance",
       "weight_percent": 14.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 - Review and submit security/privacy documents",
+          "sub_objectives": [
+            "Security and privacy documentation required to support a compliance decision by the appropriate party (e.g., authorizing official, third-party assessment organizations, agency) compiled, reviewed, and submitted"
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.2 - Determine system risk posture",
+          "sub_objectives": [
+            "System risk acceptance criteria",
+            "Residual risk determination",
+            "Stakeholder concurrence for risk treatment options",
+            "Residual risks defined in formal documentation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.3 - Document system compliance",
+          "sub_objectives": [
+            "Formal notification of compliance decision",
+            "Formal notification shared with stakeholders"
+          ]
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Compliance Maintenance",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "7.1 - Perform system change management",
+          "sub_objectives": [
+            "Changes weigh the impact to organizational risk, operations, and/or compliance requirements (e.g., revisions to baselines)",
+            "Proposed changes documented and approved by authorized personnel (e.g., Change Control Board (CCB), technical review board)",
+            "Deploy to the environment (e.g., test, development, production) with rollback plan",
+            "Changes to the system tracked and compliance enforced"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.2 - Perform ongoing compliance activities based on requirements",
+          "sub_objectives": [
+            "Frequency established for ongoing compliance activities review with stakeholders",
+            "System and assets monitored (e.g., physical and logical assets, personnel, change control)",
+            "Incident response and contingency activities performed",
+            "Security updates performed and risks remediated/tracked",
+            "Evidence collected, testing performed, documentation updated (e.g., service level agreements, third party contracts, policies, procedures), and submission/communication to stakeholders when applicable",
+            "Awareness and training performed, documented, and retained (e.g., contingency, incident response, annual security and privacy)",
+            "Revising monitoring strategies based on updates to legal, regulatory, supplier, security and privacy requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.3 - Engage in audits activities based on compliance requirements",
+          "sub_objectives": [
+            "Required testing and vulnerability scanning performed",
+            "Personnel interviews conducted",
+            "Documentation reviewed and updated"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.4 - Decommission system when applicable",
+          "sub_objectives": [
+            "Requirements for system decommissioning reviewed with stakeholders",
+            "System removed from operations and decommissioned",
+            "Documentation of the decommissioned system retained and shared with stakeholders"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
   "aliases": [
     "CGRC Certified in Governance Risk and Compliance"
   ],

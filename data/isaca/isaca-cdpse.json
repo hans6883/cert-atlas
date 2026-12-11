@@ -3,21 +3,21 @@
   "exam_name": "Certified Data Privacy Solutions Engineer (CDPSE)",
   "exam_code": "CDPSE",
   "certifying_body": "ISACA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.isaca.org/credentialing/cdpse",
+  "certification_name": "Certified Data Privacy Solutions Engineer",
+  "version": "CDPSE Examination Content Outline (Effective 2025)",
+  "source_url": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/exam-candidate-guides/2026/exam-candidate-guide.pdf",
   "passing_score": 450,
-  "passing_score_scale": "200–800 scaled score; 450 required to pass",
+  "passing_score_scale": "common scale from 200 to 800",
   "total_questions": 120,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "computer-based and administered at authorized PSI testing centers globally or as remotely proctored exams",
   "duration_minutes": 210,
   "exam_price_usd": 760.0,
   "exam_price_notes": "ISACA member price $575. Non-member price $760.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.isaca.org/credentialing/exam-candidate-guide",
+  "exam_registration_url": "https://www.isaca.org/credentialing/cdpse",
   "testing_centers": [
     {
       "provider": "PSI / Pearson VUE",
@@ -27,54 +27,152 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, unexpired government-issued photo ID with full name and signature. Name must match ISACA registration exactly.",
-  "exam_rules": "Closed-book. On-screen calculator provided. No notes or reference materials. Proctor monitors throughout.",
+  "exam_rules": "The exam rules are guidelines regarding what is acceptable during the exam. The exam rules apply for tests administered at PSI test center locations and remotely proctored exams.",
   "certification_validity_years": 3,
   "renewal_required": true,
   "renewal_options": "Complete 120 CPE hours over 3 years (minimum 20 hours annually). Pay annual maintenance fee. Adhere to ISACA Code of Professional Ethics. CPE hours earned through education, conferences, professional activities.",
   "continuing_education_units": 120,
   "available_languages": [
-    "English",
-    "Chinese",
-    "Japanese",
-    "Korean",
-    "Spanish",
-    "German",
-    "French",
-    "Portuguese"
+    "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Designed for those experienced in the governance, architecture, and life cycle of data privacy at a technical level",
+  "recommended_experience": "Three (3) or more years of experience in data privacy governance, privacy risk management and compliance, privacy engineering, and/or data life cycle work. No experience waivers or substitutions.",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
-      "description": "2 years of work experience in privacy governance, privacy architecture, or data lifecycle domains",
-      "is_required": true
+      "description": "Three (3) or more years of experience in data privacy governance, privacy risk management and compliance, privacy engineering, and/or data life cycle work. No experience waivers or substitutions.",
+      "is_required": true,
+      "source_url": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/exam-candidate-guides/2026/exam-candidate-guide.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": 3,
+    "max_attempts_per_year": 4,
     "max_attempts_total": null,
-    "notes": "Must wait 30 days before retaking. Maximum 3 exam attempts per 12-month period. Full exam fee required for each retake."
+    "notes": "Individuals have four attempts within a rolling 12-month period to pass the exam. Those that do not pass on their first attempt are allowed to retake the exam a total of three more times within 12 months from the date of the first attempt. Please note that candidates must pay the registration fee in full for each exam attempt."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Privacy Governance",
-      "weight_percent": 34.0,
-      "objectives": []
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Privacy Governance",
+          "sub_objectives": [
+            "Personal Information",
+            "Privacy Principles (e.g., Privacy by Design, Consent, Transparency)",
+            "Privacy Laws and Regulations",
+            "Privacy Documentation (e.g., Policies, Guidelines)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Privacy Operations",
+          "sub_objectives": [
+            "Organizational Culture, Structure, and Responsibilities",
+            "Vendor and Supply Chain Management",
+            "Incident Management",
+            "Data Subject Rights, Requests, and Notification"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Privacy Architecture",
-      "weight_percent": 36.0,
-      "objectives": []
+      "id": "",
+      "name": "Privacy Risk Management and Compliance",
+      "weight_percent": 18.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Risk Management",
+          "sub_objectives": [
+            "Risk Management Process and Policies",
+            "Privacy-Focused Assessment (e.g., Privacy Impact Assessment (PIA))",
+            "Privacy Training and Awareness",
+            "Threats and Vulnerabilities",
+            "Risk Response"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compliance",
+          "sub_objectives": [
+            "Privacy Frameworks",
+            "Evidence and Artifacts",
+            "Program Monitoring and Metrics"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Data Lifecycle",
-      "weight_percent": 30.0,
-      "objectives": []
+      "id": "",
+      "name": "Data Life Cycle Management",
+      "weight_percent": 23.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Data Collection and Processing",
+          "sub_objectives": [
+            "Data Inventory, Dataflow Diagram, and Classification",
+            "Data Quality (e.g. Accuracy)",
+            "Data Use Limitation",
+            "Data Analytics (e.g., Aggregation, AI, Data Warehouse)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Data Persistence and Destruction",
+          "sub_objectives": [
+            "Data Minimization",
+            "Data Disclosure and Transfer",
+            "Data Storage, Retention, and Archiving",
+            "Data Destruction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Privacy Engineering",
+      "weight_percent": 39.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Technology Stacks",
+          "sub_objectives": [
+            "Infrastructure and Platform Technology (e.g., legacy, cloud computing)",
+            "Devices and Endpoints",
+            "Connectivity",
+            "Secure Development Life Cycle",
+            "APIs and Cloud-Native Services"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Privacy Related Security Controls",
+          "sub_objectives": [
+            "Asset Management",
+            "Identity and Access Management",
+            "Patch Management and Hardening",
+            "Communication and Transport Protocols",
+            "Encryption and Hashing",
+            "Monitoring and Logging"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Privacy Controls",
+          "sub_objectives": [
+            "Consent Tagging",
+            "Tracking Technologies (e.g., cookie management)",
+            "Anonymization and Pseudonymization",
+            "Privacy Enhancing Technologies (PETs)",
+            "AI/Machine Learning (ML) Considerations"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.isaca.org/credentialing/cdpse/cdpse-exam-content-outline",
