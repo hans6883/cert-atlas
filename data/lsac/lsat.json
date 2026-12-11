@@ -4,27 +4,22 @@
   "exam_code": "LSAT",
   "certifying_body": "LSAC",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.lsac.org/lsat",
+  "version": "Starting with the August 2026 LSAT",
+  "source_url": "https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 92,
   "question_types": [
-    "Multiple Choice (4 answer options)",
-    "Essay / Constructed Response (Writing Sample — unscored)"
+    "multiple-choice",
+    "argumentative essay"
   ],
-  "exam_format": "Computer-based (tablet interface); at home via ProctorU or at Prometric test centers. 3 scored sections of approximately 23-27 questions each (~35 min per section) plus one unscored variable section and an unscored Writing sample (taken separately). Note: As of August 2024, the Analytical Reasoning (Logic Games) section has been replaced by a second Reading Comprehension section per updated LSAC test design.",
+  "exam_format": "delivered on the computer through the LawHub interface",
   "duration_minutes": 140,
   "exam_price_usd": 200.0,
-  "exam_price_notes": "$200 USD standard registration; $215 USD late registration. Fee waivers available for eligible candidates via lsac.org.",
+  "exam_price_notes": "The LSAT registration fee includes both the multiple-choice portion of the LSAT and LSAT Argumentative Writing. There are no additional fees associated with LSAT Argumentative Writing.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
-    {
-      "provider": "ProctorU",
-      "scheduling_url": "https://www.lsac.org/lsat/taking-lsat/how-register-lsat",
-      "notes": "LSAT available at home via ProctorU online proctoring. Must have a reliable internet connection, webcam, and microphone. Private, quiet room required; no other people in the room. Test-taker must use an approved device and browser."
-    },
     {
       "provider": "Prometric",
       "scheduling_url": "https://www.lsac.org/lsat/taking-lsat/how-register-lsat",
@@ -32,16 +27,23 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. The name on the ID must exactly match the name on the LSAC account. For at-home testing: ID must be held up to the webcam for visual verification.",
-  "exam_rules": "No personal items, notes, books, printed materials, or scratch paper permitted in the testing area. Digital scratch paper (notes tool) is provided within the testing interface. For at-home: must be alone in a quiet, private room. No virtual machines, dual monitors, or remote desktop software permitted. LSAT Writing must be completed in a separate session using a different proctoring platform (Proctorio). Candidates may pause the exam only between sections. All five LSAT scores from the past 5 years are reported to law schools by default (LSAC policy).",
+  "id_requirements": "you’ll need to take a photo of your valid, government-issued photo ID. Please ensure that the photo of your ID is clear and recognizable. Images of IDs that are blurry, out of focus, or unrecognizable will not be accepted, and your writing sample will be canceled.",
+  "exam_rules": "physical scratch paper and writing utensils are not permitted during the standard administration of LSAT Argumentative Writing. Instead, the LSAT Argumentative Writing interface includes a built-in, digital “scratch paper” section where you’ll be able to type notes, instead of writing them on a physical piece of scratch paper.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "LSAT scores are not certifications requiring renewal. Scores are valid for 5 years from the test date for most ABA-accredited law schools. Some schools may accept scores older than 5 years at their discretion. Candidates may retake the LSAT within lifetime attempt limits.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "We often recommend three months as a sort of baseline answer to this question, but you should look closely at your own circumstances when deciding when to begin studying for the LSAT.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Your LSAT score cannot be released to law schools if you do not have a completed and approved LSAT Argumentative Writing sample on file (or an LSAT Writing sample from a previous test administration).",
+      "is_required": true,
+      "source_url": "https://www.lsac.org/lsat/about/lsat-argumentative-writing"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 3,
@@ -50,31 +52,17 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Logical Reasoning (argument analysis, flaws, assumptions, strengthening/weakening)",
-      "weight_percent": 50.0,
+      "id": "",
+      "name": "Logical Reasoning",
       "objectives": []
     },
     {
-      "id": "2",
-      "name": "Reading Comprehension (passages, comparative reading, inference)",
-      "weight_percent": 50.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Writing Sample (unscored; argument essay sent directly to law schools)",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Analytical Reasoning / Logic Games (ordering, grouping, sequencing) [pre-Aug 2024 format — archived]",
-      "weight_percent": null,
+      "id": "",
+      "name": "Reading Comprehension",
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing",
   "official_study_resources": [
     {
       "resource_type": "practice_exam",

@@ -4,7 +4,7 @@
   "exam_code": "DP-420",
   "certifying_body": "Microsoft",
   "certification_name": null,
-  "version": "as of April 20, 2026",
+  "version": "Skills measured as of October 6, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -41,7 +41,7 @@
   "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn.",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -57,8 +57,8 @@
     "Arabic",
     "Indonesian"
   ],
-  "target_audience": "As a candidate for this exam, you should have subject matter expertise designing, implementing, and monitoring cloud-native applications that store and manage data.",
-  "recommended_experience": "Developing apps for Azure, working with Azure Cosmos DB database technologies, creating server-side objects with JavaScript, and being proficient at developing applications that use the Azure Cosmos DB for NoSQL API.",
+  "target_audience": "As an Azure Cosmos DB Developer Associate, you design, build, and optimize cost effective high-performance scalable applications that use Azure Cosmos DB including system of record for agent memory, conversation state, retrieval indexes, grounding data, and application data.",
+  "recommended_experience": "You should have experience developing applications by using C# or Python. You should be familiar with Azure services, generative AI concepts, retrieval-based systems, and application development practices.",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -74,222 +74,201 @@
   },
   "domains": [
     {
-      "id": "1.0",
-      "name": "Design and implement data models",
-      "weight_percent": 35.0,
+      "id": "",
+      "name": "Design and develop database solutions",
+      "weight_min": 40.0,
+      "weight_max": 45.0,
+      "weight_percent": 42.5,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Design and implement a non-relational data model for Azure Cosmos DB for NoSQL",
-          "sub_objectives": [
-            "Develop a design by storing multiple entity types in the same container",
-            "Develop a design by storing multiple related entities in the same document",
-            "Develop a model that denormalizes data across documents",
-            "Develop a design by referencing between documents",
-            "Identify partition key, id, and unique keys",
-            "Identify data and associated access patterns",
-            "Specify a default time to live (TTL) on a container for a transactional store",
-            "Develop a design for versioning documents",
-            "Develop a design for document schema versioning"
-          ]
-        },
-        {
-          "id": "1.2",
-          "title": "Design a data partitioning strategy for Azure Cosmos DB for NoSQL",
-          "sub_objectives": [
-            "Choose a partitioning strategy based on a specific workload",
-            "Choose a partition key",
-            "Plan for transactions when choosing a partition key",
-            "Evaluate the cost of using a cross-partition query",
-            "Calculate and evaluate data distribution based on partition key selection",
-            "Calculate and evaluate throughput distribution based on partition key selection",
-            "Construct and implement a synthetic partition key",
-            "Design and implement a hierarchical partition key",
-            "Design partitioning for workloads that require multiple partition keys"
-          ]
-        },
-        {
-          "id": "1.3",
-          "title": "Plan and implement sizing and scaling for a database created with Azure Cosmos DB",
-          "sub_objectives": [
-            "Evaluate the throughput and data storage requirements for a specific workload",
-            "Choose between serverless, provisioned and free tier",
-            "Choose when to use database-level provisioned throughput",
-            "Design for granular scale units and resource governance",
-            "Evaluate the cost of the global distribution of data"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.0",
-      "name": "Design and implement data distribution",
-      "weight_percent": 5.0,
-      "objectives": [
-        {
-          "id": "2.1",
-          "title": "Design and implement a replication strategy for Azure Cosmos DB",
-          "sub_objectives": [
-            "Choose when to distribute data",
-            "Define automatic failover policies for regional failure for Azure Cosmos DB for NoSQL",
-            "Perform manual failovers to move single master write regions",
-            "Choose a consistency model",
-            "Identify use cases for different consistency models",
-            "Evaluate the impact of consistency model choices on availability and associated request unit (RU) cost",
-            "Evaluate the impact of consistency model choices on performance and latency",
-            "Specify application connections to replicated data",
-            "Design and implement multi-region writes"
-          ]
-        },
-        {
-          "id": "2.2",
-          "title": "Implement a custom conflict resolution policy for Azure Cosmos DB for NoSQL",
+          "id": "",
+          "title": "Evaluate resource models and SDK solutions",
           "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate consistency levels",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate Request Unit (RU) consumption requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluating and configuring appropriate throughput",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure account-level and container-level settings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and manage database and containers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Initialize SDK clients and connections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement database operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement queries, parameterized queries, paging, and continuation tokens",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement point read operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement create, replace, update, patch and delete operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement bulk, batch, and transactional operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure Time to Live (TTL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement concurrency control mechanisms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and implement data models and partitioning strategies",
+          "sub_objectives": [
+            "Design data models for access patterns and operational requirements",
+            "Design and select partition keys based on cardinality, access patterns, and write distribution requirements",
+            "Determine when to embed or reference related data",
+            "Evaluate the impact of partition key selection on scalability and performance",
+            "Implement hierarchical partition keys (HPKs) and multi-tenant partitioning strategies",
+            "Implement synthetic partition keys",
+            "Identify partitioning anti-patterns and partitioning issues during solution reviews",
+            "Estimate workload cost requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implement change feed",
+          "sub_objectives": [
+            "Implement change feed operations",
+            "Differentiate between change feed processor and pull mode models",
+            "Configure lease containers",
+            "Implement change feed processing using latest mode or all versions and delete",
+            "Implement copy container jobs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Design and implement Azure Cosmos DB solutions by using AI-assisted tools",
+          "sub_objectives": [
+            "Implement Agent Kit to follow Azure Cosmos DB development recommended solutions",
+            "Implement Agent Kit to accelerate AI application development"
+          ]
         }
       ]
     },
     {
-      "id": "3.0",
-      "name": "Integrate an Azure Cosmos DB solution",
-      "weight_percent": 5.0,
+      "id": "",
+      "name": "Secure, optimize, and deploy database solutions",
+      "weight_min": 30.0,
+      "weight_max": 35.0,
+      "weight_percent": 32.5,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Enable Azure Cosmos DB analytical workloads",
+          "id": "",
+          "title": "Implement database security controls",
           "sub_objectives": [
-            "Configure Azure Cosmos DB Mirroring for Microsoft Fabric",
-            "Choose between Azure Cosmos DB Mirroring and the Azure Cosmos DB Spark connector",
-            "Enable the analytical store on a container",
-            "Enable a connection to an analytical store and query from Azure Synapse Spark or Azure Synapse SQL",
-            "Perform a query against the transactional store from Spark",
-            "Write data back to the transactional store from Spark",
-            "Implement Change Data Capture in the Azure Cosmos DB analytical store"
+            "Configure authentication mechanisms",
+            "Configure authorization controls",
+            "Configure network security",
+            "Configure dynamic data masking"
           ]
         },
         {
-          "id": "3.2",
-          "title": "Implement solutions across services",
+          "id": "",
+          "title": "Implement availability and recovery solutions",
           "sub_objectives": [
-            "Integrate events with other applications by using Azure Functions and Azure Event Hubs",
-            "Denormalize data by using Change Feed and Azure Functions",
-            "Enforce referential integrity by using Change Feed and Azure Functions",
-            "Aggregate data by using Change Feed and Azure Functions, including reporting",
-            "Archive data by using Change Feed and Azure Functions",
-            "Implement Azure AI Search for an Azure Cosmos DB solution"
+            "Configure backup and restore solutions",
+            "Implement multi-region read and write configurations",
+            "Configure partition failover solutions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Optimize and remediate database performance",
+          "sub_objectives": [
+            "Optimize query performance",
+            "Analyze query performance metrics",
+            "Analyze index performance metrics",
+            "Monitor end-to-end latency against service objectives",
+            "Configure Azure Monitor alerts",
+            "Analyze diagnostic logs in Log Analytics",
+            "Implement Fleet management and monitoring across multiple accounts and subscriptions",
+            "Configure Fleet level throughput management",
+            "Configure Fleet monitoring with fleet analytics"
           ]
         }
       ]
     },
     {
-      "id": "4.0",
-      "name": "Optimize an Azure Cosmos DB solution",
-      "weight_percent": 15.0,
+      "id": "",
+      "name": "Implement AI and analytics capabilities in database solutions",
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Optimize query performance when using the API for Azure Cosmos DB for NoSQL",
+          "id": "",
+          "title": "Design and implement AI retrieval",
           "sub_objectives": [
-            "Adjust indexes on the database",
-            "Calculate the cost of the query",
-            "Retrieve request unit cost of a point operation or query",
-            "Implement Azure Cosmos DB integrated cache"
+            "Design and implement full-text search",
+            "Design for vector data, including vector data type, vector indexes, and size",
+            "Design and implement vector partitioning and sharded DiskANN implementations",
+            "Implement vector search",
+            "Design and implement hybrid search",
+            "Optimize full-text and vector performance"
           ]
         },
         {
-          "id": "4.2",
-          "title": "Design and implement change feeds for Azure Cosmos DB for NoSQL",
+          "id": "",
+          "title": "Design and implement Retrieval-Augmented Generation (RAG)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and implement agent memory stores",
           "sub_objectives": [
-            "Develop an Azure Functions trigger to process a change feed",
-            "Consume a change feed from within an application by using the SDK",
-            "Manage the number of change feed instances by using the change feed estimator",
-            "Implement denormalization by using a change feed",
-            "Implement referential enforcement by using a change feed",
-            "Implement aggregation persistence by using a change feed",
-            "Implement data archiving by using a change feed"
+            "Design durable memory stores",
+            "Implement conversation state",
+            "Implement semantic memory"
           ]
         },
         {
-          "id": "4.3",
-          "title": "Define and implement an indexing strategy for Azure Cosmos DB for NoSQL",
+          "id": "",
+          "title": "Design and implement operational analytics on Azure Cosmos DB",
           "sub_objectives": [
-            "Choose when to use a read-heavy versus write-heavy index strategy",
-            "Choose an appropriate index type",
-            "Configure a custom indexing policy by using the Azure portal",
-            "Implement a composite index",
-            "Optimize index performance"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5.0",
-      "name": "Maintain an Azure Cosmos DB solution",
-      "weight_percent": 25.0,
-      "objectives": [
-        {
-          "id": "5.1",
-          "title": "Monitor and troubleshoot an Azure Cosmos DB solution",
-          "sub_objectives": [
-            "Evaluate response status code and failure metrics",
-            "Monitor the Normalized RU Consumption metric by using Azure Monitor",
-            "Monitor server-side latency metrics by using Azure Monitor",
-            "Monitor data replication in relation to latency and availability",
-            "Configure Azure Monitor alerts for Azure Cosmos DB",
-            "Implement and query Azure Monitor resource logs for Azure Cosmos DB",
-            "Monitor throughput across partitions",
-            "Monitor distribution of data across partitions",
-            "Monitor security by using logging and auditing"
-          ]
-        },
-        {
-          "id": "5.2",
-          "title": "Implement backup and restore for an Azure Cosmos DB solution",
-          "sub_objectives": [
-            "Choose between periodic and continuous backup",
-            "Configure periodic backup",
-            "Configure continuous backup and point-in-time restore",
-            "Locate a restore point for a point-in-time restore",
-            "Restore a database or container from a restore point"
-          ]
-        },
-        {
-          "id": "5.3",
-          "title": "Implement security for an Azure Cosmos DB solution",
-          "sub_objectives": [
-            "Choose between service-managed and customer-managed encryption keys",
-            "Configure network-level access control for Azure Cosmos DB",
-            "Configure data encryption for Azure Cosmos DB",
-            "Manage control plane access to Azure Cosmos DB by using Azure role-based access control (RBAC)",
-            "Manage control plane access to Azure Cosmos DB Data Explorer by using Azure role-based access control (RBAC)",
-            "Manage data plane access to Azure Cosmos DB by using Microsoft Entra ID",
-            "Configure cross-origin resource sharing (CORS) settings",
-            "Manage account keys by using Azure Key Vault",
-            "Implement customer-managed keys for encryption",
-            "Implement Always Encrypted"
-          ]
-        },
-        {
-          "id": "5.4",
-          "title": "Implement data movement for an Azure Cosmos DB solution",
-          "sub_objectives": [
-            "Choose a data movement strategy",
-            "Move data by using client SDK bulk operations",
-            "Move data by using Azure Data Factory and Azure Synapse pipelines",
-            "Move data by using a Kafka connector",
-            "Move data by using Azure Stream Analytics",
-            "Move data by using the Azure Cosmos DB Spark connector",
-            "Configure Azure Cosmos DB as a custom endpoint for an Azure IoT Hub"
-          ]
-        },
-        {
-          "id": "5.5",
-          "title": "Implement a DevOps process for an Azure Cosmos DB solution",
-          "sub_objectives": [
-            "Choose when to use declarative versus imperative operations",
-            "Provision and manage Azure Cosmos DB resources by using Azure Resource Manager templates",
-            "Migrate between standard and autoscale throughput by using PowerShell or Azure CLI",
-            "Initiate a regional failover by using PowerShell or Azure CLI",
-            "Maintain indexing policies in production by using Azure Resource Manager templates"
+            "Choose between Azure Cosmos DB and Cosmos DB in Microsoft Fabric",
+            "Configure and monitor data mirroring into Microsoft Fabric",
+            "Query Azure Cosmos DB mirrored JSON data in Microsoft Fabric with T-SQL and Spark",
+            "Read and write data into Azure Cosmos DB from Microsoft Fabric with Cosmos DB Spark connector"
           ]
         }
       ]
