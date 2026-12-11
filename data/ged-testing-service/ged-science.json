@@ -3,56 +3,191 @@
   "exam_name": "GED Science",
   "exam_code": null,
   "certifying_body": "GED Testing Service",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://ged.com/about_test/test_subjects/science/",
+  "certification_name": "high school equivalency diploma",
+  "version": "October 2020 Edition",
+  "source_url": "https://www.ged.com/content/dam/websites/ged/resources/en/assessment-guide-for-educators-science.pdf",
   "passing_score": 145,
-  "passing_score_scale": null,
+  "passing_score_scale": "scored from 100-200",
   "total_questions": 40,
-  "question_types": [],
-  "exam_format": "Multiple-choice, extended response, and short answer (computer-based)",
+  "question_types": [
+    "multiple choice",
+    "fill-in-the-blank",
+    "drag-and-drop",
+    "drop-down",
+    "hot spot",
+    "short answer"
+  ],
+  "exam_format": "computer-based testing",
   "duration_minutes": 90,
   "exam_price_usd": 35.0,
-  "exam_price_notes": "$35 per subject test; $140 for all 4. Varies by state/jurisdiction.",
+  "exam_price_notes": "Price varies by state.",
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
-  "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "testing_centers": [
+    {
+      "provider": "official GED test center",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "It is important that your name be entered exactly the way it is on your photo ID.",
+  "exam_rules": "There is only one section on the GED Science test. It is 90 minutes long and there are no breaks. A calculator is allowed and a calculator reference sheet will be provided.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English",
+    "Spanish"
+  ],
+  "target_audience": "GED students who are part of an adult education program and self-paced students",
+  "recommended_experience": "You should be familiar with scientific concepts, measurements, experimental setup, reading and analyzing graphs and data sets to interpret scientific information.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Must be 16+ and not enrolled in high school. Age/residency requirements vary by state.",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "create a free student account at GED.com",
+      "is_required": true,
+      "source_url": "https://www.ged.com/content/dam/websites/ged/resources/Student-Handbook-ED2-v1.pdf"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "notes": "Do you need to retake the test? Check your state’s policy to learn more about retake testing rules."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Life Science",
       "weight_percent": 40.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Human Body and Health",
+          "sub_objectives": [
+            "Body systems (e.g. muscular, endocrine, nervous systems) and how they work together to perform a function (e.g. muscular and skeletal work to move the body)",
+            "Homeostasis, feedback methods that maintain homeostasis (e.g. sweating to maintain internal temperature), and effects of changes in the external environment on living things (e.g. hypothermia, injury)",
+            "Sources of nutrients (e.g. foods, symbiotic organisms) and concepts in nutrition (e.g. calories, vitamins, minerals)",
+            "Transmission of disease and pathogens (e.g. airborne, bloodborne), effects of disease or pathogens on populations (e.g. demographics change, extinction), and disease prevention methods (e.g. vaccination, sanitation)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Relationship Between Life Functions and Energy Intake",
+          "sub_objectives": [
+            "Energy for life functions (e.g. photosynthesis, respiration, fermentation)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Energy Flows in Ecologic Networks (Ecosystems)",
+          "sub_objectives": [
+            "Flow of energy in ecosystems (e.g. energy pyramids), conservation of energy in an ecosystem (e.g. energy lost as heat, energy passed on to other organisms) and sources of energy (e.g. sunlight, producers, lower level consumer)",
+            "Flow of matter in ecosystems (e.g. food webs and chains, positions of organisms in the web or chain) and the effects of change in communities or environment on food webs",
+            "Carrying capacity, changes in carrying capacity based on changes in populations and environmental effects and limiting resources to necessary for growth",
+            "Symbiosis (e.g. mutualism, parasitism, commensalism) and predator/prey relationships (e.g. changes in one population affecting another population)",
+            "Disruption of ecosystems (e.g. invasive species, flooding, habitat destruction, desertification) and extinction (e.g. causes [human and natural] and effects)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Organization of Life (Structure and Function of Life)",
+          "sub_objectives": [
+            "Essential functions of life (e.g. chemical reactions, reproduction, metabolism) and cellular components that assist the functions of life (e.g. cell membranes, enzymes, energy)",
+            "Cell theory (e.g. cells come from cells, cells are the smallest unit of living things), specialized cells and tissues (e.g. muscles, nerve, etc.) and cellular levels of organization (e.g. cells, tissues, organs, systems)",
+            "Mitosis, meiosis (e.g. process and purpose)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Molecular Basis for Heredity",
+          "sub_objectives": [
+            "Central dogma of molecular biology, the mechanism of inheritance (e.g. DNA) and chromosomes (e.g. description, chromosome splitting during Meiosis)",
+            "Genotypes, phenotypes and the probability of traits in close relatives (e.g. Punnett squares, pedigree charts)",
+            "New alleles, assortment of alleles (e.g. mutations, crossing over), environmental altering of traits, and expression of traits (e.g. epigenetics, color-points of Siamese cats)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Evolution",
+          "sub_objectives": [
+            "Common ancestry (e.g. evidence) and cladograms (e.g. drawing, creating, interpreting)",
+            "Selection (e.g. natural selection, artificial selection, evidence) and the requirements for selection (e.g. variation in traits, differential survivability)",
+            "Adaptation, selection pressure, and speciation"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Physical Science",
       "weight_percent": 40.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Conservation, Transformation, and Flow of Energy",
+          "sub_objectives": [
+            "Heat, temperature, the flow of heat results in work and the transfer of heat (e.g. conduction, convection)",
+            "Endothermic and exothermic reactions",
+            "Types of energy (e.g. kinetic, chemical, mechanical) and transformations between types of energy (e.g. chemical energy [sugar] to kinetic energy [motion of a body])",
+            "Sources of energy (e.g. sun, fossil fuels, nuclear) and the relationships between different sources (e.g. levels of pollutions, amount of energy produced)",
+            "Types of waves, parts of waves (e.g. frequency, wavelength), types of electromagnetic radiation, transfer of energy by waves, and the uses and dangers of electromagnetic radiation (e.g. radio transmission, UV light and sunburns)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Work, Motion, and Forces",
+          "sub_objectives": [
+            "Speed, velocity, acceleration, momentum, and collisions (e.g. inertia in a car accident, momentum transfer between two objects)",
+            "Force, Newton’s Laws, gravity, acceleration due to Gravity (e.g. freefall, law of gravitational attraction), mass and weight",
+            "Work, simple machines (types and functions), mechanical advantages (force, distance, and simple machines), and power"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Chemical Properties and Reactions Related to Living Systems",
+          "sub_objectives": [
+            "Structure of matter",
+            "Physical and chemical properties, changes of state, and density",
+            "Balancing chemical equations and different types of chemical equations, conservation of mass in balanced chemical equations and limiting reactants",
+            "Parts in solutions, general rules of solubility (e.g. hotter solvents allow more solute to dissolve), saturation and the differences between weak and strong solutions"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Earth & Space Science",
+      "name": "Earth and Space Science",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Interactions between Earth’s Systems and Living Things",
+          "sub_objectives": [
+            "Interactions of matter between living and non-living things (e.g. cycles of matter) and the location, uses and dangers of fossil fuels",
+            "Natural Hazards (e.g. earthquakes, hurricanes, etc.) their effects (e.g. frequency, severity, and short- and long-term effects), and mitigation thereof (e.g. dikes, storm shelters, building practices)",
+            "Extraction and use of natural resources, renewable vs. non-renewable resources and sustainability"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Earth and its System Components and Interactions",
+          "sub_objectives": [
+            "Characteristics of the atmosphere, including its layers, gases and their effects on the Earth and its organisms, including climate change",
+            "Characteristics of the oceans (e.g. salt water, currents, coral reefs) and their effects on Earth and organisms",
+            "Interactions between Earth’s systems (e.g. weathering caused by wind or water on rock, wind caused by high/low pressure and Earth rotation, etc.)",
+            "Interior structure of the Earth (e.g. core, mantle, crust, tectonic plates) and its effects (e.g. volcanoes, earth quakes, etc.) and major landforms of the Earth (e.g. mountains, ocean basins, continental shelves, etc.)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Structures and Organization of the Cosmos",
+          "sub_objectives": [
+            "Structures in the universe (e.g. galaxies, stars, constellations, solar systems), the age and development of the universe, and the age and development of Stars (e.g. main sequence, stellar development, deaths of stars [black hole, white dwarf])",
+            "Sun, planets, and moons (e.g. types of planets, comets, asteroids), the motion of the Earth’s motion and the interactions within the Earth’s solar system (e.g. tides, eclipses)",
+            "The age of the Earth, including radiometrics, fossils, and landforms"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://ged.com/about_test/test_subjects/science/",

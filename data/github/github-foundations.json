@@ -3,7 +3,7 @@
   "exam_name": "GitHub Foundations",
   "exam_code": null,
   "certifying_body": "GitHub",
-  "certification_name": null,
+  "certification_name": "GitHub Foundations certificate",
   "version": null,
   "source_url": "https://examregistration.github.com/certification/GHF",
   "passing_score": 70,
@@ -14,32 +14,43 @@
     "Multiple Select",
     "Drag and Drop"
   ],
-  "exam_format": "Linear (online proctored)",
-  "duration_minutes": 120,
+  "exam_format": "Pearson VUE testing center or online exam",
+  "duration_minutes": 100,
   "exam_price_usd": 99.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": "https://examregistration.github.com/",
+  "exam_registration_url": "https://examregistration.github.com/certification/GHF",
   "testing_centers": [
     {
-      "provider": "PSI Exams",
-      "scheduling_url": "https://examregistration.github.com/",
-      "notes": "Online proctored via PSI. Schedule through examregistration.github.com."
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID. Name must match registration exactly.",
+  "id_requirements": "you must present a valid, unexpired, and acceptable government-issued ID that has your name, photo, and signature. The first and last name you use to register for the exam must match exactly with the first and last name on the ID.",
   "exam_rules": "Closed-book. Online proctored via PSI. No notes or reference materials. Webcam required.",
   "certification_validity_years": 2,
-  "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Retake the exam to renew.",
+  "renewal_required": false,
+  "renewal_options": "GitHub Foundations will follow Microsoft’s policy for fundamental-level exams, which do not offer a recertification option. Candidates who earn the GitHub Foundations certification will therefore not need to renew their certification.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Portuguese",
+    "Spanish",
+    "Korean",
+    "Japanese"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "Administrator, App Maker, Developer, DevOps Engineer, Solution Architect, Students",
+  "recommended_experience": "we recommend reviewing the relevant Microsoft Learn modules to build foundational knowledge and get the most out of the experience",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no formal prerequisites for this exam.",
+      "is_required": false,
+      "source_url": "https://examregistration.github.com/certification/GHF"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
@@ -48,40 +59,151 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Introduction to Git and GitHub",
-      "weight_percent": 22.0,
-      "objectives": []
+      "id": "",
+      "name": "Understand Git and GitHub Basics",
+      "weight_min": 25.0,
+      "weight_max": 30.0,
+      "weight_percent": 27.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Version Control Fundamentals",
+          "sub_objectives": [
+            "Describe the purpose and benefits of version control",
+            "Explain the difference between Git and GitHub",
+            "Identify key Git concepts such as repositories, commits, and branches"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Working with GitHub",
+          "sub_objectives": [
+            "Describe GitHub accounts, organizations, and enterprise options",
+            "Explain the GitHub Flow for collaboration",
+            "Identify uses of Markdown for clear communication in issues and pull requests",
+            "Recognize when to use GitHub Desktop and GitHub Mobile"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Working with GitHub Repositories",
-      "weight_percent": 17.0,
-      "objectives": []
+      "id": "",
+      "name": "Work with GitHub Repositories",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Repository Management",
+          "sub_objectives": [
+            "Describe the structure and key files of a GitHub repository (README, LICENSE, CONTRIBUTING, CODEOWNERS, SECURITY)",
+            "Identify how to create, organize, and maintain repositories using templates and branches",
+            "Explain how to add and manage files within a repository",
+            "Describe repository insights, stars, feature previews, repository metrics dashboards, and dependency insights for improved visibility",
+            "Recognize best practices for repository maintenance and collaboration"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Collaboration Features",
-      "weight_percent": 31.0,
-      "objectives": []
+      "id": "",
+      "name": "Collaborate Using GitHub",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Collaboration Tools",
+          "sub_objectives": [
+            "Describe how to use issues, pull requests, and discussions for collaboration",
+            "Explain how to link pull requests to issues and manage templates, filters, and assignments",
+            "Identify the purpose of notifications and how to configure them for workflow management",
+            "Describe how to use Gists, Wikis, and GitHub Pages to document and share information"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Modern Development and GitHub Ecosystem",
-      "weight_percent": 13.0,
-      "objectives": []
+      "id": "",
+      "name": "Apply Modern Development Practices",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Automation and AI Tools",
+          "sub_objectives": [
+            "Describe the purpose and capabilities of GitHub Actions",
+            "Identify how GitHub Copilot assists with AI-powered code suggestions, including Copilot agents, Agent Mode, and multi-model support",
+            "Explain the differences between GitHub Copilot for Individuals, Business, and Enterprise",
+            "Describe GitHub Codespaces and how to set up, customize, and use dev containers",
+            "Explain when to use the github.dev editor and how it differs from Codespaces"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Project Management",
-      "weight_percent": 7.0,
-      "objectives": []
+      "id": "",
+      "name": "Manage Projects with GitHub",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Project Tracking and Organization",
+          "sub_objectives": [
+            "Describe GitHub Projects and layout options",
+            "Explain how to configure projects, labels, milestones, and workflows",
+            "Identify how to use saved replies and assignees to streamline communication",
+            "Describe how project insights can be used to track progress and productivity"
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Privacy, Security, and Administration",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Understand Privacy, Security, and Administration",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Security and Access Management",
+          "sub_objectives": [
+            "Describe how to secure accounts with two-factor authentication (2FA) and passkeys",
+            "Identify access permissions and roles for repositories and organizations",
+            "Explain the purpose of Enterprise Managed Users (EMUs) and organization-wide Copilot policy management",
+            "Describe repository privacy options, visibility settings, and branch protection rules",
+            "Recognize how to manage organization settings, teams, and roles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Explore the GitHub Community",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Open-Source Engagement",
+          "sub_objectives": [
+            "Describe the benefits of open source and GitHub Sponsors",
+            "Explain how GitHub supports and advances open-source projects",
+            "Identify how to follow users and organizations to stay informed about activity",
+            "Describe the GitHub Marketplace and its purpose",
+            "Explain how InnerSource applies open-source principles within organizations",
+            "Recognize when to use forks, templates, and discoverable repositories to promote collaboration"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/about-github-certifications",

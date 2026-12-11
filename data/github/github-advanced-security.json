@@ -3,7 +3,7 @@
   "exam_name": "GitHub Advanced Security",
   "exam_code": null,
   "certifying_body": "GitHub",
-  "certification_name": null,
+  "certification_name": "GitHub Advanced Security Certification",
   "version": null,
   "source_url": "https://examregistration.github.com/certification/GHAS",
   "passing_score": 70,
@@ -14,32 +14,43 @@
     "Multiple Select",
     "Drag and Drop"
   ],
-  "exam_format": "Linear (online proctored)",
-  "duration_minutes": 120,
+  "exam_format": "Pearson VUE testing center or online exam",
+  "duration_minutes": 100,
   "exam_price_usd": 99.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": "https://examregistration.github.com/",
+  "exam_registration_url": "https://examregistration.github.com/certification/GHAS",
   "testing_centers": [
     {
-      "provider": "PSI Exams",
-      "scheduling_url": "https://examregistration.github.com/",
-      "notes": "Online proctored via PSI. Schedule through examregistration.github.com."
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID. Name must match registration exactly.",
+  "id_requirements": "you must present a valid, unexpired, and acceptable government-issued ID that has your name, photo, and signature. The first and last name you use to register for the exam must match exactly with the first and last name on the ID",
   "exam_rules": "Closed-book. Online proctored via PSI. No notes or reference materials. Webcam required.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications valid for 2 years. Retake the exam to renew.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Portuguese",
+    "Spanish",
+    "Korean",
+    "Japanese"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "Administrator, Developer, DevOps Engineer, Solution Architect, Student",
+  "recommended_experience": "we recommend reviewing the relevant Microsoft Learn modules to build foundational knowledge and get the most out of the experience",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no formal prerequisites for this exam",
+      "is_required": false,
+      "source_url": "https://examregistration.github.com/certification/GHAS"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
@@ -48,40 +59,278 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Describe the GitHub Advanced Security Features and Functionality",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Describe GitHub Security Suites, Features, and Ecosystem",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand GitHub Security Suites and Architecture",
+          "sub_objectives": [
+            "Describe GitHub Security suite structure and navigation",
+            "Contrast Code Security, Secret Protection, and Supply Chain Security",
+            "Differentiate security feature availability for public repositories vs. enterprise environments",
+            "Explain features and benefits of the Security Overview"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Apply Secure SDLC and Security Strategies",
+          "sub_objectives": [
+            "Explain differences and interplay between Secret Protection and Code Security",
+            "Describe end-to-end secure SDLC using GitHub Security suites",
+            "Compare prevention-first approaches vs. gate-based security strategies",
+            "Explain security campaigns and their role in reducing risk"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Detect, Manage, and Respond to Security Alerts",
+          "sub_objectives": [
+            "Identify vulnerability and secret detection mechanisms",
+            "Choose and act on security alerts (alert management, policies, workflows)",
+            "Explain implications and best practices for ignoring or dismissing alerts",
+            "Describe developer, security, and admin responsibilities for alerts and remediation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage Access, Governance, and Supply Chain Security",
+          "sub_objectives": [
+            "Explain alert access management, roles, delegated bypass, and enforcement",
+            "Describe supply chain security concepts and alert information across the SDLC"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Configure and Use Secret Scanning",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Configure and Use Secret Protection (formerly secret scanning)",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Enable and Configure Secret Protection",
+          "sub_objectives": [
+            "Enable GitHub Secret Protection at the repository and organization levels",
+            "Configure Secret Protection settings and feature availability",
+            "Contrast Secret Protection behavior for public vs. private/enterprise repositories"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Prevent Secret Exposure",
+          "sub_objectives": [
+            "Explain Push Protection and how it prevents secrets at the source",
+            "Describe validity checks and prioritized alerting for high-confidence secrets"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage and Respond to Secret Protection Alerts",
+          "sub_objectives": [
+            "Describe the Secret Protection alert lifecycle (creation, status, dismissal)",
+            "Respond to secret alerts and apply appropriate remediation actions",
+            "Explain implications and best practices for dismissing or ignoring alerts"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Control Access, Policies, and Customization",
+          "sub_objectives": [
+            "Explain role-based and delegated bypass policies in Secret Protection",
+            "Configure alert recipients and exclusions",
+            "Create and manage custom secret patterns"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Configure and Use Dependency Review and Dependabot Alerts",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Configure and Use Supply Chain Security (formerly Dependabot/Dependency Review)",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand and Manage Dependency and Supply Chain Risks",
+          "sub_objectives": [
+            "Comprehensive dependency security (tools, vulnerability databases, SBOMs)",
+            "Generate and interpret the dependency graph",
+            "SBOM usage - export options, formats, and supply chain context"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Detect, Prioritize, and Respond to Supply Chain Alerts",
+          "sub_objectives": [
+            "Supply chain alerts and security updates (prioritization, EPSS scoring)",
+            "Remediating supply chain alerts through campaigns and pull requests",
+            "Auto-dismiss behavior and security campaign configuration"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Secure Dependencies During Development",
+          "sub_objectives": [
+            "Dependency Review (pre-merge checks, license and compliance validation, configuration)",
+            "Advanced dependency update rules (grouping, auto-dismiss, update strategies)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure Policies, Permissions, and Integrations",
+          "sub_objectives": [
+            "Permissions and role-based alert assignment",
+            "Workflow management for dependency and supply chain security",
+            "External notifications, webhooks, and security integrations"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Configure and Use Code Scanning",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Configure and Use Code Security (formerly Code Scanning with CodeQL)",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand Code Scanning Approaches and Tooling",
+          "sub_objectives": [
+            "Native and third-party code scanning options",
+            "Choosing between CodeQL and third-party analysis tools",
+            "SARIF file ingestion, management, and interoperability"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Set Up and Configure Code Security",
+          "sub_objectives": [
+            "Enable code security using GitHub Actions or external CI systems",
+            "Configure code scanning workflows and workflow templates",
+            "Use matrix builds and define appropriate scan frequency"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Analyze, Triage, and Remediate Code Scanning Results",
+          "sub_objectives": [
+            "Review scan results, including dataflow analysis insights",
+            "Alert lifecycles, autofix capabilities, and remediation workflows",
+            "Dismissing alerts and managing severity and category classifications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Optimize and Automate Code Security Operations",
+          "sub_objectives": [
+            "Advanced configuration and customization",
+            "Troubleshooting scan failures and performance issues"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Use Code Scanning with CodeQL",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Security Operations: Best Practices, Prioritization, and Remediation",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand Vulnerability Context and Remediation Frameworks",
+          "sub_objectives": [
+            "CVE, CWE, and GitHub Security Advisory concepts",
+            "End-to-end remediation workflows across security alerts and advisories"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Prioritize and Manage Security Work at Scale",
+          "sub_objectives": [
+            "Defining, prioritizing, and enforcing severity and remediation rulesets",
+            "Campaign-based remediation strategies and bulk alert management",
+            "Automated alert dismissal and documentation practices"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Customize and Optimize Security Detection",
+          "sub_objectives": [
+            "Customizing CodeQL query suites and language-specific analysis",
+            "Tailoring security detection to organizational risk profiles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Collaborate Across Roles and Enforce Governance",
+          "sub_objectives": [
+            "Security roles, delegated exceptions, and alert ownership",
+            "Collaboration on alerts and security campaigns across teams",
+            "Cross-suite rulesets, policies, and enforcement mechanisms"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Shift Left and Strengthen Preventive Security",
+          "sub_objectives": [
+            "Early vulnerability prevention through push protection, dependency scanning, and pre-merge analysis"
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Describe GitHub Advanced Security Best Practices, Results, and How to Take Corrective Measures",
-      "weight_percent": 5.0,
-      "objectives": []
+      "id": "",
+      "name": "GitHub Security Suites Administration",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Roll out and manage security features at scale",
+          "sub_objectives": [
+            "Enable GitHub Security Suites at enterprise, organization, and repository levels",
+            "Understand feature availability and differences across GitHub Enterprise Cloud and GitHub Enterprise Server"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure security features and defaults",
+          "sub_objectives": [
+            "Enable Code Security (CodeQL), Secret Protection, and Supply Chain Security",
+            "Define default configurations and inheritance behavior"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Define Governance, Access, and Code Security Workflows",
+          "sub_objectives": [
+            "Define enterprise and organization security policies and rulesets",
+            "Configure enforcement boundaries, bypass permissions, and exceptions",
+            "Define administrator, security manager, and developer roles",
+            "Configure permissions for managing and dismissing security alerts",
+            "Enable and configure default or approved custom CodeQL workflows",
+            "Understand APIs and automation methods for large-scale security configuration and governance"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage CodeQL and security automation",
+          "sub_objectives": [
+            "Enable and configure default or approved custom CodeQL workflows",
+            "Understand available APIs and automation methods for large-scale security configuration and governance"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/about-github-certifications",

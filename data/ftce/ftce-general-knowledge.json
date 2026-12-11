@@ -9,32 +9,46 @@
   "passing_score": 200,
   "passing_score_scale": null,
   "total_questions": 180,
-  "question_types": [],
-  "exam_format": "Multiple-choice; computer-based; some tests include essay component",
+  "question_types": [
+    "multiple-choice",
+    "essay"
+  ],
+  "exam_format": "Computer-based test (CBT)",
   "duration_minutes": 295,
-  "exam_price_usd": 150.0,
+  "exam_price_usd": 130,
   "exam_price_notes": "$150 for full battery; $38 per individual subtest retake.",
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
+  "testing_centers": [
+    {
+      "provider": "CBT sites",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": false,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "When you register, you must agree to abide by all testing rules and policies.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "all candidates need to begin effective careers as professional educators",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Required for Florida Initial Teacher Certificate; must pass before receiving a Professional Certificate",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "Examinees must pass all four subtests to pass the GK.",
+      "is_required": true,
+      "source_url": "http://www.fl.nesinc.com/testPage.asp?test=GK"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "notes": "You are not required to take all four subtests of this exam for your first attempt."
+  },
   "domains": [
     {
       "id": "1",
@@ -55,7 +69,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.fl.nesinc.com/studyguide/FL_SG_obj_GK_redev.htm",
   "official_study_resources": [],
   "aliases": [
     "florida gk test",

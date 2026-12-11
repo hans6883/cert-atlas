@@ -3,9 +3,9 @@
   "exam_name": "GitHub Copilot",
   "exam_code": null,
   "certifying_body": "GitHub",
-  "certification_name": null,
+  "certification_name": "GitHub Copilot Certification",
   "version": null,
-  "source_url": "https://examregistration.github.com/certification/GHCP",
+  "source_url": "https://examregistration.github.com/certification/COPILOT",
   "passing_score": 70,
   "passing_score_scale": null,
   "total_questions": 60,
@@ -14,17 +14,17 @@
     "Multiple Select",
     "Drag and Drop"
   ],
-  "exam_format": "Linear (online proctored)",
-  "duration_minutes": 120,
+  "exam_format": "Pearson VUE testing center or online exam",
+  "duration_minutes": 100,
   "exam_price_usd": 99.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": "https://examregistration.github.com/",
+  "exam_registration_url": "https://examregistration.github.com/certification/COPILOT",
   "testing_centers": [
     {
-      "provider": "PSI Exams",
-      "scheduling_url": "https://examregistration.github.com/",
-      "notes": "Online proctored via PSI. Schedule through examregistration.github.com."
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -35,11 +35,22 @@
   "renewal_options": "Certifications valid for 2 years. Retake the exam to renew.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Portuguese",
+    "Spanish",
+    "Korean",
+    "Japanese"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "App Maker, Developer, DevOps Engineer, Technology Manager",
+  "recommended_experience": "we recommend reviewing the relevant Microsoft Learn modules to build foundational knowledge and get the most out of the experience",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no formal prerequisites for this exam",
+      "is_required": false,
+      "source_url": "https://examregistration.github.com/certification/COPILOT"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
@@ -48,34 +59,183 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Responsible AI and GitHub Copilot",
-      "weight_percent": 14.0,
-      "objectives": []
+      "id": "",
+      "name": "Use GitHub Copilot Responsibly",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand responsible AI principles",
+          "sub_objectives": [
+            "Describe risks and limitations of Generative AI tools",
+            "Describe ethical and responsible AI usage",
+            "Identify potential harms and mitigation strategies of AI usage"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Validate and operate AI tools",
+          "sub_objectives": [
+            "Explain the need to validate AI output",
+            "Identify how to operate GitHub Copilot responsibly"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "GitHub Copilot Features and Functionality",
-      "weight_percent": 28.0,
-      "objectives": []
+      "id": "",
+      "name": "Use GitHub Copilot Features",
+      "weight_min": 25.0,
+      "weight_max": 30.0,
+      "weight_percent": 27.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use GitHub Copilot in the IDE",
+          "sub_objectives": [
+            "Enable Copilot in the IDE",
+            "Trigger Copilot through inline suggestions, chat, CLI, and agent mode",
+            "Configure content exclusions for specific files or repositories"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Use GitHub Copilot CLI",
+          "sub_objectives": [
+            "Define GitHub Copilot CLI and how it benefits developers",
+            "Identify the steps for installing GitHub Copilot CLI",
+            "Describe key GitHub Copilot CLI features and commands",
+            "Use GitHub Copilot CLI interactively and in sessions",
+            "Generate scripts and manage files with GitHub Copilot CLI"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Use GitHub Copilot Features and Capabilities",
+          "sub_objectives": [
+            "Use Agent Mode, Copilot Edits, and MCP for enhanced development and workflows; manage Agent Sessions and delegate tasks to Sub-Agents for optimized context usage",
+            "Use Copilot for code review and coding assistance",
+            "Utilize Spaces, Spark, Pull Request summaries, and customizable review standards via instruction files",
+            "Understand the limits, options, feedback, and commands of GitHub Copilot Chat; include prompt file reuse for consistent responses"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage Organization-wide Settings and Policies",
+          "sub_objectives": [
+            "Configure organization-wide policy management; enable Copilot Code Review policies and manage feature availability across IDEs and github.com",
+            "Utilize audit log events",
+            "Manage subscriptions using the REST API"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "GitHub Copilot for Individual, Business, and Enterprise",
-      "weight_percent": 19.0,
-      "objectives": []
+      "id": "",
+      "name": "Understand GitHub Copilot Data and Architecture",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe data handling and flow",
+          "sub_objectives": [
+            "Explain data usage, flow, and sharing",
+            "Describe input processing and prompt building",
+            "Explain proxy filtering and post-processing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand lifecycle and limitations",
+          "sub_objectives": [
+            "Visualize code suggestion lifecycle",
+            "Describe limitations of LLMs and Copilot"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Configure and Troubleshoot GitHub Copilot",
-      "weight_percent": 13.0,
-      "objectives": []
+      "id": "",
+      "name": "Apply Prompt Engineering and Context Crafting",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Craft effective prompts",
+          "sub_objectives": [
+            "Describe prompt structure and context",
+            "Understand how context is determined",
+            "Use zero-shot and few-shot prompting",
+            "Apply best practices for prompt crafting"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Engineer prompts for performance",
+          "sub_objectives": [
+            "Explain prompt engineering principles",
+            "Describe prompt process flow and chat history usage"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Using GitHub Copilot",
-      "weight_percent": 26.0,
-      "objectives": []
+      "id": "",
+      "name": "Improve Developer Productivity with GitHub Copilot",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Enhance productivity and code quality",
+          "sub_objectives": [
+            "Use Copilot for code generation, refactoring, and documentation",
+            "Accelerate learning and reduce context switching",
+            "Generate sample data and modernize legacy code"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Support testing and security",
+          "sub_objectives": [
+            "Generate unit and integration tests",
+            "Identify edge cases and write assertions",
+            "Suggest security improvements and performance optimizations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Configure Privacy, Content Exclusions, and Safeguards",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manage privacy settings and exclusions",
+          "sub_objectives": [
+            "Configure content exclusions and editor settings",
+            "Describe ownership and limitations of outputs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Apply safeguards and troubleshoot",
+          "sub_objectives": [
+            "Enable filtering for suggestions matching public code",
+            "Resolve issues with suggestions and content exclusions"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/about-github-certifications",
