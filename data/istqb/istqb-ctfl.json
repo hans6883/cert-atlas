@@ -3,10 +3,10 @@
   "exam_name": "Certified Tester Foundation Level (CTFL)",
   "exam_code": "CTFL",
   "certifying_body": "ISTQB",
-  "certification_name": "ISTQB® Foundation Level Agile Tester",
-  "version": "v1.0",
+  "certification_name": "ISTQB® Certified Tester Foundation Level (CTFL)",
+  "version": "ISTQB CTFL Syllabus v4.0.1",
   "source_url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
-  "passing_score": 65,
+  "passing_score": 26,
   "passing_score_scale": "Percentage; 65% required to pass",
   "total_questions": 40,
   "question_types": [
@@ -49,7 +49,7 @@
     "Italian",
     "Dutch"
   ],
-  "target_audience": "Professionals working within Agile environments or planning to implement Agile methods in the near future.",
+  "target_audience": "The CTFL 4.0 certification is suitable for anyone who needs to demonstrate practical knowledge of the fundamental concepts of software testing. It is relevant for individuals in roles such as testers, test analysts, test engineers, test consultants, test managers, user acceptance testers, and software developers.",
   "recommended_experience": "Holders of the Certified Tester Foundation Level certificate (Version 4 or earlier).",
   "prerequisites": [],
   "retake_policy": {
@@ -62,38 +62,234 @@
     {
       "id": "1",
       "name": "Fundamentals of Testing",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "What is Testing?",
+          "sub_objectives": [
+            "(K1) Identify typical test objectives",
+            "(K2) Differentiate testing from debugging"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Why is Testing Necessary?",
+          "sub_objectives": [
+            "(K2) Exemplify why testing is necessary",
+            "(K1) Recall the relation between testing and quality assurance",
+            "(K2) Distinguish between root cause, error, defect, and failure"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Testing Principles",
+          "sub_objectives": [
+            "(K2) Explain the seven testing principles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Test Activities, Testware and Test Roles",
+          "sub_objectives": [
+            "(K2) Explain the different test activities and related tasks",
+            "(K2) Explain the impact of context on the test process",
+            "(K2) Differentiate the testware that supports the test activities",
+            "(K2) Explain the value of maintaining traceability",
+            "(K2) Compare the different roles in testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Essential Skills and Good Practices in Testing",
+          "sub_objectives": [
+            "(K2) Give examples of the generic skills required for testing",
+            "(K1) Recall the advantages of the whole team approach",
+            "(K2) Distinguish the benefits and drawbacks of independence of testing"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Testing Throughout the Software Development Lifecycle",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Testing in the Context of a Software Development Lifecycle",
+          "sub_objectives": [
+            "(K2) Explain the impact of the chosen software development lifecycle on testing",
+            "(K1) Recall good testing practices that apply to all software development lifecycles",
+            "(K1) Recall the examples of test-first approaches to development",
+            "(K2) Summarize how DevOps might have an impact on testing",
+            "(K2) Explain shift left",
+            "(K2) Explain how retrospectives can be used as a mechanism for process improvement"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Test Levels and Test Types",
+          "sub_objectives": [
+            "(K2) Distinguish the different test levels",
+            "(K2) Distinguish the different test types",
+            "(K2) Distinguish confirmation testing from regression testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Maintenance Testing",
+          "sub_objectives": [
+            "(K2) Summarize maintenance testing and its triggers"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Static Testing",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Static Testing Basics",
+          "sub_objectives": [
+            "(K1) Recognize types of work products that can be examined by static testing",
+            "(K2) Explain the value of static testing",
+            "(K2) Compare and contrast static testing and dynamic testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Feedback and Review Process",
+          "sub_objectives": [
+            "(K1) Identify the benefits of early and frequent stakeholder feedback",
+            "(K2) Summarize the activities of the review process",
+            "(K1) Recall which responsibilities are assigned to the principal roles when performing reviews",
+            "(K2) Compare and contrast the different review types",
+            "(K1) Recall the factors that contribute to a successful review"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Test Analysis and Design",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Test Techniques Overview",
+          "sub_objectives": [
+            "(K2) Distinguish black-box test techniques, white-box test techniques and experience-based test techniques"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Black-box Test Techniques",
+          "sub_objectives": [
+            "(K3) Use equivalence partitioning to derive test cases",
+            "(K3) Use boundary value analysis to derive test cases",
+            "(K3) Use decision table testing to derive test cases",
+            "(K3) Use state transition testing to derive test cases"
+          ]
+        },
+        {
+          "id": "",
+          "title": "White-box Test Techniques",
+          "sub_objectives": [
+            "(K2) Explain statement testing",
+            "(K2) Explain branch testing",
+            "(K2) Explain the value of white-box testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Experience-based Test Techniques",
+          "sub_objectives": [
+            "(K2) Explain error guessing",
+            "(K2) Explain exploratory testing",
+            "(K2) Explain checklist-based testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Collaboration-based Test Approaches",
+          "sub_objectives": [
+            "(K2) Explain how to write user stories in collaboration with developers and business representatives",
+            "(K2) Classify the different options for writing acceptance criteria",
+            "(K3) Use acceptance test-driven development (ATDD) to derive test cases"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Managing the Test Activities",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Test Planning",
+          "sub_objectives": [
+            "(K2) Exemplify the purpose and content of a test plan",
+            "(K1) Recognize how a tester adds value to iteration and release planning",
+            "(K2) Compare and contrast entry criteria and exit criteria",
+            "(K3) Use estimation techniques to calculate the required test effort",
+            "(K3) Apply test case prioritization",
+            "(K1) Recall the concepts of the test pyramid",
+            "(K2) Summarize the testing quadrants and their relationships with test levels and test types"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Risk Management",
+          "sub_objectives": [
+            "(K1) Identify risk level by using risk likelihood and risk impact",
+            "(K2) Distinguish between project risks and product risks",
+            "(K2) Explain how product risk analysis may influence thoroughness and test scope",
+            "(K2) Explain what measures can be taken in response to analyzed product risks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Test Monitoring, Test Control and Test Completion",
+          "sub_objectives": [
+            "(K1) Recall metrics used for testing",
+            "(K2) Summarize the purposes, content, and audiences for test reports",
+            "(K2) Exemplify how to communicate the status of testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configuration Management",
+          "sub_objectives": [
+            "(K2) Summarize how configuration management supports testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Defect Management",
+          "sub_objectives": [
+            "(K3) Prepare a defect report"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Test Tools",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tool Support for Testing",
+          "sub_objectives": [
+            "(K2) Explain how different types of test tools support testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Benefits and Risks of Test Automation",
+          "sub_objectives": [
+            "(K1) Recall the benefits and risks of test automation"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",

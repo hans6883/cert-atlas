@@ -3,14 +3,15 @@
   "exam_name": "Foundation Level — Agile Tester (CTFL-AT)",
   "exam_code": "CTFL-AT",
   "certifying_body": "ISTQB",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.istqb.org/certifications/foundation-level-agile-tester",
-  "passing_score": 65,
+  "certification_name": "Certified Tester Foundation Level—Agile Tester Certification",
+  "version": "Version 2014",
+  "source_url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB-CTFL-AT_Syllabus_v1.0.pdf",
+  "passing_score": 26,
   "passing_score_scale": "Percentage; 65% required to pass",
   "total_questions": 40,
   "question_types": [
-    "Multiple Choice"
+    "Select ONE option",
+    "Select TWO option"
   ],
   "exam_format": "Linear",
   "duration_minutes": 60,
@@ -49,39 +50,121 @@
     "Italian",
     "Dutch"
   ],
-  "target_audience": null,
+  "target_audience": "The Foundation Level Agile Tester certification is designed for professionals who are working within Agile environments. It is also for professionals who are planning to start implementing Agile methods in the near future, or are working within organizations that plan to do so.",
   "recommended_experience": null,
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "ISTQB Certified Tester Foundation Level (CTFL) required",
-      "is_required": true
+      "description": "a candidate must hold the Certified Tester Foundation Level certificate (Version 4 or earlier)",
+      "is_required": true,
+      "source_url": "https://istqb.org/certifications/certified-tester-foundation-level-agile-tester-ctfl-at/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake policies are set by national member boards. Check with the relevant national board for waiting periods and fees."
+    "notes": "Exams (including retakes) and training for CTFL-AT are only available until the sunset dates (6 May 2027 for English, 6 November 2027 for non-English)."
   },
   "domains": [
     {
       "id": "1",
       "name": "Agile Software Development",
-      "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Fundamentals of Agile Software Development",
+          "sub_objectives": [
+            "(K1) Recall the basic concept of Agile software development based on the Agile Manifesto",
+            "(K2) Understand the advantages of the whole-team approach",
+            "(K2) Understand the benefits of early and frequent feedback"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Aspects of Agile Approaches",
+          "sub_objectives": [
+            "(K1) Recall Agile software development approaches",
+            "(K3) Write testable user stories in collaboration with developers and business representatives",
+            "(K2) Understand how retrospectives can be used as a mechanism for process improvement in Agile projects",
+            "(K2) Understand the use and purpose of continuous integration",
+            "(K1) Know the differences between iteration and release planning, and how a tester adds value in each of these activities"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Fundamental Agile Testing Principles, Practices, and Processes",
-      "weight_percent": 55.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Differences between Testing in Traditional and Agile Approaches",
+          "sub_objectives": [
+            "(K2) Describe the differences between testing activities in Agile projects and non-Agile projects",
+            "(K2) Describe how development and testing activities are integrated in Agile projects",
+            "(K2) Describe the role of independent testing in Agile projects"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Status of Testing in Agile Projects",
+          "sub_objectives": [
+            "(K2) Describe the tools and techniques used to communicate the status of testing in an Agile project, including test progress and product quality",
+            "(K2) Describe the process of evolving tests across multiple iterations and explain why test automation is important to manage regression risk in Agile projects"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Role and Skills of a Tester in an Agile Team",
+          "sub_objectives": [
+            "(K2) Understand the skills (people, domain, and testing) of a tester in an Agile team",
+            "(K2) Understand the role of a tester within an Agile team"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Agile Testing Methods, Techniques, and Tools",
-      "weight_percent": 30.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Agile Testing Methods",
+          "sub_objectives": [
+            "(K1) Recall the concepts of test-driven development, acceptance test-driven development, and behavior-driven development",
+            "(K1) Recall the concepts of the test pyramid",
+            "(K2) Summarize the testing quadrants and their relationships with testing levels and testing types",
+            "(K3) For a given Agile project, practice the role of a tester in a Scrum team"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assessing Quality Risks and Estimating Test Effort",
+          "sub_objectives": [
+            "(K3) Assess quality risks within an Agile project",
+            "(K3) Estimate testing effort based on iteration content and quality risks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Techniques in Agile Projects",
+          "sub_objectives": [
+            "(K3) Interpret relevant information to support testing activities",
+            "(K2) Explain to business stakeholders how to define testable acceptance criteria",
+            "(K3) Given a user story, write acceptance test-driven development test cases",
+            "(K3) For both functional and non-functional behavior, write test cases using black box test design techniques based on given user stories",
+            "(K3) Perform exploratory testing to support the testing of an Agile project"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tools in Agile Projects",
+          "sub_objectives": [
+            "(K1) Recall different tools available to testers according to their purpose and to activities in Agile projects"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://istqb.org/?sdm_process_download=1&download_id=3647",

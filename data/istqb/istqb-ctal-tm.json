@@ -3,9 +3,9 @@
   "exam_name": "Advanced Level — Test Manager (CTAL-TM)",
   "exam_code": "CTAL-TM",
   "certifying_body": "ISTQB",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.istqb.org/certifications/advanced-level-test-manager",
+  "certification_name": "ISTQB® Certified Tester Advanced Level – Test Manager or Test Management certificate",
+  "version": "Version 3.0",
+  "source_url": "https://istqb.org/?sdm_process_download=1&download_id=3445",
   "passing_score": 65,
   "passing_score_scale": "Percentage; 65% required to pass",
   "total_questions": 65,
@@ -35,7 +35,7 @@
   "exam_rules": "Closed-book. No notes or reference materials permitted. CTFL is the recommended prerequisite for all advanced and specialist levels. ISTQB certifications do not expire. Remote proctoring available in some countries; check with local member board.",
   "certification_validity_years": null,
   "renewal_required": false,
-  "renewal_options": "ISTQB certifications do not expire and do not require renewal.",
+  "renewal_options": "valid for life and does not require renewal",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -49,13 +49,14 @@
     "Italian",
     "Dutch"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "anyone involved in the management of software testing. This includes people in roles such as testers, test consultants, test managers, user acceptance testers, scrum masters, project managers or product owners",
+  "recommended_experience": "it is strongly recommended that the candidate has at least a minimal background in either software development or software testing, such as six months experience as a tester or as a software developer",
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "ISTQB Certified Tester Foundation Level (CTFL) required",
-      "is_required": true
+      "description": "Candidates hold the ISTQB® Foundation Level Certificate before taking the Advanced Level Test Management certification exam",
+      "is_required": true,
+      "source_url": "https://istqb.org/?sdm_process_download=1&download_id=3445"
     }
   ],
   "retake_policy": {
@@ -66,40 +67,136 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Testing Process",
-      "weight_percent": 30.0,
-      "objectives": []
+      "id": "",
+      "name": "Managing the Test Activities",
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 The Test Process",
+          "sub_objectives": [
+            "TM-1.1.1 \n(K2) Summarize test planning",
+            "TM-1.1.2 \n(K2) Summarize test monitoring and test control",
+            "TM-1.1.3 \n(K2) Summarize test completion"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 The Context of Testing",
+          "sub_objectives": [
+            "TM-1.2.1 \n(K2) Compare why different stakeholders are interested in testing",
+            "TM-1.2.2 \n(K2) Explain why stakeholders' knowledge is important in test management",
+            "TM-1.2.3 \n(K2) Explain testing in a hybrid software development model",
+            "TM-1.2.4 \n(K2) Summarize test management activities for various software development lifecycles",
+            "TM-1.2.5 \n(K2) Compare test management activities at various test levels",
+            "TM-1.2.6 \n(K2) Compare test management activities for various test types",
+            "TM-1.2.7 \n(K4) Analyze a given project and determine test management activities that emphasize test \nplanning, test monitoring, and test control"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 Risk-Based Testing",
+          "sub_objectives": [
+            "TM-1.3.1 \n(K2) Explain the various measures that risk-based testing takes in order to respond to risks",
+            "TM-1.3.2 \n(K2) Give examples of different techniques a test manager can use for identifying risks \nrelated to product quality",
+            "TM-1.3.3 \n(K2) Summarize the factors that determine the risk levels related to product quality",
+            "TM-1.3.4 \n(K4) Select appropriate test activities to mitigate risks according to their risk level in a given \ncontext",
+            "TM-1.3.5 \n(K2) Differentiate between heavyweight and lightweight examples of risk-based testing \ntechniques",
+            "TM-1.3.6 \n(K2) Give examples of success metrics and difficulties associated with risk-based testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.4 The Project Test Strategy",
+          "sub_objectives": [
+            "TM-1.4.1 \n(K2) Explain typical choices for a test approach",
+            "TM-1.4.2 \n(K4) Analyze an organizational test strategy and the project context to select the appropriate \ntest approach",
+            "TM-1.4.3 \n(K3) Use the S.M.A.R.T. goal methodology to define measurable test objectives and exit \ncriteria"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.5 Improving the Test Process",
+          "sub_objectives": [
+            "TM-1.5.1 \n(K2) Explain how to use the IDEAL model for test process improvement on a given project",
+            "TM-1.5.2 \n(K2) Summarize the model-based improvement approach to test process improvement and \nunderstand how to apply it on a project context",
+            "TM-1.5.3 \n(K2) Summarize the analytical-based improvement approach to test process improvement \nand understand how to apply it on a project context",
+            "TM-1.5.4 \n(K3) Implement a project or iteration retrospective to evaluate test processes and discover \ntesting areas to improve"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.6 Test Tools",
+          "sub_objectives": [
+            "TM-1.6.1 \n(K2) Summarize the best practices for tool introduction",
+            "TM-1.6.2 \n(K2) Explain the impact of different technical and business aspects when deciding on a tool \ntype",
+            "TM-1.6.3 \n(K4) Analyze a given situation to create a plan for tool selection, covering risks, costs, and \nbenefits",
+            "TM-1.6.4 \n(K2) Differentiate among the stages of the tool lifecycle",
+            "TM-1.6.5 \n(K2) Give examples for metric collection and evaluation by using tools"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Test Management",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Managing the Product",
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Test Metrics",
+          "sub_objectives": [
+            "TM-2.1.1 \n(K2) Give examples of metrics to achieve the test objectives",
+            "TM-2.1.2 \n(K2) Explain how to control test progress using test metrics",
+            "TM-2.1.3 \n(K4) Analyze test results to create test reports that empower stakeholders to make decisions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 Test Estimation",
+          "sub_objectives": [
+            "TM-2.2.1 \n(K2) Explain the factors that need to be considered in test estimation",
+            "TM-2.2.2 \n(K2) Give examples of factors which may influence test estimates",
+            "TM-2.2.3 \n(K4) Select an appropriate technique or approach for test estimation for a given context"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Defect Management",
+          "sub_objectives": [
+            "TM-2.3.1 \n(K3) Implement a defect management process, including the defect workflow, that can be \nused to monitor and control defects",
+            "TM-2.3.2 \n(K2) Explain the process and participants required for effective defect management",
+            "TM-2.3.3 \n(K2) Explain the specifics of defect management in Agile software development",
+            "TM-2.3.4 \n(K2) Explain the challenges of defect management in hybrid software development",
+            "TM-2.3.5 \n(K3) Use the data and classification information that should be gathered during defect \nmanagement",
+            "TM-2.3.6 \n(K2) Explain how defect report statistics can be used to devise process improvement"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Reviews",
-      "weight_percent": 10.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Defect Management",
-      "weight_percent": 15.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Improving the Testing Process",
-      "weight_percent": 10.0,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Test Tools and Automation",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Managing the Team",
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 The Test Team",
+          "sub_objectives": [
+            "TM-3.1.1 \n(K2) Give examples of typical skills needed by test team members within four areas of \ncompetence",
+            "TM-3.1.2 \n(K4) Analyze a given project context to determine required skills for test team members",
+            "TM-3.1.3 \n(K2) Explain typical techniques for skill assessments for test team members",
+            "TM-3.1.4 \n(K2) Differentiate between the typical approaches for developing skills of test team members",
+            "TM-3.1.5 \n(K2) Explain skills required to manage a test team",
+            "TM-3.1.6 \n(K2) Give examples of motivating and hygiene factors for test team members"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Stakeholder Relationship",
+          "sub_objectives": [
+            "TM-3.2.1 \n(K2) Give examples for each of the four categories determining the cost of quality",
+            "TM-3.2.2 \n(K3) Apply a cost-benefit calculation to estimate the added value of testing for stakeholders"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://istqb.org/?sdm_process_download=1&download_id=3445",

@@ -3,9 +3,9 @@
   "exam_name": "Advanced Level — Test Analyst (CTAL-TA)",
   "exam_code": "CTAL-TA",
   "certifying_body": "ISTQB",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.istqb.org/certifications/advanced-level-test-analyst",
+  "certification_name": "ISTQB® Advanced Level Test Analyst (CTAL-TA) certification",
+  "version": "v4.0",
+  "source_url": "https://istqb.org/?sdm_process_download=1&download_id=5745",
   "passing_score": 65,
   "passing_score_scale": "Percentage; 65% required to pass",
   "total_questions": 65,
@@ -32,7 +32,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name must match registration exactly. Requirements may vary by national member board.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. CTFL is the recommended prerequisite for all advanced and specialist levels. ISTQB certifications do not expire. Remote proctoring available in some countries; check with local member board.",
+  "exam_rules": "All sections of the syllabus are examinable except for the Introduction and Appendices.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "ISTQB certifications do not expire and do not require renewal.",
@@ -49,13 +49,14 @@
     "Italian",
     "Dutch"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "people holding a Foundation Level certificate who wish to further develop their expertise in test analysis and test techniques",
+  "recommended_experience": "Have at least a minimal background in either software development or software testing, such as six months experience as a system or user acceptance tester or as a software developer",
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "ISTQB Certified Tester Foundation Level (CTFL) required",
-      "is_required": true
+      "description": "The ISTQB® Foundation Level certificate shall be obtained before taking the Advanced Level Test Analyst certification exam.",
+      "is_required": true,
+      "source_url": "https://istqb.org/?sdm_process_download=1&download_id=5745"
     }
   ],
   "retake_policy": {
@@ -66,34 +67,172 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "The Test Analyst's Tasks in Risk-Based Testing",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "The Tasks of the Test Analyst in the Test Process",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Testing in the Software Development Lifecycle",
+          "sub_objectives": [
+            "TA-1.1.1 (K2) Summarize the involvement of the test analyst in various software development lifecycles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Involvement in Test Activities",
+          "sub_objectives": [
+            "TA-1.2.1 (K2) Summarize the tasks performed by the test analyst as part of test analysis",
+            "TA-1.2.2 (K2) Summarize the tasks performed by the test analyst as part of test design",
+            "TA-1.2.3 (K2) Summarize the tasks performed by the test analyst as part of test implementation",
+            "TA-1.2.4 (K2) Summarize the tasks performed by the test analyst as part of test execution"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tasks Related to Work Products",
+          "sub_objectives": [
+            "TA-1.3.1 (K2) Differentiate between high-level test cases and low-level test cases",
+            "TA-1.3.2 (K2) Explain the quality criteria for test cases",
+            "TA-1.3.3 (K2) Give examples of test environment requirements",
+            "TA-1.3.4 (K2) Explain the test oracle problem and potential solutions",
+            "TA-1.3.5 (K2) Give examples of test data requirements",
+            "TA-1.3.6 (K3) Use keyword-driven testing to develop test scripts",
+            "TA-1.3.7 (K2) Summarize the types of tools to manage the testware"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Test Analysis and Design",
-      "weight_percent": 19.0,
-      "objectives": []
+      "id": "",
+      "name": "The Tasks of the Test Analyst in Risk-Based Testing",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Risk Analysis",
+          "sub_objectives": [
+            "TA-2.1.1 (K2) Summarize the test analyst’s contribution to product risk analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Risk Control",
+          "sub_objectives": [
+            "TA-2.2.1 (K4) Analyze the impact of changes to determine the scope of regression testing"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Testing Software Quality Characteristics",
-      "weight_percent": 38.0,
-      "objectives": []
+      "id": "",
+      "name": "Test Analysis and Test Design",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Data-Based Test Techniques",
+          "sub_objectives": [
+            "TA-3.1.1 (K3) Apply domain testing",
+            "TA-3.1.2 (K3) Apply combinatorial testing",
+            "TA-3.1.3 (K2) Summarize the benefits and limitations of random testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Behavior-Based Test Techniques",
+          "sub_objectives": [
+            "TA-3.2.1 (K2) Explain CRUD testing",
+            "TA-3.2.2 (K3) Apply state transition testing",
+            "TA-3.2.3 (K3) Apply scenario-based testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rule-Based Test Techniques",
+          "sub_objectives": [
+            "TA-3.3.1 (K3) Apply decision table testing",
+            "TA-3.3.2 (K3) Apply metamorphic testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Experience-Based Testing",
+          "sub_objectives": [
+            "TA-3.4.1 (K3) Prepare test charters for session-based testing",
+            "TA-3.4.2 (K3) Prepare checklists that support experience-based testing",
+            "TA-3.4.3 (K2) Give examples of the benefits and limitations of crowd testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Applying the Most Appropriate Test Techniques",
+          "sub_objectives": [
+            "TA-3.5.1 (K4) Select appropriate test techniques to mitigate product risks for a given situation",
+            "TA-3.5.2 (K2) Explain the benefits and risks of automating the test design"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Reviews",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Testing Quality Characteristics",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Functional Testing",
+          "sub_objectives": [
+            "TA-4.1.1 (K2) Differentiate between functional correctness, functional appropriateness, and functional completeness testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Usability Testing",
+          "sub_objectives": [
+            "TA-4.2.1 (K2) Explain how the test analyst contributes to usability testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Flexibility Testing",
+          "sub_objectives": [
+            "TA-4.3.1 (K2) Explain how the test analyst contributes to adaptability and installability testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compatibility Testing",
+          "sub_objectives": [
+            "TA-4.4.1 (K2) Explain how the test analyst contributes to interoperability testing"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Test Tools and Automation",
-      "weight_percent": 13.0,
-      "objectives": []
+      "id": "",
+      "name": "Software Defect Prevention",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Defect Prevention Practices",
+          "sub_objectives": [
+            "TA-5.1.1 (K2) Explain how the test analyst can contribute to defect prevention"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Supporting Phase Containment",
+          "sub_objectives": [
+            "TA-5.2.1 (K3) Use a model of the test object to detect defects in a specification",
+            "TA-5.2.2 (K3) Apply a review technique to a test basis to find defects"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Mitigating the Recurrence of Defects",
+          "sub_objectives": [
+            "TA-5.3.1 (K4) Analyze test results to identify potential improvements to defect detection",
+            "TA-5.3.2 (K2) Explain how defect classification supports root cause analysis"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://istqb.org/?sdm_process_download=1&download_id=5745",
