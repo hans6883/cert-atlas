@@ -3,21 +3,21 @@
   "exam_name": "Agile Analysis Certification (AAC)",
   "exam_code": "AAC",
   "certifying_body": "IIBA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.iiba.org/certification/agile-analysis-certification/",
+  "certification_name": "IIBA-AAC",
+  "version": "MAY 2026",
+  "source_url": "https://www.iiba.org/globalassets/certification/aac/files/iiba-aac-certification-handbook.pdf",
   "passing_score": 65,
-  "passing_score_scale": "Percentage; 65% required to pass",
+  "passing_score_scale": "pass or fail",
   "total_questions": 85,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice, scenario-based"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 90,
+  "exam_format": "Online remote proctored",
+  "duration_minutes": 120,
   "exam_price_usd": 350.0,
-  "exam_price_notes": "IIBA member price $250. Non-member price $350.",
+  "exam_price_notes": "$405 or Less This includes: IIBA membership AAC exam",
   "voucher_url": null,
-  "exam_registration_url": "https://www.iiba.org/certification/",
+  "exam_registration_url": "https://www.iiba.org/business-analysis-certifications/agile-analysis/",
   "testing_centers": [
     {
       "provider": "PSI",
@@ -26,59 +26,54 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match IIBA registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. BABOK Guide v3 is the primary reference for exam content. 30-day waiting period required before retaking.",
-  "certification_validity_years": 3,
+  "id_requirements": "The ID must be valid (not expired) and original (not a photocopy). Temporary ID is not accepted. It must be written in Western characters, showing your picture and signature.",
+  "exam_rules": "Do not use the company office or company laptop/computer to take your exam, as work environments and company computers often have firewalls and restrictions.",
+  "certification_validity_years": 1,
   "renewal_required": true,
-  "renewal_options": "Earn 60 CDUs (Continuing Development Units) every 3 years. CDUs earned through professional development, education, volunteering, and BA activities. Submit CDUs via the IIBA certification portal.",
-  "continuing_education_units": 60,
+  "renewal_options": "Earn 20 CDUs Each Year Enter CDUs into BA Development Log Pay Recertification Fee Submit Recertification Application Get Recertified!",
+  "continuing_education_units": 20,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "business analysis professionals with two to three years’ experience implementing analysis-related work in an agile context",
+  "recommended_experience": "two to three years’ experience implementing analysis-related work in an agile context",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "While there is no work experience requirement",
+      "is_required": false,
+      "source_url": "https://www.iiba.org/globalassets/certification/aac/files/iiba-aac-certification-handbook.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Must wait 30 days before retaking. Full exam fee required for each retake attempt."
+    "notes": "There is a fee associated with each exam attempt. The exam rewrite fees are not included with the initial exam fee."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Agile Principles and Mindset",
-      "weight_percent": null,
+      "id": "",
+      "name": "Agile Mindset",
+      "weight_percent": 30.0,
       "objectives": []
     },
     {
-      "id": "2",
-      "name": "Value-Driven Delivery",
-      "weight_percent": null,
+      "id": "",
+      "name": "Strategy Horizon",
+      "weight_percent": 10.0,
       "objectives": []
     },
     {
-      "id": "3",
-      "name": "Stakeholder Engagement",
-      "weight_percent": null,
+      "id": "",
+      "name": "Initiative Horizon",
+      "weight_percent": 25.0,
       "objectives": []
     },
     {
-      "id": "4",
-      "name": "Team Performance Practices",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Adaptive Planning",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Problem Detection and Resolution",
-      "weight_percent": null,
+      "id": "",
+      "name": "Delivery Horizon",
+      "weight_percent": 35.0,
       "objectives": []
     }
   ],

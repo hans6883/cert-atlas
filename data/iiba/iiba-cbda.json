@@ -3,21 +3,21 @@
   "exam_name": "Certification in Business Data Analytics (CBDA)",
   "exam_code": "CBDA",
   "certifying_body": "IIBA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.iiba.org/certification/business-data-analytics-certification/",
+  "certification_name": "Certification in Business Data Analytics (IIBA-CBDA)",
+  "version": "CBDA HANDBOOK | MAY 2026",
+  "source_url": "https://www.iiba.org/globalassets/certification/cbda/files/iiba-cbda-certification-handbook.pdf",
   "passing_score": 65,
-  "passing_score_scale": "Percentage; 65% required to pass",
-  "total_questions": 85,
+  "passing_score_scale": "pass or fail",
+  "total_questions": 75,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice, scenario-based questions"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 90,
+  "exam_format": "Online remote proctored",
+  "duration_minutes": 120,
   "exam_price_usd": 350.0,
-  "exam_price_notes": "IIBA member price $250. Non-member price $350.",
+  "exam_price_notes": "$405 or Less This includes: IIBA membership CBDA exam",
   "voucher_url": null,
-  "exam_registration_url": "https://www.iiba.org/certification/",
+  "exam_registration_url": "https://www.iiba.org/business-analysis-certifications/business-data-analytics-certification/",
   "testing_centers": [
     {
       "provider": "PSI",
@@ -26,53 +26,66 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match IIBA registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. BABOK Guide v3 is the primary reference for exam content. 30-day waiting period required before retaking.",
+  "id_requirements": "The ID must be valid (not expired) and original (not a photocopy). Temporary ID is not accepted. It must be written in Western characters, showing your picture and signature.",
+  "exam_rules": "Do not use the company office or company laptop/computer to take your exam, as work environments and company computers often have firewalls and restrictions.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn 60 CDUs (Continuing Development Units) every 3 years. CDUs earned through professional development, education, volunteering, and BA activities. Submit CDUs via the IIBA certification portal.",
-  "continuing_education_units": 60,
+  "renewal_options": "Credential holders must earn and record 20 Continuing Development Units (CDUs) each year in the BA Development Log.",
+  "continuing_education_units": 20,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "business analysis professionals with a minimum of two years experience implementing analysis-related work in business data analytics",
+  "recommended_experience": "a minimum of two years experience implementing analysis-related work in business data analytics",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "candidates must review, understand and agree to the Code of Ethical Conduct and Professional Standards",
+      "is_required": true,
+      "source_url": "https://www.iiba.org/globalassets/certification/cbda/files/iiba-cbda-certification-handbook.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Must wait 30 days before retaking. Full exam fee required for each retake attempt."
+    "notes": "There is a fee associated with each exam attempt. The exam rewrite fees are not included with the initial exam fee."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Data Fundamentals and Analytics Concepts",
-      "weight_percent": null,
+      "id": "",
+      "name": "Identify the Research Questions",
+      "weight_percent": 20.0,
       "objectives": []
     },
     {
-      "id": "2",
-      "name": "Data Collection and Analysis Techniques",
-      "weight_percent": null,
+      "id": "",
+      "name": "Source Data",
+      "weight_percent": 15.0,
       "objectives": []
     },
     {
-      "id": "3",
-      "name": "Business Intelligence and Metrics",
-      "weight_percent": null,
+      "id": "",
+      "name": "Analyze Data",
+      "weight_percent": 16.0,
       "objectives": []
     },
     {
-      "id": "4",
-      "name": "Predictive Analytics and Modeling",
-      "weight_percent": null,
+      "id": "",
+      "name": "Interpret and Report Results",
+      "weight_percent": 20.0,
       "objectives": []
     },
     {
-      "id": "5",
-      "name": "Data Visualization and Communication",
-      "weight_percent": null,
+      "id": "",
+      "name": "Use Results to Influence Business Decision Making",
+      "weight_percent": 20.0,
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "Guide Organization-level Strategy for Business Analytics",
+      "weight_percent": 9.0,
       "objectives": []
     }
   ],

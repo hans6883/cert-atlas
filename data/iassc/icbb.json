@@ -3,19 +3,19 @@
   "exam_name": "IASSC Certified Lean Six Sigma Black Belt (ICBB)",
   "exam_code": "ICBB",
   "certifying_body": "IASSC",
-  "certification_name": null,
+  "certification_name": "IASSC Certified Black Belt (IASSC-CBB™)",
   "version": null,
-  "source_url": "https://iassc.org/six-sigma-certification/black-belt/",
+  "source_url": "https://www.iassc.org/wp-content/uploads/2011/06/IASSC-Black-Belt-Body-of-Knowledge.pdf",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (IASSC: 70% fixed; ASQ: scaled score per exam cycle)",
+  "passing_score_scale": "minimum score of 70%",
   "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice and true/false"
   ],
-  "exam_format": "Linear (fixed-form, Pearson VUE or online proctored)",
+  "exam_format": "closed book, proctored exam",
   "duration_minutes": 240,
-  "exam_price_usd": 395.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 450,
+  "exam_price_notes": "Purchase a Black Belt Exam Voucher for $450 USD",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -27,19 +27,20 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "IASSC exams: closed-book; no notes or reference materials permitted; calculator provided on-screen. ASQ exams: open-book; candidates may bring bound reference materials but no loose papers or electronic devices. Both: all candidates must accept the respective organization's Code of Ethics.",
+  "exam_rules": "closed book, proctored exam",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "IASSC: 3-year renewal cycle; no CEU/CPE required — renewal is knowledge-based via a renewal exam or by retaking the full exam. ASQ: 3-year recertification cycle requiring 18 Continuing Development Units (CDUs); or recertification by exam. Both organizations require active standing with their respective bodies.",
+  "renewal_options": "IASSC Recertification Black Belt Exam is a 75 question, closed book, proctored exam with a 2 hour allotted time.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "a professional who is well versed in the Lean Six Sigma Methodology, who leads complex improvement projects, typically in a full-time capacity",
+  "recommended_experience": "it is recommended, but not required, that Lean Six Sigma training is obtained through a qualified institution, Lean Six Sigma trainer or corporate program",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "No formal prerequisites; training strongly recommended",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "There are no prerequisites required in order to sit for the IASSC Certified Lean Six Sigma Black Belt Exam.",
+      "is_required": false,
+      "source_url": "https://orders.iassc.org/black-belt-certification/"
     }
   ],
   "retake_policy": {
@@ -50,34 +51,252 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Define Phase (project selection, VOC, SIPOC, charter)",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Define Phase",
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Basics of Six Sigma",
+          "sub_objectives": [
+            "Meanings of Six Sigma",
+            "General History of Six Sigma & Continuous Improvement",
+            "Deliverables of a Lean Six Sigma Project",
+            "The Problem Solving Strategy Y = f(x)",
+            "Voice of the Customer, Business and Employee",
+            "Six Sigma Roles & Responsibilities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The Fundamentals of Six Sigma",
+          "sub_objectives": [
+            "Defining a Process",
+            "Critical to Quality Characteristics (CTQ’s)",
+            "Cost of Poor Quality (COPQ)",
+            "Pareto Analysis (80:20 rule)",
+            "Basic Six Sigma Metrics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Selecting Lean Six Sigma Projects",
+          "sub_objectives": [
+            "Building a Business Case & Project Charter",
+            "Developing Project Metrics",
+            "Financial Evaluation & Benefits Capture"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The Lean Enterprise",
+          "sub_objectives": [
+            "Understanding Lean",
+            "The History of Lean",
+            "Lean & Six Sigma",
+            "The Seven Elements of Waste",
+            "5S"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Measure Phase (process capability, MSA, data collection)",
-      "weight_percent": 30.0,
-      "objectives": []
+      "id": "",
+      "name": "Measure Phase",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Process Definition",
+          "sub_objectives": [
+            "Cause & Effect / Fishbone Diagrams",
+            "Process Mapping, SIPOC, Value Stream Map",
+            "X-Y Diagram",
+            "Failure Modes & Effects Analysis (FMEA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Six Sigma Statistics",
+          "sub_objectives": [
+            "Basic Statistics",
+            "Descriptive Statistics",
+            "Normal Distributions & Normality",
+            "Graphical Analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Measurement System Analysis",
+          "sub_objectives": [
+            "Precision & Accuracy",
+            "Bias, Linearity & Stability",
+            "Gage Repeatability & Reproducibility",
+            "Variable & Attribute MSA"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Process Capability",
+          "sub_objectives": [
+            "Capability Analysis",
+            "Concept of Stability",
+            "Attribute & Discrete Capability",
+            "Monitoring Techniques"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Analyze Phase (hypothesis testing, root cause analysis)",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Analyze Phase",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Patterns of Variation",
+          "sub_objectives": [
+            "Multi-Vari Analysis",
+            "Classes of Distributions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Inferential Statistics",
+          "sub_objectives": [
+            "Understanding Inference",
+            "Sampling Techniques & Uses",
+            "Central Limit Theorem"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hypothesis Testing",
+          "sub_objectives": [
+            "General Concepts & Goals of Hypothesis Testing",
+            "Significance; Practical vs. Statistical",
+            "Risk; Alpha & Beta",
+            "Types of Hypothesis Test"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hypothesis Testing with Normal Data",
+          "sub_objectives": [
+            "1 & 2 sample t-tests",
+            "1 sample variance",
+            "One Way ANOVA"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hypothesis Testing with Non-Normal Data",
+          "sub_objectives": [
+            "Mann-Whitney",
+            "Kruskal-Wallis",
+            "Mood’s Median",
+            "Friedman",
+            "1 Sample Sign",
+            "1 Sample Wilcoxon",
+            "One and Two Sample Proportion",
+            "Chi-Squared (Contingency Tables)"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Improve Phase (DOE, solution implementation)",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Improve Phase",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Simple Linear Regression",
+          "sub_objectives": [
+            "Correlation",
+            "Regression Equations",
+            "Residuals Analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Multiple Regression Analysis",
+          "sub_objectives": [
+            "Non- Linear Regression",
+            "Multiple Linear Regression",
+            "Confidence & Prediction Intervals",
+            "Residuals Analysis",
+            "Data Transformation, Box Cox"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Designed Experiments",
+          "sub_objectives": [
+            "Experiment Objectives",
+            "Experimental Methods",
+            "Experiment Design Considerations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Full Factorial Experiments",
+          "sub_objectives": [
+            "2k Full Factorial Designs",
+            "Linear & Quadratic Mathematical Models",
+            "Balanced & Orthogonal Designs",
+            "Fit, Diagnose Model and Center Points"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fractional Factorial Experiments",
+          "sub_objectives": [
+            "Designs",
+            "Confounding Effects",
+            "Experimental Resolution"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Control Phase (control plans, SPC, sustainment)",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Control Phase",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Lean Controls",
+          "sub_objectives": [
+            "Control Methods for 5S",
+            "Kanban",
+            "Poka-Yoke (Mistake Proofing)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Statistical Process Control (SPC)",
+          "sub_objectives": [
+            "Data Collection for SPC",
+            "I-MR Chart",
+            "Xbar-R Chart",
+            "U Chart",
+            "P Chart",
+            "NP Chart",
+            "X-S chart",
+            "CumSum Chart",
+            "EWMA Chart",
+            "Control Methods",
+            "Control Chart Anatomy",
+            "Subgroups, Impact of Variation, Frequency of Sampling",
+            "Center Line & Control Limit Calculations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Six Sigma Control Plans",
+          "sub_objectives": [
+            "Cost Benefit Analysis",
+            "Elements of the Control Plan",
+            "Elements of the Response Plan"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://iassc.org/body-of-knowledge/black-belt-body-of-knowledge/",
