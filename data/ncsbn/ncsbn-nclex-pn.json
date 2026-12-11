@@ -5,36 +5,30 @@
   "certifying_body": "NCSBN",
   "certification_name": null,
   "version": null,
-  "source_url": "https://nclex.com/files/2026_PN_Test%20Plan-F.pdf",
+  "source_url": "https://www.nclex.com/files/2026_PN_Test%20Plan-F.pdf",
   "passing_score": null,
   "passing_score_scale": "Pass/Fail via adaptive algorithm",
   "total_questions": 85,
   "question_types": [
-    "Multiple Choice (single answer)",
-    "Multiple Response (select all that apply)",
-    "Extended Multiple Response",
-    "Extended Drag and Drop",
-    "Cloze/Drop-Down",
-    "Enhanced Hot Spot",
-    "Matrix/Grid",
-    "Trend items (NGN case studies)"
+    "stand-alone items",
+    "case studies"
   ],
-  "exam_format": "Computer Adaptive Testing (CAT) — Next Generation NCLEX (NGN)",
+  "exam_format": "computerized adaptive testing (CAT)",
   "duration_minutes": 300,
   "exam_price_usd": 200.0,
-  "exam_price_notes": "NCLEX examination fee $200. State LPN/LVN licensure application fees vary.",
+  "exam_price_notes": "Registration fee $200 USD",
   "voucher_url": null,
-  "exam_registration_url": "https://www.pearsonvue.com/nclex",
+  "exam_registration_url": "https://www.nclex.com/register.page",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/nclex",
-      "notes": "Computer-based testing at Pearson VUE NCLEX testing centers"
+      "provider": "Pearson Professional Testing",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Primary ID: government-issued photo ID with signature (e.g., driver's license or passport). Name must match Authorization to Test (ATT) exactly. Fingerprinting required at test center.",
-  "exam_rules": "Closed-book. On-screen calculator provided for some questions. No personal items in testing room. Wet-erase board provided (not paper). Next Generation NCLEX (NGN) includes new item types: extended multiple response, extended drag and drop, cloze (drop-down), enhanced hot spot, matrix/grid, and trend items. Exam uses Computerized Adaptive Testing (CAT) — difficulty adjusts based on your answers.",
+  "id_requirements": "All forms of identification must be valid and meet the following requirements. If the ID does not meet these requirements, you will be turned away and required to reregister and pay another examination fee. • Government-issued • Non-expired • Physical (Non-digital) • Name (in Roman characters) • Recent photograph • Signature",
+  "exam_rules": "All electronic devices (cell/mobile/smart phones, smart watches, smart glasses, smart rings, MP3 players, fitness bands, jump drives, cameras, etc.) must be powered off and stored inside a plastic bag provided by Pearson.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "NCLEX is taken once for initial licensure. Nursing license renewal is managed by individual state boards (typically every 2 years with continuing education requirements).",
@@ -42,18 +36,19 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "candidates for licensure to meet set requirements that include passing an examination that measures the competencies needed to perform safely and effectively as a licensed practical/vocational nurse (LPN/VN)",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Must have completed an approved practical/vocational nursing education program and received ATT (Authorization to Test)",
-      "is_required": true
+      "prerequisite_type": "education",
+      "description": "Meet all of the NRB’s eligibility requirements to take the NCLEX.",
+      "is_required": true,
+      "source_url": "https://www.nclex.com/files/NCLEX_Examination_Candidate_Bulletin_April_2026.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 45,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 8,
     "max_attempts_total": null,
     "notes": "Must wait 45 days before retaking NCLEX. Most state boards allow unlimited attempts but may impose additional restrictions. Full exam fee required for each retake."
   },
@@ -62,49 +57,258 @@
       "id": "1",
       "name": "Coordinated Care",
       "weight_percent": 21.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN collaborates with health care team members to facilitate effective client care.",
+          "sub_objectives": [
+            "Use data from various credible sources in making clinical decisions",
+            "Contribute to the development of and/or update of the client plan of care",
+            "Assign client care and/or related tasks (e.g., assistive personnel or LPN/VN)",
+            "Organize and prioritize care based on client needs",
+            "Recognize and report staff conflict",
+            "Advocate for client rights and needs",
+            "Promote client self-advocacy",
+            "Participate in quality improvement activities (e.g., collecting data, serving on quality improvement committee)",
+            "Involve client in care decision-making",
+            "Follow up with client after discharge",
+            "Participate in staff education (e.g., in-services, continued competency)",
+            "Recognize self-limitations and seek assistance when needed (e.g., tasks, assignments)",
+            "Respond to the unsafe practice of health care personnel (e.g., intervene, report)",
+            "Participate in client discharge or transfer",
+            "Participate in client referral process",
+            "Follow regulation/policy for reporting specific issues (e.g., abuse, neglect, gunshot wound, communicable disease)",
+            "Participate in client consent process",
+            "Maintain client confidentiality",
+            "Provide for privacy needs",
+            "Provide information about advance directives",
+            "Participate in client data collection",
+            "Use information technology in client care",
+            "Apply evidence-based practice when providing care",
+            "Participate as a member of an interdisciplinary team",
+            "Monitor activities of assistive personnel",
+            "Participate in providing quality cost-effective care",
+            "Provide and receive report",
+            "Practice in a manner consistent with code of ethics for nurses",
+            "Provide care within the legal scope of practice",
+            "Verify and process health care provider orders",
+            "Perform care for clients to support unbiased treatment and equal access to care, regardless of culture/ethnicity, sexual orientation, gender identity and/or gender expression"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Safety and Infection Prevention and Control",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN contributes to the protection of clients and health care personnel from health and environmental hazards.",
+          "sub_objectives": [
+            "Ensure availability and safe functioning of client care equipment",
+            "Evaluate the appropriateness of health care provider's order for client",
+            "Verify the identity of client",
+            "Use safe client handling techniques (e.g., body mechanics)",
+            "Identify client allergies and intervene as appropriate",
+            "Prepare for and participate in internal and external disaster responses (e.g., fire, natural disaster)",
+            "Identify and address unsafe conditions in health care and home environments",
+            "Implement least restrictive restraints or seclusion",
+            "Follow protocol for timed client monitoring (e.g., safety checks)",
+            "Assist in and/or reinforce education to client about safety precautions",
+            "Initiate and participate in security alerts (e.g., infant abduction, flight risk)",
+            "Acknowledge and document practice errors and near misses (e.g., incident report)",
+            "Use transfer assistive devices (e.g., gait/transfer belt, slide board, mechanical lift)",
+            "Apply principles of infection control (e.g., personal protective equipment (PPE), aseptic technique, isolation, standard precautions)"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Health Promotion and Maintenance",
       "weight_percent": 9.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN provides nursing care for clients that incorporates the knowledge of expected stages of growth and development and prevention and/or early detection of health problems.",
+          "sub_objectives": [
+            "Assist with care for the antepartum client",
+            "Identify community resources for clients",
+            "Assist with monitoring a client in labor",
+            "Monitor recovery of stable postpartum client",
+            "Compare client to developmental milestones",
+            "Assist client with expected life transition (e.g., attachment to newborn, parenting, retirement)",
+            "Participate in health screening or health promotion programs",
+            "Provide information for prevention of high-risk behaviors (e.g., substance misuse, sexual practices, smoking cessation)",
+            "Collect data for health history (e.g., client medical history, family medical history)",
+            "Collect baseline physical data (e.g., skin/tissue integrity, height and weight)",
+            "Identify clients in need of immunizations (required and voluntary)",
+            "Provide care that meets the needs of the newborn less than 1 month old through the infant or toddler client through 2 years",
+            "Provide care that meets the needs of the preschool, school age and adolescent client ages 3 through 17 years",
+            "Provide care that meets the needs of the adult client ages 18 through 64 years",
+            "Provide care that meets the needs of the adult client ages 65 and over",
+            "Identify barriers to communication",
+            "Identify barriers to learning"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Psychosocial Integrity",
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN provides care that assists with promotion and support of the emotional, mental and social well-being of clients.",
+          "sub_objectives": [
+            "Provide emotional support to client",
+            "Collect data regarding client psychosocial functioning",
+            "Identify client use of effective and ineffective coping mechanisms",
+            "Promote positive self-esteem of client",
+            "Collect data on client's potential for violence to self and others",
+            "Identify signs and symptoms of substance misuse, substance use disorder, withdrawal and overdose",
+            "Reinforce education to caregivers/family on ways to manage client with behavioral disorders",
+            "Explore reasons for client nonadherence with treatment plan",
+            "Participate in client group session",
+            "Plan care with consideration of client spiritual, cultural beliefs and/or gender identity",
+            "Assist in managing the care of an angry and/or agitated client (e.g., de-escalation techniques)",
+            "Participate in reminiscence therapy, validation therapy or reality orientation",
+            "Assist in the care of the cognitively impaired client",
+            "Assist client to cope/adapt to stressful events and changes in health status",
+            "Use therapeutic communication techniques with client",
+            "Assist in the care of a client experiencing sensory/perceptual alterations",
+            "Promote a therapeutic environment",
+            "Incorporate behavioral management techniques when caring for a client",
+            "Recognize and reduce stressors that affect client care",
+            "Provide end-of-life care and education to clients"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Basic Care and Comfort",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN provides comfort to clients and assistance in the performance of activities of daily living.",
+          "sub_objectives": [
+            "Provide site care for client with enteral tubes",
+            "Promote alternative/complementary therapy in providing client care (e.g., music therapy, pet therapy)",
+            "Provide for mobility needs (e.g., ambulation, range of motion, transfer, repositioning, use of adaptive equipment)",
+            "Provide feeding for client with enteral tubes",
+            "Monitor and provide for nutritional needs of client",
+            "Provide nonpharmacological measures for pain relief (e.g., imagery, massage, repositioning)",
+            "Assist with activities of daily living",
+            "Provide care to client with bowel or bladder (urinary) management protocol",
+            "Evaluate pain using standardized rating scales",
+            "Provide measures to promote sleep and rest",
+            "Use measures to maintain or improve client skin/tissue integrity",
+            "Provide postmortem care",
+            "Perform irrigation (e.g., urinary catheter, bladder, wound, ear, nose, eye)",
+            "Assist in the care and comfort for a client with a visual and/or hearing impairment",
+            "Monitor client intake/output",
+            "Provide care to an immobilized client based on need"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Pharmacological Therapies",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN provides care related to the administration of medications and monitors clients who are receiving parenteral therapies.",
+          "sub_objectives": [
+            "Follow the rights of medication administration",
+            "Reconcile and maintain medication list or medication administration record (e.g., prescribed medications, herbal supplements, over-the-counter medications)",
+            "Monitor transfusion of blood product",
+            "Calculate and monitor intravenous flow rate",
+            "Administer medication by oral route",
+            "Administer medication by various gastrointestinal tubes",
+            "Administer a subcutaneous, intradermal or intramuscular medication",
+            "Administer medication by ear, eye, nose, inhalation, rectum, vagina or topical route",
+            "Count controlled substances and report discrepancies",
+            "Maintain pain control devices (e.g., epidural, patient-controlled analgesia, peripheral nerve catheter)",
+            "Administer intravenous piggyback (secondary) medications",
+            "Collect required data prior to medication administration (e.g., contraindications, current medications)",
+            "Evaluate client response to medication (e.g., adverse reactions, interactions, therapeutic effects, critical laboratory values)",
+            "Reinforce education to client regarding medications",
+            "Maintain medication safety practices (e.g., storage, checking for expiration dates, compatibility)",
+            "Perform calculations needed for medication administration"
+          ]
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Reduction of Risk Potential",
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN reduces the potential for clients to develop complications or health problems related to treatments, procedures or existing conditions.",
+          "sub_objectives": [
+            "Identify client risk and implement interventions",
+            "Check for urinary retention (e.g., bladder scan, ultrasound, palpation)",
+            "Collect specimen for diagnostic testing (e.g., blood, urine, stool, sputum)",
+            "Monitor continuous or intermittent suction of nasogastric (NG) tube",
+            "Monitor diagnostic or laboratory test results",
+            "Identify signs or symptoms of potential prenatal complication",
+            "Perform point-of-care testing (e.g., pregnancy test, troponin, urine dipstick)",
+            "Monitor and evaluate client vital signs (e.g., oxygen saturation, blood pressure)",
+            "Use precautions to prevent injury and/or complications associated with a procedure or diagnosis",
+            "Perform an electrocardiogram (EKG/ECG)",
+            "Assist with the performance of a diagnostic or invasive procedure",
+            "Perform venipuncture for blood draws",
+            "Apply and monitor proper use of compression stockings and/or sequential compression devices",
+            "Assist with care for client before and after surgical procedure",
+            "Insert, maintain and remove urinary catheter",
+            "Insert, maintain and remove nasogastric (NG) tube",
+            "Perform blood glucose monitoring",
+            "Maintain central venous catheter",
+            "Maintain and remove peripheral intravenous catheter",
+            "Perform focused data collection based on client condition (e.g., neurological checks, circulatory checks)",
+            "Monitor client responses to procedures and treatments",
+            "Reinforce client education about procedures, treatments, equipment"
+          ]
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Physiological Adaptation",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The LPN/VN participates in providing care for clients with acute, chronic or life-threatening physical health conditions.",
+          "sub_objectives": [
+            "Reinforce education to client regarding care and condition",
+            "Provide care for client drainage device (e.g., wound drain, chest tube)",
+            "Assist with client wound drainage device removal",
+            "Provide cooling/warming measures to restore normal body temperature",
+            "Perform wound care and/or dressing change",
+            "Respond and intervene to a client life-threatening situation (e.g., cardiopulmonary resuscitation)",
+            "Intervene to improve client respiratory status (e.g., breathing treatment, suctioning, repositioning)",
+            "Provide care for a client with a tracheostomy",
+            "Remove wound sutures or staples",
+            "Provide care to client on ventilator",
+            "Assist in the care of a client with a pacing device",
+            "Recognize and report basic abnormalities on a client cardiac monitor strip",
+            "Provide care to client with an ostomy (e.g., colostomy, ileostomy, urostomy)",
+            "Identify signs and symptoms related to acute or chronic illness",
+            "Recognize and report change in client condition",
+            "Provide care for a client with a fluid and electrolyte imbalance",
+            "Provide care for a client receiving peritoneal dialysis or hemodialysis"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.nclex.com/test-plans.page",

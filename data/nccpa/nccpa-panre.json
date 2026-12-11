@@ -4,20 +4,20 @@
   "exam_code": "PANRE",
   "certifying_body": "NCCPA",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.nccpa.net/panre/",
-  "passing_score": null,
-  "passing_score_scale": "Scaled score; passing threshold determined by NCCPA",
+  "version": "NCCPA Content Blueprint for PANRE and PANRE-LA (effective January 2023)",
+  "source_url": "https://www.nccpa.net/wp-content/uploads/PANRE-PANRELA-CB.pdf",
+  "passing_score": 379,
+  "passing_score_scale": "The PANRE scale has a minimum score of 200, a maximum score of 800, and a passing score of 379",
   "total_questions": 240,
   "question_types": [
-    "Multiple Choice (single best answer)"
+    "multiple-choice"
   ],
-  "exam_format": "Linear fixed-form computer-based test (CBT); NBME item development",
-  "duration_minutes": 300,
+  "exam_format": "administered in one setting at Pearson VUE test centers",
+  "duration_minutes": 240,
   "exam_price_usd": 350.0,
-  "exam_price_notes": "$350 exam fee; required every 10 years as part of MOC.",
+  "exam_price_notes": "The fee is the same ($350) regardless of the option selected.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.nccpa.net/apply/",
+  "exam_registration_url": "https://www.nccpa.net/maintain-certification/",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -26,16 +26,16 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name must match NCCPA registration exactly. Secondary ID may be requested.",
-  "exam_rules": "Closed-book computer-based test. NBME-developed content; multiple-choice only (single best answer). PANCE: 5 blocks of 60 questions, 60 minutes per block, optional 45-minute total break. PANRE: 4 blocks of 60 questions, 60 minutes per block, optional 45-minute total break. On-screen calculator provided. No personal items permitted in testing room.",
+  "id_requirements": "You’ll need to take two forms of valid ID to the Pearson VUE test center and follow other security check-in procedures",
+  "exam_rules": "PANRE consists of four blocks of 60 questions with 60 minutes to complete each block. There is a total of 45 minutes allotted for breaks between blocks and 15 minutes to view a tutorial.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Initial PA-C certification valid for 6 years. Ongoing Maintenance of Certification (MOC) required every 10 years thereafter. MOC includes: 100 CME credits per 2-year cycle (50 must be Category 1), passing PANRE or completing PANRE-LA, and logging practice hours. Biennial application submitted through NCCPA portal.",
-  "continuing_education_units": null,
+  "renewal_options": "PAs now have two options for meeting their recertification exam requirement",
+  "continuing_education_units": 100,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "all clinically practicing PAs, regardless of their specialty or practice setting",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -45,88 +45,1779 @@
     }
   ],
   "retake_policy": {
-    "waiting_period_days": null,
+    "waiting_period_days": 90,
     "max_attempts_per_year": null,
-    "max_attempts_total": 6,
-    "notes": "PANCE: maximum 6 lifetime attempts total. After failing 6 times, candidate is permanently ineligible for PANCE. PANRE: no stated lifetime maximum; must be taken within MOC 10-year cycle. Full exam fee required for each attempt."
+    "max_attempts_total": 4,
+    "notes": "If you do not receive a passing score, you can retake the exam after waiting 90 days."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Cardiovascular",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Cardiovascular System",
+      "weight_percent": 12.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Abdominal aortic aneurysm",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute myocardial infarction: non-ST-segment elevation myocardial infarction (NSTEMI)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute myocardial infarction: ST-segment elevation myocardial infarction (STEMI)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute myocarditis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute pericarditis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Angina pectoris (stable and unstable angina)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Aortic dissection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Arterial embolism/thrombosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Atrial fibrillation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Atrial flutter",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Atrioventricular block",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bacterial endocarditis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bradycardia (stable and unstable)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bundle branch block",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiac arrest",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiac tamponade",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiogenic shock",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Congenital heart disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coronary artery disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deep venous thrombosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diastolic heart failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dilated cardiomyopathy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dyslipidemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Essential hypertension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypertensive emergency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypotension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypertrophic cardiomyopathy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Orthostatic hypotension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Paroxysmal supraventricular tachycardia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pericardial effusion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Peripheral artery disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Phlebitis and thrombophlebitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Premature atrial/ventricular contractions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rheumatic heart disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Secondary hypertension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systolic heart failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thoracic aortic aneurysm",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Torsades de pointes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Valvular disorders (regurgitation, prolapse, stenosis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Varicose veins",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Venous insufficiency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ventricular fibrillation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ventricular tachycardia",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Pulmonary",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Dermatologic System",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acne vulgaris",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Actinic keratosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Alopecia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Atopic dermatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Basal cell carcinoma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bites (animal, insect, human)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Burns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cold injuries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Contact dermatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dermatophyte infections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Drug eruptions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Erythema multiforme",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hidradenitis suppurativa",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lipomas",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Localized skin infections (cellulitis, erysipelas, abscesses, impetigo, carbuncles, furuncles)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Melanoma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Molluscum contagiosum",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Necrotizing soft-tissue infection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Onychomycosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Paronychia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pigmentation disorders (vitiligo, acanthosis, melasma)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pilonidal disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pityriasis rosea",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Psoriasis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rosacea",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Roseola",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Seborrheic dermatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Severe cutaneous adverse reactions (toxic epidermal necrolysis, Stevens-Johnson syndrome, staphylococcal scalded skin syndrome)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Skin infestations (scabies, lice)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Squamous cell carcinoma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ulcers (pressure, diabetic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Urticaria",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Gastrointestinal",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Endocrine System",
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Benign thyroid nodules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cushing syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diabetes insipidus and SIADH",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hyperparathyroidism",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hyperthyroidism and thyrotoxicosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypertriglyceridemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypoparathyroidism",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypothyroidism",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Metabolic syndrome, obesity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Osteoporosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Primary adrenal insufficiency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thyroid cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thyroiditis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Type 1 diabetes mellitus, diabetic ketoacidosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Type 2 diabetes mellitus, hyperosmolar hyperglycemic syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vitamin D deficiency",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Musculoskeletal",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Eyes, Ears, Nose, and Throat",
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute epiglottitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute glaucoma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute pharyngitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute/chronic otitis media",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute/chronic sinusitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allergic rhinitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Angioedema",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Aphthous ulcers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Blepharitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cataract",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chalazion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conjunctivitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Corneal abrasion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Corneal ulcer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dental pain/abscess",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Epistaxis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Eustachian tube dysfunction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Foreign body in ear",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Foreign body in eye",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Foreign body in nose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hearing loss",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hordeolum",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hyphema",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Labyrinthitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Laryngitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Macular degeneration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mastoiditis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Meniere disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nystagmus",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ocular trauma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leukoplakia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Orbital cellulitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Otitis externa (acute, malignant)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Papilledema",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Parotitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Peritonsillar abscess",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Retinal detachment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Retinal vascular occlusion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Retinopathy (diabetic, hypertensive)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Subconjunctival hemorrhage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Temporomandibular disorders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tinnitus",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tympanic membrane perforation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vertigo",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Endocrine",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Gastrointestinal System and/or Nutrition",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute cholecystitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute hepatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute liver failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute pancreatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Anal abscess/fistula",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Anal fissure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Appendicitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Celiac disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cholangitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cholelithiasis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic hepatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic pancreatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cirrhosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Colon cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Constipation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diverticulitis and diverticulosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dysphagia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Esophageal varices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Esophagitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fecal incontinence",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Food allergies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Food intolerances (gluten, lactose)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Foreign body ingestion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gastritis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gastroesophageal reflux disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gastrointestinal bleeding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hemorrhoids (internal, external)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hernias",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Infectious diarrhea",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inflammatory bowel disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Intussusception",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Irritable bowel syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ischemic bowel disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Large-bowel obstruction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nonalcoholic fatty liver disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Noninfectious diarrhea",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pancreatic cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Peptic ulcer disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pyloric stenosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Small-bowel obstruction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Toxic ingestion (caustic substances, medications)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Toxic megacolon",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Reproductive",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Genitourinary System",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute prostatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bacterial cystitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Benign prostatic hyperplasia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bladder cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic prostatitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Epididymitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydrocele and varicocele",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interstitial cystitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nephrolithiasis and urolithiasis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Orchitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Overactive bladder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Paraphimosis/phimosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prostate cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Testicular cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Testicular torsion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Urethritis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Urinary incontinence",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Neurologic/Psychiatric",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Hematologic System",
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute/chronic lymphocytic and myeloid leukemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Anemia of chronic disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Folate deficiency anemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hemolytic anemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hodgkin lymphoma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypercoagulable states (pregnancy-induced, trauma, COVID-19, DVT, Factor V Leiden)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypocoagulable states",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Immune thrombocytopenic purpura",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Iron deficiency anemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Non-Hodgkin lymphoma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sickle cell anemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vitamin B12 deficiency anemia",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "8",
-      "name": "Genitourinary/Renal",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Infectious Diseases",
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Candidiasis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chlamydial infections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coronavirus infections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Epstein-Barr virus infections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gonococcal infections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Herpes simplex virus infection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "HIV infection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Human papillomavirus infections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Influenza",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Malaria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Measles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mumps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rabies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Respiratory syncytial virus infection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rubella",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Septic disorders (sepsis, septic shock, systemic inflammatory response syndrome)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Syphilis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tetanus",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tick-borne diseases (Lyme disease, Rocky Mountain spotted fever, anaplasmosis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tuberculosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Varicella-zoster virus infections (chickenpox, herpes zoster)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "9",
-      "name": "Dermatologic",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Musculoskeletal System",
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute osteomyelitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Avascular necrosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bursitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Carpal tunnel syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compartment syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fibromyalgia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fractures and dislocations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ganglion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gout and psuedogout",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inflammatory arthropathy (rheumatoid arthritis [including juvenile], psoriatic arthritis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lateral/medial epicondylitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Osgood-Schlatter disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Osteoarthritis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rotator cuff tear",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Scoliosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Septic arthritis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Slipped capital femoral epiphysis/congenital hip dysplasia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Spinal disk herniation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Spinal stenosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sprain and strain injuries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systemic lupus erythematosus",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Temporal arteritis (giant cell arteritis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tendinitis (infectious, non-infectious)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "10",
-      "name": "Hematologic/Oncologic",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Neurologic System",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Bell palsy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cauda equina syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cerebral aneurysm",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Delirium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Encephalopathy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Essential tremor",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Headache disorders (cluster headache, migraine, tension headache, pseudotumor cerebri)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydrocephalus",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Major neurocognitive disorder and dementia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Meningitis and encephalitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Neuromuscular disorders (Guillain-Barre syndrome, myasthenia gravis, multiple sclerosis, amyotrophic lateral sclerosis, muscular dystrophy, botulism, Parkinson disease)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Peripheral neuropathy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Radiculopathy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Seizure disorders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stroke and transient ischemic attack",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Syncope",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traumatic brain injury (intracranial hemorrhage, concussion, post-concussion syndrome)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "11",
-      "name": "Infectious Disease",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Psychiatry/Behavioral Science",
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Abuse and neglect (child abuse, adult abuse, spouse or partner abuse)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute stress disorder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Adjustment disorders (bereavement and grief reaction)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Anxiety disorders (generalized anxiety disorder, panic disorder)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bipolar disorders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Depressive disorders (major depressive disorder, major depressive disorder with peripartum onset, major depressive disorder with seasonal pattern, post-partum)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Disruptive, impulse-control, and conduct disorders (oppositional defiant disorder, conduct disorder)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Feeding and eating disorders (anorexia nervosa, bulimia nervosa, binge-eating disorder, mixed disorder)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Neurodevelopmental disorders (autism spectrum disorder, attention-deficit/hyperactivity disorder)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Non-substance-related addictive disorders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Obsessive-compulsive disorder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Post-traumatic stress disorder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Schizophrenia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Substance use disorders (illicit substances, prescription drugs, alcohol, tobacco)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Suicide/homicide (risk, attempt, ideation)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "12",
-      "name": "Ophthalmic/Otolaryngologic",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Pulmonary System",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute bronchiolitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute bronchitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acute respiratory distress syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypersensitivity reactions (allergies, anaphylaxis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Asthma",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic obstructive pulmonary disease (chronic bronchitis, emphysema, chronic obstructive asthma)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Croup",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cystic fibrosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Foreign body aspiration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lung cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pertussis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pleural effusion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pneumonia (bacterial, fungal, viral)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pneumothorax",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pulmonary embolism",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pulmonary hypertension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pulmonary nodules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sleep apnea",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "13",
-      "name": "Other",
-      "weight_percent": null,
+      "id": "",
+      "name": "Renal System",
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute kidney injury (prerenal, postrenal, intrinsic, rhabdomyolysis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic kidney disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrolyte abnormalities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pyelonephritis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Renal cell carcinoma",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Reproductive System",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Abnormal uterine bleeding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Abruptio placentae",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Amenorrhea",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Breast abscess and mastitis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Breast cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cervical cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dysmenorrhea",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ectopic pregnancy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Endometriosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fertility issues (contraception)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gestational diabetes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypertension disorders during the perinatal period",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Normal pregnancy (medication use during the perinatal period, prenatal diagnosis/care)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Menopause",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ovarian cancer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ovarian cysts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ovarian torsion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pelvic inflammatory disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pelvic organ prolapse",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Placenta previa",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Postpartum hemorrhage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pregnancy loss",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Premature rupture of membranes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Premenstrual syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rh incompatibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sexual dysfunction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uterine masses (fibroids, uterine cancers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vaginitis",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Emergent Topics (Legal, Ethical, DEI)",
+      "weight_percent": 2.0,
       "objectives": []
     }
   ],

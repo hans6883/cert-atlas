@@ -1,41 +1,72 @@
 {
   "exam_id": "nccco-ccot",
   "exam_name": "NCCCO Overhead Crane Operator (CCO-OT) Written",
-  "exam_code": "CCO-OT",
+  "exam_code": "50015",
   "certifying_body": "NCCCO",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.nccco.org/certifications/overhead-crane-operator/",
+  "certification_name": "CCO Overhead Crane Operator certification",
+  "version": "OCO CH REV 07/24",
+  "source_url": "https://www.nccco.org/docs/default-source/2024-handbooks-forms/overhead-crane-candidate-handbook_071524a.pdf?sfvrsn=84a8c20e_2",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for all written exams)",
-  "total_questions": 120,
+  "passing_score_scale": "scale ranging from zero to 100 points",
+  "total_questions": 65,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based at Prometric for written; hands-on for practical)",
-  "duration_minutes": 150,
-  "exam_price_usd": 165.0,
-  "exam_price_notes": "$165 USD written exam fee",
+  "exam_format": "Written Examination",
+  "duration_minutes": 60,
+  "exam_price_usd": 210,
+  "exam_price_notes": "Per written exam, across any modality (OPT, EOT, or TCT).",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.nccco.org/nccco/certifications/overhead-crane-operator",
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/nccco",
-      "notes": "Written exams administered at Prometric testing centers. Practical exams administered at NCCCO-authorized testing sites — not at Prometric. Search for authorized sites at nccco.org."
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": "Government-issued photo ID required at Prometric test center. Name on ID must match registration exactly.",
   "exam_rules": "No personal items, notes, or reference materials permitted. Written exams administered at Prometric; practical exams at NCCCO-authorized sites. Candidates must schedule written and practical exams separately. Both written and practical components must be passed for full certification.",
-  "certification_validity_years": 3,
+  "certification_validity_years": 5,
   "renewal_required": true,
   "renewal_options": "Certifications valid for 3 years. Renewal requires passing the practical re-examination. Written exam retake may also be required depending on certification type. Renew at nccco.org before certification expiration.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "An overhead crane operator controls bridge, gantry and similar cranes used to lift and move suspended loads.",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age",
+      "is_required": true,
+      "source_url": "https://www.nccco.org/docs/default-source/2024-handbooks-forms/overhead-crane-candidate-handbook_071524a.pdf?sfvrsn=84a8c20e_2"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Comply with CCO’s Substance Abuse Policy",
+      "is_required": true,
+      "source_url": "https://www.nccco.org/docs/default-source/2024-handbooks-forms/overhead-crane-candidate-handbook_071524a.pdf?sfvrsn=84a8c20e_2"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Comply with CCO’s Code of Ethics",
+      "is_required": true,
+      "source_url": "https://www.nccco.org/docs/default-source/2024-handbooks-forms/overhead-crane-candidate-handbook_071524a.pdf?sfvrsn=84a8c20e_2"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Pass a written examination",
+      "is_required": true,
+      "source_url": "https://www.nccco.org/docs/default-source/2024-handbooks-forms/overhead-crane-candidate-handbook_071524a.pdf?sfvrsn=84a8c20e_2"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Pass a practical examination",
+      "is_required": true,
+      "source_url": "https://www.nccco.org/docs/default-source/2024-handbooks-forms/overhead-crane-candidate-handbook_071524a.pdf?sfvrsn=84a8c20e_2"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
@@ -44,55 +75,267 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Crane Components and Specifications",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Pre-Operation Activities",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know emergency shutdown procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know where to locate and verify access to main runway disconnect.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know lockout/tag-out condition resolutions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to perform initial inspection of both visual and audible hazards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know proper control labeling and conditioning.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know pendant control strain relief requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know warning and capacity labeling requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know where to check for oil leaks.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to inspect wire rope or chain condition and how to ensure proper spooling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know applicable requirements for guards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know applicable fire extinguisher requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to use emergency stop function.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know applicable bumper/stop requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know ASME B30.2 control layout.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to use all limit devices and control functions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know brake test procedure.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand all warning devices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know load block, hook, and latch requirements.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Load Charts and Capacity",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Work Requirements",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to determine how much the load weighs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know the proper use of below-the-hook lifting devices (ASME B30.20).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know proper rigging selection and applications.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to move crane into correct lifting position to assure true vertical lift of load.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to avoid side pulling or swinging of load during start, stop, and travel.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to identify signalperson.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know ASME B30.2 hand signals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to communicate lift activities to other workers.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Rigging and Sling Angles",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Load Handling",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to verify communication devices (e.g., radios) are functioning correctly.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to perform hoist-brake check with load.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to verify crane and load path is clear of personnel and obstructions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know when to activate warning alarm system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to operate hoist, bridge, and trolley safely.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to avoid shock loading.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to minimize load swing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to verify floor capacity.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to safely set load down and remove rigging.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "OSHA/ASME Standards",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Shutdown & Secure",
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know where to park the crane.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know shutdown procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know when to report deficiencies or problems to supervision.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Site Assessment and Setup",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Pre-Operation Inspection",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Emergency Procedures",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Signal Communications",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Technical Knowledge",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know ASME B30.2 - Overhead and Gantry Cranes (Top Running Bridge, Single or Multiple Girder, Top Running Trolley Hoist).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know ASME B30.20 - Below-the-Hook Lifting Devices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know OSHA 1910.179 - Overhead and Gantry Cranes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know OSHA 1910.184 - Slings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know other applicable rules, standards, and regulations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand crane manufacturers’ operating instructions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know functions and limitations of crane components and attachments.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.nccco.org/docs/default-source/2024-handbooks-forms/overhead-crane-candidate-handbook_071524a.pdf?sfvrsn=84a8c20e_2",
   "official_study_resources": [
     {
       "resource_type": "study_guide",

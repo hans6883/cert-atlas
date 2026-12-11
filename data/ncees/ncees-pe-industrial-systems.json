@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://ncees.org/exams/pe-exam/industrial-and-systems/",
+  "version": "Effective beginning with the October 2020 Examinations",
+  "source_url": "https://ncees.org/wp-content/uploads/2026/01/PE-Ind-Oct-2020_updated-2025.pdf",
   "passing_score": null,
   "passing_score_scale": null,
-  "total_questions": 80,
+  "total_questions": 85,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer based",
   "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -27,7 +28,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "Closed-book. NCEES provides an electronic reference handbook (FE Reference Handbook or PE Reference Handbook) on-screen during the exam — no personal reference materials allowed. On-screen calculator provided. Personal calculators NOT allowed. No notes or personal items in exam room.",
+  "exam_rules": "The PE Industrial and Systems exam is computer based. It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,18 +36,14 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
-      "description": "Must have passed FE exam and hold EIT/EI certification",
-      "is_required": true
-    },
-    {
       "prerequisite_type": "experience",
-      "description": "4 years of progressive engineering experience",
-      "is_required": true
+      "description": "a minimum of four years of post-college work experience in their chosen engineering discipline",
+      "is_required": true,
+      "source_url": "https://ncees.org/exams/pe-exam/industrial-and-systems/"
     }
   ],
   "retake_policy": {
@@ -57,52 +54,299 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Engineering Economics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Systems Engineering",
+      "question_count_min": 14,
+      "question_count_max": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "System analysis and design tools (e.g., flowcharts, Pareto charts, affinity diagrams, nominal group technique, input/output analysis, value stream mapping)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Requirements analysis (e.g., Quality Function Deployment, functional requirements, constraints)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performance measures and applications (e.g., cost, environmental sustainability, output)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modeling techniques (e.g., simulation, queuing, linear programming, graph theory and networks, Markov chains)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Process types (e.g., discrete versus continuous, manufacturing, service)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Model assessment (e.g., interpretation, verification, validation, sensitivity analysis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bottleneck analysis (e.g., theory of constraints)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Value analysis and engineering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project management and planning (e.g., PERT/CPM/CCPM: risk analysis, cost, scope, and time; Gantt charts)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Probability and Statistics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Facilities Engineering and Planning",
+      "question_count_min": 14,
+      "question_count_max": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Process flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Layout design techniques (e.g., systematic layout planning [SLP], affinity diagram, relationship diagrams, center of gravity rule)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Space analysis (e.g., equipment needs, demand, location, footprint of the equipment/WIP sizing, warehousing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Capacity analysis (e.g., calculation of personnel requirements, calculation of machine requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost-benefit analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Site selection factors and methods (e.g., prioritization, factor weighting, network optimization)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Unit load analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facility life cycle cost analysis (e.g., acquisition, implementation, sustainment, retirement)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Material handling techniques and equipment (e.g., conveyors, industrial trucks, manual, overhead crane)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Modeling and Computation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Operations Engineering",
+      "question_count_min": 14,
+      "question_count_max": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Forecasting methods (e.g., time series, causal models, qualitative techniques)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Production planning methods (e.g., capacity planning, materials planning, JIT, lot sizing, workforce planning, aggregate planning)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engineering economics (e.g., break-even analysis, technical capability assessment, ROR)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Costing systems (e.g., activity-based costing including cost drivers, guidelines for overhead, labor, materials)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Production scheduling methods (e.g., shortest processing time first, due date order)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inventory management and control policies (e.g., deterministic, stochastic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distribution models (e.g., transshipment, direct ship, cross docking, intermediate storage)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Storage and warehousing methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transportation modes (e.g., truckload [TL], less than truckload [LTL], air, rail, ship)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Industrial Management",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Manufacturing and Production Systems",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Facilities and Environmental Engineering",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Human Factors",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
+      "id": "",
       "name": "Work Design",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 14,
+      "question_count_max": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Methods for analysis and improvement (e.g., therbligs, motion study, man-machine charts)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Line balancing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work measurement systems techniques (e.g., stopwatch, predetermined time systems, proprietary process determined time system)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Learning curves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sample size calculations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work sampling analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safety codes, standards, and voluntary guidelines (e.g., ANSI, OSHA, MIL STD, NIOSH)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Methods for quantifying risk factors (e.g., NIOSH lifting equation, OSHA limits for noise, coefficient of friction, RULA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Limits of human capacity (e.g., strength, endurance, metabolic energy, range of motion, vision, hearing, skeletal-joint force analysis, exposure)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lifting aids (e.g., hoist, cranes, lifting tables)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Link analysis and associated criteria (e.g., importance, frequency of use)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Workplace design/human–computer interaction (e.g., use of anthropometric data)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Days Away, Restricted and Transferred (DART) rate calculations (e.g., injury/illness incident rate and/or management of information required to calculate this rate)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manufacturing/service process planning (e.g., selection of operations, sequence, instructions, tooling and fixturing, mistake proofing)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Quality Engineering",
+      "question_count_min": 14,
+      "question_count_max": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Statistical process control (e.g., control chart construction and interpretation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Process capability analysis (e.g., Cpk, Cp)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acceptance sampling (e.g., single sampling, double sampling, MIL STD 105E, Dodge Romig, OC-curves)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Quality systems (e.g., Deming, TQM, ISO 9000, benchmarking)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Techniques for process improvement (e.g., design of experiments [DOE], Taguchi, FMEA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reliability analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintenance procedures (e.g., reactive, preventive, predictive)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Root cause analysis",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2026/01/PE-Ind-Oct-2020_updated-2025.pdf",
