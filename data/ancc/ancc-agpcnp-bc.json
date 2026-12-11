@@ -60,7 +60,7 @@
   },
   "domains": [
     {
-      "id": "",
+      "id": "patient-assessment-process",
       "name": "Patient Assessment Process",
       "weight_percent": 24.0,
       "question_count": 36,
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "plan-of-care",
       "name": "Plan of Care",
       "weight_percent": 60.0,
       "question_count": 90,
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "id": "",
+      "id": "professional-practice",
       "name": "Professional Practice",
       "weight_percent": 16.0,
       "question_count": 24,
@@ -169,6 +169,130 @@
     "ancc-agpcnp-bc"
   ],
   "practice_url": "https://quizforge.ai/tests/agpcnp-bc-adult-gerontology-primary-care-np",
+  "editorial": {
+    "meta_description": "The ANCC Adult‑Gerontology Primary Care Nurse Practitioner (AGPCNP‑BC) exam evaluates mastery of assessment, diagnosis, care planning, outcome evaluation.",
+    "overview": "The Adult‑Gerontology Primary Care Nurse Practitioner, Board Certified (AGPCNP‑BC) exam is offered by the ANCC. It covers three clinical domains, consists of 175 multiple‑choice questions, and lasts 210 minutes. The exam fee is $395, and ANA members pay $295. Successful candidates earn a credential valid for five years and must complete renewal requirements.",
+    "who_should_take": "Nurse practitioners who provide primary care to adult and older adult patients, especially those with at least one year of clinical experience in assessment, diagnosis, care planning, and health promotion, should consider this certification to validate their expertise.",
+    "skills_summary": [
+      "Patient assessment",
+      "Developing individualized care plans",
+      "Evaluating treatment outcomes",
+      "Professional practice"
+    ],
+    "preparation_strategy": "Create a study schedule that allocates time to each of the three domains, review the ANCC exam guide, and complete practice questions that mirror the linear format. Focus on high‑yield topics, use evidence‑based resources, and simulate the 210‑minute timing to build stamina. Join a study group or review course if you benefit from peer discussion.",
+    "domain_guidance": [
+      {
+        "domain_id": "patient-assessment-process",
+        "summary": "Patient Assessment Process takes 24.0% of the AGPCNP-BC exam and rests on a single objective strand, Assessment. Give it its own study block instead of folding it into care planning: work the Assessment material first, write the sequence out in your own words, and test yourself on that summary before moving on to Plan of Care.",
+        "study_focus": [
+          "The single Assessment objective",
+          "Writing the assessment sequence in your own words",
+          "Self-testing on your own summary"
+        ],
+        "source_ids": [
+          "ancc-agpcnp-bc-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "plan-of-care",
+        "summary": "Plan of Care is the largest domain on the AGPCNP-BC exam at 60.0%, and it folds in three objectives: Diagnosis, Pharmacology, and Implementation and Evaluation. Study them as one sequence rather than three separate topics, since the work is carrying a case from diagnosis through pharmacology to implementation and evaluation without losing the thread.",
+        "study_focus": [
+          "Diagnosis, Pharmacology, Implementation and Evaluation as one sequence",
+          "Carrying a case from diagnosis to evaluation",
+          "Distinguishing the three objectives"
+        ],
+        "source_ids": [
+          "ancc-agpcnp-bc-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "professional-practice",
+        "summary": "Professional Practice closes out the AGPCNP-BC exam at 16.0% and, like the first domain, hangs on a single objective also called Professional Practice. Check the official exam guide for the statements grouped under it, summarise each one in a sentence, and revisit that summary in the last week of study.",
+        "study_focus": [
+          "The Professional Practice objective",
+          "Summarising each objective statement",
+          "Final-week review of your summary"
+        ],
+        "source_ids": [
+          "ancc-agpcnp-bc-exam_guide"
+        ]
+      }
+    ],
+    "exam_day_guidance": "Arrive early, bring a valid ID and your registration confirmation, and allow extra time for check‑in. The exam is linear, so answer each question before moving on. Manage your time to complete all 175 items within the 210‑minute window.",
+    "faq": [
+      {
+        "question_title": "How many questions are on the exam?",
+        "answer_text": "The AGPCNP‑BC exam contains 175 multiple‑choice questions presented in a single, linear sequence. You must answer all items within the 210‑minute exam window, as the format does not allow returning to previous questions."
+      },
+      {
+        "question_title": "What is the passing score?",
+        "answer_text": "A scaled score of 350 on the 200‑to‑500 scoring range is required to pass the AGPCNP‑BC exam, as specified in the ANCC scoring rubric, meaning candidates must achieve at least the minimum threshold for certification."
+      },
+      {
+        "question_title": "How long is the exam?",
+        "answer_text": "The exam duration is 210 minutes, providing just over three hours for candidates to answer all 175 multiple‑choice questions in a linear format, with no ability to return to earlier items once answered."
+      },
+      {
+        "question_title": "How often must I renew the certification?",
+        "answer_text": "Certification remains valid for five years, after which renewal is mandatory. To retain the credential, candidates must meet ANCC renewal requirements, including completing required continuing education hours and documenting practice activities."
+      }
+    ],
+    "methodology": {
+      "summary": "This editorial content was compiled by extracting verified facts from ANCC official guides, aligning them with the exam domains, and drafting concise guidance based on those source documents.",
+      "source_ids": [
+        "ancc-agpcnp-bc-exam_guide"
+      ]
+    },
+    "source_ids": [
+      "ancc-agpcnp-bc-exam_guide",
+      "ancc-agpcnp-bc-exam_guide-2",
+      "ancc-agpcnp-bc-exam_guide-3",
+      "ancc-agpcnp-bc-landing"
+    ]
+  },
+  "sources": [
+    {
+      "id": "ancc-agpcnp-bc-exam_guide",
+      "url": "https://www.nursingworld.org/globalassets/certification/ancc-certification-handbook.pdf",
+      "title": "ANCC exam guide",
+      "publisher": "ANCC",
+      "source_type": "official_exam_guide",
+      "accessed": "2026-09-02",
+      "content_hash": "sha256:9af5e1588f90bf03be5e769e9ee9ba5e56ed95db59669bd7d1c348f5fb6f09c9"
+    },
+    {
+      "id": "ancc-agpcnp-bc-exam_guide-2",
+      "url": "https://www.nursingworld.org/globalassets/certification/renewals/ancc-certrenewalrequirements.pdf",
+      "title": "ANCC exam guide",
+      "publisher": "ANCC",
+      "source_type": "official_exam_guide",
+      "accessed": "2026-09-02",
+      "content_hash": "sha256:643bbfdb523d18846ce283855e473790e77d3da33bad4c01c812eff041f2be06"
+    },
+    {
+      "id": "ancc-agpcnp-bc-exam_guide-3",
+      "url": "https://www.nursingworld.org/globalassets/organizational-programs/magnet/imr/interim-report-imr.pdf",
+      "title": "ANCC exam guide",
+      "publisher": "ANCC",
+      "source_type": "official_exam_guide",
+      "accessed": "2026-09-02",
+      "content_hash": "sha256:fccb2ca44e656e1d5a95ae1f2d80e65d35f2df56b8765196b84a80421cb55455"
+    },
+    {
+      "id": "ancc-agpcnp-bc-landing",
+      "url": "https://www.nursingworld.org/certification/",
+      "title": "ANCC certification page",
+      "publisher": "ANCC",
+      "source_type": "official_certification_page",
+      "accessed": "2026-09-02",
+      "content_hash": "sha256:55c3dea5c84dd8f9b8fdcdc00fb110460eb04519f8d643362fc71101ff505860"
+    }
+  ],
+  "content_quality": {
+    "status": "reviewed",
+    "publishable": true,
+    "reviewed_at": "2026-09-02T21:44:52+00:00"
+  },
   "lifecycle": {
     "status": "current",
     "summary": "Confirmed current on the issuer host on 2026-09-19: \"You may apply for this computer-based test year round and test during a 120-day window at a time and location convenient to you.\"",

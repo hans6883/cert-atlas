@@ -16,42 +16,42 @@
   "renewal_options": "complete the Credential Maintenance Program (CMP) to maintain your certification",
   "domains": [
     {
-      "id": "1",
+      "id": "circulatory-system",
       "name": "Circulatory System",
       "objectives": [
         "Published examination percentage: 5 - 10%"
       ]
     },
     {
-      "id": "2",
+      "id": "specimen-collection",
       "name": "Specimen Collection",
       "objectives": [
         "Published examination percentage: 45 - 50%"
       ]
     },
     {
-      "id": "3",
+      "id": "specimen-handling-transport-and-processing",
       "name": "Specimen Handling, Transport, and Processing",
       "objectives": [
         "Published examination percentage: 15 - 20%"
       ]
     },
     {
-      "id": "4",
+      "id": "waived-and-point-of-care-testing-poct",
       "name": "Waived and Point-of-Care Testing (POCT)",
       "objectives": [
         "Published examination percentage: 5 - 10%"
       ]
     },
     {
-      "id": "5",
+      "id": "non-blood-specimens",
       "name": "Non-Blood Specimens",
       "objectives": [
         "Published examination percentage: 5 - 10%"
       ]
     },
     {
-      "id": "6",
+      "id": "laboratory-operations",
       "name": "Laboratory Operations",
       "objectives": [
         "Published examination percentage: 15 - 20%"
@@ -68,78 +68,86 @@
   ],
   "practice_url": "https://quizforge.ai/tests/ascp-phlebotomy-technician-pbt",
   "editorial": {
-    "meta_description": "Explore the ASCP PLT exam, a certification covering venipuncture technique, specimen handling, anatomy, infection control, professionalism for phlebotomists.",
-    "overview": "The Phlebotomy Technician (PLT) exam, administered by the ASCP Board of Certification, validates competence in venipuncture technique, specimen handling, anatomy and physiology, infection control, and professional communication. It consists of 80 multiple‑choice items delivered in a linear fixed‑form computer‑based format, lasting 100 minutes. A scaled score of 400 out of 999 is required to pass, and certification remains valid for three years.",
+    "meta_description": "Explore the ASCP PLT exam, a certification covering the circulatory system, specimen collection, point-of-care testing, and laboratory operations.",
+    "overview": "The Phlebotomy Technician (PLT) exam, administered by the ASCP Board of Certification, validates competence across the circulatory system, specimen collection, specimen handling and processing, waived and point-of-care testing, non-blood specimens, and laboratory operations. It consists of 80 multiple‑choice items delivered in a computer adaptive testing (CAT) format, lasting 120 minutes. A scaled score of 400 out of 999 is required to pass, and certification remains valid for three years.",
     "who_should_take": "Phlebotomy technicians, medical assistants, laboratory assistants, or any healthcare professional who routinely performs venipuncture and capillary sampling and seeks ASCP certification to demonstrate proficiency and advance their career in clinical settings.",
     "skills_summary": [
-      "Venipuncture technique",
-      "Patient preparation",
-      "Specimen handling",
-      "Anatomy and physiology basics",
-      "Infection control practices",
-      "Professional communication"
+      "Circulatory system",
+      "Specimen collection",
+      "Specimen handling, transport, and processing",
+      "Waived and point-of-care testing",
+      "Non-blood specimens",
+      "Laboratory operations"
     ],
     "preparation_strategy": "Begin by reviewing the ASCP exam guide and WHO capillary sampling recommendations. Practice venipuncture on models, focusing on site selection and order of draw. Study specimen handling protocols, anatomy basics, and infection‑control standards from CDC and OSHA resources. Use flashcards for terminology, take timed practice exams to build stamina, and schedule regular review sessions to reinforce each domain’s weight.",
     "domain_guidance": [
       {
-        "domain_id": "1",
-        "summary": "This domain, weighted at 47.5%, focuses on selecting appropriate venipuncture sites, confirming patient identity, preparing equipment, performing the draw with correct technique, and applying the proper order of draw to ensure accurate results.",
+        "domain_id": "circulatory-system",
+        "summary": "The Circulatory System area supplies the anatomy behind every collection decision on the exam. Work through the vessels and structures by name until you can describe, without notes, where blood is drawn from and why one site is preferred over another, then test that knowledge against diagrams rather than against lists.",
         "study_focus": [
-          "site selection",
-          "patient identification",
-          "equipment preparation",
-          "order of draw"
+          "Vessels and structures by name",
+          "Where blood is drawn from and why",
+          "Checking anatomy knowledge against diagrams"
         ],
         "source_ids": [
           "ascp-plt-exam_guide"
         ]
       },
       {
-        "domain_id": "2",
-        "summary": "Weighted at 17.5%, this area covers correct labeling, temperature control, timely transport, centrifugation parameters, and processing steps that preserve specimen integrity for hematology, chemistry, and blood bank testing.",
+        "domain_id": "specimen-collection",
+        "summary": "Specimen Collection carries the practical core of the exam: choosing the right collection method and preparing the patient before the draw. Rehearse the sequence out loud, from patient identification and preparation through the collection itself, and note where a deviation would invalidate the sample.",
         "study_focus": [
-          "specimen labeling",
-          "temperature control",
-          "transport timing",
-          "centrifugation"
+          "Collection methods and when to use them",
+          "Patient identification and preparation",
+          "Deviations that invalidate a sample"
         ],
         "source_ids": [
           "ascp-plt-exam_guide"
         ]
       },
       {
-        "domain_id": "3",
-        "summary": "At 7.5% weight, the anatomy and physiology domain covers major vascular structures, the functions of red cells, plasma and platelets, and physiological variables such as blood flow and pressure that influence collection technique and result interpretation.",
+        "domain_id": "specimen-handling-transport-and-processing",
+        "summary": "Specimen Handling, Transport, and Processing picks up where collection ends. Study the handling requirements, the transport conditions, and the processing steps as one chain, because the questions tend to break it at whichever link changes the acceptability of the sample, so learn the chain rather than the links.",
         "study_focus": [
-          "vascular anatomy",
-          "blood component functions",
-          "physiologic influences"
+          "Handling requirements after collection",
+          "Transport conditions",
+          "Processing steps as one chain"
         ],
         "source_ids": [
           "ascp-plt-exam_guide"
         ]
       },
       {
-        "domain_id": "4",
-        "summary": "This domain emphasizes infection control and safety, requiring adherence to standard precautions, proper selection and use of personal protective equipment, strategies to prevent needlestick injuries, and correct disposal of sharps, thereby protecting patients and phlebotomists alike.",
+        "domain_id": "waived-and-point-of-care-testing-poct",
+        "summary": "Small tests run outside the main laboratory are the subject of Waived and Point-of-Care Testing (POCT). Focus on what makes a test waived, how a point-of-care result is obtained and recorded, and the quality checks that keep a bedside result trustworthy before it reaches the patient record.",
         "study_focus": [
-          "standard precautions",
-          "PPE use",
-          "needlestick prevention",
-          "sharps disposal"
+          "What makes a test waived",
+          "Obtaining and recording a POCT result",
+          "Quality checks on bedside results"
         ],
         "source_ids": [
           "ascp-plt-exam_guide"
         ]
       },
       {
-        "domain_id": "5",
-        "summary": "Professionalism and communication encompass ethical conduct, thorough patient education, precise documentation of collection details, and collaborative teamwork, ensuring clear, respectful interaction with patients, clinicians, and laboratory personnel throughout the phlebotomy process.",
+        "domain_id": "non-blood-specimens",
+        "summary": "Beyond venipuncture, Non-Blood Specimens covers the other sample types a phlebotomist may handle. For each one, learn the collection method, the container, and the patient instructions that go with it, and contrast each against the blood collection routine you already know.",
         "study_focus": [
-          "ethical conduct",
-          "patient education",
-          "documentation accuracy",
-          "team communication"
+          "Other sample types a phlebotomist handles",
+          "Collection method and container for each",
+          "Contrast with the blood collection routine"
+        ],
+        "source_ids": [
+          "ascp-plt-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "laboratory-operations",
+        "summary": "How the collection function fits into the wider laboratory is the concern of Laboratory Operations, the final area of the outline. Study the operational side, then finish by working mixed questions that cross back into the earlier specimen areas so the separate domains start to feel like one workflow.",
+        "study_focus": [
+          "The collection function inside the laboratory",
+          "Operational side of the workflow",
+          "Mixed questions spanning earlier specimen areas"
         ],
         "source_ids": [
           "ascp-plt-exam_guide"
@@ -150,7 +158,7 @@
     "faq": [
       {
         "question_title": "How many questions are on the exam?",
-        "answer_text": "The PLT exam contains 80 multiple‑choice questions, each with a single best answer. All items are presented in a linear fixed‑form computer‑based format, and you must answer each question during the 100‑minute session."
+        "answer_text": "The PLT exam contains 80 multiple‑choice questions, each with a single best answer. All items are presented in a computer adaptive testing (CAT) format, and you must answer each question during the 120‑minute session."
       },
       {
         "question_title": "What is the passing score?",
@@ -158,11 +166,11 @@
       },
       {
         "question_title": "How long is the exam?",
-        "answer_text": "The examination lasts 100 minutes. You will have the full allotted time to answer all 80 questions on a computer‑based platform, so manage your pacing to ensure you complete each section."
+        "answer_text": "The examination lasts 120 minutes. You will have the full allotted time to answer all 80 questions on a computer‑based platform, so manage your pacing to ensure you complete each section."
       },
       {
         "question_title": "How much does the PLT exam cost?",
-        "answer_text": "The current fee for the PLT exam is $135, as listed in the official ASCP exam guide. This fee covers registration, test administration, and the delivery of your score report."
+        "answer_text": "The current fee for the PLT exam is $155, as listed in the official ASCP exam guide. This fee covers registration, test administration, and the delivery of your score report."
       }
     ],
     "methodology": {

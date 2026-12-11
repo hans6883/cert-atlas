@@ -53,25 +53,25 @@
   },
   "domains": [
     {
-      "id": "A",
+      "id": "general-diagnosis",
       "name": "General Diagnosis",
       "weight_percent": 24.0,
       "question_count": 12
     },
     {
-      "id": "B",
+      "id": "ignition-system-diagnosis-and-repair",
       "name": "Ignition System Diagnosis and Repair",
       "weight_percent": 16.0,
       "question_count": 8
     },
     {
-      "id": "C",
+      "id": "fuel-air-induction-and-exhaust-systems-diagnosis",
       "name": "Fuel, Air Induction and Exhaust Systems Diagnosis and Repair",
       "weight_percent": 18.0,
       "question_count": 9
     },
     {
-      "id": "D",
+      "id": "emissions-control-systems-diagnosis-and-repair",
       "name": "Emissions Control Systems Diagnosis and Repair",
       "weight_percent": 16.0,
       "question_count": 8,
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "id": "E",
+      "id": "computerized-engine-controls-diagnosis-and-repai",
       "name": "Computerized Engine Controls Diagnosis and Repair",
       "weight_percent": 26.0,
       "question_count": 13
@@ -130,6 +130,126 @@
     "engine performance certification"
   ],
   "practice_url": "https://quizforge.ai/tests/ase-a8-engine-performance-certification",
+  "editorial": {
+    "meta_description": "Prepare effectively for the ASE A8 Engine Performance certification exam by studying structured domains covering ignition systems, fuel systems, and emissions",
+    "overview": "The ASE A8 Engine Performance exam certifies professional automotive technicians on complex automotive engine systems and diagnostic procedures. Administered by ASE, it carefully evaluates candidate knowledge across five distinct domains, including ignition systems, fuel and air induction, emissions controls, detailed engine diagnosis, and computerized engine controls, ensuring technicians meet high industry standards during everyday operations.",
+    "who_should_take": "Automotive technicians seeking professional certification in engine performance repair, analysis, and vehicle diagnosis should take this exam. Candidates require relevant professional experience working with vehicle engines, advanced fuel systems, and emissions equipment.",
+    "skills_summary": [
+      "Ignition system testing",
+      "Fuel and air induction service",
+      "Emissions control inspection",
+      "Engine diagnosis and repair"
+    ],
+    "preparation_strategy": "Review vehicle emission standards, standard testing procedures, and advanced diagnostic strategies carefully and repeatedly across all designated subjects to ensure success. Practice using the process of elimination on multiple choice questions, study the official blueprint closely, and check with ASE for the current certification path.",
+    "domain_guidance": [
+      {
+        "domain_id": "general-diagnosis",
+        "summary": "General Diagnosis takes 24.0% of the A8 Engine Performance exam. Because it names a stage of the diagnostic process rather than a single system, study it by rehearsing the process itself: move from symptom to probable cause, write down the order of the checks you would run, and review the cases where your first assumption was wrong.",
+        "study_focus": [
+          "Working from symptom to probable cause",
+          "Writing the order of your checks",
+          "Reviewing cases where your first assumption failed"
+        ],
+        "source_ids": [
+          "ase-a8-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "ignition-system-diagnosis-and-repair",
+        "summary": "Ignition System Diagnosis and Repair is worth 16.0% of the A8 exam and pairs a system with a repair decision. Split your study to match: learn how the system works and how each part can fail, then practise the diagnosis-to-repair step, asking what evidence would confirm the fault before you commit to the repair.",
+        "study_focus": [
+          "How the ignition system works",
+          "How each part can fail",
+          "The diagnosis-to-repair step",
+          "Evidence that confirms a fault"
+        ],
+        "source_ids": [
+          "ase-a8-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "fuel-air-induction-and-exhaust-systems-diagnosis",
+        "summary": "Fuel, Air Induction and Exhaust Systems Diagnosis and Repair carries 18.0% of the A8 exam and pulls three connected systems into one domain. Map the three against each other before you revise any one of them, then work diagnosis and repair items that cross from one system to the next, since the crossings are where the domain gets hard.",
+        "study_focus": [
+          "Mapping the three systems",
+          "Where the systems interact",
+          "Cross-system diagnosis items"
+        ],
+        "source_ids": [
+          "ase-a8-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "emissions-control-systems-diagnosis-and-repair",
+        "summary": "Emissions Control Systems Diagnosis and Repair accounts for 16.0% of the A8 exam, and its objectives name four areas: positive crankcase ventilation, exhaust gas recirculation, secondary air injection and catalytic converter, and evaporative emissions controls. Take them one at a time, learn what each is meant to do, then drill the faults associated with each.",
+        "study_focus": [
+          "Positive crankcase ventilation",
+          "Exhaust gas recirculation",
+          "Secondary air injection and catalytic converter",
+          "Evaporative emissions controls"
+        ],
+        "source_ids": [
+          "ase-a8-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "computerized-engine-controls-diagnosis-and-repai",
+        "summary": "Computerized Engine Controls Diagnosis and Repair is the heaviest of the five A8 domains at 26.0%. Give it more sessions than any other domain and structure them as a loop: study a control function, practise diagnosing it, then return to it after a week to check what stuck, rather than reading the whole domain once.",
+        "study_focus": [
+          "A control function at a time",
+          "Diagnosing what you have just studied",
+          "A one-week return visit to each topic"
+        ],
+        "source_ids": [
+          "ase-a8-exam_guide"
+        ]
+      }
+    ],
+    "exam_day_guidance": "Arrive early for the linear computer-based test session. Efficiently manage your time across all 60 questions to ensure complete coverage within the established 75-minute limit.",
+    "faq": [
+      {
+        "question_title": "How many questions are on the exam?",
+        "answer_text": "There are exactly 60 questions on the exam, which are delivered in a linear computer-based format. The test includes traditional multiple choice questions alongside complex composite vehicle scenarios."
+      },
+      {
+        "question_title": "What is the passing score?",
+        "answer_text": "You should check directly with ASE for specific passing score details and official registration requirements for the certification process and subsequent recertification timelines required for maintaining active credentials."
+      },
+      {
+        "question_title": "How long is the exam?",
+        "answer_text": "The maximum duration of the exam is 75 minutes. Test takers must carefully complete all questions within this allocated and monitored timeframe to ensure proper completion."
+      },
+      {
+        "question_title": "How much does the exam cost?",
+        "answer_text": "The test fee is approximately $50 plus an additional ASE registration fee of about $36, though exact fees may vary depending on the chosen testing window."
+      }
+    ],
+    "methodology": {
+      "summary": "This informational page was meticulously built using official ASE exam guides and verified regulatory facts to assist candidates preparing for certification successfully.",
+      "source_ids": [
+        "ase-a8-exam_guide"
+      ]
+    },
+    "source_ids": [
+      "ase-a8-exam_guide"
+    ]
+  },
+  "sources": [
+    {
+      "id": "ase-a8-exam_guide",
+      "url": "https://www.ase.com/dist/docs/Auto_Test_Specs_Individual-8_2022.pdf",
+      "title": "ASE exam guide",
+      "publisher": "ASE",
+      "source_type": "official_exam_guide",
+      "accessed": "2026-08-29",
+      "content_hash": "sha256:f39db7e5d11396fb2e42fca8778afc4d5a48febdf6ef9563ad9ac96fdd8618d4"
+    }
+  ],
+  "content_quality": {
+    "status": "reviewed",
+    "publishable": true,
+    "reviewed_at": "2026-08-30T20:17:23+00:00"
+  },
   "lifecycle": {
     "status": "current",
     "summary": "Confirmed current on the issuer host on 2026-09-19: \"Those who are certified in tests A1 – A8 are recognized as ASE-Certified Master Automobile Technicians.\"",
