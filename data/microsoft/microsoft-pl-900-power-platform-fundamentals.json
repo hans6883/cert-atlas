@@ -4,7 +4,7 @@
   "exam_code": "PL-900",
   "certifying_body": "Microsoft",
   "certification_name": null,
-  "version": "as of June 20, 2025",
+  "version": "Skills measured as of July 24, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -57,13 +57,14 @@
     "Arabic",
     "Indonesian"
   ],
-  "target_audience": "Candidates seeking to start their journey building solutions with Microsoft Power Platform",
-  "recommended_experience": "Basic understanding of Microsoft Power Platform technologies and their business value",
+  "target_audience": "The exam is intended for you if you’re seeking to start your journey building solutions with Microsoft Power Platform.",
+  "recommended_experience": "We recommend that you train and get hands-on experience before you take the exam.",
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Basic understanding of Microsoft Power Platform technologies and their business value",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "You can use this exam to prepare for role-based certifications, but it’s not a prerequisite for any of them.",
+      "is_required": false,
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900"
     }
   ],
   "retake_policy": {
@@ -74,130 +75,138 @@
   },
   "domains": [
     {
-      "id": "1.0",
+      "id": "",
       "name": "Describe the business value of Microsoft Power Platform",
-      "weight_percent": 15.0,
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Describe the business value of Microsoft Power Platform services",
           "sub_objectives": [
             "Describe the value of Microsoft Power Apps to build applications",
             "Describe the value of Microsoft Power Automate to automate processes",
-            "Describe the value of Microsoft Power Pages to build websites",
-            "Describe the value of connectors to integrate services and data",
             "Describe the value of Microsoft Dataverse to organize business data",
-            "Describe the value of Copilots and generative AI features in Microsoft Power Platform",
-            "Describe the value of Copilot Studio",
-            "Describe the value of Power FX as a low-code solution",
-            "Describe the business value of extending business solutions by using Microsoft Power Platform",
-            "Describe how Microsoft Power Platform business solutions work together with Microsoft 365 apps and services, including Microsoft Teams",
-            "Describe how Microsoft Power Platform services work together"
+            "Describe the value of connectors to integrate services and data for apps and flows",
+            "Describe the value of Microsoft Power Pages to build websites",
+            "Describe the value of generative AI features in Microsoft Power Platform",
+            "Describe the value of Copilot Studio to create agents"
           ]
         }
       ]
     },
     {
-      "id": "2.0",
+      "id": "",
       "name": "Manage the Microsoft Power Platform environment",
-      "weight_percent": 15.0,
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Describe Microsoft Dataverse",
           "sub_objectives": [
             "Describe differences between traditional databases and Dataverse",
-            "Describe tables, columns, and relationships in Dataverse",
-            "Describe the options for business logic in Dataverse",
-            "Create and modify tables and columns through conversations",
-            "Describe options for importing and exporting data",
+            "Describe tables, columns, and relationships",
+            "Describe table forms and views",
+            "Describe the options for business logic in Dataverse, including Power Fx",
+            "Describe how to use AI to create and edit tables, columns, and relationships",
             "Describe Microsoft Power Platform administration and governance",
-            "Describe the Microsoft Power Platform security model",
             "Describe environments",
-            "Describe the different Microsoft Power Platform admin centers and portals",
-            "Describe how Microsoft Power Platform supports data privacy and accessibility guidelines"
+            "Describe the Microsoft Power Platform security model",
+            "Describe how Microsoft Power Platform supports data privacy and accessibility guidelines",
+            "Describe the monitoring and analytics capabilities of the Microsoft Power Platform",
+            "Describe application lifecycle management (ALM) with Microsoft Power Platform pipelines"
           ]
         }
       ]
     },
     {
-      "id": "3.0",
+      "id": "",
       "name": "Demonstrate the capabilities of Power Apps",
-      "weight_percent": 25.0,
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Identify Power Apps capabilities",
+          "id": "",
+          "title": "Describe Power Apps capabilities and use cases",
           "sub_objectives": [
             "Describe use cases for and capabilities of canvas apps",
             "Describe use cases for and capabilities of model-driven apps",
-            "Explore model-driven app features",
-            "Build a canvas app",
-            "Connect to data sources by using connectors",
-            "Describe common controls",
-            "Build responsive pages by using containers",
-            "Describe the capabilities of Copilot controls",
-            "Share a canvas app",
-            "Build a model-driven app",
-            "Create a model-driven app from tables",
-            "Modify forms",
-            "Create and modify views",
-            "Share a model-driven app"
+            "Describe use cases for and capabilities of Plan designer",
+            "Describe use cases for and capabilities of code apps"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe how to build basic apps by using Power Apps",
+          "sub_objectives": [
+            "Describe how to use AI to create a canvas app",
+            "Describe how to use AI to create a model-driven app",
+            "Describe creating AI-powered apps by using the vibe experience"
           ]
         }
       ]
     },
     {
-      "id": "4.0",
+      "id": "",
       "name": "Demonstrate the capabilities of Power Automate",
-      "weight_percent": 15.0,
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Identify Power Automate components",
+          "id": "",
+          "title": "Describe Power Automate use cases and capabilities",
           "sub_objectives": [
             "Describe use cases for cloud and desktop flows",
-            "Describe use cases for cloud flow templates",
-            "Describe how Power Automate cloud flows use connector triggers and actions",
-            "Describe Power Automate use cases for approvals, Microsoft Teams, Outlook, SharePoint, Forms, and document automation",
-            "Describe the Power Automate apps including Power Automate for Desktop, Power Automate mobile, and the Power Automate maker portal",
-            "Describe actions for Power Automate desktop flows",
-            "Describe Process Mining",
-            "Describe loops and branching in cloud flows",
-            "Build a Power Automate flow",
-            "Create a cloud flow by using an instant, automated, or scheduled trigger",
-            "Create and modify cloud flows through conversations",
-            "Run and monitor cloud flows",
-            "Test a cloud flow",
-            "Share a cloud flow"
+            "Describe Power Automate use cases for approvals, Microsoft Teams, Outlook, SharePoint, Forms, and document automation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe how to build basic flows by using Power Automate",
+          "sub_objectives": [
+            "Describe connector triggers and actions for cloud flows",
+            "Describe how to use AI to create and modify cloud flows",
+            "Describe how to use AI to create and modify desktop flows"
           ]
         }
       ]
     },
     {
-      "id": "5.0",
-      "name": "Demonstrate the capabilities of Power Pages",
-      "weight_percent": 10.0,
+      "id": "",
+      "name": "Describe features and capabilities of agents in Microsoft Copilot Studio",
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "5.1",
-          "title": "Describe the capabilities of Power Pages",
+          "id": "",
+          "title": "Describe how to build agents in Copilot Studio",
           "sub_objectives": [
-            "Describe use cases for Power Pages",
-            "Describe methods for creating sites",
-            "Describe Power Pages security concepts",
-            "Create a Power Pages site",
-            "Create and modify Power Pages sites by using Copilot",
-            "Describe design studio workspaces",
-            "Create and modify pages",
-            "Configure Power Pages components",
-            "Modify a Power Pages theme"
+            "Describe use cases for agents",
+            "Describe how to build agent conversation paths by using topics",
+            "Describe how to use knowledge sources in agents",
+            "Describe how tools, including MCP servers and agent flows, are used in agents",
+            "Describe how to publish agents by using channels"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe how to manage agents in Copilot Studio",
+          "sub_objectives": [
+            "Describe use cases and capabilities for Microsoft Agent 365",
+            "Describe how to monitor Copilot Studio agent usage and adoption",
+            "Describe agent evaluations"
           ]
         }
       ]
     }
   ],
-  "official_objectives_url": "https://learn.microsoft.com/en-us/learn/certifications/exams/pl-900",
+  "official_objectives_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
   "official_study_resources": [
     {
       "resource_type": "online_course",

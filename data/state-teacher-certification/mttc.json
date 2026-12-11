@@ -4,51 +4,52 @@
   "exam_code": "MTTC",
   "certifying_body": "State Teacher Certification",
   "certification_name": null,
-  "version": null,
+  "version": "Field 095: Visual Arts Education",
   "source_url": "https://www.mttc.nesinc.com/",
-  "passing_score": null,
-  "passing_score_scale": "Scaled score (scale varies by state and exam program)",
-  "total_questions": null,
+  "passing_score": 220,
+  "passing_score_scale": "scaled score of 220",
+  "total_questions": 100,
   "question_types": [
-    "Selected-Response (Multiple Choice)",
-    "Constructed-Response",
-    "Essay",
-    "Portfolio-Based Performance Assessment"
+    "multiple-choice questions"
   ],
-  "exam_format": "Computer-based testing at approved testing centers; online proctored options available for some exams",
-  "duration_minutes": null,
+  "exam_format": "Computer-based test (CBT)",
+  "duration_minutes": 150,
   "exam_price_usd": 95.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.mttc.nesinc.com/",
   "testing_centers": [
     {
-      "provider": "NES / Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Most FTCE, CSET, CBEST, TExES, NYSTCE, and MTTC exams are administered through NES (National Evaluation Series) / Pearson VUE testing centers. Online proctored options may be available for some exams."
-    },
-    {
-      "provider": "ETS",
-      "scheduling_url": "https://www.ets.org/",
-      "notes": "GACE and PPAT are administered through ETS. edTPA is submitted electronically through the Pearson ePortfolio system."
+      "provider": "Pearson",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly. Secondary ID may be required at some testing centers.",
-  "exam_rules": "No personal items, notes, or reference materials permitted in testing rooms. Calculator policies vary by exam — check the official exam guide. Candidates must agree to testing program terms before registering. Performance assessments (edTPA, PPAT) are submitted electronically and scored by trained raters.",
+  "id_requirements": "You must bring to the test center one piece of current, government-issued identification printed in English, in the name in which you registered, bearing your photograph and signature.",
+  "exam_rules": "When you register, you must agree to abide by all testing rules and policies.",
   "certification_validity_years": 5,
   "renewal_required": true,
   "renewal_options": "Initial teaching credentials are typically valid for 5 years. Renewal requirements vary by state and typically involve continuing education or professional development credits. Contact the relevant state Department of Education for current renewal requirements.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "all teacher candidates seeking certification in Michigan",
+  "recommended_experience": "An academic advisor may request you wait to take a subject-area test until you have completed at least 90 percent of your coursework in that program.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "An academic advisor may request you wait to take a subject-area test until you have completed at least 90 percent of your coursework in that program.",
+      "is_required": false,
+      "source_url": "https://www.mttc.nesinc.com/PageView.aspx?f=GEN_WhatTestsDoINeedToTake.html"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Standard 30-day waiting period between failed attempts for NES-administered exams. Some states impose additional restrictions — verify with the relevant state DOE. Performance assessment retake policies vary; contact the assessment provider."
+    "notes": "There is no limit to the number of times you may retake any MTTC test that you have not yet passed although you must wait at least 30 days between each attempt of the same test."
   },
   "domains": [
     {

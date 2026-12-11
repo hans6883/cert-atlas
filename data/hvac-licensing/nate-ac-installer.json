@@ -7,13 +7,13 @@
   "version": null,
   "source_url": "https://www.natex.org/",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for most exams)",
+  "passing_score_scale": "Pass/Fail",
   "total_questions": 100,
   "question_types": [
     "Multiple Choice"
   ],
   "exam_format": null,
-  "duration_minutes": null,
+  "duration_minutes": 150,
   "exam_price_usd": 120.0,
   "exam_price_notes": null,
   "voucher_url": null,
@@ -27,9 +27,16 @@
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "This is a test and certification for technicians in the HVAC industry. The test is designed for top level installation technicians.",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "To become NATE-certified, you must pass this specialty and the Core exam.",
+      "is_required": true,
+      "source_url": "https://natex.org/wp-content/uploads/2020/06/Air-Conditioning-Installation-KATE.pdf"
+    }
+  ],
   "retake_policy": null,
   "domains": [
     {

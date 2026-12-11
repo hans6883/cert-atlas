@@ -3,51 +3,60 @@
   "exam_name": "NASM Certified Personal Trainer (CPT)",
   "exam_code": "NASM-CPT",
   "certifying_body": "NASM",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "NASM Certified Personal Trainer",
+  "version": "2019 Job Analysis Study",
   "source_url": "https://www.nasm.org/certifications/personal-trainer-certification",
   "passing_score": 70,
-  "passing_score_scale": null,
+  "passing_score_scale": "scaled score of 70",
   "total_questions": 120,
   "question_types": [
-    "Multiple Choice"
+    "four-answer, multiple choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "closed-book, proctored exam",
   "duration_minutes": 120,
   "exam_price_usd": 299.0,
   "exam_price_notes": "Exam-only fee $299. With study materials bundle $499. CPR/AED certification required.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.nasm.org/certifications",
+  "exam_registration_url": "https://www.nasm.org/certified-personal-trainer-exam-info",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/nasm",
-      "notes": "Computer-based testing at Pearson VUE test centers worldwide"
-    },
-    {
-      "provider": "Proctorio",
-      "scheduling_url": "https://www.nasm.org/certifications",
-      "notes": "Online proctored via Proctorio; requires webcam, microphone, and stable internet"
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "One valid government-issued photo ID. Name must match NASM registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. No personal items in testing area. CPR/AED certification required for CPT credential (not for specialty certs).",
+  "id_requirements": "you are required to show proof of a valid, current government-issued Photo ID and current and valid CPR/AED certification.   Only the individual named on the exam registration roster will be permitted to take the certification examination.  No substitutions are permitted. Accordingly, the name on your government-issued photo identification must match the name on file with NASM and the name provided at the time of the exam registration.",
+  "exam_rules": "All exams must be completed within a single, continuous session. Candidates may not stop their exam administration and return to review their answers or continue the exam(s) at a later date or time.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renewal requires 2.0 CECs (Continuing Education Credits) and an active CPR/AED certification (for CPT). Credits earned through NASM-approved continuing education courses and professional development activities.",
-  "continuing_education_units": 20,
+  "renewal_options": "Certified Professionals must complete 2.0 continuing education units (CEUs), the equivalent of 20 contact hours of training, every two years.",
+  "continuing_education_units": 2,
   "available_languages": [
-    "English"
+    "English",
+    "Spanish"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "candidates (those considering or preparing to sit for the NASM-CPT examination) and Certified Professionals (those who have successfully completed an NASM certification examination and have received NASM credentials)",
+  "recommended_experience": "This option is most appropriate for candidates that have received formal education in related fields, such as athletic coaching or training, and have significant experience with exercise and fitness science.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Have obtained or be within no more than 90 days of successful completion of all requirements needed to obtain a high school diploma or the equivalent, such as the General Education Development test (GED) or other equivalency test recognized by the candidate’s state of residency",
+      "is_required": true,
+      "source_url": "https://support.nasm.org/hubfs/NASM%20Website/Web%20Resources/NASM%20Candidate%20Handbook%20.pdf"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Obtain and maintain Adult Cardiopulminary Resuscitation (CPR) and Automated External Defibrillator (AED) certification.  Candidates will be required to provide evidence of current CPR/AED certification prior to being admitted to sit for the NASM-CPT certification examination.",
+      "is_required": true,
+      "source_url": "https://support.nasm.org/hubfs/NASM%20Website/Web%20Resources/NASM%20Candidate%20Handbook%20.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between exam attempts. Full exam fee required for each retake attempt."
+    "notes": "If the candidate is unsuccessful after the second attempt, he/she will be required to wait thirty (30) days before retaking the exam.  For each repeated failure after the third attempt, candidates will be required to wait a full year before attempting to take the exam again."
   },
   "domains": [
     {

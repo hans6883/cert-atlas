@@ -4,15 +4,15 @@
   "exam_code": null,
   "certifying_body": "NASCLA",
   "certification_name": null,
-  "version": null,
+  "version": "2012 Test Specifications",
   "source_url": "https://www.nascla.org/page/ExamInfo",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for most contractor exams; varies by state)",
-  "total_questions": 100,
+  "total_questions": 125,
   "question_types": [
-    "Multiple Choice"
+    "4-option multiple choice"
   ],
-  "exam_format": "Computer-based at PSI testing centers",
+  "exam_format": "open book",
   "duration_minutes": 180,
   "exam_price_usd": 90.0,
   "exam_price_notes": null,
@@ -27,7 +27,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "Government-issued photo ID required at PSI testing center. Name on ID must match registration exactly.",
-  "exam_rules": "Exams administered at PSI testing centers. No personal reference materials permitted unless otherwise specified for your state exam. Some states allow open-book exams with approved code books — verify your state's rules. Calculator may be permitted; check candidate handbook for your specific exam. State contractor license requirements vary — NASCLA accreditation provides reciprocity in participating states.",
+  "exam_rules": "Candidates who cheat or attempt to cheat on examinations within the\nNASCLA Accredited Examination Program\n, or who otherwise breach the Agency’s security policies and procedures, will have their examination scores invalidated, will forfeit all fees, be barred from reapplying to take the examination for a period of 12 months, may be subject to legal action and will be further subject to all examination and fee requirements in place at the time or re-application.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Most state contractor licenses expire every 2 years. Renewal typically requires continuing education (number of hours varies by state) and payment of renewal fees to the state licensing board. NASCLA accreditation does not expire, but state licenses must be maintained separately.",
@@ -35,12 +35,19 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no requirements to submit an application, anyone is eligible to apply/sit for the exam.",
+      "is_required": false,
+      "source_url": "https://www.nascla.org/nascla-accredited-examinations-faq"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "Retake policies vary by state licensing board and PSI exam rules. Check your state contractor licensing board and PSI candidate handbook for applicable waiting periods, attempt limits, and retake fees."
+    "notes": "If the candidate uses all 3 attempts or the 1 year expires, they must apply again as a “Re-Applicant” at ned.nascla.org using the same NASCLA Candidate ID number (NASCC****). Re-Applicants cannot be approved until after the 1 year of eligibility has expired."
   },
   "domains": [
     {
@@ -108,7 +115,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.nascla.org/sites/default/files/content-files/Accredited%20Exams/10-23-12%20NASCLA%20Test%20Specifications%202012.pdf",
   "official_study_resources": [
     {
       "resource_type": "study_guide",

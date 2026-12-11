@@ -4,7 +4,7 @@
   "exam_code": "PL-400",
   "certifying_body": "Microsoft",
   "certification_name": null,
-  "version": null,
+  "version": "Skills measured as of October 16, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-400",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -41,7 +41,7 @@
   "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -57,8 +57,8 @@
     "Arabic",
     "Indonesian"
   ],
-  "target_audience": "As a candidate for this exam, you design, develop, test, and troubleshoot solution components using the extension points of Microsoft Power Platform. Your expertise encompasses implementing: custom user experiences and business logic, system integrations, data conversions, custom process automation, complex Power Fx logic, Power Automate workflow expressions, AI as part of your solution logic.",
-  "recommended_experience": "As a candidate, you should have development experience that includes Microsoft Power Platform services, JavaScript, JSON, TypeScript, C#, HTML, RESTful Web APIs, Visual Studio, Visual Studio Code, and Microsoft Azure.",
+  "target_audience": "As a candidate for this exam, you design, develop, test, and troubleshoot solution components by using the extension points of Microsoft Power Platform and generative AI.",
+  "recommended_experience": "You have development experience with: Microsoft Power Platform services JavaScript, JSON, TypeScript, and Power Fx C#, Python, HTML, and YAML RESTful Web APIs Microsoft Azure Microsoft Foundry Microsoft Copilot Studio",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -74,169 +74,205 @@
   },
   "domains": [
     {
-      "id": "Create a technical design",
-      "name": "Create a technical design",
-      "weight_percent": 10.0,
+      "id": "",
+      "name": "Build Microsoft Power Platform solutions",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
       "objectives": [
         {
-          "id": "Design technical architecture",
-          "title": "Design technical architecture",
+          "id": "",
+          "title": "Design the technical architecture",
           "sub_objectives": [
             "Analyze the technical architecture to identify solution components and their implementation approach",
-            "Design the authentication and authorization strategy for solution components",
+            "Design authentication and authorization for solution components",
             "Determine whether requirements can be met with out-of-the-box functionality",
-            "Determine where to implement business logic including cloud computing, client-side processing, business rules, plug-ins, and Power Automate",
+            "Determine where to implement business logic including cloud services, client-side processing, business rules, plug-ins, and automation",
             "Determine when to use standard tables, virtual tables, elastic tables, or connectors",
-            "Assess the impact of Microsoft Power Platform security features on solution components including data loss prevention (DLP) policies, security roles, teams, business units, and row sharing"
+            "Assess the impact of Microsoft Power Platform security features on solution components, including managed environments, data policies, security roles, teams, business units, and row sharing",
+            "Determine when to use deterministic or non-deterministic methods to implement business logic",
+            "Determine when to use code apps, generative pages, Power Apps component frameworks (PCFs), web resources, interactive agents, and Model Context Protocol (MCP) app widgets to implement the user experience",
+            "Determine when to use Microsoft Foundry or Microsoft Copilot Studio to build agents"
           ]
         },
         {
-          "id": "Design solution components",
+          "id": "",
           "title": "Design solution components",
           "sub_objectives": [
-            "Design Power Apps reusable components including canvas components, code components (Power Apps component framework), and client scripting",
-            "Design custom connectors",
-            "Design Dataverse code components including Power Fx functions, plug-ins, and custom APIs",
-            "Design automations including Power Automate cloud flows",
-            "Design inbound and outbound integrations using Dataverse and Azure"
+            "Design Power Apps reusable components including generative pages, code components (PCF), and client scripting",
+            "Design custom connectors and MCP servers for use with Microsoft Power Platform solutions",
+            "Design Dataverse code components, including plug-ins and custom APIs",
+            "Design automations, including Power Automate cloud flows and Copilot Studio workflows",
+            "Design inbound and outbound integrations using Dataverse and Microsoft Azure",
+            "Design custom interfaces by using Power Apps code apps",
+            "Design custom agents that integrate with Microsoft Power Platform",
+            "Design monitoring and alerting, including Azure Monitor Application Insights and Microsoft Power Platform monitor alerts"
           ]
-        }
-      ]
-    },
-    {
-      "id": "Build Power Platform solutions",
-      "name": "Build Power Platform solutions",
-      "weight_percent": 10.0,
-      "objectives": [
+        },
         {
-          "id": "Configure and troubleshoot Microsoft Power Platform",
-          "title": "Configure and troubleshoot Microsoft Power Platform",
+          "id": "",
+          "title": "Implement application lifecycle management (ALM)",
           "sub_objectives": [
-            "Troubleshoot operational security issues",
-            "Configure Dataverse security roles to support code components including the principle of least privilege",
-            "Manage Microsoft Power Platform environments for development",
-            "Implement application lifecycle management (ALM)",
             "Manage solution dependencies",
             "Create and use environment variables",
             "Manage solution layers",
-            "Implement and extend Power Platform Pipelines",
-            "Create Continuous Integration/Continuous Deployment (CI/CD) automations using Power Platform Build Tools"
+            "Implement and extend Microsoft Power Platform Pipelines",
+            "Create Continuous Integration/Continuous Deployment (CI/CD) automations using Microsoft Power Platform Build Tools"
           ]
         }
       ]
     },
     {
-      "id": "Implement Power Apps improvements",
-      "name": "Implement Power Apps improvements",
-      "weight_percent": 10.0,
-      "objectives": [
-        {
-          "id": "Implement advanced canvas apps features",
-          "title": "Implement advanced canvas apps features",
-          "sub_objectives": [
-            "Implement complex Power Fx formulas and functions",
-            "Build reusable component libraries",
-            "Utilize Power Automate cloud flows to implement business logic from a canvas app",
-            "Optimize and troubleshoot apps",
-            "Troubleshoot canvas and model-driven app issues by using Monitor and other browser-based debugging tools",
-            "Optimize canvas app performance including pre-loading data and query delegation",
-            "Optimize model-driven app performance including forms and views"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "Extend the user experience",
+      "id": "",
       "name": "Extend the user experience",
-      "weight_percent": 10.0,
+      "weight_min": 25.0,
+      "weight_max": 30.0,
+      "weight_percent": 27.5,
       "objectives": [
         {
-          "id": "Apply business logic in model-driven apps using client scripting",
-          "title": "Apply business logic in model-driven apps using client scripting",
+          "id": "",
+          "title": "Apply business logic in model-driven apps by using client scripting",
           "sub_objectives": [
-            "Build JavaScript code that targets the Client API object model",
-            "Determine event handler registration approach",
+            "Build code that targets the Client API object model",
+            "Determine an event handler registration approach",
             "Create client scripting that targets the Dataverse Web API",
-            "Configure commands and buttons using Power Fx and JavaScript",
-            "Implement navigation to custom pages using the Client API",
-            "Create a Power Apps component framework (PCF) code component",
+            "Configure commands and buttons by using Power Fx and JavaScript",
+            "Implement navigation, dialogs, and notifications by using the Client API",
+            "Create PCF code components",
             "Demonstrate the use of the different lifecycle events",
             "Configure a code component manifest",
             "Implement component interfaces",
             "Package, deploy, and consume a component",
             "Configure and use Device, Utility, and Web API features in component logic"
           ]
+        },
+        {
+          "id": "",
+          "title": "Build Power Apps code apps",
+          "sub_objectives": [
+            "Configure code apps to use Microsoft Power Platform connections",
+            "Configure code apps to use Dataverse tables",
+            "Perform table and metadata operations on Dataverse data",
+            "Perform Dataverse actions and functions",
+            "Configure code apps to use Power Automate cloud flows",
+            "Configure code apps to use agents built in Copilot Studio",
+            "Configure code apps to use environment variables"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Deploy and manage Power Apps code apps",
+          "sub_objectives": [
+            "Configure Content Security Policy (CSP) settings",
+            "Implement monitoring by using Azure Application Insights",
+            "Package, deploy, and share code apps",
+            "Troubleshoot code apps by using Monitor and other browser-based debugging tools",
+            "Optimize code app performance and resource usage"
+          ]
         }
       ]
     },
     {
-      "id": "Extend the platform",
-      "name": "Extend the platform",
-      "weight_percent": 30.0,
+      "id": "",
+      "name": "Extend Microsoft Power Platform",
+      "weight_min": 35.0,
+      "weight_max": 40.0,
+      "weight_percent": 37.5,
       "objectives": [
         {
-          "id": "Create a Dataverse plug-in",
+          "id": "",
           "title": "Create a Dataverse plug-in",
           "sub_objectives": [
             "Demonstrate the use of the different event execution pipeline stages",
             "Develop a plug-in that uses the execution context",
             "Develop a plug-in that implements business logic",
-            "Implement Pre Images and Post Images to support plug-in logic",
+            "Implement images to support plug-in logic",
             "Perform operations in plug-ins by using the Organization service",
             "Optimize plug-in performance",
             "Configure a Dataverse custom API message",
             "Register plug-in components by using the Plug-in Registration Tool",
             "Develop a plug-in that implements a custom API",
             "Configure Dataverse business events",
-            "Create custom connectors",
-            "Create an Open API definition for an existing REST API",
-            "Implement authentication for custom connectors",
-            "Configure policy templates to modify connector behavior at runtime",
-            "Import definitions from existing APIs including Open API definitions, Azure services, and GitHub",
-            "Create a custom connector for an Azure service",
-            "Develop an Azure Function to be used in a custom connector",
-            "Extend the Open API definition for a custom connector",
-            "Develop code for a custom connector to transform data",
-            "Use platform APIs",
-            "Perform operations with the Dataverse Web API",
-            "Perform operations with the Organization service",
+            "Configure Microsoft Power Platform managed identity for plug-ins"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Perform operations by using platform APIs",
+          "sub_objectives": [
+            "Perform operations by using the Dataverse Web API",
+            "Perform operations by using the Organization service",
             "Implement API limit retry policies",
-            "Optimize for performance, concurrency, transactions, and bulk operations",
-            "Perform authentication by using OAuth",
-            "Process workloads by using Azure Functions",
+            "Optimize solution components for performance, concurrency, transactions, and bulk operations",
+            "Implement and troubleshoot authentication by using OAuth",
+            "Perform asynchronous logic by using background operations",
+            "Perform operations by using Dataverse SDKs for .NET and Python"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Process workloads by using Microsoft Azure Functions",
+          "sub_objectives": [
             "Process long-running operations by using Azure Functions for Microsoft Power Platform solutions",
             "Implement scheduled and event-driven triggers in Azure Functions for Microsoft Power Platform solutions",
-            "Authenticate to Microsoft Power Platform by using managed identities",
-            "Configure Power Automate cloud flows",
-            "Configure Dataverse connector actions and triggers",
+            "Authenticate to Microsoft Power Platform by using managed identities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure Power Automate cloud flows and Copilot Studio workflows",
+          "sub_objectives": [
             "Implement complex expressions in flow steps",
-            "Manage sensitive input and output parameters",
-            "Utilize Azure Key Vault",
             "Implement flow control actions including error handling",
             "Configure trigger filter and retry policies",
             "Develop reuseable logic by using child flows",
-            "Implement Microsoft Entra ID service principles"
+            "Implement authentication for the Dataverse connector by using service principals"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Build Microsoft Foundry agents by using code that integrates with the Microsoft Power Platform",
+          "sub_objectives": [
+            "Integrate custom agents by using Microsoft Power Platform MCP servers",
+            "Connect custom agents to Copilot Studio agents",
+            "Integrate custom agents with Dataverse data by using Work IQ",
+            "Consume Copilot Studio agents by using the Copilot Studio client library"
           ]
         }
       ]
     },
     {
-      "id": "Develop integrations",
+      "id": "",
       "name": "Develop integrations",
-      "weight_percent": 10.0,
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "Publish and consume Dataverse events",
+          "id": "",
           "title": "Publish and consume Dataverse events",
           "sub_objectives": [
             "Publish a Dataverse event by using the IServiceEndpointNotificationService",
             "Publish a Dataverse event by using the Plug-in Registration Tool",
             "Register service endpoints including webhooks, Azure Service Bus, and Azure Event Hub",
             "Recommend options for listening to Dataverse events",
-            "Implement data synchronization with Dataverse",
+            "Implement synchronization for Dataverse data",
             "Perform data synchronization by using change tracking",
-            "Develop code that utilizes alternate keys",
-            "Utilize the UpsertRequest message to synchronize data"
+            "Develop code that uses alternate keys",
+            "Synchronize data by using the UpsertRequest message"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Create custom connectors",
+          "sub_objectives": [
+            "Implement authentication for custom connectors",
+            "Configure policy templates to modify connector behavior at runtime",
+            "Import definitions from existing APIs including Open API definitions, Azure services, and GitHub",
+            "Create a custom connector for an Azure service",
+            "Develop an Azure Function to be used in a custom connector",
+            "Extend the Open API definition for a custom connector",
+            "Develop code for a custom connector to transform data"
           ]
         }
       ]
