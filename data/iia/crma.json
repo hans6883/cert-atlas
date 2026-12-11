@@ -3,21 +3,21 @@
   "exam_name": "CRMA (Certification in Risk Management Assurance)",
   "exam_code": "CRMA",
   "certifying_body": "IIA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.theiia.org/en/certifications/specialty-certifications/crma/",
+  "certification_name": "Certification in Risk Management Assurance® (CRMA®)",
+  "version": "2021 CRMA Syllabus",
+  "source_url": "https://www.theiia.org/globalassets/site/certifications/certification-in-risk-management-assurance/crma-syllabus.pdf",
   "passing_score": 600,
-  "passing_score_scale": "Scaled score 600–750 (passing = 600)",
-  "total_questions": 100,
+  "passing_score_scale": "scaled score ranging from 250 to 750 points",
+  "total_questions": 120,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear (fixed-form, Pearson VUE)",
+  "exam_format": "computer-based testing",
   "duration_minutes": 120,
   "exam_price_usd": 370.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$465 USD (Member) $610 USD (Non-member)",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.theiia.org/en/certifications/crma/",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -25,15 +25,17 @@
       "notes": "Schedule at Pearson VUE testing centers worldwide. Online proctored option available via Pearson VUE OnVUE. CIA eligibility must be confirmed by IIA before scheduling."
     }
   ],
-  "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match IIA registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Calculator provided on-screen for applicable parts. CIA candidates must pass all three parts within 4 years of initial registration. Specialty certifications are standalone and do not require CIA. All candidates must agree to IIA's Code of Ethics.",
+  "online_proctoring_available": false,
+  "id_requirements": "You are required to present a government-issued photo ID containing your name exactly as you provided it during the program application process.",
+  "exam_rules": "The session begins with a welcome screen, and you will be asked to agree to The IIA’s Nondisclosure Agreement (NDA) and General Terms of Use before the exam starts.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "40 CPE hours required annually for CIA maintenance. Specialty certifications also require 40 CPE hours per year. CPE must be relevant to internal auditing. Maintain active IIA membership for reduced exam pricing.",
-  "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "renewal_options": "attesting to the completion of your continuing professional education (CPE) credit hours — including two hours of ethics training — by 31 December annually",
+  "continuing_education_units": 20,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "internal auditors",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -43,35 +45,100 @@
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 90,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "90-day waiting period between failed attempts for the same part. Retake fees are the same as initial attempt fees ($370 member / $570 non-member). CIA candidates have a maximum of 4 years from initial registration to pass all parts."
+    "max_attempts_total": 8,
+    "notes": "To retake a failed exam, register again and pay the fee."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Risk Management Frameworks and Principles",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Internal Audit Roles and Responsibilities",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Roles and Competencies",
+          "sub_objectives": [
+            "Determine appropriate assurance and consulting services for the internal audit activity with regard to risk management.",
+            "Determine the knowledge, skills, and competencies required (whether developed or procured) to provide risk management assurance and consulting services.",
+            "Evaluate organizational independence of the internal audit activity and report impairments to appropriate parties."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Coordination",
+          "sub_objectives": [
+            "Recommend establishing an organizationwide risk management strategy and processes, or contribute to the improvement of the existing strategies and processes.",
+            "Coordinate risk assurance efforts and determine whether to rely on the work of other internal and external assurance providers.",
+            "Assist the organization with creating or updating an organizationwide risk assurance map to ensure proper risk coverage and minimize duplication of efforts."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Governance and Risk Culture",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Risk Management Governance",
+      "weight_percent": 25.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Governance, Risk Management, and Control Frameworks",
+          "sub_objectives": [
+            "Evaluate the organization's governance structure and application of risk management concepts found in governance frameworks.",
+            "Assess the organization's application of concepts and principles found within risk and control frameworks appropriate to the organization.",
+            "Assess key elements of the organization's risk governance and risk culture (e.g., risk oversight, risk management, tone at the top, etc.) and the impact of organizational culture on the overall control environment and risk management strategy."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Risk Management Integration",
+          "sub_objectives": [
+            "Evaluate management’s commitment to risk management and analyze the integration of risk management into the organization's objectives, strategy setting, performance management, and operational management systems.",
+            "Evaluate the organization’s ability to identify and respond to changes and emerging risks that may affect the organization’s achievement of strategy and objectives.",
+            "Examine the effectiveness of integrated risk management reporting (e.g., risk, risk response, performance, and culture, etc.) to key stakeholders."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Risk Assessment and Response",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Monitoring and Assurance of Risk Management",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Risk Management Assurance",
+      "weight_percent": 55.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Risk Management Approach",
+          "sub_objectives": [
+            "Evaluate various approaches and processes for assessing risk (e.g., relevant measures, control self-assessment, continuous monitoring, maturity models, etc.).",
+            "Select data analytics techniques (e.g., ratio estimation, variance analysis, budget vs. actual, trend analysis, other reasonableness tests, benchmarking, etc.) to support risk management and assurance processes."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assurance Processes",
+          "sub_objectives": [
+            "Evaluate the design and application of management’s risk identification and assessment processes.",
+            "Utilize a risk management framework to assess organizationwide risks from various sources (e.g., audit universe, regulatory requirements and changes, management requests, relevant market and industry trends, emerging issues, etc.).",
+            "Prioritize audit engagements based on the results of the organizationwide risk assessment to establish a risk-based internal audit plan.",
+            "Manage internal audit engagements to ensure audit objectives are achieved, quality is assured, and staff is developed.",
+            "Evaluate the effectiveness and efficiency of risk management at all levels (i.e., process level, business unit level, and organizationwide).",
+            "Analyze the results of multiple internal audit engagements, the work of other internal and external assurance providers, and management's risk remediation activities to support the internal audit activity’s overall assessment of the organization’s risk management processes.",
+            "Assess risk management, project management, and change controls throughout the systems development lifecycle.",
+            "Evaluate data privacy, cybersecurity, IT controls, and information security policies and practices.",
+            "Evaluate risk management monitoring processes (e.g., risk register, risk database, risk mitigation plans, etc.)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Communication",
+          "sub_objectives": [
+            "Manage the audit engagement communication and reporting process (e.g., holding the exit conference, developing the audit report, obtaining  management responses, etc.) to deliver engagement results.",
+            "Evaluate management responses regarding key organizational risks, and communicate to the board when management has accepted a level of risk that may be unacceptable to the organization.",
+            "Formulate and deliver communications on the effectiveness of the organization’s risk management processes at multiple levels and organizationwide."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.theiia.org/globalassets/site/certifications/certification-in-risk-management-assurance/crma-syllabus.pdf",

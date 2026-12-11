@@ -4,19 +4,19 @@
   "exam_code": null,
   "certifying_body": "Databricks",
   "certification_name": "Databricks Certified Generative AI Engineer Associate",
-  "version": null,
-  "source_url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+  "version": "August 2026",
+  "source_url": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-gen-ai-associate-exam-guide-august-2026.pdf",
   "passing_score": 70,
   "passing_score_scale": null,
-  "total_questions": 60,
+  "total_questions": 45,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple-choice",
+    "multiple-selection"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 120,
+  "exam_format": "Online proctored",
+  "duration_minutes": 90,
   "exam_price_usd": 200.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 200, plus applicable taxes as required per local law",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/databricks",
   "testing_centers": [
@@ -28,17 +28,27 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID with full name. Name must match Webassessor registration exactly.",
-  "exam_rules": "Closed-book. No notes or Databricks workspace access. Proctor monitors via webcam.",
+  "exam_rules": "None allowed",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renew by retaking the current version of the exam.",
+  "renewal_options": "Recertification is required every [two] years to maintain your certified status. To recertify, you must take the current live exam.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Japanese",
+    "Brazilian Portuguese (pt-BR)",
+    "Korean"
   ],
-  "target_audience": "Individuals who build and deploy performant RAG applications and LLM chains using Databricks",
-  "recommended_experience": "6+ months of hands-on experience performing the generative AI solutions tasks outlined in the exam guide",
-  "prerequisites": [],
+  "target_audience": "The Databricks Certified Generative AI Engineer Associate certification exam assesses an individual's ability to design and implement LLM-enabled solutions using Databricks.",
+  "recommended_experience": "Six months of hands-on experience in Databricks Platform with the listed exam outline are highly recommended",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "None required; but related training highly recommended",
+      "is_required": false,
+      "source_url": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-gen-ai-associate-exam-guide-august-2026.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
@@ -47,40 +57,326 @@
   },
   "domains": [
     {
-      "id": "Design Applications",
+      "id": "",
       "name": "Design Applications",
       "weight_percent": 14.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Design a prompt that elicits a specifically formatted response",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select model tasks to accomplish a given business requirement",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select chain components for a desired model input and output",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Translate business use case goals into a description of the desired inputs and outputs for the AI pipeline",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define and order tools that gather knowledge or take actions for multi-stage reasoning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine how and when to use Agent Bricks (Knowledge Assistant, Multiagent Supervisor, Information Extraction) to solve problems",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "Data Preparation",
+      "id": "",
       "name": "Data Preparation",
       "weight_percent": 14.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply a chunking strategy for a given document structure and model constraints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Filter extraneous content in source documents that degrades quality of a RAG application",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose the appropriate Python package to extract document content from provided source data and format",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define operations and sequence to write given chunked text into Delta Lake tables in Unity Catalog",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify needed source documents that provide necessary knowledge and quality for a given RAG application",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use tools and metrics to evaluate retrieval performance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design retrieval systems using advanced chunking strategies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the role of re-ranking in the information retrieval process",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "Application Development",
+      "id": "",
       "name": "Application Development",
       "weight_percent": 30.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Select Langchain/similar tools for use in a Generative AI application",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Qualitatively assess responses to identify common issues such as quality and safety",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select chunking strategy based on model & retrieval evaluation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Augment a prompt with additional context from a user's input based on key fields, terms, and intents",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a prompt that adjusts an LLM's response from a baseline to a desired output",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement LLM guardrails to prevent negative outcomes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select the best LLM based on the attributes of the application to be developed",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select an embedding model context length based on source documents, expected queries, and optimization strategy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select a model from a model hub or marketplace for a task based on model metadata/model cards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select the best model for a given task based on common metrics generated in experiments",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize MLflow and Agent Framework for developing agentic systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare the evaluation and monitoring phases of the Gen AI application life cycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Enable multi-agent systems to leverage Genie Spaces or conversational API to retrieve data",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "Assembling and Deploying Apps",
-      "name": "Assembling and Deploying Apps",
+      "id": "",
+      "name": "Assembling and Deploying Applications",
       "weight_percent": 22.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Code a chain using a pyfunc model with pre- and post-processing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Control access to resources from model serving endpoints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Code a simple chain according to requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose the basic elements needed to create a RAG application: model flavor, embedding model, retriever, dependencies, input examples, model signature",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Register the model to Unity Catalog using MLflow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and query a Vector Search index",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify how to serve an LLM application that leverages Foundation Model APIs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the key concepts and components of Mosaic AI Vector Search",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify batch inference workloads and apply ai_query() appropriately",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure vector search for a particular solution based on number of embeddings, update frequency, latency, and cost requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure a persistent datastore to store and retrieve intermediate memory or structured information",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply CI/CD best practices such as updating a Vector Search index, promoting prompts across environments, and testing individual components of an agent",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrate managed, external, and custom MCP servers based on a given application requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply prompt version control and manage prompt lifecycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop an appropriate interactive user facing interface for an agent usage scenario (Apps, Slack, Teams, etc.)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "Governance",
+      "id": "",
       "name": "Governance",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use masking techniques as guard rails to meet a performance objective",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select guardrail techniques to protect against malicious user inputs to a Gen AI application",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use legal/licensing requirements for data sources to avoid legal risk",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recommend an alternative for problematic text mitigation in a data source feeding a GenAI application",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "Evaluation and Monitoring",
+      "id": "",
       "name": "Evaluation and Monitoring",
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Select an LLM choice (size and architecture) based on a set of quantitative evaluation metrics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select key metrics to monitor for a specific LLM deployment scenario",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate agent performance using MLflow scoring and tracing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use inference logging to assess deployed RAG application performance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Databricks features to control LLM costs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use inference tables and Agent Monitoring to track a live LLM endpoint",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify evaluation judges that require ground truth",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use AI Gateway (Inference Tables, Usage Tables, and rate limiting) to track an LLM or agent deployed via Agent Framework",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Databricks custom Scorers for evaluating agents and LLMs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Incorporate SME feedback to improve agent performance",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.databricks.com/sites/default/files/2026-03/Databricks-Certified-Generative-AI-Engineer-Associate-Exam-Guide-Mar26.pdf",

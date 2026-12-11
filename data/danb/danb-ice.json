@@ -4,17 +4,17 @@
   "exam_code": "ICE",
   "certifying_body": "DANB",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.danb.org/Get-Certified/DANB-Certifications/ICE",
-  "passing_score": null,
-  "passing_score_scale": "Scaled score (passing threshold varies by exam; set by DANB standard setting process)",
-  "total_questions": 100,
+  "version": "Effective 03/12/2025",
+  "source_url": "https://www.danb.org/docs/default-source/exam-outlines/ice-exam-outline.pdf",
+  "passing_score": 400,
+  "passing_score_scale": "scaled score",
+  "total_questions": 75,
   "question_types": [
-    "Multiple Choice"
+    "Multiple-Choice"
   ],
-  "exam_format": "Linear (fixed-form, computer-based)",
+  "exam_format": "computer adaptive testing (CAT)",
   "duration_minutes": 75,
-  "exam_price_usd": 100.0,
+  "exam_price_usd": 270,
   "exam_price_notes": null,
   "voucher_url": null,
   "exam_registration_url": null,
@@ -25,47 +25,201 @@
       "notes": "In-person testing at Pearson VUE authorized test centers nationwide. Schedule at home.pearsonvue.com/danb. Government-issued photo ID required."
     }
   ],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID with photo and signature required. Name on ID must match registration exactly.",
-  "exam_rules": "Closed book; no reference materials or calculators permitted. All DANB exams are administered at Pearson VUE test centers. Candidate must present valid government-issued photo ID. Personal items must be stored in a locker during the exam.",
+  "exam_rules": "Candidates must not bring any reference materials or notes into any test center area. A locker will be provided to store any personal items, including mobile phones. No visitors or unauthorized individuals will be permitted in any test center area or building during testing sessions.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "CDA certification is valid for 2 years. Renewal requires 12 continuing education (CE) hours per 2-year cycle. CE hours must be completed through DANB-approved providers. Renewal applications submitted through the DANB online portal.",
   "continuing_education_units": 12,
-  "available_languages": [],
+  "available_languages": [
+    "Modern Spanish",
+    "Vietnamese"
+  ],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no eligibility requirements to take the ICE exam.",
+      "is_required": false,
+      "source_url": "https://www.danb.org/docs/default-source/exam-outlines/ice-exam-outline.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 90,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "90-day waiting period between failed attempts. No stated limit on total attempts. Each retake requires a new exam registration fee."
+    "notes": "There is no limit on how many times a candidate may retake a failed exam. Candidates must reapply and pay the full exam fee to retake a failed exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Standard Precautions",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Prevention of Disease Transmission",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Infectious diseases",
+          "sub_objectives": [
+            "Modes of disease transmission",
+            "Patient safety",
+            "Occupational risk"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Review medical histories for transmissible diseases.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hand hygiene, including but not limited to:",
+          "sub_objectives": [
+            "product types (e.g., antimicrobial, antibacterial, alcohol rub).",
+            "skin/nail care.",
+            "techniques.",
+            "protocols"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Use of personal protective equipment (PPE), including but not limited to:",
+          "sub_objectives": [
+            "select appropriate PPE.",
+            "prepare PPE for reuse.",
+            "don and doff techniques and sequence.",
+            "patient safety precautions.",
+            "dispose of contaminated PPE."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Minimize contact with aerosols, droplets and spatter using, but not limited to:",
+          "sub_objectives": [
+            "barriers.",
+            "dental dams.",
+            "evacuation."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Personal Protective Equipment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Prevention of Cross-contamination",
+      "weight_percent": 34.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Clean and disinfect treatment areas and laboratories",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prepare and use chemical disinfectants.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use of surface barriers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prepare tray setups (e.g., single-use devices [SUD], single unit dosing, aseptic retrieval).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintain and monitor dental unit water lines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clean and maintain evacuation lines and traps.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clean and disinfect equipment, including but not limited to radiography equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Disinfect impressions and dental appliances.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dispose of biohazardous and other waste.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Sterilization and Disinfection",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Process Instruments and Devices",
+      "weight_percent": 26.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Process instruments and devices, including but not limited to:",
+          "sub_objectives": [
+            "transport contaminated instruments/devices.",
+            "follow workflow patterns.",
+            "prepare and use chemical agents.",
+            "select the system for sterilization.",
+            "package and label for sterilization.",
+            "load and unload the sterilizer.",
+            "store and maintain sterility."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Monitor and maintain processing equipment (e.g., sterilizers, ultrasonic cleaner).",
+          "sub_objectives": [
+            "Select the system for sterilization monitoring.",
+            "Interpret results from sterilization monitoring devices.",
+            "Respond to equipment malfunctions."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "OSHA and CDC Standards",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Occupational Safety and Administration Protocols",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Occupational safety regulations, standards and guidelines:",
+          "sub_objectives": [
+            "OSHA Bloodborne Pathogens Standard as it applies to, but not limited to:",
+            "engineering and work practice controls.",
+            "needle and sharps safety.",
+            "sharps exposure and post-exposure protocols.",
+            "record keeping and training.",
+            "OSHA Hazard Communication Standard as it applies to, but not limited to:",
+            "chemical exposure/hazard and first aid.",
+            "engineering and work practice controls.",
+            "safety data sheets (SDS).",
+            "secondary containers.",
+            "CDC guidelines.",
+            "federal regulations (e.g., EPA, FDA)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Maintain and document programs and policies for infection prevention control and safety, including but not limited to:",
+          "sub_objectives": [
+            "exposure control plan.",
+            "infection control breaches.",
+            "quality assurance (quality improvement).",
+            "sterilization logs/records.",
+            "training records."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.danb.org/exams/exam/ice-exam",
