@@ -7,7 +7,7 @@
   "version": null,
   "source_url": "https://www.natex.org/",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for most exams)",
+  "passing_score_scale": "Pass/Fail",
   "total_questions": 50,
   "question_types": [
     "Multiple Choice"
@@ -18,18 +18,33 @@
   "exam_price_notes": null,
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
+  "testing_centers": [
+    {
+      "provider": "NATE Testing Organizations",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": true,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "Each candidate must have a photo ID to present to the Proctor. No one will be allowed to take a NATE exam without it.",
+  "exam_rules": "You may bring a non-programmable calculator into the testing area.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": null,
-  "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "renewal_options": "Renewal requires either submitting 16 continuing education hours (CEHs) every two years, or retaking the specialty exam only, before the end of the two-year certification period.",
+  "continuing_education_units": 16,
+  "available_languages": [
+    "Spanish"
+  ],
+  "target_audience": "This exam is designed for technicians in the HVAC/R industry.",
+  "recommended_experience": "Core, Installation, or Service Certification Exams: 2 years",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "This exam is a requirement for most installation or service specialty certifications.",
+      "is_required": true,
+      "source_url": "https://natex.org/wp-content/uploads/2022/06/Core-KATE-Final.pdf"
+    }
+  ],
   "retake_policy": null,
   "domains": [
     {

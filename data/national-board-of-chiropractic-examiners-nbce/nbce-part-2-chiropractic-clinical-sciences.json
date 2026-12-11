@@ -3,48 +3,444 @@
   "exam_name": "NBCE Part II Clinical Sciences Chiropractic Board Examination",
   "exam_code": "Part II",
   "certifying_body": "NBCE",
-  "version": null,
+  "version": "2024 Part II Test Plan",
   "source_url": "https://www.nbce.org/wp-content/uploads/NBCE-FINAL-Test-Plan-Part-II.pdf",
   "passing_score": 375,
   "total_questions": 255,
+  "exam_format": "computer-based test",
+  "duration_minutes": 206,
+  "exam_price_usd": 710,
+  "exam_price_notes": "Part II $710",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "id_requirements": "The only item you are allowed to bring into the secure testing area is one form of ID.",
+  "exam_rules": "The NBCE is also implementing forward-only functionality for the Parts I, II, III, and Physiotherapy exams beginning in August. This change is required to maintain the security and integrity of NBCE’s computer-based exams. This change requires examinees to answer a question before moving on and prevents an examinee from going back to previously answered questions.",
+  "target_audience": "You may take Part II in your third year if you are enrolled in an eligible chiropractic college.",
+  "recommended_experience": "The NBCE strongly recommends that college representatives approve only the applications of students who have satisfactorily completed courses in the subjects being tested.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "You must be enrolled in, or graduated from, an eligible college to take Part II in your third year.",
+      "is_required": true,
+      "source_url": "https://www.mynbce.org/part-ii-eligibility"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Online approval from your college is required for initial Part II eligibility.",
+      "is_required": true,
+      "source_url": "https://www.mynbce.org/part-ii-eligibility"
+    }
+  ],
+  "retake_policy": {
+    "notes": "While enrolled in a chiropractic college, you may take the examinations as many times as needed to pass. However, be advised that individual states may impose different or additional requirements or restrictions."
+  },
   "domains": [
     {
       "id": "1",
       "name": "General Diagnosis",
       "weight_percent": 19.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Case History",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vital Signs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Head and Neck Examination/Findings",
+          "sub_objectives": [
+            "Eye",
+            "Ear",
+            "Nose and sinuses",
+            "Mouth and throat",
+            "Neck"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Thorax Examination/Findings (including heart and lungs)",
+          "sub_objectives": [
+            "Inspection",
+            "Auscultation",
+            "Percussion",
+            "Palpation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Abdominal Examination/Findings",
+          "sub_objectives": [
+            "Inspection",
+            "Auscultation",
+            "Percussion",
+            "Palpation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rectal and Male Urogenital Examination/Findings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diagnosis or Clinical Impression",
+          "sub_objectives": [
+            "Eyes, ears, nose and throat",
+            "Respiratory diseases",
+            "Cardiovascular diseases",
+            "Blood and lymphatic diseases",
+            "Gastrointestinal diseases",
+            "Genitourinary diseases",
+            "Endocrine and metabolic disorders",
+            "Immunological disorders",
+            "Nutritional disorders",
+            "Infectious diseases"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Laboratory Interpretation",
+          "sub_objectives": [
+            "Urinalysis",
+            "Hematology",
+            "Chemistry/serology",
+            "Special studies"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Neuromusculoskeletal Diagnosis",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Case History",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Posture and Gait Assessment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Orthopedic Examination",
+          "sub_objectives": [
+            "Cervical spine",
+            "Thoracic spine",
+            "Lumbar spine and pelvis",
+            "Extremities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Neurologic Examination",
+          "sub_objectives": [
+            "Cranial nerve/CNS testing",
+            "Motor testing",
+            "Sensory testing",
+            "Reflex testing",
+            "Superficial reflexes",
+            "Deep tendon reflexes",
+            "Pathological reflexes"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Diagnosis or Clinical Impression",
+          "sub_objectives": [
+            "CNS disorders",
+            "Peripheral neurologic/neurovascular disorders",
+            "Muscular disorders",
+            "Bone and joint disorders"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Diagnostic Imaging",
       "weight_percent": 17.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Imaging Technology",
+          "sub_objectives": [
+            "Physics and principles",
+            "Quality assurance",
+            "Radiographic imaging",
+            "Radiologic protection"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Radiographic Positioning and Normal Anatomy",
+          "sub_objectives": [
+            "Spine and pelvis",
+            "Extremities",
+            "Thorax and abdomen"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Imaging Diagnosis or Clinical Impression",
+          "sub_objectives": [
+            "Congenital anomalies and normal variants",
+            "Trauma",
+            "Arthritides",
+            "Tumors/tumor-like processes",
+            "Nutritional, metabolic and endocrine conditions",
+            "Hematologic conditions",
+            "Infectious conditions",
+            "Miscellaneous skeletal conditions",
+            "Thoracic and abdominal conditions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Methods of Interpretation",
+          "sub_objectives": [
+            "Biomechanical analysis/mensuration procedures",
+            "Imaging evaluation (including common misinterpretations)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Clinical Applications of Special Imaging",
+          "sub_objectives": [
+            "MRI",
+            "CT",
+            "Miscellaneous"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Principles of Chiropractic",
       "weight_percent": 14.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Chiropractic Paradigm",
+          "sub_objectives": [
+            "Core concepts",
+            "Research principles and methods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Concepts of Subluxation and Spinal Lesions",
+          "sub_objectives": [
+            "Dysafferentation (proprioceptive insult)/somatosomatic reflex models",
+            "Neural compression/traction models",
+            "Visceral reflex models",
+            "Vascular insufficiency models",
+            "Axonal aberration/trophic models",
+            "Neuroimmunomodulation models",
+            "Biomechanical models",
+            "Other"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Basic Science Concepts in Chiropractic",
+          "sub_objectives": [
+            "Anatomical",
+            "Pathophysiological",
+            "Biomechanical"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Applied Chiropractic Principles",
+          "sub_objectives": [
+            "Subluxation etiologies",
+            "General effects of adjustment and manipulation",
+            "Wellness"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Chiropractic Practice",
       "weight_percent": 17.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Spinal Analysis and Patient Evaluation",
+          "sub_objectives": [
+            "Case history and observation findings",
+            "Manual examination of the spine and extremities",
+            "Diagnostic procedures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Chiropractic Adjustive Technique",
+          "sub_objectives": [
+            "Cervical techniques",
+            "Thoracic techniques",
+            "Lumbar techniques",
+            "Pelvic techniques",
+            "Costal and extremity techniques"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Patient Care",
+          "sub_objectives": [
+            "Case management",
+            "Contraindications for treatment",
+            "Home care, prevention and rehabilitation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Community Health and Wellness",
+          "sub_objectives": [
+            "Public health organizations",
+            "Healthy People initiatives",
+            "Screening activities for health promotion",
+            "Tobacco, alcohol, and substance abuse",
+            "Exercise and healthy diet for obesity",
+            "Behavior theories and lifestyle change",
+            "Wellness counseling"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Occupational and Environmental Health",
+          "sub_objectives": [
+            "Work-based health risks",
+            "Worker protection and ergonomics",
+            "Injury and violence",
+            "Impact of environment on human health",
+            "Pollution and wastes"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Associated Clinical Sciences",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Geriatrics",
+          "sub_objectives": [
+            "Anatomic and physiologic process of aging",
+            "Geriatric disorders and case management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Dermatology",
+          "sub_objectives": [
+            "Types of skin lesions",
+            "Microbial infections",
+            "Tumors",
+            "Dermatitis",
+            "Scaling diseases",
+            "Vesicular and bullous diseases",
+            "Pigmentary disorders",
+            "Inflammatory reactions",
+            "Disorders of hair follicles and sebaceous glands"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sexually Transmitted Diseases",
+          "sub_objectives": [
+            "Gonorrhea",
+            "Syphilis",
+            "AIDS",
+            "Chlamydia",
+            "Herpes",
+            "Other"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Toxicology",
+          "sub_objectives": [
+            "Pharmacology",
+            "Poisoning",
+            "Environmental and occupational toxicology"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Emergency Procedures",
+          "sub_objectives": [
+            "Cardiopulmonary arrest",
+            "Poisoning",
+            "Thermal injuries",
+            "Shock",
+            "Head and spinal injuries",
+            "Choking",
+            "Fractures, dislocations, strains and sprains",
+            "Other"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychology",
+          "sub_objectives": [
+            "Theories and general concepts",
+            "Mental and emotional disorders",
+            "Assessment methods and case management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Gynecology and Obstetrics",
+          "sub_objectives": [
+            "Gynecological examination",
+            "Breast examination and disorders",
+            "Gynecological disease and abnormalities",
+            "Pregnancy",
+            "Labor and delivery",
+            "Postpartum",
+            "Obstetric disorders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pediatrics",
+          "sub_objectives": [
+            "Care of newborn",
+            "Growth and development",
+            "Congenital disorders",
+            "Childhood infectious diseases",
+            "Pathological conditions and childhood injuries",
+            "Emotional disorders and learning disabilities",
+            "Nutritional problems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Jurisprudence, Ethics and Basic Economics",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.mynbce.org/part-ii-test-plan/",
   "aliases": [
     "NBCE Part II Clinical Sciences Chiropractic Board Examination"
   ],
@@ -217,6 +613,5 @@
     "examination": true,
     "verified_at": "2026-09-20T01:18:52Z",
     "evidence_url": "https://www.mynbce.org/part-ii-exam/"
-  },
-  "official_objectives_url": "https://www.mynbce.org/part-ii-test-plan/"
+  }
 }
