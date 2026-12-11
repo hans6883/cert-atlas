@@ -3,39 +3,58 @@
   "exam_name": "Arizona Driver's License Knowledge Test",
   "exam_code": null,
   "certifying_body": "DMV / State Driver Licensing",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://azdot.gov/motor-vehicles/driver-services/driver-license/new-driver-license",
+  "certification_name": "Instruction Permit",
+  "version": "Revised March 2026",
+  "source_url": "https://apps.azdot.gov/files/mvd/mvd-forms-lib/99-0117.pdf",
   "passing_score": 80,
-  "passing_score_scale": "Percentage",
+  "passing_score_scale": "80% or higher",
   "total_questions": 30,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
+  "exam_format": "The written test consists of 30 multiple-choice questions.",
   "duration_minutes": null,
-  "exam_price_usd": 10.0,
-  "exam_price_notes": "$10 new driver's license fee",
+  "exam_price_usd": 7,
+  "exam_price_notes": "Pay the $7 application fee",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV Office",
-      "scheduling_url": "https://www.dmv.org/",
-      "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
+      "provider": "MVD location",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "exam_rules": "You’ll take the test on a computer using a touch screen (an audio version is available).",
   "certification_validity_years": 5,
   "renewal_required": true,
   "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English",
+    "German",
+    "Vietnamese",
+    "Mandarin",
+    "Spanish",
+    "Arabic",
+    "Russian",
+    "Italian",
+    "French",
+    "Tagalog",
+    "Korean"
+  ],
+  "target_audience": "If you’ve never had a driver license in the United States, regardless of your age, you must pass a permit test before scheduling a road test.",
+  "recommended_experience": "Make sure to study the Arizona Driver Manual and take the online practice tests before attempting the Permit Test.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "You must be at least 15 years and 6 months old to apply for an Instruction Permit.",
+      "is_required": true,
+      "source_url": "https://azdot.gov/mvd/services/driver-license-ID/permit-test"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
@@ -44,37 +63,407 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Traffic Laws and Regulations",
-      "weight_percent": null,
-      "objectives": []
+      "id": "before-you-drive",
+      "name": "BEFORE YOU DRIVE",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Preparation",
+          "sub_objectives": [
+            "Your vehicle must have no defective or missing equipment.",
+            "The following equipment must be in working order: Brakes, Speedometer, Turn signals, Windshield (intact), Horn, Tires in good condition, Seat belts, Driver and front passenger side windows, Emergency flashers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tire Safety",
+          "sub_objectives": [
+            "Tire Pressure",
+            "Tread Depth"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Arizona’s Safety Belt Law (Buckle Up Arizona!)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Child Car Seat Safety Information (Buckle Up Children!)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Check the Vehicle",
+          "sub_objectives": [
+            "Required Equipment for Motor Vehicles",
+            "Brakes",
+            "Safety Belts",
+            "Child Safety Seats",
+            "Head Restraints",
+            "Muffler",
+            "Air Pollution Control",
+            "Windows and Windshields",
+            "Rearview Mirrors",
+            "Horns and Warning Devices",
+            "Red Lights and Flashers"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Road Signs and Signals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "safe-driving-practices",
+      "name": "SAFE DRIVING PRACTICES",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Defensive Driving",
+          "sub_objectives": [
+            "Attitude and Awareness",
+            "Foresight",
+            "Knowledge and Experience",
+            "Distractions",
+            "Steering",
+            "Scanning"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Positioning Vehicle",
+          "sub_objectives": [
+            "Cushion of Space Around Your Vehicle",
+            "Entering/Crossing Traffic",
+            "Communicating",
+            "Signaling",
+            "Passing",
+            "Do Not Pass",
+            "Roundabouts",
+            "Diverging Diamonds",
+            "Parking",
+            "International Symbol of Access",
+            "Backing Up/Reversing",
+            "Parallel Parking",
+            "Parking on a Hill",
+            "Emergency Parking",
+            "Prohibited Parking"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Freeway Driving",
+          "sub_objectives": [
+            "Entering a Freeway",
+            "Exiting a Freeway",
+            "Entering and Exiting the Highway",
+            "Lane Use",
+            "Gore Area",
+            "Stopping on the Freeway",
+            "Freeway Restrictions",
+            "High-Occupancy-Vehicle (HOV Lanes)",
+            "Other Freeway Restrictions",
+            "Driving on the Highway"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Safe Driving Practices",
-      "weight_percent": null,
-      "objectives": []
+      "id": "roadway-and-vehicle-knowledge",
+      "name": "ROADWAY AND VEHICLE KNOWLEDGE",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Signal Lights",
+          "sub_objectives": [
+            "GREEN – Green Means Go, if Clear!",
+            "YELLOW − Yellow Means Caution!",
+            "RED – RED Means Stop!",
+            "Flashing Red Light",
+            "Flashing Yellow Light",
+            "Red Arrow",
+            "Yellow Arrow",
+            "Flashing Yellow Arrow",
+            "Green Arrow",
+            "Inoperative Signal Lights"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rules of the Road",
+          "sub_objectives": [
+            "“T” Intersections",
+            "Controlled Intersections",
+            "Uncontrolled Intersections",
+            "Right-of-Way",
+            "Pedestrians",
+            "Pedestrian Activated Signals",
+            "Important Rules for Pedestrians",
+            "Alleys and Driveways",
+            "Left Turns",
+            "U-Turn",
+            "Red Light Running",
+            "Emergency Vehicles",
+            "Following Emergency Vehicles",
+            "The “Move Over Law” (ARS 28-775)",
+            "Funerals",
+            "School Buses and School Zones",
+            "Speed Limits",
+            "Special Speed Limit Areas",
+            "Adjusting Speed to Conditions",
+            "Impeding Traffic"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Traffic Signs",
+          "sub_objectives": [
+            "Regulatory Signs",
+            "Octagon",
+            "Triangle",
+            "Rectangular",
+            "Turn, Curve and Winding Road Signs",
+            "Pennant",
+            "Diamond",
+            "School Crossing Sign",
+            "Railroad Warning Sign",
+            "Railroad Crossing Sign",
+            "Guide Highway Signs",
+            "Mile Posts",
+            "Roadway Construction and Temporary Work Zones",
+            "Warning Devices and Signs",
+            "Fines double in work zones",
+            "Flaggers",
+            "Construction and Maintenance Signs",
+            "Flashing Arrow Panels",
+            "Electronic Signs",
+            "Cones, Drums, and Barricades"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pavement Markings",
+          "sub_objectives": [
+            "Broken Yellow Lines",
+            "Solid and Broken Yellow Lines",
+            "Double Yellow Lines",
+            "Broken White Lines",
+            "Solid White Lines",
+            "Turn Lane Arrow",
+            "Bicycle",
+            "Painted Curbs",
+            "One-Way Streets",
+            "Use of Lanes",
+            "White Lane Lines",
+            "Lines",
+            "Double Solid White Line",
+            "Yellow Lane Lines",
+            "Reversible Lanes",
+            "Turning Rules",
+            "Right Turns",
+            "Right on Red",
+            "Left Turns",
+            "Left Turn – One-Way Road To One-Way Road",
+            "Left Turn — Two-Way Road To One-Way Road",
+            "Left Turn — One-Way Road To Two-Way Road",
+            "Left Turn — Two-Way Left Turn Lane",
+            "METRO Light Rail",
+            "METRO Safety by Design",
+            "Train Approaching Sign",
+            "Combined U-Turn and Left Turn Sign",
+            "Driving and Bike Riding",
+            "Walking",
+            "Kids: Be Smart, Be Safe"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Right-of-Way Rules",
-      "weight_percent": null,
-      "objectives": []
+      "id": "sharing-the-road-with-other-vehicles",
+      "name": "SHARING THE ROAD WITH OTHER VEHICLES",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sharing the Road with a Bicyclist",
+          "sub_objectives": [
+            "Important rules for bicyclists"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sharing the Road with a Motorcycle",
+          "sub_objectives": [
+            "Size",
+            "Lane Position",
+            "Intersections",
+            "Passing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sharing the Road with a Truck",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Slow Moving Vehicles",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Speed Limits and Distances",
-      "weight_percent": null,
-      "objectives": []
+      "id": "actively-avoiding-crashes",
+      "name": "ACTIVELY AVOIDING CRASHES",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Braking and Stopping",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Driving The Open Road",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Weather Conditions",
+          "sub_objectives": [
+            "Sun Glare",
+            "Wind",
+            "Dust Storms",
+            "Rain",
+            "Hydroplaning",
+            "Liability for Emergency Responses in Flood Areas",
+            "Fog",
+            "Snow and Ice"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Headlight Use",
+          "sub_objectives": [
+            "Low Visibility Conditions",
+            "Night Driving",
+            "Wrong-Way Driver Awareness Tips",
+            "How to Driver at Night",
+            "What to Do if You Encounter a Wrong-Way Driver",
+            "What to Do if You See a Message on an Overhead Sign Warning of a Wrong-Way Driver",
+            "What You Can Do Right Now"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Use of Alcohol, Marijuana and Other Drugs",
+          "sub_objectives": [
+            "Impaired Driving",
+            "Open Container",
+            "Under 21 = ZERO Tolerance",
+            "License Suspension for Providing Alcohol to Minors"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Road Rage and Aggressive Driving",
+          "sub_objectives": [
+            "Emotions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Physical Fitness",
+          "sub_objectives": [
+            "Health",
+            "Medical Restrictions",
+            "Drowsy Driving/Fatigue"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Driver Improvement",
+          "sub_objectives": [
+            "License Revocation",
+            "Vehicle Impound",
+            "Suspension and Traffic School",
+            "Driving on a Suspended or Revoked License",
+            "Failure to Appear or Pay Find for Criminal Citation",
+            "Traffic Ticket Enforcement",
+            "Nitrous Oxide",
+            "Altered or Fictitious License",
+            "Driving Under the Influence",
+            "DUI Penalties",
+            "DUI",
+            "Extreme DUI",
+            "Aggravated DUI",
+            "Certified Ignition Interlock Device",
+            "Executive Hearing Office"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "handling-emergencies",
+      "name": "HANDLING EMERGENCIES",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tire Failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fire",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Overheating",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Power Steering Failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Headlight Failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Brake Failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Crashes",
+          "sub_objectives": [
+            "Avoiding a Crash",
+            "Compromising",
+            "Recovering from Skids",
+            "Debris on the Road",
+            "Animals on the Road",
+            "Crash Procedures",
+            "Reporting Crashes",
+            "Assisting at the Scene of a Crash",
+            "Quick Clearance",
+            "Failure to Stop at a Crash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "law-enforcement",
+      "name": "LAW ENFORCEMENT",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Traffic Stop Safety",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://apps.azdot.gov/files/mvd/mvd-forms-lib/99-0117.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",
@@ -107,90 +496,120 @@
   "practice_url": "https://quizforge.ai/tests/arizona-drivers-license-knowledge-test-30xou6",
   "editorial": {
     "meta_description": "Prepare for the Arizona Driver's License Knowledge Test with official study guidelines, passing scores, traffic law domains, and exam costs.",
-    "overview": "The Arizona Driver's License Knowledge Test evaluates your understanding of essential motor vehicle laws, road regulations, and safety practices required for new drivers. Administered by DMV / State Driver Licensing, this closed-book assessment contains exactly 30 multiple-choice questions to determine whether applicants are qualified to safely operate vehicles on state roadways during daily travel at a $10 fee.",
+    "overview": "The Arizona Driver's License Knowledge Test evaluates your understanding of essential motor vehicle laws, road regulations, and safety practices required for new drivers. Administered by DMV / State Driver Licensing, this assessment contains 30 multiple-choice questions to determine whether applicants are qualified to safely operate vehicles on state roadways, and applicants pay a $7 application fee.",
     "who_should_take": "New drivers and individuals relocating to Arizona who need to obtain an instruction permit or driver license. This test is required for applicants seeking standard operator credentials through DMV / State Driver Licensing offices.",
     "skills_summary": [
-      "Traffic Laws and Regulations",
-      "Road Signs and Signals",
-      "Safe Driving Practices",
-      "Right-of-Way Rules",
-      "Speed Limits and Distances"
+      "BEFORE YOU DRIVE",
+      "SAFE DRIVING PRACTICES",
+      "ROADWAY AND VEHICLE KNOWLEDGE",
+      "SHARING THE ROAD WITH OTHER VEHICLES",
+      "ACTIVELY AVOIDING CRASHES",
+      "HANDLING EMERGENCIES",
+      "LAW ENFORCEMENT"
     ],
-    "preparation_strategy": "Review the official driver license manual and customer service guide in detail before your exam date. Study the specific sections covering traffic laws, road signs, and driving practices. Practice answering questions about road regulations and utilize available sample tests to prepare for the computer-based or paper test.",
+    "preparation_strategy": "Review the official driver license manual and customer service guide in detail before your exam date. Study the specific sections covering traffic laws, road signs, and driving practices. Practice answering questions about road regulations and utilize available sample tests to prepare for the touch-screen test.",
     "domain_guidance": [
       {
-        "domain_id": "1",
-        "summary": "This specific domain covers Arizona traffic laws and regulations that govern vehicle operation on public roadways across the state jurisdiction to ensure full compliance by every single motor vehicle operator during travel.",
+        "domain_id": "before-you-drive",
+        "summary": "This domain covers what to check before driving, including required equipment in working order, tire pressure and tread depth, Arizona's safety belt law, child car seat information, and inspection of brakes, safety belts, head restraints, mirrors, windows, and lights.",
         "study_focus": [
-          "State motor vehicle statutes",
-          "Driver licensing rules"
+          "Required equipment in working order",
+          "Tire pressure and tread depth",
+          "Safety belts and child car seats"
         ],
         "source_ids": [
-          "dmv-az-samples"
+          "dmv-az-exam_guide"
         ]
       },
       {
-        "domain_id": "2",
-        "summary": "This domain focuses on roadway signs, signals, and pavement markings used to control traffic flow and guide drivers safely through complex intersections and highway systems during daily travel.",
+        "domain_id": "safe-driving-practices",
+        "summary": "This domain addresses safe driving practices, including defensive driving through attitude, awareness, foresight, and scanning, positioning the vehicle with a cushion of space and when passing or parking, and entering, exiting, and choosing lanes on a freeway.",
         "study_focus": [
-          "Traffic sign meanings",
-          "Signal light responses"
+          "Defensive driving and scanning",
+          "Cushion of space, passing, and parking",
+          "Freeway entry, exit, and lane use"
         ],
         "source_ids": [
-          "dmv-az-samples"
+          "dmv-az-exam_guide"
         ]
       },
       {
-        "domain_id": "3",
-        "summary": "This particular domain explores safe driving practices designed to actively avoid crashes and handle roadway emergencies through defensive maneuvering and hazard awareness techniques taught in official driver manuals.",
+        "domain_id": "roadway-and-vehicle-knowledge",
+        "summary": "This domain covers roadway and vehicle knowledge, including signal lights and their flashing and arrow modes, rules of the road at intersections and for pedestrians and emergency vehicles, traffic signs by shape and purpose, and pavement markings and turn rules.",
         "study_focus": [
-          "Defensive driving techniques",
-          "Emergency response procedures"
+          "Signal lights and arrows",
+          "Rules of the road and right-of-way",
+          "Traffic signs and pavement markings"
         ],
         "source_ids": [
-          "dmv-az-samples"
+          "dmv-az-exam_guide"
         ]
       },
       {
-        "domain_id": "4",
-        "summary": "This specific domain outlines right-of-way rules at intersections, turns, and when sharing the road with other vehicles, pedestrians, and cyclists under standard traffic conditions across local roads and streets.",
+        "domain_id": "sharing-the-road-with-other-vehicles",
+        "summary": "This domain covers sharing the road with other vehicles, including bicyclists and the rules that apply to them, motorcycles and their size, lane position, and passing, trucks, and slow moving vehicles, so drivers leave space and anticipate how each one travels.",
         "study_focus": [
-          "Intersection right-of-way",
-          "Sharing the road safely"
+          "Bicyclists",
+          "Motorcycles and lane position",
+          "Trucks and slow moving vehicles"
         ],
         "source_ids": [
-          "dmv-az-samples"
+          "dmv-az-exam_guide"
         ]
       },
       {
-        "domain_id": "5",
-        "summary": "This regulatory domain details speed limits and following distances required for maintaining safe operation on highways, urban streets, and rural roads under varying environmental conditions and traffic patterns.",
+        "domain_id": "actively-avoiding-crashes",
+        "summary": "This domain focuses on actively avoiding crashes, covering braking and stopping, open road driving, weather conditions, headlight use, alcohol, marijuana and other drugs, road rage and aggressive driving, physical fitness, and driver improvement including DUI penalties and suspensions.",
         "study_focus": [
-          "Speed limit regulations",
-          "Following distances"
+          "Braking, stopping, and weather conditions",
+          "Alcohol, marijuana, and other drugs",
+          "Aggressive driving and DUI penalties"
         ],
         "source_ids": [
-          "dmv-az-samples"
+          "dmv-az-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "handling-emergencies",
+        "summary": "This domain prepares drivers for handling emergencies such as tire failure, fire, overheating, power steering and headlight failure, and brake failure, plus avoiding a crash, recovering from skids, debris and animals on the road, and crash procedures and reporting.",
+        "study_focus": [
+          "Tire, brake, and steering failures",
+          "Fire and overheating",
+          "Crash procedures and reporting"
+        ],
+        "source_ids": [
+          "dmv-az-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "law-enforcement",
+        "summary": "This domain covers law enforcement, and its current outline lists one topic: traffic stop safety. Even though the section is brief, study the manual's treatment of traffic stops so that items drawn from it are not missed.",
+        "study_focus": [
+          "Traffic stop safety",
+          "Law enforcement interactions"
+        ],
+        "source_ids": [
+          "dmv-az-exam_guide"
         ]
       }
     ],
-    "exam_day_guidance": "Arrive at the DMV office with required identification documents and proof of completed application steps. Switch off all electronic devices and follow the proctor's instructions for the closed-book test.",
+    "exam_day_guidance": "Arrive at the DMV office with required identification documents and proof of completed application steps. Switch off all electronic devices and follow the examiner's instructions during the test.",
     "faq": [
       {
         "question_title": "How many questions are on the exam?",
-        "answer_text": "The Arizona Driver's License Knowledge Test consists of 30 multiple-choice questions administered at a DMV office either on a computer or on paper in a closed-book format."
+        "answer_text": "The Arizona Driver's License Knowledge Test consists of 30 multiple-choice questions taken on a computer touch screen, with an audio version available for applicants who prefer to hear the questions read aloud."
       },
       {
         "question_title": "What is the passing score?",
-        "answer_text": "The passing score for the examination is 80 percentage, meaning you must answer enough questions correctly to meet this threshold on the computer-based or paper test."
+        "answer_text": "The passing score for the examination is 80 percent, meaning you must answer at least 24 of the 30 multiple-choice questions correctly to meet this threshold on the touch-screen test."
       },
       {
         "question_title": "How much does the exam cost?",
-        "answer_text": "The exam is associated with a $10 new driver's license fee when applying for your credential through DMV / State Driver Licensing offices during the standard registration process."
+        "answer_text": "Arizona charges a $7 application fee, paid when you apply for your credential through the state's driver licensing office as part of the standard application process for a new license."
       },
       {
         "question_title": "What format is the exam?",
-        "answer_text": "The exam format consists of multiple-choice questions administered as a closed-book test, delivered either through a computer-based system or via a paper test at a DMV office."
+        "answer_text": "The exam format consists of multiple-choice questions taken on a computer touch screen, and an audio version of the test is available for applicants who prefer to listen to each question."
       }
     ],
     "methodology": {

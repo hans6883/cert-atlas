@@ -4,8 +4,8 @@
   "exam_code": null,
   "certifying_body": "DMV / State Driver Licensing",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.dfa.arkansas.gov/revenues/motor-vehicle/drivers-license/",
+  "version": "VOLUME 1 – EDITION 10",
+  "source_url": "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf",
   "passing_score": 80,
   "passing_score_scale": "Percentage",
   "total_questions": 25,
@@ -14,67 +14,574 @@
   ],
   "exam_format": "Computer-based or paper test at DMV office; closed-book",
   "duration_minutes": null,
-  "exam_price_usd": 14.0,
-  "exam_price_notes": "$14 new driver's license fee",
+  "exam_price_usd": 5.0,
+  "exam_price_notes": "THE FEE WILL BE ADDED TO THE COST OF YOUR DRIVER’S LICENSE AND COLLECTED \nBY THE ARKANSAS DEPARTMENT OF FINANCE & ADMINISTRATION.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://telegov.egov.com/aspdlskills",
   "testing_centers": [
     {
-      "provider": "State DMV Office",
-      "scheduling_url": "https://www.dmv.org/",
-      "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
+      "provider": "Arkansas State Police Driver Testing Center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "id_requirements": "Two Primary Documents; OR One Primary and One Secondary",
+  "exam_rules": "No cameras or recording devices are allowed.",
   "certification_validity_years": 4,
   "renewal_required": true,
   "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English",
+    "Spanish",
+    "Vietnamese"
+  ],
+  "target_audience": "Anyone who operates a motor vehicle, motorcycle, motor-driven cycle, or motorized bicycle on public highways in Arkansas",
+  "recommended_experience": "Be sure to read the driver’s manual carefully.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "You can submit proof of name, residential address, and date of birth.",
+      "is_required": true,
+      "source_url": "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "You have a parent or legal guardian to consent, if under eighteen (18) years of age.",
+      "is_required": true,
+      "source_url": "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "You legally reside within the United States",
+      "is_required": true,
+      "source_url": "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
+    "notes": "THERE SHALL BE NO LIMIT TO THE NUMBER OF EXAMS CHARGED AT THE TIME OF LICENSE."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Traffic Laws and Regulations",
-      "weight_percent": null,
-      "objectives": []
+      "id": "arkansas-law",
+      "name": "Arkansas Law",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Arkansas Seat Belt Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Child Passenger Protection Act",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Protection from Secondhand Smoke",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Arkansas Law on Littering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Unattended Children and Pets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Move Over Law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "School Bus Law and Rules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AR Governor’s Commission on People with Disabilities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Approaching a Law Enforcement Vehicle with Emergency Lights Turned On",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Road Signs and Signals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "arkansas-rules-and-regulations",
+      "name": "Arkansas Rules and Regulations",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Construction/Maintenance/Work Zone Safety",
+          "sub_objectives": [
+            "Work Zone Questions and Answers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Traffic Control Signals, Signs, and Pavement Markings",
+          "sub_objectives": [
+            "Lighted Traffic Signals",
+            "Flashing Lights",
+            "Lighted Arrows"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Right on Red Rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Control Signs",
+          "sub_objectives": [
+            "Stop Signs",
+            "Speed Limit Signs",
+            "Do Not Enter Sign",
+            "Yield Sign",
+            "Slow Moving Vehicle Sign"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Roadway Signs",
+          "sub_objectives": [
+            "Warning Signs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Regulation Signs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Railroad Crossing Signs",
+          "sub_objectives": [
+            "Round Yellow Advance Warning Sign",
+            "Pavement Markings",
+            "Cross Buck Sign",
+            "Gates and Lights",
+            "Emergency Notification Systems at Highway-Rail Grade Crossings",
+            "Railroad Exempt Sign",
+            "Multiple Tracks",
+            "Safety Tips"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Safe Driving Practices",
-      "weight_percent": null,
-      "objectives": []
+      "id": "general-driving",
+      "name": "General Driving",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Lanes of Traffic",
+          "sub_objectives": [
+            "Pavement Markings",
+            "Fog Line and Lane Lines",
+            "White Lane Markings",
+            "Yellow Lane Markings",
+            "Shared Center Lane",
+            "Unmarked Lanes",
+            "General Driving",
+            "Passing",
+            "Turning",
+            "Right Turns",
+            "Left Turns"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Multiple Lanes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cross Walks and Stop Lines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Right of Way",
+          "sub_objectives": [
+            "Intersections",
+            "Pedestrians",
+            "Left Turns",
+            "Roundabouts",
+            "What is a Roundabout?",
+            "How to Navigate Roundabouts",
+            "Right of Way at Stop Signs",
+            "General Right of Way Rules",
+            "Passing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Parking",
+          "sub_objectives": [
+            "Parking Tips",
+            "No Parking Zones",
+            "Do Not Park",
+            "Restricted Parking Zones"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Right-of-Way Rules",
-      "weight_percent": null,
-      "objectives": []
+      "id": "safe-driving",
+      "name": "Safe Driving",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Operating the Motor Vehicle",
+          "sub_objectives": [
+            "Seat Belt",
+            "Acceleration",
+            "Steering the Vehicle",
+            "Monitor Vehicle Speed",
+            "Stopping"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Distracted Driving",
+          "sub_objectives": [
+            "What is Distracted Driving?",
+            "Dangerous Distractions",
+            "Distracted Driving Law",
+            "Take the Pledge"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Stay Alert",
+          "sub_objectives": [
+            "Looking Ahead",
+            "Intersections",
+            "Looking Behind"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Changing Lanes",
+          "sub_objectives": [
+            "Blind Spots",
+            "Slowing",
+            "Backing"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Speed Limits and Distances",
-      "weight_percent": null,
-      "objectives": []
+      "id": "see-and-be-seen",
+      "name": "See and Be Seen",
+      "objectives": [
+        {
+          "id": "",
+          "title": "External Vehicle Lights",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "High and Low Beam Headlights",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Warning Horn",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency Flashers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Let Other Drivers Know Your Intentions",
+          "sub_objectives": [
+            "Signaling to Change Directions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Adjusting the Vehicle Speed",
+          "sub_objectives": [
+            "Adjust to Road Conditions",
+            "Curves",
+            "Adjust to Slippery Roads",
+            "Adjust to Water Over the Roadway"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Adjusting to the Flow of Traffic",
+          "sub_objectives": [
+            "Keeping Pace",
+            "Merging with Traffic",
+            "Exiting Traffic",
+            "Slow-Moving Traffic",
+            "Trouble Spots"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Visibility and Reaction",
+          "sub_objectives": [
+            "Darkness",
+            "Rain, Fog, or Snow",
+            "Hill and Curves",
+            "Parked Vehicles",
+            "Sight-Distance Rule",
+            "Speed Limits"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Distance and Reaction",
+          "sub_objectives": [
+            "Following Distance",
+            "Slippery Roads",
+            "The Driver Behind You Wants to Pass",
+            "Following Motorcycles",
+            "Following Drivers Who Cannot See Your Vehicle",
+            "Towing",
+            "Poor Visibility",
+            "Following Emergency Vehicles",
+            "Approaching Railroad Crossings",
+            "Stopping on an Incline"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The Safety Cushion",
+          "sub_objectives": [
+            "Traffic to the Rear",
+            "Traffic to the Side",
+            "Merging",
+            "Intersecting Traffic",
+            "Passing Distance",
+            "Oncoming Vehicles",
+            "Hills and Curves",
+            "Intersections",
+            "Lane Obstructions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Left Lane on a Multilane Highway for Passing Only (Subject to Change)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "tractor-trailer-rigs",
+      "name": "Tractor Trailer Rigs",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Braking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Turning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Avoiding the Tractor Trailer “No-Zone”",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maneuverability",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "sharing-the-road-with-bicycles-and-motorcycles",
+      "name": "Sharing the Road with Bicycles and Motorcycles",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Safety Tips for Motor Vehicle Drivers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Residential Areas Are Danger Zones",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lane Positions for Bicycles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bicycle Hand Signals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sharing the Road with Motorcyclists",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Signal Your Intentions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Respect a Motorcycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allow Plenty of Space When Following a Motorcycle",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "driving-fitness",
+      "name": "Driving Fitness",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Vision",
+          "sub_objectives": [
+            "Peripheral Vision",
+            "Judging Distance and Speed",
+            "Night Vision"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hearing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fatigue",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Health",
+          "sub_objectives": [
+            "Epilepsy",
+            "Diabetes",
+            "Heart Condition",
+            "Emotional Distress"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Drinking and Driving",
+          "sub_objectives": [
+            "Alcohol Impairment",
+            "Body Metabolism",
+            "Alcohol and the Law",
+            "Other Types of Drugs and Driving",
+            "Arkansas Organ and Tissue Donor Information"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergencies",
+      "name": "Emergencies",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Vehicle Emergencies",
+          "sub_objectives": [
+            "Brake Failure",
+            "Blowouts",
+            "Engine Failure",
+            "Headlight Failure",
+            "Faulty Accelerator"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Avoiding Collisions",
+          "sub_objectives": [
+            "Stopping",
+            "Turning",
+            "Accelerating",
+            "Skids"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Traffic Crashes",
+          "sub_objectives": [
+            "Assisting the Injured",
+            "Keep a Record of Crash Information"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills-test-guidelines",
+      "name": "Skills Test Guidelines",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Inspecting Your Vehicle",
+          "sub_objectives": [
+            "Vehicle Seats",
+            "Vehicle Mirrors",
+            "Braking System",
+            "Lights",
+            "Windshield and Wipers",
+            "Tires",
+            "Steering System",
+            "Exhaust System",
+            "Engine",
+            "Horn"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Preparing for the Skills Exam",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vehicle Inspection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performance Guidelines",
+          "sub_objectives": [
+            "Vehicle Controls",
+            "Road Test",
+            "1-2-3 Skills Checklist"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",
@@ -106,70 +613,140 @@
   "practice_url": "https://quizforge.ai/tests/arkansas-drivers-license-knowledge-test-30wgxs",
   "editorial": {
     "meta_description": "Prepare for the Arkansas Driver's License Knowledge Test with official study materials covering 25 multiple-choice questions on traffic laws and safe driving.",
-    "overview": "The Arkansas Driver's License Knowledge Test is officially administered to evaluate an applicant's thorough understanding of state traffic laws, road signs, and safe operating procedures. It consists of 25 multiple-choice questions requiring an 80 percentage passing score and a $14 new driver's license fee during your official DMV office visit.",
+    "overview": "The Arkansas Driver's License Knowledge Test is officially administered to evaluate an applicant's thorough understanding of state traffic laws, road signs, and safe operating procedures. It consists of 25 multiple-choice questions requiring an 80 percent passing score; Arkansas charges a $5 written examination fee, added to the cost of your driver's license.",
     "who_should_take": "This knowledge test is intended for new residents and teenage or adult applicants seeking to obtain an instruction permit, learner's license, or driver's license in the state of Arkansas.",
     "skills_summary": [
-      "Traffic Laws and Regulations",
-      "Road Signs and Signals",
-      "Safe Driving Practices",
-      "Right-of-Way Rules",
-      "Speed Limits and Distances"
+      "Arkansas Law",
+      "Arkansas Rules and Regulations",
+      "General Driving",
+      "Safe Driving",
+      "See and Be Seen",
+      "Tractor Trailer Rigs",
+      "Sharing the Road with Bicycles and Motorcycles",
+      "Driving Fitness",
+      "Emergencies",
+      "Skills Test Guidelines"
     ],
-    "preparation_strategy": "Review the official driver license study guide with extreme care and diligence. Focus on reading all chapters covering rules of the road, road signs, traffic signals, and penalties to prepare effectively for the computer-based or paper test containing 25 questions with an 80 percentage passing score and a $14 fee.",
+    "preparation_strategy": "Review the official driver license study guide with extreme care and diligence. Focus on reading all chapters covering rules of the road, road signs, traffic signals, and penalties to prepare effectively for the computer-based or paper test containing 25 questions with an 80 percent passing score.",
     "domain_guidance": [
       {
-        "domain_id": "1",
-        "summary": "This domain covers fundamental Arkansas traffic laws, regulations, and legal requirements for operating motor vehicles safely on all public roads and highways throughout the state system according to official safety guidelines.",
+        "domain_id": "arkansas-law",
+        "summary": "This domain covers Arkansas statutes a driver is expected to know, including the seat belt law, the Child Passenger Protection Act, school bus law and rules, the Move Over Law, littering, protection from secondhand smoke, unattended children and pets, and approaching police vehicles with emergency lights on.",
         "study_focus": [
-          "Traffic statutes",
-          "Vehicle operation laws"
+          "Seat belt and Child Passenger Protection Act",
+          "Move Over and school bus laws",
+          "Littering and unattended children or pets"
         ],
         "source_ids": [
-          "dmv-ar-samples"
+          "dmv-ar-landing"
         ]
       },
       {
-        "domain_id": "2",
-        "summary": "This domain focuses on recognizing and understanding road signs, traffic control signals, and pavement markings encountered regularly on municipal streets and rural state highways during your everyday driving experiences across the local jurisdiction.",
+        "domain_id": "arkansas-rules-and-regulations",
+        "summary": "This domain covers Arkansas rules and regulations, from work zone safety and traffic control signals, signs, and pavement markings to the right-on-red rule, regulation and roadway warning signs, and the signs, gates, lights, and markings used at railroad crossings.",
         "study_focus": [
-          "Road signs",
-          "Traffic signals"
+          "Work zone safety",
+          "Traffic control signals, signs, and pavement markings",
+          "Railroad crossing signs and devices"
         ],
         "source_ids": [
-          "dmv-ar-samples"
+          "dmv-ar-landing"
         ]
       },
       {
-        "domain_id": "3",
-        "summary": "This domain explores safe driving practices and operational guidelines designed to help drivers maintain continuous vehicle control and successfully avoid various roadway hazards while navigating through different traffic densities and environments.",
+        "domain_id": "general-driving",
+        "summary": "This domain covers general driving rules, including lanes of traffic and the use of multiple lanes, crosswalks and stop lines, right-of-way rules, and parking guidance such as parking tips, no-parking zones, and restricted parking zones.",
         "study_focus": [
-          "Safe driving habits",
-          "Vehicle handling"
+          "Lane use and multiple lanes",
+          "Right of way and crosswalks",
+          "Parking zones and restrictions"
         ],
         "source_ids": [
-          "dmv-ar-samples"
+          "dmv-ar-landing"
         ]
       },
       {
-        "domain_id": "4",
-        "summary": "This domain outlines specific right-of-way rules governing interactions at intersections, multi-lane roundabouts, pedestrian crossings, and complex multi-lane roadways across the state to promote smooth traffic flow and prevent accidents.",
+        "domain_id": "safe-driving",
+        "summary": "This domain focuses on safe habits while operating a motor vehicle, covering acceleration, steering, monitoring speed and stopping, distracted driving and the distracted driving law, staying alert to what is ahead, behind, and at intersections, and changing lanes safely.",
         "study_focus": [
-          "Intersection right-of-way",
-          "Roundabout navigation"
+          "Vehicle operation and stopping",
+          "Distracted driving law",
+          "Scanning, blind spots, and lane changes"
         ],
         "source_ids": [
-          "dmv-ar-samples"
+          "dmv-ar-landing"
         ]
       },
       {
-        "domain_id": "5",
-        "summary": "This domain details statutory speed limits, safe following distances, and methods for adjusting vehicle speed to changing road conditions and adverse weather patterns to ensure maximum safety for everyone traveling on public roads.",
+        "domain_id": "see-and-be-seen",
+        "summary": "This domain explains how drivers see and are seen, covering external vehicle lights, high and low beam headlights, the warning horn, emergency flashers, signaling intentions, adjusting speed to road conditions and traffic flow, visibility and reaction, and the safety cushion.",
         "study_focus": [
-          "Speed limits",
-          "Following distance"
+          "Headlights, horn, and emergency flashers",
+          "Adjusting speed to conditions and traffic flow",
+          "Following distance and the safety cushion"
         ],
         "source_ids": [
-          "dmv-ar-samples"
+          "dmv-ar-landing"
+        ]
+      },
+      {
+        "domain_id": "tractor-trailer-rigs",
+        "summary": "This domain covers the handling limits of tractor trailer rigs, including their braking and turning characteristics, their reduced maneuverability, and the large blind areas known as the no-zone, so other drivers can anticipate how these vehicles move and stop.",
+        "study_focus": [
+          "Braking and turning characteristics",
+          "Avoiding the no-zone",
+          "Maneuverability limits"
+        ],
+        "source_ids": [
+          "dmv-ar-landing"
+        ]
+      },
+      {
+        "domain_id": "sharing-the-road-with-bicycles-and-motorcycles",
+        "summary": "This domain addresses sharing the road with bicycles and motorcycles, covering safety tips for motor vehicle drivers, residential areas as danger zones, bicycle lane positions and hand signals, signaling intentions, and giving motorcyclists respect and plenty of space.",
+        "study_focus": [
+          "Bicycle lane positions and hand signals",
+          "Residential danger zones",
+          "Following and passing motorcyclists"
+        ],
+        "source_ids": [
+          "dmv-ar-landing"
+        ]
+      },
+      {
+        "domain_id": "driving-fitness",
+        "summary": "This domain covers the fitness needed to drive, including vision and peripheral and night vision, hearing, fatigue, health conditions such as epilepsy, diabetes, and heart conditions, and drinking and driving, including impairment, metabolism, other drugs, and Arkansas donor information.",
+        "study_focus": [
+          "Vision and hearing",
+          "Fatigue and health conditions",
+          "Alcohol impairment and the law"
+        ],
+        "source_ids": [
+          "dmv-ar-landing"
+        ]
+      },
+      {
+        "domain_id": "emergencies",
+        "summary": "This domain prepares drivers for emergencies, covering brake failure, blowouts, engine and headlight failure, a faulty accelerator, avoiding collisions by stopping, turning, or accelerating, recovering from skids, and what to do at a traffic crash.",
+        "study_focus": [
+          "Brake, tire, and engine failures",
+          "Avoiding collisions and skids",
+          "Traffic crashes and assisting the injured"
+        ],
+        "source_ids": [
+          "dmv-ar-landing"
+        ]
+      },
+      {
+        "domain_id": "skills-test-guidelines",
+        "summary": "This domain covers the skills test, including inspection of seats, mirrors, brakes, lights, windshield and wipers, tires, steering, exhaust, engine, and horn, along with preparation for the exam, vehicle inspection, vehicle controls, the road test, and the skills checklist.",
+        "study_focus": [
+          "Pre-test vehicle inspection",
+          "Preparation and vehicle controls",
+          "Road test performance checklist"
+        ],
+        "source_ids": [
+          "dmv-ar-landing"
         ]
       }
     ],
@@ -185,11 +762,11 @@
       },
       {
         "question_title": "How long is the certification valid?",
-        "answer_text": "The certification validity lasts for a duration of 4 years, and formal renewal is required by the state of Arkansas upon reaching the expiration date of your current credential."
+        "answer_text": "How long an Arkansas license stays valid depends on the license class and the holder's age, so check the state's current license term and fee tables; renewal is required when your license expires."
       },
       {
         "question_title": "What is the exam price?",
-        "answer_text": "The examination involves a standard $14 new driver's license fee along with any other applicable administrative charges required by state motor vehicle regulations during the application process."
+        "answer_text": "Arkansas charges a $5 fee for each written examination, added to the cost of your driver's license and collected by the Department of Finance and Administration; it is separate from the license charge itself."
       }
     ],
     "methodology": {
