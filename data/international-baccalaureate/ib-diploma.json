@@ -9,8 +9,16 @@
   "passing_score": 24,
   "passing_score_scale": null,
   "total_questions": null,
-  "question_types": [],
-  "exam_format": "Mix of external examinations, internal assessments, and projects; varies by programme and subject",
+  "question_types": [
+    "essays",
+    "structured problems",
+    "short-response questions",
+    "data-response questions",
+    "text-response questions",
+    "case-study questions",
+    "multiple-choice questions"
+  ],
+  "exam_format": "The IB uses both external and internal assessment in the DP.",
   "duration_minutes": null,
   "exam_price_usd": 171.0,
   "exam_price_notes": "~$171 USD per exam session (varies by region/school). Most costs are paid by the school. Individual subject exam retakes are ~$119.",
@@ -25,13 +33,14 @@
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "The Diploma Programme (DP) is open to any student aged 16 to 19, at schools that have been authorized to implement the programme.",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Enrollment in an IB World School; completion of 2-year DP coursework",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "Students choose subjects from the following subject groups: studies in language and literature; language acquisition; individuals and societies; sciences; mathematics; and the arts.",
+      "is_required": true,
+      "source_url": "https://www.ibo.org/programmes/diploma-programme/curriculum/"
     }
   ],
   "retake_policy": null,
@@ -73,7 +82,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
   "official_study_resources": [],
   "aliases": [
     "ib",

@@ -3,7 +3,7 @@
   "exam_name": "Certified Machine Learning Associate (CMLA)",
   "exam_code": "AI3020",
   "certifying_body": "IABAC",
-  "certification_name": null,
+  "certification_name": "Certified Machine Learning Associate",
   "version": null,
   "source_url": "https://iabac.org/artificial-intelligence-certification/certified-machine-learning-associate",
   "passing_score": null,
@@ -16,7 +16,7 @@
   "exam_format": "Training + exam or direct exam; some tracks emphasize hands-on projects and portfolios",
   "duration_minutes": null,
   "exam_price_usd": 190.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "150/- (Including all taxes)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -36,7 +36,7 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "The Certified Machine Learning Associate certification is typically designed for individuals who have a foundational understanding of machine learning concepts and techniques and want to validate their knowledge and skills in the field.",
   "recommended_experience": null,
   "prerequisites": [],
   "retake_policy": {
@@ -47,28 +47,305 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "ML Problem Framing and Data Understanding",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Introduction to Machine Learning",
+      "objectives": [
+        {
+          "id": "",
+          "title": "What is machine learning and its applications?",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Types of machine learning: supervised, unsupervised, and reinforcement learning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Steps in a machine learning project lifecycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Introduction to Python and relevant libraries for machine learning (e.g., NumPy, Pandas)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Core Algorithms: Regression, Classification, Clustering, Dimensionality Reduction",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Data Preprocessing",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Handling missing values in data",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data cleaning and outlier detection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Feature scaling and normalization techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Encoding categorical variables",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Model Training, Validation, and Selection",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Supervised Learning: Regression",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to regression analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear regression and its variants",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Polynomial regression",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluation metrics for regression models (e.g., mean squared error, R-squared)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Feature Engineering, Pipelines, and Deployment Basics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Supervised Learning: Classification",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to classification problems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Logistic regression",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Decision trees and random forests",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Support Vector Machines (SVM)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluation metrics for classification models (e.g., accuracy, precision, recall, F1-score)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Unsupervised Learning: Clustering",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to clustering algorithms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "K-means clustering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hierarchical clustering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Density-based clustering (e.g., DBSCAN)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluation metrics for clustering algorithms",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Unsupervised Learning: Dimensionality Reduction",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Principal Component Analysis (PCA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Singular Value Decomposition (SVD)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "t-SNE (t-Distributed Stochastic Neighbor Embedding)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Applications of dimensionality reduction in machine learning",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Ensemble Learning",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Bagging and random forests",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Boosting algorithms (e.g., AdaBoost, Gradient Boosting)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stacking and voting classifiers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Introduction to XGBoost and LightGBM",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Deep Learning",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to artificial neural networks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Feedforward neural networks and backpropagation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Convolutional Neural Networks (CNN) for image classification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recurrent Neural Networks (RNN) for sequence data",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Introduction to deep learning frameworks (e.g., TensorFlow, Keras)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Model Selection and Evaluation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Overfitting and underfitting in machine learning models",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cross-validation techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hyperparameter tuning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Model evaluation and selection strategies",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Introduction to Natural Language Processing",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basics of text preprocessing and tokenization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Text classification using Naive Bayes and SVM",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sentiment analysis and text generation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Word embeddings and Word2Vec",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Introduction to Recommendation Systems",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Collaborative filtering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Content-based filtering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluation metrics for recommendation systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Introduction to matrix factorization methods",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://iabac.org/resource/images/certifications/syllabus/EN_CMLA_Syllabus_V1.0.pdf",

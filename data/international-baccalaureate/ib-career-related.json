@@ -3,14 +3,16 @@
   "exam_name": "IB Career-related Programme (IBCP)",
   "exam_code": "IBCP",
   "certifying_body": "International Baccalaureate",
-  "certification_name": null,
+  "certification_name": "International Baccalaureate Career-related Programme Certificate",
   "version": null,
-  "source_url": "https://www.ibo.org/programmes/career-related-programme/",
+  "source_url": "https://www.ibo.org/programmes/career-related-programme/curriculum/",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
-  "question_types": [],
-  "exam_format": "Mix of external examinations, internal assessments, and projects; varies by programme and subject",
+  "question_types": [
+    "written examinations"
+  ],
+  "exam_format": "assessed both internally by the school and externally by the IB",
   "duration_minutes": null,
   "exam_price_usd": 171.0,
   "exam_price_notes": "~$171 USD per exam session for DP subjects taken as part of CP.",
@@ -19,7 +21,7 @@
   "testing_centers": [],
   "online_proctoring_available": null,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "The reflective project is assessed and graded by the IB. They are graded from A to E, with A being the highest.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -29,33 +31,31 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Enrollment in an IB World School offering the CP",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "Students complete at least two DP courses in any of that programme's subject groups.",
+      "is_required": true,
+      "source_url": "https://www.ibo.org/programmes/career-related-programme/curriculum/"
     }
   ],
   "retake_policy": null,
   "domains": [
     {
-      "id": "1",
-      "name": "DP Courses (minimum 2)",
-      "weight_percent": 40.0,
+      "id": "",
+      "name": "courses from the IB’s Diploma Programme (DP)",
       "objectives": []
     },
     {
-      "id": "2",
-      "name": "Career-related Study",
-      "weight_percent": 30.0,
+      "id": "",
+      "name": "the CP core",
       "objectives": []
     },
     {
-      "id": "3",
-      "name": "Core (Reflective Project, Language Dev, Service Learning, PPS)",
-      "weight_percent": 30.0,
+      "id": "",
+      "name": "career-related studies",
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.ibo.org/programmes/career-related-programme/curriculum/",
   "official_study_resources": [],
   "aliases": [
     "ib career programme",

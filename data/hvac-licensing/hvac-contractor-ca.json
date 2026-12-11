@@ -3,94 +3,155 @@
   "exam_name": "California C-20 HVAC Contractor License Exam",
   "exam_code": "C-20",
   "certifying_body": "HVAC Licensing",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.cslb.ca.gov/",
+  "certification_name": "C-20 - Warm-Air Heating, Ventilating and Air-Conditioning Contractor",
+  "version": "FOR EXAMINATIONS SCHEDULED ON OR AFTER APRIL 1, 2026",
+  "source_url": "https://www.cslb.ca.gov/Resources/StudyGuides/C20StudyGuide.pdf",
   "passing_score": null,
   "passing_score_scale": "Percentage (70% passing for most exams)",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": null,
+  "exam_format": "taken on a computer",
   "duration_minutes": null,
   "exam_price_usd": 450.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "Each exam is a separate fee and can be scheduled on the same day or at different times, depending on your preference.",
   "voucher_url": null,
-  "exam_registration_url": null,
-  "testing_centers": [],
+  "exam_registration_url": "https://test-takers.psiexams.com/cacon",
+  "testing_centers": [
+    {
+      "provider": "PSI Exams",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "You must provide one of the following valid, non-expired, forms of government-issued identification before you may sit for the exam:",
+  "exam_rules": "This is a closed-book examination. No reference materials may be used during the examination.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": null,
+  "renewal_options": "Licenses may be renewed for two years at a time if renewed on active status, or for four years if renewed on inactive status.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": null,
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "the qualifying individual must have had, within the last 10 years, at least four (4) years of experience in the classification for which they are applying",
+      "is_required": true,
+      "source_url": "https://www.cslb.ca.gov/Resources/FormsAndApplications/ApplicationForOriginalContractorsLicense.pdf"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 21,
+    "notes": "During that time, you may take the examinations(s) as many times as needed within retesting guidelines."
+  },
   "domains": [
     {
-      "id": "1",
-      "name": "Refrigeration Fundamentals and Cycle Theory",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Planning and Estimating",
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "HVAC system design and evaluation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Load and psychrometric calculations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Duct system design and layout",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Job cost estimation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Electrical Theory and Controls",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fabrication, Installation, and Startup",
+      "weight_percent": 38.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Duct system fabrication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Equipment installation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrical and mechanical components",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plumbing and refrigeration components",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Air distribution and duct systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "HVAC system startup",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Heating Systems (gas, oil, electric, heat pumps)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Troubleshooting, Repair, and Maintenance",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "HVAC system diagnostic tests and evaluation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "HVAC system maintenance and repair",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Air Conditioning and Cooling",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Air Distribution and Ventilation",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "EPA 608 Refrigerant Handling",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Load Calculations and System Sizing",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Troubleshooting and Diagnostics",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "9",
-      "name": "Safety and OSHA",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "10",
-      "name": "Business and Law (for contractor exams)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Safety",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Personal protective equipment (PPE)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Job site safety requirements (Cal/OSHA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Handling hazardous materials",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.cslb.ca.gov/Resources/StudyGuides/C20StudyGuide.pdf",
