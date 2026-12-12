@@ -27,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name must match registration. Some states require proof of school enrollment or graduation hours.",
-  "exam_rules": "No personal items, notes, or electronic devices permitted during written exam. Practical exams require candidate-supplied kit; allowed tools and mannequin specifications vary by state. Written exam is computer-based at authorized test site.",
+  "id_requirements": "Picture ID is required for re-entry into the examination.",
+  "exam_rules": "Do not leave the examination area without permission. Permission must be obtained to leave the examination area for any reason, including restroom usage or at the completion of the examination.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Cosmetology licenses are issued by state boards after passing NIC (or equivalent) exams. License renewal periods and continuing education requirements vary by state; typically 2-year renewal cycles with CEU requirements. Candidates must contact their state board for renewal details.",
@@ -39,7 +39,14 @@
   ],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Candidates are required to bring a supply kit for their own use.",
+      "is_required": true,
+      "source_url": "https://nictesting.org/wp-content/uploads/formidable/3/NIC_Nail_Technology_Practical_CIB-_ENG_Eff.-6.2020.f4-2.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,

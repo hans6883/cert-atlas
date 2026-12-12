@@ -4,16 +4,16 @@
   "exam_code": "NPTE",
   "certifying_body": "FSBPT",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.fsbpt.org/",
+  "version": "NPTE-PT Test Content Outline, effective January 2024",
+  "source_url": "https://www.fsbpt.org/Portals/0/documents/free-resources/2024-PT-Test-Content-Outline-with-rubrics_1_1_20230825.pdf",
   "passing_score": 600,
-  "passing_score_scale": "Scaled score 200–800; passing score is 600 for both NPTE-PT and NPTE-PTA",
-  "total_questions": 250,
+  "passing_score_scale": "scaled score of 600",
+  "total_questions": 225,
   "question_types": [
-    "Multiple Choice (4 options)",
-    "Scenario-based questions"
+    "multiple-choice",
+    "scenario-based"
   ],
-  "exam_format": "Computer-based linear exam at Prometric testing centers; offered quarterly",
+  "exam_format": "computer-based",
   "duration_minutes": 300,
   "exam_price_usd": 485.0,
   "exam_price_notes": null,
@@ -27,64 +27,485 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name must match exam registration exactly. Secondary ID may be required.",
-  "exam_rules": "No personal items, notes, phones, or reference materials permitted in testing room. Must obtain state board Authorization to Test (ATT) before scheduling. Scores valid for use with licensing authorities; individual state boards set score acceptance windows. Unscored pretest items are distributed throughout the exam and not identified to candidates.",
+  "id_requirements": "All candidates are required to present two forms of qualifying identification to be granted admission to the testing room. The documents must both exactly match the first and last name(s) in your ATT letter.",
+  "exam_rules": "FSBPT has a zero-tolerance policy regarding cell phone usage during the NPTE. Candidates are not allowed to access their cell phone at any point during the exam, even on breaks.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "NPTE is a licensure examination, not a renewable certification. State PT licenses must be renewed separately according to individual state requirements. Most states require continuing education for license renewal.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "entry-level physical therapist practitioners",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Graduate of a CAPTE-accredited physical therapy program (DPT); state board application required",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "You must have a degree appropriate for the exam level from a CAPTE-accredited institution or have an education that has been determined to be substantially equivalent by a recognized credentialing agency.",
+      "is_required": true,
+      "source_url": "https://www.fsbpt.org/Portals/0/documents/free-resources/NPTE_Candidate_Handbook.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "You must be at least eighteen years old.",
+      "is_required": true,
+      "source_url": "https://www.fsbpt.org/Portals/0/documents/free-resources/NPTE_Candidate_Handbook.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "You must be approved by the licensing authority, or their authorized designee, in the jurisdiction where you intend to be licensed.",
+      "is_required": true,
+      "source_url": "https://www.fsbpt.org/Portals/0/documents/free-resources/NPTE_Candidate_Handbook.pdf"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 60,
-    "max_attempts_per_year": null,
+    "waiting_period_days": 15,
+    "max_attempts_per_year": 3,
     "max_attempts_total": 6,
-    "notes": "60-day waiting period between attempts. Maximum of 6 total attempts (state board rules may vary; some states impose stricter limits). Candidates must reapply to their state board for Authorization to Test for each attempt. After exhausting attempts, candidates may petition their state board for additional attempts."
+    "notes": "You cannot test if you previously took the exam twice and received two scores below 400."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Musculoskeletal",
-      "weight_percent": 24.0,
-      "objectives": []
+      "id": "",
+      "name": "Cardiovascular & Pulmonary Systems",
+      "question_count_min": 22,
+      "question_count_max": 27,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical Therapy Examination",
+          "sub_objectives": [
+            "Cardiovascular & pulmonary systems tests/measures, including outcome measures, and their applications according to current best evidence",
+            "Anatomy and physiology of the cardiovascular & pulmonary systems as related to tests/measures",
+            "Movement analysis as related to the cardiovascular & pulmonary systems (e.g., rib cage excursion, breathing pattern)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Cardiovascular & pulmonary systems diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the cardiovascular & pulmonary systems (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat the cardiovascular & pulmonary system on physical therapy management",
+            "Differential diagnoses related to diseases/conditions of the cardiovascular & pulmonary systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Cardiovascular & pulmonary systems physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence",
+            "Anatomy and physiology of the cardiovascular & pulmonary systems as related to physical therapy interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the cardiovascular & pulmonary systems from physical therapy interventions",
+            "Adverse effects or complications on the cardiovascular & pulmonary systems from physical therapy interventions used on other systems"
+          ]
+        }
+      ],
+      "weight_percent": 13.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Neuromuscular and Nervous System",
-      "weight_percent": 21.0,
-      "objectives": []
+      "id": "",
+      "name": "Musculoskeletal System",
+      "question_count_min": 44,
+      "question_count_max": 54,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical Therapy Examination",
+          "sub_objectives": [
+            "Musculoskeletal system tests/measures, including outcome measures, and their applications according to current best evidence",
+            "Anatomy and physiology of the musculoskeletal system as related to tests/measures",
+            "Movement analysis as related to the musculoskeletal system",
+            "Joint biomechanics and their applications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Musculoskeletal system diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the musculoskeletal system (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat the musculoskeletal system on physical therapy management",
+            "Differential diagnoses related to diseases/conditions of the musculoskeletal system",
+            "The impact of regenerative medicine (e.g., platelet rich plasma, stem cells) on physical therapy prognosis and interventions related to musculoskeletal diseases/conditions",
+            "Connective tissue diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Differential diagnoses related to diseases/conditions of the connective tissue"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Musculoskeletal system physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence",
+            "Anatomy and physiology of the musculoskeletal system as related to physical therapy interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the musculoskeletal system from physical therapy interventions",
+            "Adverse effects or complications on the musculoskeletal system from physical therapy interventions used on other systems"
+          ]
+        }
+      ],
+      "weight_percent": 27.4,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Cardiovascular and Pulmonary",
-      "weight_percent": 17.0,
-      "objectives": []
+      "id": "",
+      "name": "Neuromuscular & Nervous Systems",
+      "question_count_min": 39,
+      "question_count_max": 48,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical Therapy Examination",
+          "sub_objectives": [
+            "Neuromuscular & nervous systems tests/measures, including outcome measures, and their applications according to current best evidence",
+            "Anatomy and physiology of the neuromuscular & nervous systems as related to tests/measures",
+            "Movement analysis as related to the neuromuscular & nervous systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Neuromuscular & nervous systems (CNS, PNS, ANS) diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the neuromuscular & nervous systems (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat the neuromuscular and nervous systems on physical therapy management",
+            "Differential diagnoses related to diseases/conditions of the neuromuscular & nervous systems (CNS, PNS, ANS)",
+            "The impact of regenerative medicine (e.g., platelet rich plasma, stem cells) on physical therapy prognosis and interventions related to the neuromuscular and nervous systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Neuromuscular & nervous systems physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence",
+            "Anatomy and physiology of the neuromuscular & nervous systems as related to physical therapy interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the neuromuscular & nervous systems from physical therapy interventions",
+            "Adverse effects or complications on the neuromuscular & nervous systems from physical therapy interventions used on other systems",
+            "Motor control as related to neuromuscular & nervous systems physical therapy interventions",
+            "Motor learning as related to neuromuscular & nervous systems physical therapy interventions"
+          ]
+        }
+      ],
+      "weight_percent": 24.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Non-Systems (safety, equipment, professional development)",
-      "weight_percent": 17.0,
-      "objectives": []
+      "id": "",
+      "name": "Integumentary System",
+      "question_count_min": 8,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical Therapy Examination",
+          "sub_objectives": [
+            "Integumentary system tests/measures, including outcome measures, and their applications according to current best evidence",
+            "Anatomy and physiology of the integumentary system as related to tests/measures",
+            "Movement analysis as related to the integumentary system (e.g., friction, shear, pressure, and scar mobility)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Integumentary system diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the integumentary system (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat the integumentary system on physical therapy management",
+            "Differential diagnoses related to diseases/conditions of the integumentary system"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Integumentary system physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence",
+            "Anatomy and physiology of the integumentary system as related to physical therapy interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the integumentary system from physical therapy and medical/surgical interventions",
+            "Adverse effects or complications on the integumentary system from physical therapy interventions used on other systems"
+          ]
+        }
+      ],
+      "weight_percent": 5.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Integumentary (skin/wound)",
-      "weight_percent": 7.0,
-      "objectives": []
+      "id": "",
+      "name": "Metabolic & Endocrine Systems",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Metabolic & endocrine systems diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the metabolic & endocrine systems (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat the metabolic and endocrine systems on physical therapy management",
+            "Differential diagnoses related to diseases/conditions of the metabolic & endocrine systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Metabolic & endocrine systems physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence",
+            "Anatomy and physiology of the metabolic & endocrine systems as related to physical therapy interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the metabolic & endocrine systems from physical therapy interventions",
+            "Adverse effects or complications on the metabolic & endocrine systems from physical therapy interventions used on other systems"
+          ]
+        }
+      ],
+      "weight_percent": 2.8,
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
-      "name": "Other Systems",
-      "weight_percent": 14.0,
-      "objectives": []
+      "id": "",
+      "name": "Gastrointestinal System",
+      "question_count_min": 3,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical Therapy Examination",
+          "sub_objectives": [
+            "Gastrointestinal system tests/measures, including outcome measures, and their applications according to current best evidence (e.g., bowel dysfunction impact questionnaires, Murphy test, Rovsing test, McBurney point sign)",
+            "Anatomy and physiology of the gastrointestinal system as related to tests/measures",
+            "Movement analysis as related to the gastrointestinal system (e.g., effects of muscular tension or trigger points, positioning for bowel movement)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Gastrointestinal system diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the gastrointestinal system (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat the gastrointestinal system on physical therapy management",
+            "Differential diagnoses related to diseases/conditions of the gastrointestinal system"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Gastrointestinal system physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence (e.g., positioning for reflux prevention, bowel programs)",
+            "Anatomy and physiology of the gastrointestinal system as related to physical therapy interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the gastrointestinal system from physical therapy interventions",
+            "Adverse effects or complications on the gastrointestinal system from physical therapy interventions used on other systems"
+          ]
+        }
+      ],
+      "weight_percent": 2.5,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Genitourinary System",
+      "question_count_min": 2,
+      "question_count_max": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical Therapy Examination",
+          "sub_objectives": [
+            "Genitourinary system tests/measures, including outcome measures, and their applications according to current best evidence",
+            "Anatomy and physiology of the genitourinary system as related to tests/measures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Genitourinary system diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the genitourinary system (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat the genitourinary system on physical therapy management",
+            "Differential diagnoses related to diseases/conditions of the genitourinary system"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Genitourinary system physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence (e.g., bladder programs, biofeedback, pelvic floor retraining)",
+            "Anatomy and physiology of the genitourinary system as related to physical therapy interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the genitourinary system from physical therapy interventions",
+            "Adverse effects or complications on the genitourinary system from physical therapy interventions used on other systems"
+          ]
+        }
+      ],
+      "weight_percent": 2.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Lymphatic System",
+      "question_count_min": 4,
+      "question_count_max": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical Therapy Examination",
+          "sub_objectives": [
+            "Lymphatic system tests/measures, including outcome measures, and their applications according to current best evidence",
+            "Anatomy and physiology of the lymphatic system as related to tests/measures",
+            "Movement analysis as related to the lymphatic system (e.g., compensatory movement, extremity range of motion)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Lymphatic system diseases/conditions and their pathophysiology to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of the lymphatic system (e.g., diagnostic imaging, laboratory test values, other medical tests, surgical procedures)",
+            "Differential diagnoses related to diseases/conditions of the lymphatic system"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventions",
+          "sub_objectives": [
+            "Lymphatic system physical therapy interventions and their applications for rehabilitation, health promotion, and performance according to current best evidence",
+            "Anatomy and physiology of the lymphatic system as related to interventions, daily activities, and environmental factors",
+            "Adverse effects or complications on the lymphatic system from physical therapy interventions",
+            "Adverse effects or complications on the lymphatic system from physical therapy interventions used on other systems"
+          ]
+        }
+      ],
+      "weight_percent": 3.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "System Interactions",
+      "question_count_min": 8,
+      "question_count_max": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Foundations for Evaluation, Differential Diagnosis, & Prognosis",
+          "sub_objectives": [
+            "Diseases/conditions where the primary impact is on more than one system (e.g., cancer, multitrauma, sarcoidosis, autoimmune disorders, pregnancy) to establish and carry out a plan of care, including prognosis",
+            "Nonpharmacological medical management of multiple systems (e.g., diagnostic imaging, other medical tests, surgical procedures)",
+            "The impact of pharmacology used to treat multiple systems, including polypharmacy, on physical therapy management",
+            "Differential diagnoses related to diseases/conditions where the primary impact is on more than one system",
+            "Impact of comorbidities/coexisting conditions on patient/client management (e.g., diabetes and hypertension; obesity and arthritis; dementia and hip fracture)",
+            "Psychological and psychiatric conditions that impact patient/client management (e.g., grief, depression, schizophrenia)",
+            "Dimensions of pain (acute or persistent) that impact patient/client management (e.g., psychological, social, physiological, neurological, mechanical)"
+          ]
+        }
+      ],
+      "weight_percent": 5.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Equipment, Devices, & Technologies",
+      "question_count_min": 5,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Equipment, Devices, & Technologies",
+          "sub_objectives": [
+            "Applications and adjustments, indications, contraindications, and precautions of assistive and adaptive devices/technologies (e.g., walkers, wheelchairs, adaptive seating systems and positioning devices, mechanical lifts)",
+            "Applications and adjustments, indications, contraindications, and precautions of prosthetic devices/technologies (e.g., lower-extremity and upper-extremity prostheses, microprocessor-controlled prosthetic devices)",
+            "Applications and adjustments, indications, contraindications, and precautions of protective, supportive, and orthotic devices/technologies (e.g., braces, helmets, taping, compression garments, serial casts, shoe inserts, splints)"
+          ]
+        }
+      ],
+      "weight_percent": 3.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Therapeutic Modalities",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Therapeutic Modalities",
+          "sub_objectives": [
+            "Applications, indications, contraindications, and precautions of thermal modalities",
+            "Applications, indications, contraindications, and precautions of iontophoresis",
+            "Applications, indications, contraindications, and precautions of electrotherapy modalities, excluding iontophoresis (e.g., neuromuscular electrical stimulation (NMES), transcutaneous electrical nerve stimulation (TENS), functional electrical stimulation (FES), interferential therapy, high-voltage pulsed current)",
+            "Applications, indications, contraindications, and precautions of ultrasound modalities, excluding phonophoresis",
+            "Applications, indications, contraindications, and precautions of mechanical modalities (e.g., mechanical motion devices, traction devices)",
+            "Applications, indications, contraindications, and precautions of biofeedback",
+            "Applications, indications, contraindications, and precautions of intermittent compression"
+          ]
+        }
+      ],
+      "weight_percent": 2.8,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Safety & Protection",
+      "question_count_min": 5,
+      "question_count_max": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Safety & Protection",
+          "sub_objectives": [
+            "Factors influencing safety and injury prevention (e.g., safe patient handling, fall prevention, equipment maintenance, environmental safety)",
+            "Function, implications, and related precautions of lines, tubes, catheters, monitoring devices, and mechanical ventilators/oxygen delivery devices",
+            "Emergency preparedness (e.g., CPR, first aid, disaster response)",
+            "Infection control procedures (e.g., standard/universal precautions, isolation techniques, sterile technique)",
+            "Signs/symptoms of physical, sexual, and psychological abuse and neglect"
+          ]
+        }
+      ],
+      "weight_percent": 3.4,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Professional Responsibilities",
+      "question_count_min": 4,
+      "question_count_max": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Professional Responsibilities",
+          "sub_objectives": [
+            "Standards of documentation",
+            "Patient/client rights (e.g., ADA, IDEA, HIPAA, patient bill of rights)",
+            "Human resource legal issues (e.g., OSHA, sexual harassment)",
+            "Roles and responsibilities of the physical therapist, physical therapist assistant, other health-care professionals, and support staff",
+            "Standards of professional ethics",
+            "Standards of billing, coding, and reimbursement",
+            "Obligations for reporting illegal, unethical, or unprofessional behaviors (e.g., fraud, abuse, neglect)",
+            "State and federal laws, rules, regulations, and industry standards set by state and accrediting bodies (e.g., state licensing entities, Joint Commission, CARF, CMS)",
+            "Risk management and quality assurance (e.g., policies and procedures, incident reports, peer chart review)",
+            "Cultural factors and/or characteristics that affect patient/client management (e.g., language differences, disability, ethnicity, customs, demographics, religion)",
+            "Socioeconomic factors that affect patient/client management",
+            "Applications and utilization of health information technology (e.g., electronic medical records)",
+            "The provision and utilization of telehealth (i.e., the use of telecommunication technologies to provide health care information and services)"
+          ]
+        }
+      ],
+      "weight_percent": 2.5,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Research & Evidence-Based Practice",
+      "question_count_min": 3,
+      "question_count_max": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Research & Evidence-Based Practice",
+          "sub_objectives": [
+            "Research methodology and interpretation (e.g., qualitative, quantitative, levels of evidence)",
+            "Data collection techniques (e.g., surveys, direct observation)",
+            "Measurement science (e.g., reliability, validity)",
+            "Techniques for accessing evidence (e.g., peer-reviewed publications, scientific proceedings, guidelines, clinical prediction rules)",
+            "Statistics (e.g., t-test, chi-square, correlation coefficient, ANOVA, likelihood ratio, effect size, confidence interval)"
+          ]
+        }
+      ],
+      "weight_percent": 2.2,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.fsbpt.org/Portals/0/documents/free-resources/2024-PT-Test-Content-Outline-Bullets.pdf",

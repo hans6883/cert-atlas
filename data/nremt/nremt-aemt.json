@@ -3,21 +3,27 @@
   "exam_name": "NREMT Advanced EMT (AEMT)",
   "exam_code": "AEMT",
   "certifying_body": "NREMT",
-  "certification_name": "Advanced Emergency Medical Technician (AEMT)",
+  "certification_name": "National AEMT Certification",
   "version": null,
   "source_url": "https://www.nremt.org/rwd/public/document/aemt",
-  "passing_score": null,
-  "passing_score_scale": "Competency-based (pass/fail via CAT algorithm)",
+  "passing_score": 950,
+  "passing_score_scale": "scale from 100-1500",
   "total_questions": 135,
   "question_types": [
-    "Multiple Choice"
+    "Multiple Choice",
+    "Multiple Response",
+    "Build List",
+    "Drag-and-Drop",
+    "Options Box",
+    "Graphical",
+    "Scenario-Based"
   ],
-  "exam_format": "Adaptive/CAT (EMT and Paramedic); Linear (AEMT and EMR)",
-  "duration_minutes": 150,
+  "exam_format": "fixed-length linear computer-based test (CBT)",
+  "duration_minutes": 180,
   "exam_price_usd": 80.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$159 (previously $144)",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://home.pearsonvue.com/nremt",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -26,27 +32,40 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Closed book; no reference materials permitted. Computer-adaptive testing (CAT) for EMT and Paramedic levels — exam ends when the algorithm has determined competency or non-competency. Cognitive (written) exam only; does not include psychomotor skills assessment. Calculator not permitted.",
+  "id_requirements": "Before scheduling your examination, confirm that the name on your ATT matches your unexpired, government-issued ID. This ensures a smooth check-in process on examination day.",
+  "exam_rules": "Candidates select their answer and can change it prior to advancing to the next item. Candidates must provide an answer to each item. After the answer is submitted, candidates are unable to return to the item to modify their answer.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "All NREMT certifications are valid for 2 years. Renewal requires 24 hours of continuing education (CE) or completion of a refresher course. CE must be submitted through the NREMT online portal. Paramedics must include specific topic hours as defined by NREMT requirements.",
+  "renewal_options": "Recertification can be accomplished by either taking the certification examination or by completing continuing education.",
   "continuing_education_units": 24,
   "available_languages": [],
-  "target_audience": "Advanced Emergency Medical Technicians (AEMTs)",
+  "target_audience": "candidates currently enrolled in or recently graduated from an educational program",
   "recommended_experience": "EMT or equivalent experience",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Current NREMT EMT certification required",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "Current National Registry certification or state license at the EMT level, or higher",
+      "is_required": true,
+      "source_url": "https://www.nremt.org/Document/AEMT-Full-Education-Program"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Successful completion of a state-approved Advanced Emergency Medical Technician (AEMT) course that includes Student Minimum Competencies (SMC) or COAEMSP Recommended Student Minimum Competency Matrix, or completion of a higher-level state-approved EMS course that meets or exceeds the National Emergency Medical Services Education Standards for the Advanced Emergency Medical Technician.",
+      "is_required": true,
+      "source_url": "https://www.nremt.org/Document/AEMT-Full-Education-Program"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Candidates must have completed the course within the past two (2) years, and the course Program Director must verify successful course completion on the National Registry website.",
+      "is_required": true,
+      "source_url": "https://www.nremt.org/Document/AEMT-Full-Education-Program"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 15,
     "max_attempts_per_year": null,
     "max_attempts_total": 6,
-    "notes": "15-day waiting period between failed attempts. Maximum 6 lifetime attempts per certification level. After 6 failed attempts, candidates must complete an additional refresher course before being eligible to retest. Each retake requires a new registration fee."
+    "notes": "You have six chances to pass the examination. If you fail three times, we require you to complete remedial education. When completing your fourth attempt application, you will upload the education to the application."
   },
   "domains": [
     {

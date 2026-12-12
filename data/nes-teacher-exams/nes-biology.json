@@ -4,17 +4,16 @@
   "exam_code": "305",
   "certifying_body": "NES Teacher Exams",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.pearsonassessments.com/teacher-candidates/support/national-evaluation-series.html",
+  "version": "NES Profile: Biology (305)",
+  "source_url": "https://www.west.nesinc.com/Content/Docs/NES_Profile_305.pdf",
   "passing_score": null,
   "passing_score_scale": null,
-  "total_questions": null,
+  "total_questions": 150,
   "question_types": [
-    "Multiple Choice",
-    "Constructed Response (selected tests)"
+    "Multiple-choice questions"
   ],
-  "exam_format": "Computer-based. Combination of selected-response and, for some, constructed-response items. Domain-level feedback provided.",
-  "duration_minutes": 150,
+  "exam_format": "Multiple-choice questions",
+  "duration_minutes": 180,
   "exam_price_usd": 85.0,
   "exam_price_notes": null,
   "voucher_url": null,
@@ -27,8 +26,8 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID. Name must match registration exactly.",
-  "exam_rules": "Closed book. No personal calculators or notes unless specified. Follow Pearson testing policies.",
+  "id_requirements": "You must bring to the test center one piece of current, government-issued identification printed in English, in the name in which you registered, bearing your photograph and signature.",
+  "exam_rules": "A scientific calculator will be provided with your test. You may not use your own scientific calculator or calculator manual.",
   "certification_validity_years": 5,
   "renewal_required": false,
   "renewal_options": "Scores typically valid for 5-10 years depending on the state. No renewal of the exam itself; recertification follows state rules for teaching licenses.",
@@ -47,34 +46,181 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Molecular and Cellular Biology",
+      "id": "",
+      "name": "Nature of Science",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand principles and procedures of scientific inquiry.",
+          "sub_objectives": [
+            "Demonstrate knowledge of the principles and procedures for designing and carrying out various types of scientific investigations.",
+            "Analyze methods and criteria for collecting, organizing, analyzing, interpreting, and presenting scientific data.",
+            "Recognize the evidential basis of scientific claims.",
+            "Apply basic mathematical procedures and scientific notation in communicating data and addressing questions in biology.",
+            "Demonstrate knowledge of safety procedures and hazards associated with biological investigations and the materials, equipment, technology, and disposal methods used in biology."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the history and nature of science.",
+          "sub_objectives": [
+            "Demonstrate knowledge of the historical development of major scientific ideas.",
+            "Identify unifying scientific theories, models, and concepts in biology, Earth and space science, chemistry, and physics.",
+            "Identify unifying themes, principles, and relationships that connect the different branches of science, including biology, Earth and space science, chemistry, and physics.",
+            "Demonstrate knowledge of the nature of science and its characteristics as a system of inquiry."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the relationships between biology, engineering, technology, mathematics, and society.",
+          "sub_objectives": [
+            "Analyze the interrelationships between biology, engineering, technology, mathematics, and society.",
+            "Critically evaluate scientific research and the coverage of science in the media.",
+            "Analyze social, economic, and ethical issues associated with technological and scientific developments."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
+      "id": "",
+      "name": "Biochemistry and Cell Biology",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the chemistry of living systems.",
+          "sub_objectives": [
+            "Demonstrate knowledge of basic chemistry, including the characteristics of atoms and molecules, and of the physical and chemical properties of water and carbon and the biological significance of these properties.",
+            "Analyze biological phenomena at the cellular level in terms of the basic principles of thermodynamics and the properties of chemical reactions and covalent, ionic, and hydrogen bonds.",
+            "Analyze the structure and function of macromolecules (e.g., carbohydrates, lipids, nucleic acids, proteins) and their monomers, including metabolic pathways involving their synthesis and breakdown.",
+            "Analyze the role of enzymatic molecules in metabolic pathways involving the synthesis and breakdown of macromolecules."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand cell structure, function, and bioenergetics.",
+          "sub_objectives": [
+            "Analyze the structures and functions of membranes, organelles, and other cellular components in prokaryotic and eukaryotic cells and the mechanisms by which cells maintain homeostasis.",
+            "Analyze the process of photosynthesis and cellular respiration.",
+            "Analyze the specializations of cells and differentiate cell types.",
+            "Demonstrate knowledge of binary fission, mitosis, the stages of the cell cycle, and factors affecting the growth and division of cells."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Genetics and Evolution",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand molecular genetics.",
+          "sub_objectives": [
+            "Analyze the synthesis, structure, and function of nucleic acids; gene structure and function and factors controlling gene expression; and the processes involved in protein synthesis.",
+            "Analyze the types and causes of chromosomal and gene mutations, the consequences of these genetic changes, and the genetic basis of common disorders and diseases.",
+            "Demonstrate knowledge of basic methods and applications of genetic engineering."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand patterns and processes of inheritance.",
+          "sub_objectives": [
+            "Analyze meiosis and fertilization and their roles in sexual life cycles.",
+            "Analyze patterns of inheritance and the relationship between genotypic and phenotypic frequencies.",
+            "Demonstrate knowledge of the chromosomal basis of inheritance and its relationship to observed inheritance patterns and of the characteristics of extranuclear inheritance in plants and animals.",
+            "Solve genetics problems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the mechanisms of biological evolution.",
+          "sub_objectives": [
+            "Demonstrate knowledge of population genetics (e.g., Hardy-Weinberg), the mechanisms of natural and artificial selection, and the sources and significance of variation in populations.",
+            "Analyze evolutionary patterns and the mechanisms of speciation."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the scientific explanations and evidence for the history of life on Earth.",
+          "sub_objectives": [
+            "Demonstrate knowledge of the geologic history of Earth, current scientific theories on the origin of life, biologically significant events in Earth's history, and the fossil record.",
+            "Demonstrate knowledge of the principles of biological classification, phylogenetic trees and their cladistic basis, evolutionary relationships of major groups of organisms, and evolution as a unifying principle in biology.",
+            "Analyze different kinds of scientific evidence for evolution."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Biological Unity and Diversity",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the structures and functions of organisms and their life cycles.",
+          "sub_objectives": [
+            "Demonstrate knowledge of the characteristics of viruses, prokaryotes, protists, and fungi, including their reproduction and life cycles.",
+            "Demonstrate knowledge of the characteristics of the major groups of plants, including their reproduction and life cycles.",
+            "Demonstrate knowledge of the characteristics of the major groups of animals, including their reproduction and life cycles."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand how organisms obtain, store, and use energy and matter to maintain homeostasis.",
+          "sub_objectives": [
+            "Analyze how prokaryotes, protists, and fungi obtain, store, and use energy, nutrients, and water to maintain homeostasis.",
+            "Analyze how plants obtain, store, and use energy, nutrients, and water to maintain homeostasis.",
+            "Analyze how animals obtain, store, and use energy, nutrients, and water to maintain homeostasis."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the anatomy and physiology of human organ systems.",
+          "sub_objectives": [
+            "Analyze the general structure, organization, function, and homeostatic relationships of the skeletal, muscular, and integumentary systems.",
+            "Analyze the general structure, organization, function, and homeostatic relationships of the respiratory, circulatory, digestive, and excretory systems.",
+            "Analyze the general structure, organization, function, and homeostatic relationships of the immune, nervous, endocrine, and reproductive systems.",
+            "Demonstrate knowledge of common human disorders of the major organ systems and the causes, characteristics, and avoidance of common diseases."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Organismal Biology and Ecology",
-      "weight_percent": 25.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Science Practices and Inquiry",
+      "id": "",
+      "name": "Ecology and Environment",
       "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Pedagogy and Safety in Biology Instruction",
-      "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand populations and communities.",
+          "sub_objectives": [
+            "Analyze the interactions of biotic and abiotic factors that limit or regulate population size, including the difference between density-independent and density-dependent factors.",
+            "Analyze the behavior of organisms and the relationship of behavior to various social systems.",
+            "Analyze demographic characteristics, life history patterns, population growth curves, and survivorship curves for populations occurring in different habitats and under different conditions.",
+            "Analyze the composition of biological communities, the types of relationships that exist among organisms in communities, the concept of ecological niche, and factors that produce change in communities."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand ecosystems and biomes.",
+          "sub_objectives": [
+            "Analyze energy flow and biogeochemical cycling in ecosystems.",
+            "Demonstrate knowledge of different types of biomes, their geographical distribution and physical characteristics, and their typical flora and fauna.",
+            "Analyze the trophic roles of organisms in different ecosystems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the effects of human activities on the biosphere.",
+          "sub_objectives": [
+            "Analyze the effects of human activities on aquatic populations, communities, and ecosystems, and the implications of these effects for humans and other organisms.",
+            "Analyze the effects of human activities on terrestrial populations, communities, and ecosystems, and the implications of these effects for humans and other organisms.",
+            "Analyze the effects of human activities on the atmosphere and climate and the implications of these effects for humans and other organisms."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.west.nesinc.com/Content/Docs/NES_Framework_305.pdf",
