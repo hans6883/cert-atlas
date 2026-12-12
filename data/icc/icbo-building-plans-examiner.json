@@ -3,17 +3,53 @@
   "exam_name": "Building Plans Examiner - B3",
   "exam_code": "B3",
   "certifying_body": "ICC",
-  "source_url": "https://www.iccsafe.org/certification-exam-catalog/",
+  "certification_name": "Building Plans Examiner",
+  "source_url": "https://www.iccsafe.org/wp-content/uploads/safety_profexams/b3_content.pdf",
+  "passing_score": 75,
+  "passing_score_scale": "scale score",
   "total_questions": 80,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "Open book",
   "duration_minutes": 210,
+  "testing_centers": [
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "id_requirements": "You must enter your first and last LEGAL NAME exactly as it appears on your government-issued photo identification ready to show the proctor (e.g. driver's license, passport).",
+  "target_audience": "A Building Plans Examiner will be responsible for reviewing submitted plans to determine if they meet the requirements of the various Building Codes and Standards that have been adopted by his / her jurisdiction.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "While the Code Council does not require prerequisites to take an exam, it is highly unlikely that someone with little knowledge of the codes or profession will pass an exam.",
+      "is_required": false,
+      "source_url": "https://www.iccsafe.org/credentialing/before-exam/"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "General Administration",
       "weight_percent": 5.0,
       "objectives": [
-        "Project Administration (3%)",
-        "Public Information and Legal (2%)"
+        {
+          "id": "",
+          "title": "Project Administration",
+          "sub_objectives": [
+            "Verify that plans, specifications, and other project information is provided and is complete. Verify \nthat the project is designed by approved persons when required, and has required approvals. Verify \nthat design calculations are submitted in support of structural designs. Verify that alternative \nmaterials and methods of construction which are not specified by the building code are listed by an \napproved standard and approved by the building official. Verify that estimated project valuations \nare consistent with industry norms."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Public Information and Legal",
+          "sub_objectives": [
+            "For new and existing structures, answer questions about the need for permits and inspections \nincluding special inspections and structural observations, general code compliance of designs, \nprocedures, and materials."
+          ]
+        }
       ]
     },
     {
@@ -21,17 +57,83 @@
       "name": "Building Planning",
       "weight_percent": 21.0,
       "objectives": [
-        "Building Location (1%)",
-        "Allowable Increases (2%)",
-        "Use and Occupancy Classification (4%)",
-        "Special Detailed Requirements Based on Use and Occupancy (2%)",
-        "Types of Construction (2%)",
-        "Height and Area Design (3%)",
-        "Exterior Walls and Openings (3%)",
-        "Interior Environment (1%)",
-        "Safeguards During Construction (1%)",
-        "Accessibility (1%)",
-        "Materials Specifications (1%)"
+        {
+          "id": "",
+          "title": "Building Location",
+          "sub_objectives": [
+            "Verify from the site plan that the building or structure location is in compliance with the \nrequirements of the local ordinances, fire separation regulations, fire access, and setbacks. Verifies \nthat final grade will provide the required slope away from the footing or foundation wall. Verify \nfinish floor elevation in flood-hazard areas for compliance with local and federal requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Allowable Increases",
+          "sub_objectives": [
+            "Verify that allowable height and area increases are based on the open perimeter, and compliance \nof access to the open space. Verify compliance of allowable area modifications for automatic fire \nsuppression and special occupancies."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Use and Occupancy Classification",
+          "sub_objectives": [
+            "Verify that use and occupancy classification, incidental use areas, accessory uses, and mixed \noccupancies are correct."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Special Detailed Requirements Based on Use and Occupancy",
+          "sub_objectives": [
+            "Verify that special use and occupancy classification is correct. Verify compliance of special \nprovisions for atriums, covered mall buildings, high-rise buildings, hazardous occupancies, stages, \namusement buildings, and other occupancies or uses."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Type of Construction",
+          "sub_objectives": [
+            "Verify that the type of construction is correct for the type of occupancy. Verify that structural \nmembers, interior walls, floor/ceiling and roof/ceiling assemblies, roofs, and stairways conform to \ntype of construction requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Height and Area Design",
+          "sub_objectives": [
+            "Verify the actual height and floor area designs are within the allowable height and floor area limits."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exterior Walls and Openings",
+          "sub_objectives": [
+            "Verify exterior walls, openings, parapets, and projections conform to the fire-resistive requirements \nfor the type of construction, location on the site, and proximity to other buildings."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interior Environment",
+          "sub_objectives": [
+            "Verifies compliance of minimum room dimensions and openings. Verify compliance of lighting, \nventilation, exhaust, and minimum sanitation systems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Safeguards During Construction",
+          "sub_objectives": [
+            "Assures that the precautions are taken for the safety at the construction site are specified in the \nconstruction documents."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Accessibility",
+          "sub_objectives": [
+            "Verify accessibility of facilities and building elements to physically disabled persons comply with \nminimum code requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Materials Specifications",
+          "sub_objectives": [
+            "Verify that materials specifications comply with minimum code requirements and listing."
+          ]
+        }
       ]
     },
     {
@@ -39,9 +141,27 @@
       "name": "Footings and Foundations",
       "weight_percent": 8.0,
       "objectives": [
-        "Footing and Foundations (3%)",
-        "Stepped Footings and Special Foundations (2%)",
-        "Foundation Walls (3%)"
+        {
+          "id": "",
+          "title": "Footing and Foundations",
+          "sub_objectives": [
+            "Verify that necessary reports are submitted of the building site’s soil capacity and stability when \nrequired. Verify that footings are specified with correct size and setbacks and extend below the \nfrost line. Verify that footing and foundation reinforcement meets minimum requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Stepped Footings and Special Foundations",
+          "sub_objectives": [
+            "Verify that stepped footings, piles, piers, and special foundations are correctly specified. Verify that \nwood members are protected against insects and decay."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Foundation Walls",
+          "sub_objectives": [
+            "Verify that foundation stem walls are correctly sized and have sufficient height above grade. Verify \nthat foundation wall reinforcement, anchor bolts, and fasteners are correct type, size, spacing, and \ngrade. Verify that foundation dampproofing and waterproofing is specified where required. Verify \nmaximum unbalanced fill height."
+          ]
+        }
       ]
     },
     {
@@ -49,8 +169,20 @@
       "name": "Floor Construction",
       "weight_percent": 4.0,
       "objectives": [
-        "Floor Systems (3%)",
-        "Concrete Slabs and Floor Systems (1%)"
+        {
+          "id": "",
+          "title": "Floor Systems",
+          "sub_objectives": [
+            "Verify that floor system spans, bearing, and connections comply with minimum code requirements. \nVerify that materials are protected against insects and decay where required. Verify that \nsubflooring and decking has required thickness, span, and grade and meets installation \nspecifications. Verify compliance of floor design. Verify that crawlspaces have required clearance, \nventilation, insulation, screening, and access openings."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Concrete Slabs and Floor Systems",
+          "sub_objectives": [
+            "Verify that concrete slabs and floor systems are designed in compliance with standards and \nmaterial characteristics for specified exposure conditions."
+          ]
+        }
       ]
     },
     {
@@ -58,12 +190,48 @@
       "name": "Wall Construction and Coverings",
       "weight_percent": 12.0,
       "objectives": [
-        "Wood Wall Systems (2%)",
-        "Steel Framing Systems (2%)",
-        "Masonry Wall Systems (2%)",
-        "Concrete Wall Systems (2%)",
-        "Exterior Wall Coverings (2%)",
-        "Interior Wall Coverings (2%)"
+        {
+          "id": "",
+          "title": "Wood Wall Systems",
+          "sub_objectives": [
+            "Verify compliance of wall systems for proper spans, spacing, bearing, and connections. Verify that \npre-engineered wall systems are specified in accordance with their listing and manufacturer’s \nspecifications. Verify that wood members are protected against insects and decay where required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Steel Framing Systems",
+          "sub_objectives": [
+            "Verify steel wall system spans, spacing, bearing, and connections. Verify that pre-engineered steel \nwall systems are in accordance with their listing and manufacturer’s specifications."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Masonry Wall Systems",
+          "sub_objectives": [
+            "Verify compliance of masonry grouting, bonding, mortar type, height, size, lintels, reinforcement, \nand distance between lateral supports for masonry walls."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Concrete Wall Systems",
+          "sub_objectives": [
+            "Verify compliance of height, size, attachments, bracing, and distance between lateral supports, and \nreinforcement for concrete wall systems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exterior Wall Coverings",
+          "sub_objectives": [
+            "Verify that exterior veneers and siding have correct anchorage, support, and backing. Verify that a \nweather-resistant barrier is correctly specified for all walls and around all wall openings. Verify that \nexterior sheathing materials are correctly sized and specified. Verify that plaster, stucco, and metal \nlath have correct thickness and fasteners."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interior Wall Coverings",
+          "sub_objectives": [
+            "Verify that wall and ceiling coverings are correct type and thickness, are correctly supported and \nfastened, and meet minimum sanitation requirements."
+          ]
+        }
       ]
     },
     {
@@ -71,8 +239,20 @@
       "name": "Roof/Ceiling Construction",
       "weight_percent": 4.0,
       "objectives": [
-        "Roof/Ceiling Assemblies (3%)",
-        "Roof Coverings (1%)"
+        {
+          "id": "",
+          "title": "Roof/Ceiling Assemblies",
+          "sub_objectives": [
+            "Verify compliance of roof/ceiling construction for span, grade, type, connections, and bearing. \nVerify that trusses are designed in accordance with code requirements and specified in accordance \nwith their listing and manufacturer’s specifications. Verify compliance of roof access and roof top \nstructures. Verify that roof/ceiling insulation is of allowable materials, and is correctly specified. \nVerify that vapor and moisture barriers are correctly specified. Verify ventilation, screens, and \naccess of attic and ceiling area construction."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Roof Coverings",
+          "sub_objectives": [
+            "Verify correct classification of roof coverings, roof slope, installation, flashings, and details, and \nmethod of roof drainage."
+          ]
+        }
       ]
     },
     {
@@ -80,25 +260,122 @@
       "name": "Public Safety and Special Construction",
       "weight_percent": 46.0,
       "objectives": [
-        "Means of Egress (5%)",
-        "Number, Width, and Arrangements of Exits (4%)",
-        "Exit Stairways and Ramps (4%)",
-        "Exit Doors and Egress Windows (3%)",
-        "Protected Exitways (3%)",
-        "Special Exiting (1%)",
-        "Fire Alarm and Extinguishing Systems (3%)",
-        "Area and Occupancy Separations (4%)",
-        "Fire-Resistive Construction (4%)",
-        "Heat and Smoke (3%)",
-        "Interior Finishes (2%)",
-        "Safety Glazing (2%)",
-        "Opening Protectives, Penetrations, and Joint Systems (4%)",
-        "Miscellaneous Construction (1%)",
-        "Building Services and Special Construction (2%)",
-        "Fireplaces and Chimneys (1%)"
+        {
+          "id": "",
+          "title": "Means of Egress",
+          "sub_objectives": [
+            "Verify general means of egress requirements, exit access, exits, and exit discharge. Verify \ncompliance of public way, public use areas, and the use of public property. Verify emergency \nescape and rescue requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Number, Width, and Arrangements of Exits",
+          "sub_objectives": [
+            "Verify that the occupancy load calculations are correct. Verify that the correct number of exits and \nrequired egress width are provided. Verify that arrangement of exits conform to requirements for \nseparation, travel distances, and intervening rooms. Verify compliance of corridor arrangement and \ndead ends."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exit Stairways and Ramps",
+          "sub_objectives": [
+            "Verify that stairways and ramps have correct width, rise, run, slope, landings, headroom, and \nheight. Verify correct escape illumination, signage, handrails, guards, and other requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exit Doors and Egress Windows",
+          "sub_objectives": [
+            "Verify that exit doors have the correct direction of swing, size, and type of hardware. Verify that \nwindows intended for use as emergency egress have correct clear opening areas, width, and \nheights."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Protected Exitways",
+          "sub_objectives": [
+            "Verify that corridors, exit passageways, stairway enclosures, horizontal exits, exit balconies, and \nexit courts are provided where required and have the correct fire protection."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Special Exiting",
+          "sub_objectives": [
+            "Verify correct number and width of aisles and correct seat spacing. Verify requirements for \ngrandstands, bleachers, and specific occupancies and uses."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fire Alarm and Extinguishing Systems",
+          "sub_objectives": [
+            "Determine when fire alarm, sprinkler, and standpipe systems are required; verify compliance of fire \nsuppression systems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Area and Occupancy Separations",
+          "sub_objectives": [
+            "Verify that area separation and occupancy separation walls and floor/ceiling assemblies are located \nwhere required and have correct fire-resistance."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fire-Resistive Construction",
+          "sub_objectives": [
+            "Verify that the materials used for structural members, walls, floor/ceiling, and roof/ceiling \nassemblies and shaft enclosures comply with requirements for fire-resistive protection. Verify that \nfire resistance rated construction and location is in compliance with the code and tested assembly \nrequirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Heat and Smoke",
+          "sub_objectives": [
+            "Verify that heat, smoke detection, smoke barriers, and control systems are provided where \nrequired, and are correctly powered and listed. Verify that curtain boards and smoke and heat \nvents are correctly specified."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interior Finishes",
+          "sub_objectives": [
+            "Verify that interior finishes meet required flame-spread and smoke developed classifications based \non location, use and occupancy classifications, and are correctly supported."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Safety Glazing",
+          "sub_objectives": [
+            "Verify that safety glazing is specified where required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Opening Protectives, Penetrations, and Joint Systems",
+          "sub_objectives": [
+            "Verify compliance of opening protectives, penetrations, and joint systems in fire rated assemblies. \nVerify that fire blocking and draft stopping is specified where required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Miscellaneous Construction",
+          "sub_objectives": [
+            "Verify that exterior stairs, ramps, porches, decks, and balconies which are open to the weather \nsupport designed loads; are of suitable materials; and have required slope and width, tread, riser, \nheadroom, guards, and handrail dimensions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Building Services and Special Construction",
+          "sub_objectives": [
+            "Verify compliance of existing structures, membrane structures, temporary structures, pedestrian \nwalkways, tunnels, awnings and canopies, marquees, signs, towers, antennas, elevators, and \nconveyance systems. Verify seismic restraint, high-wind, and snow-load design requirements. Verify \nthat elevator lobbies, cars, and hoistways are correctly specified. Verify that elevator shafts are \nproperly vented."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fireplaces and Chimneys",
+          "sub_objectives": [
+            "Verify that fireplaces, flues, and chimneys are correctly designed and have required clearances from \ncombustible construction."
+          ]
+        }
       ]
     }
   ],
+  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/safety_profexams/b3_content.pdf",
   "practice_url": "https://quizforge.ai/tests/icbo-building-plans-examiner",
   "editorial": {
     "meta_description": "Prepare for the ICC Building Plans Examiner Certification with 80 questions across 7 domains in 210 minutes.",

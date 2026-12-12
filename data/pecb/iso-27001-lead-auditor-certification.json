@@ -3,54 +3,788 @@
   "exam_name": "ISO/IEC 27001 Lead Auditor Certification",
   "exam_code": null,
   "certifying_body": "PECB",
-  "version": null,
+  "version": "Candidate Handbook Version 1.5",
   "source_url": "https://pecb.com/pdf/candidate-handbooks/pecb-candidate-handbook-iso-27001-lead-auditor-mc.pdf",
-  "passing_score": "70%",
+  "passing_score": 70,
+  "passing_score_scale": "70%",
   "total_questions": 80,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "open-book exam",
+  "duration_minutes": 180,
+  "exam_price_notes": "All prices listed in this document are in US dollars.",
+  "exam_registration_url": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-auditor",
+  "online_proctoring_available": true,
+  "id_requirements": "Candidates are required to bring a valid identity card (national ID card, driver’s license, or passport) and show it to the invigilator.",
+  "exam_rules": "Candidates are required to arrive/be present at least 30 minutes before the exam starts. Candidates who arrive late will not receive additional time to make up for the delay and may not be allowed to sit for the exam.",
+  "certification_validity_years": 3,
+  "renewal_required": true,
+  "renewal_options": "they must fulfill the required number of continuing professional development (CPD) hours. In addition, they need to pay the annual maintenance fee.",
+  "available_languages": [
+    "English"
+  ],
+  "recommended_experience": "A fundamental understanding of ISO/IEC 27001 and comprehensive knowledge of audit principles.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "A fundamental understanding of ISO/IEC 27001 and comprehensive knowledge of audit principles.",
+      "is_required": false,
+      "source_url": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-auditor"
+    }
+  ],
+  "retake_policy": {
+    "notes": "There is no limit to the number of times a candidate can retake an exam."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Fundamental principles and concepts of an information security management system (ISMS)",
       "weight_percent": 16.25,
-      "objectives": []
+      "question_count": 13,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to understand and explain the main concepts of the of the information security management system",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand and explain the organization’s operations and the development of information security standards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to identify, analyze, and evaluate the information security compliance requirements for an organization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to explain and illustrate the main concepts in information security and information security risk management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to distinguish and explain the difference between information asset, data and record",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand, interpret, and illustrate the relationship between information security aspects such as controls, vulnerabilities, threats, risks, and assets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to identify and illustrate big data, artificial intelligence, machine learning, cloud computing, and outsourcing operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the information security laws, regulations, international and industry standards, contracts, market practices, internal policies, etc., an organization must comply with",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the main standards related to information security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge the main concepts and terminology of ISO/IEC 27001",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the concept of risk and its application in information security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the relationship between information security aspects",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the difference and characteristics of security objectives and controls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the usage of control attributes and the difference between preventive, detective, and corrective controls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the main characteristics of big data, artificial intelligence, machine learning, cloud computing, and outsourcing operations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Information security management system (ISMS) and ISO/IEC 27001 requirements",
       "weight_percent": 10.0,
-      "objectives": []
+      "question_count": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to understand the structure of the ISO/IEC 27001:2022 standard",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the components of an information security management system based on ISO/IEC 27001 and its principal processes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand, interpret, and analyze the requirements of ISO/IEC 27001",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand, explain, and illustrate the main steps to establish, implement, operate, monitor, review, maintain, and improve an organization’s ISMS",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to establish the external and internal factors related to the ISMS and determine the interested parties and their needs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to determine the scope of the ISMS",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to ensure management commitment, establish an information security policy, and assign the ISMS roles and responsibilities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to plan changes and the actions to address risks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the risk assessment and risk treatment processes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the selection of appropriate controls based upon Annex A of ISO/IEC 27001 and other sources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to ensure that employees are aware and competent to perform their ISMS related tasks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to monitor and evaluate the performance of the ISMS and conduct internal audits and management reviews",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to ensure continual improvement and implement appropriate actions to treat nonconformities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the ISO/IEC 27001:2022 standard and its supporting standards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the concepts, principles and terminology related to management systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the principal characteristics of an integrated management system",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the ISO/IEC 27001 requirements presented in the clauses 4 to 10",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the 93 controls listed in ISO/IEC 27001 Annex A",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the ISMS internal and external factors and interested parties",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the main steps to establish the ISMS scope and information security policy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the top management’s leadership and commitment and the organizational roles and responsibilities related to the ISMS",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of security objectives, processes and procedures relevant to managing risks, and improving information security to deliver results in accordance with an organization’s overall policies and objectives",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of risk assessment and treatment approaches and methodologies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the selection of Annex A controls and additional controls based on other sources and their inclusion in the Statement of Applicability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the performance evaluation process including monitoring, measurement, analysis and evaluation, internal audit, and management review",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the concept of continual improvement and its application to an ISMS",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Fundamental audit concepts and principles",
       "weight_percent": 17.5,
-      "objectives": []
+      "question_count": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to understand, explain and illustrate the application of the audit principles in an ISMS audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to differentiate first, second, and third party audits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to identify and judge situations that would discredit the professionalism of the auditor and violate the PECB code of ethics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to identify and judge ethical issues considering the obligations related to the audit client, auditee, law enforcement, and regulatory authorities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the actions that the auditor should take regarding the legal implications related to any irregularities committed by the auditee",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to explain, illustrate, and apply the audit evidence approach in the context of an ISMS audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to explain and compare evidence types and their characteristics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to determine and justify the type and amount of evidence required in an ISMS audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the impact of trends and technology in auditing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the main audit concepts and terminology as described in ISO 19011",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the differences between first, second ,and third party audits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the principles of auditing such as integrity, fair presentation, due professional care, confidentiality, independence, evidence-based approach, and risk-based approach",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of an auditor’s professional responsibility and the PECB Code of Ethics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of evidence-based approach in an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the different types of audit evidence such as physical, mathematical, confirmative, technical, analytical, documentary, and verbal",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the laws and regulations applicable to the auditee and the country it operates in",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the use of big data in audits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the auditing of outsourced operations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Preparing an ISO/IEC 27001 audit",
       "weight_percent": 15.0,
-      "objectives": []
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to understand and illustrate the steps and activities to prepare an ISMS audit considering the specific context of the audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to determine and evaluate the level of materiality and apply the risk-based approach during the different stages of an ISMS audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to judge the appropriate level of reasonable assurance needed for an ISMS audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand and explain the roles and responsibilities of the audit team leader, audit team members, and technical experts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to determine the audit feasibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to determine, evaluate, and confirm the audit objectives, the audit criteria, and the audit scope for an ISMS audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to explain, illustrate, and define the characteristics of the terms of the audit engagement and apply the best practices to establish the initial contact with an auditee",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the audit plan preparation procedure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the risk-based approach to an audit and the different types of risks related to audit activities such as inherent risk, control risk, and detection risk",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the concept of materiality and its application to an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the concept of reasonable assurance and its application to an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the main responsibilities of the audit team leader, audit team members, and technical experts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the audit objectives, audit scope, and audit criteria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the difference between an ISMS scope and the audit scope",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the factors to take into account during the audit feasibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the cultural aspects to consider in an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the characteristics of terms of the audit engagement and the best practices to establish the initial contact with an auditee",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Conducting an ISO/IEC 27001 audit",
       "weight_percent": 22.5,
-      "objectives": []
+      "question_count": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to conduct the stage 1 audit, taking into account the documented information evaluation criteria",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to organize and conduct an opening meeting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to conduct the stage 2 audit by appropriately following the procedures that this stage entails",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to apply the best practices of communication to collect the appropriate audit evidence",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to consider the roles and responsibilities of all the interested parties involved",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to explain, illustrate, and apply evidence collection procedures and tools",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to explain, illustrate, and apply the main audit sampling methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to gather appropriate evidence from the available information during an audit and evaluate it objectively",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to develop audit working papers and elaborate appropriate audit test plans in an ISMS audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to explain and apply the evidence evaluation process of drafting audit findings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand, explain, and illustrate the concept of the benefit of the doubt",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to report appropriate audit observations in accordance with audit rules and principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to conduct quality reviews to audit documentation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to complete audit working documents",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the objectives and the content of the opening meeting in an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the difference between stage 1 audit and stage 2 audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of stage 1 audit requirements, steps, and activities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the documented information evaluation criteria and ISO/IEC 27001 requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of stage 2 audit requirements, steps, and activities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the best communication practices during an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the roles and responsibilities of guides and observers during an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the different conflict resolution techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the evidence collection procedures and tools such as interview, documented information review, observation, analysis, sampling and technical verification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the evidence analysis techniques of corroboration and evaluation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the main concepts, principles, and evidence collection procedures used in an audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the advantages and disadvantages of using audit checklists",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the main audit sampling methods and their characteristics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the audit plan preparation procedure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the preparation and development of audit working papers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the best practices for the creation of audit test plans",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the evidence evaluation process to draft audit findings",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Closing an ISO/IEC 27001 audit",
       "weight_percent": 8.75,
-      "objectives": []
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to explain and apply the evidence evaluation process of preparing audit conclusions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to justify the recommendation for certification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to draft and present audit conclusions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to organize and conduct a closing meeting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to write and distribute an ISO/IEC 27001 audit report",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to evaluate action plans",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the evidence evaluation process of preparing audit conclusions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of presenting audit conclusions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the guidelines and best practices to present audit conclusions to the management of an audited organization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the possible recommendations that an auditor can issue during the certification audit",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the closing meeting agenda",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the guidelines and best practices to evaluate action plans",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Managing an ISO/IEC 27001 audit program",
       "weight_percent": 10.0,
-      "objectives": []
+      "question_count": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to conduct the activities following an initial audit, including audit follow-ups and surveillance activities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand and explain the establishment of an audit program and the application of the PDCA cycle into an audit program",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand and explain the importance of protecting the integrity, availability, and confidentiality of audit records and the auditors’ responsibilities in this regard",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand and explain the responsibilities to protect the integrity, availability and confidentiality of audit records",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the requirements related to the components of the management system of an audit program as quality management, record management, complaint management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand and explain the way that the combined audits are handled in an audit program",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the documented information management process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to understand the process of evaluating the efficiency of the audit program by monitoring the performance of each auditor and audit team member",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ability to demonstrate the application of the personal attributes and behaviors associated with professional auditors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of audit follow-ups, surveillance audits, and recertification audit requirements, steps, and activities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the conditions for the modification, extension, suspension, or withdrawal of an organization’s certification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the application of the PDCA cycle in the management of an audit program",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the requirements, guidelines, and best practices regarding audit resources, procedures, and policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the types of tools used by professional auditors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the requirements, guidelines, and best practices regarding the management of audit records",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the application of the continual improvement concept to the management of an audit program",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the particularities to implement and manage a first, second or third party audit program Knowledge of the competency concept and its application to auditors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the management of combined audits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge of the personal attributes and behaviors of a professional auditor",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://pecb.com/pdf/candidate-handbooks/pecb-candidate-handbook-iso-27001-lead-auditor-mc.pdf",
   "aliases": [
     "ISO/IEC 27001 Lead Auditor Certification"
   ],
@@ -235,6 +969,5 @@
     "examination": true,
     "verified_at": "2026-09-20T00:35:48Z",
     "evidence_url": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-auditor"
-  },
-  "official_objectives_url": "https://pecb.com/pdf/candidate-handbooks/pecb-candidate-handbook-iso-27001-lead-auditor-mc.pdf"
+  }
 }

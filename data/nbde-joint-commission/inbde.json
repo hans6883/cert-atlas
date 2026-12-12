@@ -13,17 +13,17 @@
     "Multiple Choice",
     "Case-Based Multiple Choice"
   ],
-  "exam_format": "Linear (computer-based at PSI testing centers)",
+  "exam_format": "two-day examination",
   "duration_minutes": 540,
   "exam_price_usd": 875.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://jcnde.ada.org/inbde",
   "testing_centers": [
     {
-      "provider": "PSI Examination Services",
-      "scheduling_url": "https://www.psiexams.com/",
-      "notes": "INBDE and NBDHE administered at PSI testing centers nationwide. Register and schedule through the JCNDE or ADHA candidate portal."
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
@@ -34,13 +34,14 @@
   "renewal_options": "INBDE and NBDHE scores do not expire under JCNDE/ADHA policy, but individual state dental boards may impose score age limits (commonly 5 years). Verify with the applicable state licensing board.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "candidates seeking to complete the Integrated National Board Dental Examination",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Completion of required pre-clinical and clinical dental school curriculum; enrollment in or graduation from a CODA-accredited dental program",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "If you are attending a dental school that is not accredited by the Commission on Dental Accreditation (CODA), complete and submit a Certification of Eligibility, which requires a signature from the dean or registrar of your school.",
+      "is_required": true,
+      "source_url": "https://jcnde.ada.org/inbde"
     }
   ],
   "retake_policy": {

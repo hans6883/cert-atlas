@@ -3,21 +3,62 @@
   "exam_name": "Residential Electrical Inspector - E1",
   "exam_code": "E1",
   "certifying_body": "ICC",
-  "source_url": "https://www.iccsafe.org/certification-exam-catalog/",
+  "certification_name": "Residential Electrical Inspector",
+  "version": "2024 E1 Certification Exam",
+  "source_url": "https://www.iccsafe.org/wp-content/uploads/safety_profexams/e1_content.pdf",
+  "passing_score": 75,
+  "passing_score_scale": "scale score",
   "total_questions": 60,
   "duration_minutes": 120,
+  "target_audience": "The Residential Electrical Inspector is responsible for performing inspections of the installation or alteration of electrical systems indoors and outdoors including services, conductors, equipment, components, fixtures, appliances, devices, and electrical appurtenances for one‐ and two‐family dwellings limited to 120/240 volts, single phase, up to 400 amperes.",
   "domains": [
     {
       "id": "1",
       "name": "General Requirements",
       "weight_percent": 10.0,
       "objectives": [
-        "Project Administration (1%)",
-        "Public Information and Legal (1%)",
-        "Electrical Theory (2%)",
-        "Clearances and Guarding (2%)",
-        "Connections and Splices (2%)",
-        "Conductors (2%)"
+        {
+          "id": "",
+          "title": "Project Administration",
+          "sub_objectives": [
+            "Verify that required permits are issued and valid. Verify that the required approved plans and specifications are available when required and retained by the building official for the period required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Public Information and Legal",
+          "sub_objectives": [
+            "Communicate the intent of the code using proper terminology. Answer questions about general code compliance, procedures, and materials. Identify the suitability of the installation of materials according to the listing and labeling. Communicate issues and maintain inspection reports, correction notices, stop work orders, and data for the issuance of the certificate of occupancy"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Electrical Theory",
+          "sub_objectives": [
+            "Apply basic electrical theory to determine loads and circuit ampacities for safe installation of electrical systems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Clearances and Guarding",
+          "sub_objectives": [
+            "Determine required working clearances, location, access, and guarding requirements for electrical installations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Connections and Splices",
+          "sub_objectives": [
+            "Verify that conductor connections, splices, and terminal identification meet code requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Conductors",
+          "sub_objectives": [
+            "Inspect conductors to verify correct use, type, insulations, markings, and ampacity."
+          ]
+        }
       ]
     },
     {
@@ -25,8 +66,20 @@
       "name": "Services",
       "weight_percent": 17.0,
       "objectives": [
-        "Service Size and Rating (8%)",
-        "Service Grounding and Bonding (9%)"
+        {
+          "id": "",
+          "title": "Service Size and Rating",
+          "sub_objectives": [
+            "Inspect services to verify required conductor ampacity, clearances, location, materials, and equipment."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Service Grounding and Bonding",
+          "sub_objectives": [
+            "Verify size and type of conductors and electrodes, including location and installation."
+          ]
+        }
       ]
     },
     {
@@ -34,25 +87,97 @@
       "name": "Branch Circuit and Feeder Requirements",
       "weight_percent": 28.0,
       "objectives": [
-        "Feeders (5%)",
-        "Branch Circuit and Feeder Calculations (6%)",
-        "Branch Circuit Ratings and Overcurrent Protection (7%)",
-        "Required Branch Circuits (5%)",
-        "Panelboards (5%)"
+        {
+          "id": "",
+          "title": "Feeders",
+          "sub_objectives": [
+            "Inspect feeders to verify conductor size, clearances, location, materials, and grounding conductors."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Branch Circuit and Feeder Calculations",
+          "sub_objectives": [
+            "Verify that the load to be placed on branch circuits and feeders meets code provisions for the conductor, devices, materials, and equipment installed."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Branch Circuit Ratings and Overcurrent Protection",
+          "sub_objectives": [
+            "Verify correct size, type, location, and installation of overcurrent devices."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Required Branch Circuits",
+          "sub_objectives": [
+            "Verify that all required branch circuits are provided."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Panelboards",
+          "sub_objectives": [
+            "Verify panelboard rating, circuit identification, overcurrent protection, and correct installation."
+          ]
+        }
       ]
     },
     {
       "id": "4",
-      "name": "Wiring Methods and Power and Lighting Distribution",
+      "name": "Wiring Methods And Power and Lighting Distribution",
       "weight_percent": 21.0,
       "objectives": [
-        "Installation Methods (4%)",
-        "Branch Circuits Required Outlets (4%)",
-        "Branch Circuits – GFCI (4%)",
-        "Boxes and Enclosures (3%)",
-        "Equipment Grounding (3%)",
-        "Flexible Cords (2%)",
-        "Class 2 Circuits (1%)"
+        {
+          "id": "",
+          "title": "Installation Methods",
+          "sub_objectives": [
+            "Verify that installation of all conductors, cables, raceways, and fittings meets code requirements. Verify that underground wiring meets code requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Branch Circuit Required Outlets",
+          "sub_objectives": [
+            "Verify that receptacle and lighting outlets and switches are provided in all required locations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Branch Circuits – GFCI",
+          "sub_objectives": [
+            "Verify that ground-fault circuit interrupter protection is provided in all required locations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Boxes and Enclosures",
+          "sub_objectives": [
+            "Verify that boxes are of proper type and correctly sized and installed."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Equipment Grounding",
+          "sub_objectives": [
+            "Verify equipment bonding and grounding conductor sizes, connections, and installation."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Flexible Cords",
+          "sub_objectives": [
+            "Verify proper use and sizing of flexible cords."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Class 2 Circuits",
+          "sub_objectives": [
+            "Inspect low voltage control wiring, Class 2 circuits, and fire alarm circuits."
+          ]
+        }
       ]
     },
     {
@@ -60,10 +185,34 @@
       "name": "Devices, Lighting Fixtures, and Appliances",
       "weight_percent": 19.0,
       "objectives": [
-        "Switches and Receptacles (6%)",
-        "Light Fixtures (4%)",
-        "Appliances (5%)",
-        "Heating and Cooling Equipment (4%)"
+        {
+          "id": "",
+          "title": "Switches and Receptacles",
+          "sub_objectives": [
+            "Verify that switches and receptacles are of the correct type and rating and are installed properly."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Light Fixtures",
+          "sub_objectives": [
+            "Verify that light fixtures and fixture wires are of correct type and rating and are properly  installed."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Appliances",
+          "sub_objectives": [
+            "Inspect appliance wiring and equipment to verify correct type, use, installation, and disconnecting means."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Heating and Cooling Equipment",
+          "sub_objectives": [
+            "Inspect space heating and cooling equipment, including air conditioning and refrigeration wiring and equipment, to verify correct type, use, installation, and disconnecting means."
+          ]
+        }
       ]
     },
     {
@@ -71,10 +220,17 @@
       "name": "Swimming Pools and Similar Installations",
       "weight_percent": 5.0,
       "objectives": [
-        "Swimming Pool Wiring (5%)"
+        {
+          "id": "",
+          "title": "Swimming Pool Wiring",
+          "sub_objectives": [
+            "Verify proper installation of swimming pools, spas, hot tubs, hydromassage bathtubs, etc."
+          ]
+        }
       ]
     }
   ],
+  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/e1_content.pdf",
   "practice_url": "https://quizforge.ai/tests/icc-e1-electrical",
   "credential": {
     "type": "certification",
@@ -82,6 +238,5 @@
     "examination": true,
     "verified_at": "2026-09-20T08:02:21Z",
     "evidence_url": "https://www.iccsafe.org/professional-development/icc-iaei-electrical-inspector-joint-certification-program/"
-  },
-  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/e1_content.pdf"
+  }
 }
