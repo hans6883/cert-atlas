@@ -4,100 +4,125 @@
   "exam_code": null,
   "certifying_body": "ARRT",
   "certification_name": null,
-  "version": null,
+  "version": "Sonography specifications effective 2024-01-01",
   "source_url": "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/sonography",
   "passing_score": 75,
   "passing_score_scale": "75 on scale of 1–99",
-  "total_questions": 165,
+  "total_questions": 400,
   "question_types": [
-    "Multiple Choice (single best answer)"
+    "multiple-choice with one best answer"
   ],
-  "exam_format": "Linear fixed-form computer-based test (CBT)",
-  "duration_minutes": 195,
+  "exam_format": "computer-based",
+  "duration_minutes": 390,
   "exam_price_usd": 200.0,
   "exam_price_notes": "$200 exam fee; post-primary credential.",
   "voucher_url": null,
   "exam_registration_url": "https://www.arrt.org/pages/earn-arrt-credentials/credential-options",
   "testing_centers": [
     {
+      "notes": "Computer-based testing (CBT) at Pearson VUE test centers",
       "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/arrt",
-      "notes": "Computer-based testing (CBT) at Pearson VUE test centers"
+      "scheduling_url": "https://home.pearsonvue.com/arrt"
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name must match ARRT registration exactly. Secondary ID may be requested.",
+  "id_requirements": "Show two forms of identification",
   "exam_rules": "Closed-book computer-based test. On-screen calculator provided. No personal items permitted in testing room. Score scale 1–99; passing score is 75. Ethics review (pre-application review) required before testing.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Biennial (2-year) renewal required. 24 continuing education (CE) credits required per 2-year renewal cycle. CE must be in radiologic sciences or related field. Initial certification valid for 3 years from exam pass date.",
+  "renewal_options": "You’ll renew your certification and registration every year.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "individuals who are qualified to perform the role of a sonographer",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "certification",
-      "description": "Active primary ARRT certification; structured education or clinical experience in sonography",
-      "is_required": true
+      "prerequisite_type": "education",
+      "description": "Didactic and Clinical Competency Requirements explain the coursework and clinical procedures that you'll need to complete.",
+      "is_required": true,
+      "source_url": "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/sonography"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": 3,
-    "notes": "Maximum 3 attempts to pass an ARRT exam. After 3 failures, candidate must petition the ARRT board for additional attempts. Full exam fee required for each attempt."
+    "notes": "You’re allowed three attempts to pass an ARRT exam within three years.",
+    "waiting_period_days": null
   },
   "domains": [
     {
       "id": "1",
       "name": "Patient Care",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "scored_questions": 26,
+          "title": "Patient Interactions and Management"
+        }
+      ],
+      "scored_questions": 26,
+      "weight_percent": 7.22
     },
     {
       "id": "2",
-      "name": "Safety",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Image Production",
+      "objectives": [
+        {
+          "scored_questions": 45,
+          "title": "Basic Principles of Ultrasound"
+        },
+        {
+          "scored_questions": 47,
+          "title": "Image Formation"
+        },
+        {
+          "scored_questions": 26,
+          "title": "Evaluation and Selection of Representative Images"
+        }
+      ],
+      "scored_questions": 118,
+      "weight_percent": 32.78
     },
     {
       "id": "3",
-      "name": "Sonographic Principles and Instrumentation",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Abdomen",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Superficial Structures and Other Sonography",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Obstetrics and Gynecology",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Procedures",
+      "objectives": [
+        {
+          "scored_questions": 75,
+          "title": "Abdomen"
+        },
+        {
+          "scored_questions": 20,
+          "title": "First Trimester Obstetrics"
+        },
+        {
+          "scored_questions": 57,
+          "title": "Second/Third Trimester and High Risk Obstetrics"
+        },
+        {
+          "scored_questions": 32,
+          "title": "Gynecology"
+        },
+        {
+          "scored_questions": 32,
+          "title": "Superficial Structures and Other Sonographic Procedures"
+        }
+      ],
+      "scored_questions": 216,
+      "weight_percent": 60.0
     }
   ],
   "official_objectives_url": "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/sonography",
   "official_study_resources": [
     {
+      "is_official": true,
+      "notes": "Free downloadable content specifications per credential; lists content categories and subcategories",
+      "price_usd": 0.0,
+      "provider": "ARRT",
       "resource_type": "pdf",
       "title": "ARRT Exam Content Specifications",
-      "url": "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/radiography",
-      "provider": "ARRT",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free downloadable content specifications per credential; lists content categories and subcategories"
+      "url": "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/radiography"
     }
   ],
   "aliases": [
