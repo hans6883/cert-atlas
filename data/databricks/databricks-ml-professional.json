@@ -5,100 +5,183 @@
   "certifying_body": "Databricks",
   "certification_name": "Databricks Certified Machine Learning Professional",
   "version": null,
-  "source_url": "https://www.databricks.com/learn/certification/machine-learning-professional",
+  "source_url": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-machine-learning-professional-exam-guide-august.pdf",
   "passing_score": 70,
   "passing_score_scale": null,
-  "total_questions": 60,
+  "total_questions": 59,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Online proctored or test center",
   "duration_minutes": 120,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 200,
+  "exam_price_notes": "USD 200, plus applicable taxes as required per local law",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/databricks",
   "testing_centers": [
     {
-      "provider": "Kryterion / Webassessor",
-      "scheduling_url": "https://www.webassessor.com/databricks",
-      "notes": "Online proctored via Kryterion Webassessor"
+      "provider": "test center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID with full name. Name must match Webassessor registration exactly.",
-  "exam_rules": "Closed-book. No notes or Databricks workspace access. Proctor monitors via webcam.",
+  "exam_rules": "Test aides \nNone allowed",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renew by retaking the current version of the exam.",
+  "renewal_options": "Recertification is required every [two] years to maintain your certified status. To \nrecertify, you must take the current live exam.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": "1+ years of hands-on experience performing the machine learning tasks outlined in the exam guide",
+  "target_audience": "an individual's \nability to design, implement, and manage enterprise-scale machine learning solutions using \nadvanced Databricks platform capabilities",
+  "recommended_experience": "One year of hands-on experience in Databricks Platform \nwith the listed exam outline is highly recommended",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended_certification",
-      "description": "Databricks Certified Machine Learning Associate recommended",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "None required; but related training highly recommended",
+      "is_required": false,
+      "source_url": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-machine-learning-professional-exam-guide-august.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period after failed attempt. Full exam fee required for retake."
+    "notes": "You can retake the exam as many times as you would like, but you have to wait 14 days between each take. Each attempt is charged at the same price as the original exam."
   },
   "domains": [
     {
-      "id": "Model Development",
+      "id": "",
       "name": "Model Development",
       "weight_percent": 44.0,
       "objectives": [
         {
-          "id": "Model Development",
-          "title": "Model Development",
+          "id": "",
+          "title": "Using Spark ML",
           "sub_objectives": [
-            "Proficiency in building scalable ML pipelines with SparkML",
-            "Implementing distributed training and hyperparameter tuning",
-            "Leveraging advanced MLflow features",
-            "Utilizing Feature Store concepts for automated feature pipelines"
+            "Identify when SparkML is recommended based on the data, model, and use case requirements.",
+            "Construct an ML pipeline using SparkML.",
+            "Apply the appropriate estimator and/or transformer given a use case.",
+            "Tune a SparkML model using MLlib.",
+            "Evaluate a SparkML model.",
+            "Score a Spark ML model for a batch or streaming use case.",
+            "Select SparkML model or single node model for an inference based on type: batch, real-time, streaming."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Scaling and Tuning",
+          "sub_objectives": [
+            "Scale distributed training pipelines using SparkML and pandas Function APIs/UDFs.",
+            "Perform distributed hyperparameter tuning using Optuna and integrate it with MLflow.",
+            "Perform distributed hyperparameter tuning using Ray.",
+            "Evaluate the trade-offs between vertical and horizontal scaling for machine learning workloads in Databricks environments.",
+            "Evaluate and select appropriate parallelization (model parallelism, data parallelism) strategies for large-scale ML training.",
+            "Compare Ray and Spark for distributing ML training workloads",
+            "Use the Pandas Function API to parallelize group-specific model training and perform inference"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Advanced MLflow Usage",
+          "sub_objectives": [
+            "Utilize nested runs using MLflow for tracking complex experiments.",
+            "Log custom metrics, parameters, and artifacts programmatically in MLflow to track advanced experimentation workflows.",
+            "Create custom model objects using real-time feature engineering."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Advanced Feature Store Concepts",
+          "sub_objectives": [
+            "Ensure point-in-time correctness in feature lookups to prevent data leakage during model training and inference.",
+            "Build automated pipelines for feature computation using the FeatureEngineering Client",
+            "Configure online tables for low-latency applications using Databricks SDK.",
+            "Design scalable solutions for ingesting and processing streaming data to generate features in real time.",
+            "Develop on-demand features using feature serving for consistent use across training and production environments."
           ]
         }
       ]
     },
     {
-      "id": "ML Ops",
-      "name": "ML Ops",
+      "id": "",
+      "name": "MLOps",
       "weight_percent": 44.0,
       "objectives": [
         {
-          "id": "ML Ops",
-          "title": "ML Ops",
+          "id": "",
+          "title": "Model Lifecycle Management",
           "sub_objectives": [
-            "Expertise in MLOps practices",
-            "Testing strategies",
-            "Environment management with Databricks Asset Bundles",
-            "Automated retraining workflows",
-            "Monitoring using Lakehouse Monitoring for drift detection"
+            "Describe and implement the architecture components of model lifecycle pipelines used to manage environment transitions in the deploy code strategy.",
+            "Map Databricks features to activities of the model lifecycle management process."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Validation Testing",
+          "sub_objectives": [
+            "Implement unit tests for individual functions in Databricks notebooks to ensure they produce expected outputs when given specific inputs.",
+            "Identify types of testing performed (unit and integration) in various environment stages (dev, test, prod, etc.).",
+            "Design an integration test for machine learning systems that incorporates common pipelines: feature engineering, training, evaluation, deployment, and inference.",
+            "Compare the benefits and challenges of approaches for organizing functions and unit tests."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Environment Architectures",
+          "sub_objectives": [
+            "Design and implement scalable Databricks environments for machine learning projects using best practices.",
+            "Define and configure Databricks ML assets using DABs (Databricks Asset Bundles): model serving endpoints, MLflow experiments, ML registered models."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Automated Retraining",
+          "sub_objectives": [
+            "Implement automated retraining workflows that can be triggered by data drift detection or performance degradation alerts.",
+            "Develop a strategy for selecting top-performing models during automated retraining."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Drift Detection and Lakehouse Monitoring",
+          "sub_objectives": [
+            "Apply any statistical tests from the drift metrics table in Lakehouse Monitoring to detect drift in numerical and categorical data and evaluate the significance of observed changes.",
+            "Identify the data table type and Lakehouse Monitoring feature that will resolve a use case need and explain why.",
+            "Build a monitor for a snapshot, time series, or inference table using Lakehouse Monitoring.",
+            "Identify the key components of common monitoring pipelines: logging, drift detection, model performance, model health, etc.",
+            "Design and configure alerting mechanisms to notify stakeholders when drift metrics exceed predefined thresholds.",
+            "Detect data drift by comparing current data distributions to a known baseline or between successive time windows.",
+            "Evaluate model performance trends over time using an inference table.",
+            "Define custom metrics in Lakehouse Monitoring metrics tables.",
+            "Evaluate metrics based on different data granularities and feature slicing.",
+            "Monitor endpoint health by tracking infrastructure metrics such as latency, request rate, error rate, CPU usage, and memory usage."
           ]
         }
       ]
     },
     {
-      "id": "Model Deployment",
+      "id": "",
       "name": "Model Deployment",
       "weight_percent": 12.0,
       "objectives": [
         {
-          "id": "Model Deployment",
-          "title": "Model Deployment",
+          "id": "",
+          "title": "Deployment Strategies",
           "sub_objectives": [
-            "Implementing deployment strategies",
-            "Custom model serving",
-            "Model rollout management"
+            "Compare deployment strategies (e.g. blue-green and canary) and evaluate their suitability for high-traffic applications.",
+            "Implement a model rollout strategy using Databricks Model Serving."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Custom Model Serving",
+          "sub_objectives": [
+            "Register a custom PyFunc model and log custom artifacts in Unity Catalog.",
+            "Query custom models via REST API or MLflow Deployments SDK.",
+            "Deploy custom model objects using MLflow deployments SDK, REST API or user interface."
           ]
         }
       ]

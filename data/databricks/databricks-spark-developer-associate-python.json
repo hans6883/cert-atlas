@@ -1,157 +1,257 @@
 {
   "exam_id": "databricks-spark-developer-associate-python",
-  "exam_name": "Databricks Certified Associate Developer for Apache Spark (Python)",
-  "exam_code": null,
+  "exam_name": "Databricks Certified Associate Developer for Apache Spark",
   "certifying_body": "Databricks",
   "certification_name": "Databricks Certified Associate Developer for Apache Spark",
-  "version": null,
-  "source_url": "https://www.databricks.com/learn/certification/apache-spark-developer-associate",
-  "passing_score": 70,
-  "passing_score_scale": null,
-  "total_questions": 60,
-  "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
-  ],
-  "exam_format": "Linear",
-  "duration_minutes": 120,
-  "exam_price_usd": 200.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": "https://www.webassessor.com/databricks",
+  "version": "Exam Guide Updated October 8, 2026",
+  "source_url": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-associate-developer-apache-spark-exam-guide-august-2026.pdf",
+  "total_questions": 55,
+  "exam_format": "Online proctored or test center proctored",
+  "duration_minutes": 90,
+  "exam_price_usd": 200,
+  "exam_price_notes": "USD 200, plus applicable taxes as required per local law",
+  "exam_registration_url": "https://www.databricks.com/learn/certification/apache-spark-developer-associate",
   "testing_centers": [
     {
-      "provider": "Kryterion / Webassessor",
-      "scheduling_url": "https://www.webassessor.com/databricks",
-      "notes": "Online proctored via Kryterion Webassessor"
+      "provider": "test center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID with full name. Name must match Webassessor registration exactly.",
-  "exam_rules": "Closed-book. No notes or Databricks workspace access. Proctor monitors via webcam.",
+  "exam_rules": "Test aides \nNone allowed",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renew by retaking the current version of the exam.",
-  "continuing_education_units": null,
+  "renewal_options": "Recertification is required every [two] years to maintain your certified status. To recertify, you must take the current live exam.",
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": "6+ months of hands-on experience performing the tasks outlined in the exam guide",
-  "prerequisites": [],
+  "target_audience": "The Databricks Certified Associate Developer for Apache Spark certification exam assesses the understanding of the Apache Spark Architecture and Components and the ability to apply the Spark DataFrame API to complete basic data manipulation tasks within a Spark session.",
+  "recommended_experience": "Six months of hands-on experience in Apache Spark with the listed exam outline are highly recommended",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "None required; but related training highly recommended",
+      "is_required": false,
+      "source_url": "https://www.databricks.com/sites/default/files/2026-10/databricks-certified-associate-developer-apache-spark-exam-guide-august-2026.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "14-day waiting period after failed attempt. Full exam fee required for retake."
+    "notes": "Wait 14 days between attempts, and expect to pay the full $200 fee each time."
   },
   "domains": [
     {
-      "id": "1.0",
+      "id": "1",
       "name": "Apache Spark Architecture and Components",
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Understanding of the Apache Spark Architecture and Components",
+          "id": "",
+          "title": "Identify the advantages and challenges of implementing Spark.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the role of core components of Apache Spark™'s Architecture, including cluster, driver node, worker nodes/executors, CPU cores, and memory.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the architecture of Apache Spark™, including DataFrame and Dataset concepts, SparkSession lifecycle, caching, storage levels, and garbage collection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the Apache Spark™ Architecture execution hierarchy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure Spark partitioning in distributed data processing, including shuffles and partitions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the execution patterns of the Apache Spark™ engine, including actions, transformations, and lazy evaluation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the features of the Apache Spark Modules, including Core, Spark SQL, DataFrames, Pandas API on Spark, Structured Streaming, and MLib.",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "2.0",
+      "id": "2",
       "name": "Using Spark SQL",
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Using Spark SQL",
+          "id": "",
+          "title": "Utilize common data sources such as JDBC, files, etc., to efficiently read from and write to Spark DataFrames using Spark SQL, including overwriting and partitioning by column.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Execute SQL queries directly on files, including ORC Files, JSON Files, CSV Files, Text Files, and Delta Files, and understand the different save modes for outputting data in Spark SQL.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Save data to persistent tables while applying sorting and partitioning to optimize data retrieval.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Register DataFrames as temporary views in Spark SQL, allowing them to be queried with SQL syntax.",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "3.0",
-      "name": "Developing Apache Spark™ DataFrame/DataSet API Applications",
+      "id": "3",
+      "name": "Developing Apache Spark DataFrame/DataSet API Applications",
       "weight_percent": 30.0,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Developing Apache Spark™ DataFrame/DataSet API Applications",
+          "id": "",
+          "title": "Manipulate columns, rows, and table structures by adding, dropping, splitting, renaming column names, applying filters, and exploding arrays.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform data deduplication and validation operations on DataFrames.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform aggregate operations on DataFrames such as count, approximate count distinct, and mean, summary.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manipulate and utilize Date data type, such as Unix epoch to date string, and extract date component.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Combine DataFrames with operations such as Inner join, left join, broadcast join, multiple keys, cross join, union, and union all.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage input and output operations by writing, overwriting, and reading DataFrames with schemas.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform operations on DataFrames such as sorting, iterating, printing schema, and conversion between DataFrame and sequence/list formats.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and invoke user-defined functions with or without stateful operators, including StateStores.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe different types of variables in Spark, including broadcast variables and accumulators.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose and implementation of broadcast joins.",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "4.0",
+      "id": "4",
       "name": "Troubleshooting and Tuning Apache Spark DataFrame API Applications",
       "weight_percent": 10.0,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Troubleshooting and Tuning Apache Spark DataFrame API Applications",
+          "id": "",
+          "title": "Implement performance tuning strategies & optimize cluster utilization, including partitioning, repartitioning, coalescing, identifying data skew, and reducing shuffling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe Adaptive Query Execution (AQE) and its benefits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform logging and monitoring of Spark applications - publish, customize, and analyze Driver logs and Executor logs to diagnose out-of-memory errors, cluster underutilization, etc.",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "5.0",
+      "id": "5",
       "name": "Structured Streaming",
       "weight_percent": 10.0,
       "objectives": [
         {
-          "id": "5.1",
-          "title": "Structured Streaming",
+          "id": "",
+          "title": "Explain the Structured Streaming engine in Spark, including its functions, programming model, micro-batch processing, exactly-once semantics, and fault tolerance mechanisms.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and write Streaming DataFrames and Streaming Datasets, including the basic output modes and output sinks.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform basic operations on Streaming DataFrames and Streaming Datasets, such as selection, projection, window and aggregation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform Streaming Deduplication in Structured Streaming, both with and without watermark usage.",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "6.0",
-      "name": "Using Spark Connect to deploy applications",
+      "id": "6",
+      "name": "Using Spark Connect to Deploy Applications",
       "weight_percent": 5.0,
       "objectives": [
         {
-          "id": "6.1",
-          "title": "Using Spark Connect to deploy applications",
+          "id": "",
+          "title": "Describe the features of Spark Connect.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the different deployment mode types (Client, Cluster, Local) in the Apache Spark™ environment.",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "7.0",
-      "name": "Using Pandas API on Apache Spark",
+      "id": "7",
+      "name": "Using Pandas API on Spark",
       "weight_percent": 5.0,
       "objectives": [
         {
-          "id": "7.1",
-          "title": "Using Pandas API on Apache Spark",
+          "id": "",
+          "title": "Explain the advantages of using Pandas API on Spark.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and invoke Pandas UDF.",
           "sub_objectives": []
         }
       ]
     }
   ],
   "official_objectives_url": "https://www.databricks.com/sites/default/files/2025-10/databricks-certified-associate-developer-apache-spark-exam-guide-oct-2025.pdf",
-  "official_study_resources": [
-    {
-      "resource_type": "online_course",
-      "title": "Databricks Academy",
-      "url": "https://www.databricks.com/learn/training",
-      "provider": "Databricks",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official Databricks training courses aligned to certification exams"
-    },
-    {
-      "resource_type": "practice_exam",
-      "title": "Databricks Certification Practice Exams",
-      "url": "https://www.databricks.com/learn/certification",
-      "provider": "Databricks",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free practice questions available on each certification page"
-    }
-  ],
   "aliases": [
     "databricks certified associate developer for apache spark",
     "databricks certified associate developer for apache spark python",
@@ -173,5 +273,6 @@
     "examination": true,
     "verified_at": "2026-09-20T06:54:31Z",
     "evidence_url": "https://www.databricks.com/learn/certification/apache-spark-developer-associate"
-  }
+  },
+  "exam_code": null
 }

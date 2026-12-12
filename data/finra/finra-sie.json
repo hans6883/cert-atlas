@@ -5,19 +5,19 @@
   "certifying_body": "FINRA",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+  "source_url": "https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf",
   "passing_score": 70,
-  "passing_score_scale": null,
-  "total_questions": 75,
+  "passing_score_scale": "on a scale of 0 to 100",
+  "total_questions": 80,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "The exam is administered via computer.",
   "duration_minutes": 105,
   "exam_price_usd": 80.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "The cost of the SIE exam is $100.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams",
+  "exam_registration_url": "https://finra.org/enroll-for-sie",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -27,7 +27,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Two forms of ID required: one government-issued photo ID (primary) and one secondary ID. Name on ID must match FINRA registration exactly.",
-  "exam_rules": "Closed-book. No personal items in exam room. On-screen calculator provided. Scratch paper provided. No phones or electronic devices. Monitored by proctor.",
+  "exam_rules": "Candidates are not permitted to bring reference materials to their testing session. Severe penalties are imposed on candidates who cheat or attempt to cheat on FINRA-administered exams.",
   "certification_validity_years": 4,
   "renewal_required": true,
   "renewal_options": "FINRA licenses remain active as long as registered with a member firm. Regulatory Element continuing education required within 120 days of 2-year anniversary, then every 3 years. Firm Element CE also required annually. If registration lapses, must retake exam after 2+ years of inactivity.",
@@ -35,39 +35,150 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "prospective securities industry professionals",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "The individual must be at least 18 years of age.",
+      "is_required": true,
+      "source_url": "https://www.finra.org/industry/sie-enrollment-user-guide"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period after first and second failed attempts. 180-day waiting period after third failed attempt and any subsequent failures. Full exam fee required for each retake."
+    "notes": "After the third failed attempt, there is a 180-day waiting period. For any attempts after the third attempt, there is also a 180-day waiting period between each exam attempt."
   },
   "domains": [
     {
       "id": "1",
       "name": "Knowledge of Capital Markets",
       "weight_percent": 16.0,
-      "objectives": []
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Regulatory Entities, Agencies and Market Participants",
+          "sub_objectives": [
+            "The Securities and Exchange Commission (SEC)",
+            "Self-regulatory Organizations (SROs)",
+            "Other Regulators and Agencies",
+            "Market Participants and their Roles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Market Structure",
+          "sub_objectives": [
+            "Types of Markets"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Economic Factors",
+          "sub_objectives": [
+            "The Federal Reserve Board’s Impact on Business Activity and Market Stability",
+            "Business Economic Factors",
+            "International Economic Factors"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Offerings",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Understanding Products and Their Risks",
       "weight_percent": 44.0,
-      "objectives": []
+      "question_count": 33,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Products",
+          "sub_objectives": [
+            "Equity Securities",
+            "Debt Instruments",
+            "Options",
+            "Packaged Products",
+            "Municipal Fund Securities",
+            "Direct Participation Programs (DPPs)",
+            "Real Estate Investment Trusts (REITs)",
+            "Hedge Funds",
+            "Exchange-traded Products (ETPs)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Investment Risks",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Understanding Trading, Customer Accounts and Prohibited Activities",
       "weight_percent": 31.0,
-      "objectives": []
+      "question_count": 23,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Trading, Settlement and Corporate Actions",
+          "sub_objectives": [
+            "Orders and Strategies",
+            "Investment Returns",
+            "Trade Settlement",
+            "Corporate Actions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Customer Accounts and Compliance Considerations",
+          "sub_objectives": [
+            "Account Types and Characteristics",
+            "Customer Account Registrations",
+            "Anti-money Laundering (AML)",
+            "Books and Records and Privacy Requirements",
+            "Communications with the Public and General Best Interest Obligations and Suitability Requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Prohibited Activities",
+          "sub_objectives": [
+            "Market Manipulation",
+            "Insider Trading",
+            "Other Prohibited Activities"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Overview of the Regulatory Framework",
       "weight_percent": 9.0,
-      "objectives": []
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "SRO Regulatory Requirements for Associated Persons",
+          "sub_objectives": [
+            "Registration and Continuing Education"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Employee Conduct and Reportable Events",
+          "sub_objectives": [
+            "Employee Conduct",
+            "Reportable Events"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.finra.org/sites/default/files/SIE_Content_Outline.pdf",

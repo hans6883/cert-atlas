@@ -4,19 +4,18 @@
   "exam_code": null,
   "certifying_body": "Databricks",
   "certification_name": "Databricks Certified Data Engineer Professional",
-  "version": null,
-  "source_url": "https://www.databricks.com/learn/certification/data-engineer-professional",
+  "version": "Exam Published Oct 9, 2026",
+  "source_url": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Professional-Exam-Guide-9-Oct-2026.pdf",
   "passing_score": 70,
   "passing_score_scale": null,
   "total_questions": 60,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Online proctored or test center",
   "duration_minutes": 120,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 200,
+  "exam_price_notes": "USD 200, plus applicable taxes as required per local law",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/databricks",
   "testing_centers": [
@@ -28,89 +27,318 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID with full name. Name must match Webassessor registration exactly.",
-  "exam_rules": "Closed-book. No notes or Databricks workspace access. Proctor monitors via webcam.",
+  "exam_rules": "None allowed",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renew by retaking the current version of the exam.",
+  "renewal_options": "To recertify, you must take the current live exam.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": "hands-on experience performing the data engineering tasks outlined in the exam guide.",
+  "target_audience": "The Databricks Certified Data Engineering Professional exam assesses a candidate's advanced skills in building, optimizing, and maintaining production-grade data engineering solutions on the Databricks Platform.",
+  "recommended_experience": "One year of hands-on experience in the data engineering tasks with the listed exam outline is highly recommended",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended_certification",
-      "description": "Databricks Certified Data Engineer Associate recommended",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "None required; but related training highly recommended",
+      "is_required": false,
+      "source_url": "https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Professional-Exam-Guide-9-Oct-2026.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period after failed attempt. Full exam fee required for retake."
+    "notes": "You can retake the exam as many times as you would like, but you have to wait 14 days between each take. Each attempt is charged at the same price as the original exam."
   },
   "domains": [
     {
-      "id": "1.0",
+      "id": "",
       "name": "Developing Code for Data Processing using Python and SQL",
-      "weight_percent": 22.0,
-      "objectives": []
+      "weight_percent": 23.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Implement scalable Python project structures for Declarative Automation Bundles (formerly Databricks Asset Bundles / DABs) to support modular development and CI/CD integration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply troubleshooting techniques to dependency conflicts and installation failures for external libraries (PyPI, local wheels, source archives) across serverless, pipeline, and bundle-deployed environments.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop User-Defined Functions (UDFs) using Pandas, Python, and SQL, including Unity Catalog functions for the given constraints.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create production-ready data pipelines for streaming data using Lakeflow Pipelines and Auto Loader.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and automate ETL workloads using Lakeflow Jobs via the UI, API, and CLI.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose between a streaming table and a materialized view for a given latency, cost, and refresh requirement.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement CDC pipelines using AUTO CDC APIs (formerly APPLY CHANGES) in Lakeflow Pipelines, including SCD Type 1 and Type 2 via stored_as_scd_type.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose between Spark Structured Streaming and  Apache Spark™ Declarative Pipelines for scalable ETL given operational constraints.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create Lakeflow Jobs that use control-flow operators such as If/Else conditions and For Each loops.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose appropriate compute and configuration for environments and dependencies — including serverless compute (serverless environments, dependency management, performance mode), high-memory notebook tasks, and auto-optimization settings (e.g., disallowing retries).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop unit and integration tests using assertDataFrameEqual, assertSchemaEqual, DataFrame.transform, and testing frameworks to ensure code correctness.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply Structured Streaming stateful-processing semantics, including watermarks, output modes, foreachBatch, and checkpoints for fault-tolerant exactly-once state recovery.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2.0",
+      "id": "",
       "name": "Data Ingestion & Acquisition",
-      "weight_percent": 7.0,
-      "objectives": []
+      "weight_percent": 12.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Develop data ingestion pipelines to ingest a variety of data formats, including Delta Lake, Parquet, JSON, Iceberg, CSV, and Binary from diverse sources such as message buses (Kafka, Kinesis, Pub/Sub) and cloud storage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure incremental CDC pipelines using Lakeflow Pipelines with Delta or Iceberg as the target table format.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure CDC ingestion pipelines from relational database sources, including SQL Server, MySQL, and PostgreSQL, using Lakeflow Connect.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement OpenSharing (D2D and Databricks-to-Open) and Clean Rooms for privacy-preserving collaboration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure Lakehouse Federation with governance across supported source systems, applying UC permissions and connection-level credentials.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3.0",
-      "name": "Data Transformation, Cleansing, and Quality",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Data Manipulation",
+      "weight_percent": 12.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply advanced data transformations, including window functions, joins, and aggregations, using Spark SQL and PySpark to process large datasets.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop a model and query semi-structured data using the VARIANT data type and related functions (e.g., parse_json, variant_get).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply AI functions, including ai_query, to perform model inference within data pipelines for enrichment and classification tasks.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement data quality expectations in Lakeflow Pipelines to quarantine, drop, or fail on bad records.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4.0",
-      "name": "Data Sharing and Federation",
-      "weight_percent": 5.0,
-      "objectives": []
-    },
-    {
-      "id": "5.0",
+      "id": "",
       "name": "Monitoring and Alerting",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use Databricks system tables (billing, compute, access, lakeflow) for cost analysis, auditing, and workload monitoring.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Databricks REST APIs / CLI and SDK for monitoring and analyzing jobs and pipelines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Pipeline event logs to monitor pipeline health and data quality.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Databricks Lakehouse alerts to monitor governed business metrics, data quality and anomaly signals, usage and cost, SQL warehouse/query health, audit and security events, AI agent quality, and Lakeflow Job branching.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Lakeflow Jobs UI and Jobs API to monitor job status and performance metrics.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6.0",
-      "name": "Cost & Performance Optimisation",
-      "weight_percent": 13.0,
-      "objectives": []
+      "id": "",
+      "name": "Cost & Performance Optimization",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain how Unity Catalog managed tables, Predictive Optimization, and Liquid Clustering reduce operational and maintenance overhead for a given workload.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose the appropriate Delta optimization technique (deletion vectors, Liquid Clustering, CLUSTER BY AUTO) for a given table access pattern.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand how caching (Delta cache) improves query performance for repeated reads of the same data.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply Change Data Feed (CDF) to expose row-level changes (updates/deletes) for efficient incremental downstream processing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the query profile to identify performance bottlenecks, such as data-skipping inefficiencies, join strategies, and shuffle operations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare Liquid Clustering vs partitioning/ZORDER for a given table size and query pattern.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7.0",
+      "id": "",
       "name": "Ensuring Data Security and Compliance",
-      "weight_percent": 10.0,
-      "objectives": []
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply least-privilege access control lists (ACLs) to secure Unity Catalog securable objects and workspace resources.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply attribute-based access control (ABAC) policies with governed tags to enforce row filters and column masks at scale.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply anonymization and pseudonymization methods — such as hashing, tokenization, suppression, and generalization — to confidential data (e.g., using column masks and related Unity Catalog features).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement a compliant data pipeline that enforces PII detection and masking controls across batch and streaming workloads using Unity Catalog features.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement a data purging strategy that satisfies data retention and deletion policies (e.g., GDPR right-to-erasure, GDPR right-to-be-forgotten deletion) using Delta Lake and Unity Catalog features.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "8.0",
+      "id": "",
       "name": "Data Governance",
-      "weight_percent": 7.0,
-      "objectives": []
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Demonstrate understanding of Unity Catalog tags and comments as mechanisms for adding metadata to securable objects to improve data discoverability.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstrate understanding of the Unity Catalog permission inheritance model as a mechanism for managing access control across catalogs, schemas, and objects.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "9.0",
+      "id": "",
       "name": "Debugging and Deploying",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify pertinent diagnostic information using Spark UI, cluster logs, system tables, and query profiles to troubleshoot errors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze the errors and remediate the failed job runs with job repairs and parameter overrides.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy Databricks resources using Declarative Automation Bundles (formerly Databricks Asset Bundles).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure Git-based CI/CD workflows using Databricks Git folders (formerly Repos) to deploy notebooks and code.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "10.0",
-      "name": "Data Modelling",
-      "weight_percent": 6.0,
-      "objectives": []
+      "id": "",
+      "name": "Data Modeling",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Design scalable Delta/Iceberg table layouts for large data assets by mapping partitioning to data grain, aligning clustering to relationship access patterns, and maintaining balanced file sizes through compaction.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design dimensional models for analytical workloads, leveraging Materialized Views for pre-computed aggregation and Unity Catalog Metric Views for governed, reusable metric definitions, to ensure efficient querying and aggregation.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.databricks.com/sites/default/files/2026-09/databricks-certified-data-engineer-professional-exam-guide-oct-2026.pdf",
