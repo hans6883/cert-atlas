@@ -3,16 +3,16 @@
   "exam_name": "ZDTE (Zscaler Digital Transformation Engineer)",
   "exam_code": "ZDTE",
   "certifying_body": "Zscaler",
-  "certification_name": null,
+  "certification_name": "Zscaler Digital Transformation Engineer (ZDTE)",
   "version": null,
-  "source_url": "https://www.zscaler.com/resources/brochures/zdte-exam-blueprint.pdf",
+  "source_url": "https://www.zscaler.com/resources/brochures/zdte-exam-study-guide.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 60,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear (online proctored via OnVUE or in-person Pearson VUE)",
+  "exam_format": "Online Proctored",
   "duration_minutes": 90,
   "exam_price_usd": 300.0,
   "exam_price_notes": null,
@@ -36,13 +36,14 @@
     "English",
     "Japanese"
   ],
-  "target_audience": null,
+  "target_audience": "cybersecurity and network professionals who have hands-on experience with core networking and security concepts, including routing and switching, firewalls, VPN technologies, DNS, proxies, operating systems, and common network protocols",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Zscaler for Users - Engineer (EDU-202) course and lab required",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "None. Zscaler for users - Engineer (EDU-202) is strongly recommended.",
+      "is_required": false,
+      "source_url": "https://www.zscaler.com/resources/brochures/zdte-exam-study-guide.pdf"
     }
   ],
   "retake_policy": {
@@ -53,70 +54,276 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Zscaler for Users-Engineer Overview",
-      "weight_percent": 6.0,
-      "objectives": []
+      "id": "",
+      "name": "Architecture and Design",
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a set of user groups and geographical locations, identify and explain appropriate ZIA connectivity methods (GRE, IPSec, PAC, ZCC) for each.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario with globally dispersed users, design a PAC deployment strategy to accommodate their connectivity needs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about an implementation without a client connector (e.g. workload), identify how users are able to send traffic to Zscaler.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about blocking or allowing traffic on specific ports or IP Addresses, identify how to configure the architecture or set up the policy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about locking down an application for specific authorized users, identify how to build that AppSegment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the steps to configure Application Discovery.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given an example user's location and bandwidth, and the chart from the Help Doc on Sizing, identify the appropriate App Connector configuration to ensure correct sizing and high availability.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a least privilege scenario, identify how to ensure policies are implemented appropriately based on specific user identities, device posture, and application attributes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a least privilege scenario, identify how to ensure policies are enforced appropriately based on specific user identities, device posture, and application attributes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario where a user is in a known location, identify how to bypass their traffic so it will not have to be routed through the ZTE for private access.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a critical service outage scenario, identify how Y Engine's machine learning capabilities can aid root cause analysis (Consider for Administrator).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario with a user complaining of slow applications, identify how ZDX probe placement can help identify the root cause (distinguishing between a user's resources, the organization's network, or the application itself).",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Zscaler Architecture",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Implementation and Deployment",
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a set of requirements, identify locations and sublocations designed to meet those requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a network topology and user scenario, identify evaluation statements and designs to determine the most appropriate Zscaler Internet Access (ZIA) traffic forwarding strategy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, identify how to build a policy to provide access to a specific destination for a subset of users.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, identify if URL Policy, CloudApp Policy, or some combination is the most appropriate filtering.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about ZIA Firewall configuration, identify how to enable non-web protocols to be allowed access based on user/department/group/blocked for others.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about setting up ZIA DLP policies, identify how to set up and enable the policies.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about PAC file generation, identify a correct PAC File to accomplish the goal of the scenario.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario in which an organization requires blocking of specific types of sites, identify how to utilize DNS Security Policies to accomplish this.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario in which a ZPA App Connector needs to be deployed via a virtual machine, identify the appropriate deployment process.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about creating ZPA application segments, identify how to create the application segments and map them to private applications.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, identify the steps of consolidating application segments into local Segment Groups.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the steps to create access policies within the ZPA administration console incorporating posture checks (e.g., device posture, health score, AV, etc.) and conditional rules (e.g., user roles, time-based access).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario with a desired end result, identify the types of probes that are needed.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario where there are desired alerting results triggering on various criteria (application alerts, device alerts, ZDX score alerts), identify the monitoring settings and performance thresholds that are required.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about ZCC profile and update management with required results, identify the options that need to be configured.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about Nanolog Streaming Service Feed setup for SIEM for a given type of data, identify the Zscaler log fields to bring over to the SIEM.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about Log Streaming Service, for a given type of data, identify the Zscaler log fields to bring over to the SIEM.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Identity Services",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Operations and Monitoring",
+      "weight_percent": 16.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a scenario and graphic of a ZIA dashboard, interpret the information on the dashboard for service health, usage trends, and security alerts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario and graphic of a ZPA dashboard, interpret the information on the dashboard for service health, usage trends, and security alerts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario and graphic of a ZDX dashboard, interpret the information on the dashboard for service health, usage trends, and security alerts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario about ZCC and ZEN connectivity monitoring, identify the action that should be taken based on the monitoring information.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a Zscaler Audit Log, interpret the information.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario with Baseline ZIA insights including an issue, identify the action(s) that should be taken to resolve the issue.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario with Baseline ZIA insights including an issue and a DLP incident report, identify the action(s) that should be taken to resolve the issue.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given an analysis of a dashboard, identify the appropriate next steps to resolve the potential issue.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario including a security posture and a Zscaler policy review, identify aspects of effectiveness, redundancy, and alignment with the security posture.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario including a specific application segment policy, identify the action that should be taken to perform regular policy clean-up (e.g., removing unused rules, consolidating objects).",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Connectivity Services",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Troubleshooting and Support",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a scenario where specific locations and/or user types cannot access some internet applications, investigate the PAC file for mismatched logic.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario in which legitimate access to an app is being prevented by a block policy, and evidence relating to the failure, identify where the blocking happened and the steps that need to be taken to resolve it.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario in which legitimate access to a private app is being prevented by a block policy, and some evidence relating to the failure, identify where the blocking happened and the steps that need to be taken to resolve it.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Platform Services",
-      "weight_percent": 9.0,
-      "objectives": []
+      "id": "",
+      "name": "Security and Compliance",
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a scenario about Zscaler policy-containment, identify the process, how to configure the policies, how to monitor the activity, and how to effectively take corrective and preventative actions.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Access Control Services",
-      "weight_percent": 10.0,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Cyberthreat Protection Services",
-      "weight_percent": 12.0,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Data Protection Services",
+      "id": "",
+      "name": "Automation and Optimization",
       "weight_percent": 11.0,
-      "objectives": []
-    },
-    {
-      "id": "9",
-      "name": "Risk Management",
-      "weight_percent": 4.0,
-      "objectives": []
-    },
-    {
-      "id": "10",
-      "name": "Zscaler Digital Experience",
-      "weight_percent": 8.0,
-      "objectives": []
-    },
-    {
-      "id": "11",
-      "name": "Zscaler Zero Trust Automation",
-      "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a sample PAC File and user requirements, identify an appropriate way to optimize the logic of the PAC file.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a script that's going to modify specific designated elements, identify the minimal set of permissions that need to be given to the API Key.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, identify an appropriate method for increasing efficiency utilizing automation",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.zscaler.com/resources/brochures/zdte-exam-blueprint.pdf",
