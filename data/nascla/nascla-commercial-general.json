@@ -5,17 +5,17 @@
   "certifying_body": "NASCLA",
   "certification_name": null,
   "version": "2012 Test Specifications",
-  "source_url": "https://www.nascla.org/page/ExamInfo",
-  "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for most contractor exams; varies by state)",
+  "source_url": "https://www.nascla.org/sites/default/files/content-files/Accredited%20Exams/10-23-12%20NASCLA%20Test%20Specifications%202012.pdf",
+  "passing_score": 81,
+  "passing_score_scale": "Minimum passing score of 81 on the 115 scored questions (PSI candidate information bulletin). Where a state statute sets a required passing score, NASCLA uses scaled scoring so that score corresponds to the standard-setting cut.",
   "total_questions": 125,
   "question_types": [
     "4-option multiple choice"
   ],
   "exam_format": "open book",
-  "duration_minutes": 180,
-  "exam_price_usd": 90.0,
-  "exam_price_notes": null,
+  "duration_minutes": 330,
+  "exam_price_usd": 130.0,
+  "exam_price_notes": "$130 examination fee paid to PSI when scheduling, valid for one year from payment; a separate $65 NASCLA application fee is paid through ned.nascla.org.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -51,68 +51,228 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Business and Law",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "2",
-      "name": "Project Management",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Estimating and Bidding",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Building Codes and Regulations",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Construction Materials and Methods",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Safety (OSHA)",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Contract Law",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "id": "planning-and-estimating",
+      "name": "Planning and Estimating",
+      "weight_percent": 18.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Plans and Specifications without Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plans and Specifications with Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost Estimating without Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost Estimating with Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Materials and Equipment",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
-      "name": "Financial Management",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "name": "Financial and Project Management",
+      "weight_percent": 18.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Financial Management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Contract Management and Scheduling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project Closeout",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Safety",
+      "weight_percent": 17.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Site Safety",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Life Safety Systems",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "site-construction",
+      "name": "Site Construction",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Site Conditions without Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Site Conditions with Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Site Preparation without Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Site Preparation with Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Site Finish",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "concrete",
+      "name": "Concrete",
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Concrete Installation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Concrete Formwork and Reinforcing without Blueprints",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Concrete Formwork and Reinforcing with Blueprints",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "masonry",
+      "name": "Masonry",
+      "weight_percent": 3.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Masonry",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "metals",
+      "name": "Metals",
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Structural Steel",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Light Gauge and Miscellaneous Steel",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "wood",
+      "name": "Wood",
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Wood",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "thermal-and-moisture-protection",
+      "name": "Thermal and Moisture Protection",
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Foundations and Walls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Roofing",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "doors-windows-and-glazing",
+      "name": "Doors, Windows, and Glazing",
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Doors, Windows, and Glazing",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "finishes",
+      "name": "Finishes",
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Walls, Ceilings, and Floors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Finish and Trim",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "specialty-equipment-and-conveyance-systems",
+      "name": "Specialty Equipment and Conveyance Systems",
+      "weight_percent": 2.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Specialty Equipment and Conveyance Systems",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.nascla.org/sites/default/files/content-files/Accredited%20Exams/10-23-12%20NASCLA%20Test%20Specifications%202012.pdf",
@@ -150,93 +310,28 @@
   ],
   "practice_url": "https://quizforge.ai/tests/nascla-accredited-general-contractor-commercial-exam-2yp7gx",
   "editorial": {
-    "meta_description": "Prepare for the NASCLA Accredited General Contractor Commercial Exam. Understand business law, project management, estimating, codes, safety, and more.",
-    "overview": "The NASCLA Accredited General Contractor Commercial Exam is a thorough certification testing professional knowledge across eight distinct domains. Candidates must master business and law, project management, estimating and bidding, building codes and regulations, construction materials and methods, safety, contract law, and financial management to successfully earn their commercial contractor licensure across participating state jurisdictions.",
+    "meta_description": "Prepare for the NASCLA Accredited General Contractor Commercial Exam: planning, estimating, financial and project management, safety, and construction work.",
+    "overview": "The NASCLA Accredited General Contractor Commercial Exam is a thorough certification testing professional knowledge across twelve distinct domains. Candidates must master planning and estimating, financial and project management, safety, and the construction work divisions that run from site construction and concrete through masonry, metals, wood, thermal and moisture protection, doors, windows, and glazing, finishes, and specialty equipment and conveyance systems to successfully earn their commercial contractor licensure across participating state jurisdictions.",
     "who_should_take": "General contractors and commercial construction professionals who are seeking professional licensure across multiple participating jurisdictions should take this detailed examination to demonstrate their technical competence.",
     "skills_summary": [
-      "Business and law",
-      "Project management",
-      "Estimating and bidding",
-      "Building codes",
-      "Construction materials",
-      "OSHA safety regulations",
-      "Contract law",
-      "Financial management"
+      "Planning and estimating",
+      "Financial and project management",
+      "Safety and life safety systems",
+      "Site construction",
+      "Concrete and masonry",
+      "Metals and wood",
+      "Thermal and moisture protection",
+      "Finishes and specialty equipment"
     ],
-    "preparation_strategy": "Review all official NASCLA study documentation and reference materials in great depth to ensure complete familiarity with every tested concept across all available subjects. Focus your thorough preparation on the eight tested domains, paying close attention to building codes, safety regulations, financial accounting principles, and contract law requirements.",
+    "preparation_strategy": "Review all official NASCLA study documentation and reference materials in great depth to ensure complete familiarity with every tested concept across all available subjects. Focus your thorough preparation on the twelve tested domains, paying close attention to planning and estimating, site construction, safety regulations, and financial and project management requirements.",
     "domain_guidance": [
       {
-        "domain_id": "1",
-        "summary": "This domain covers fundamental business and law principles required for successfully managing a commercial contracting enterprise within the regulatory framework established by the governing authorities and participating state boards.",
+        "domain_id": "planning-and-estimating",
+        "summary": "Planning and Estimating is worth 18 percent of the exam and covers reading plans and specifications both without and with blueprints, preparing cost estimates under the same two conditions, and selecting materials and equipment. Candidates should practise each objective, because the outline pairs every blueprint-based task with an equivalent task that has no drawings.",
         "study_focus": [
-          "Business setup and legal structures",
-          "Licensing and regulatory compliance"
-        ],
-        "source_ids": [
-          "nascla-commercial-general-study"
-        ]
-      },
-      {
-        "domain_id": "2",
-        "summary": "This domain focuses upon detailed project management practices for overseeing construction operations, coordinating jobsite schedules, managing subcontractors, and ensuring that commercial building projects are completed efficiently according to plans.",
-        "study_focus": [
-          "Project scheduling and coordination",
-          "Jobsite operations management"
-        ],
-        "source_ids": [
-          "nascla-commercial-general-study"
-        ]
-      },
-      {
-        "domain_id": "3",
-        "summary": "This domain addresses thorough estimating and bidding techniques for commercial construction projects, teaching candidates how to perform accurate quantity takeoffs, calculate material expenses, and prepare competitive bids for clients.",
-        "study_focus": [
-          "Quantity takeoffs",
-          "Cost estimation and bid preparation"
-        ],
-        "source_ids": [
-          "nascla-commercial-general-study"
-        ]
-      },
-      {
-        "domain_id": "4",
-        "summary": "This domain presents building codes and regulations governing commercial structures, ensuring that contractors understand structural requirements, zoning laws, and administrative procedures necessary for proper building compliance and safety.",
-        "study_focus": [
-          "Code compliance",
-          "Regulatory standards"
-        ],
-        "source_ids": [
-          "nascla-commercial-general-study"
-        ]
-      },
-      {
-        "domain_id": "5",
-        "summary": "This domain outlines construction materials and methods used in building projects, exploring the physical properties of concrete, steel, wood, and other commercial building components alongside correct installation procedures.",
-        "study_focus": [
-          "Material selection",
-          "Installation methods"
-        ],
-        "source_ids": [
-          "nascla-commercial-general-study"
-        ]
-      },
-      {
-        "domain_id": "6",
-        "summary": "This domain details important safety standards and OSHA requirements for construction sites, focusing on hazard recognition, personal protective equipment, fall protection, and maintaining a secure working environment for all personnel.",
-        "study_focus": [
-          "Jobsite safety provisions",
-          "Hazard prevention and compliance"
-        ],
-        "source_ids": [
-          "nascla-commercial-general-study"
-        ]
-      },
-      {
-        "domain_id": "7",
-        "summary": "This domain examines contract law principles relevant to construction agreements, detailing how to establish binding terms, interpret project specifications, manage legal liabilities, and resolve disputes professionally between involved parties.",
-        "study_focus": [
-          "Contract formation and terms",
-          "Legal liabilities and dispute resolution"
+          "Plans and specifications analysis",
+          "Cost estimating with and without blueprints",
+          "Materials and equipment"
         ],
         "source_ids": [
           "nascla-commercial-general-study"
@@ -244,33 +339,147 @@
       },
       {
         "domain_id": "8",
-        "summary": "This domain explores financial management practices for construction businesses, teaching candidates how to implement proper accounting principles, track project costs, handle cash flow management, and establish accurate budgets.",
+        "summary": "Financial and Project Management is worth 18 percent of the exam and covers three objectives: Financial Management, Contract Management and Scheduling, and Project Closeout. The outline assesses the candidate's knowledge of business finances, construction scheduling, and documentation, and divides the domain into Financial Management at 8 percent, Contract Management and Scheduling at 8 percent, and Project Closeout at 2 percent. Candidates should study all three.",
         "study_focus": [
-          "Accounting principles",
-          "Financial tracking and budgeting"
+          "Financial management",
+          "Contract management and scheduling",
+          "Project closeout"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "6",
+        "summary": "This domain covers methods to protect workers, the public, and the environment on construction sites. Safety is worth 17 percent of the exam and has two objectives: Site Safety, at 13 percent, and Life Safety Systems, at 4 percent. The outline describes the domain as methods to protect workers, the public, and the environment, so candidates should prepare both objectives and not treat site safety alone as the whole domain.",
+        "study_focus": [
+          "Jobsite safety provisions",
+          "Hazard prevention and compliance",
+          "Life safety systems"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "site-construction",
+        "summary": "Site Construction is worth 13 percent of the exam and covers site conditions and site preparation, each tested both without and with blueprints, plus site finish. Candidates should work through every objective in both conditions and connect site finish work to the site conditions and preparation tasks that precede it.",
+        "study_focus": [
+          "Site conditions",
+          "Site preparation",
+          "Site finish"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "concrete",
+        "summary": "Concrete is worth 7 percent of the exam and covers concrete installation together with concrete formwork and reinforcing, which the outline tests both without and with blueprints. Candidates should study installation and formwork as one connected sequence and practise the blueprint-based form of each objective as well as the version that has no drawings.",
+        "study_focus": [
+          "Concrete installation",
+          "Formwork and reinforcing without blueprints",
+          "Formwork and reinforcing with blueprints"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "masonry",
+        "summary": "Masonry is worth 3 percent of the exam and is presented in the outline as a single objective, Masonry. Candidates should cover the whole masonry scope as one unit and make sure they can answer questions on it without relying on a narrow set of subtopics, since the outline gives no further division here.",
+        "study_focus": [
+          "Masonry",
+          "Single outline objective"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "metals",
+        "summary": "Metals is worth 4 percent of the exam and covers two objectives, Structural Steel and Light Gauge and Miscellaneous Steel. Candidates should study both objectives and be ready to distinguish structural steel work from light gauge and miscellaneous steel work within the same domain.",
+        "study_focus": [
+          "Structural steel",
+          "Light gauge and miscellaneous steel"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "wood",
+        "summary": "Wood is worth 4 percent of the exam and is presented in the outline as a single objective, Wood. Candidates should cover the entire wood scope as one study unit and check their preparation against that single objective rather than assuming a subdivision the outline does not give.",
+        "study_focus": [
+          "Wood",
+          "Single outline objective"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "thermal-and-moisture-protection",
+        "summary": "Thermal and Moisture Protection is worth 4 percent of the exam and covers two objectives, Foundations and Walls and Roofing. Candidates should study both objectives and be ready to work with thermal and moisture protection issues at the foundation and wall stage as well as at the roofing stage.",
+        "study_focus": [
+          "Foundations and walls",
+          "Roofing"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "doors-windows-and-glazing",
+        "summary": "Doors, Windows, and Glazing is worth 4 percent of the exam and is presented in the outline as a single objective of the same name. Candidates should treat the whole domain as one study unit and make sure their preparation covers doors, windows, and glazing together, since the outline gives no further objectives here.",
+        "study_focus": [
+          "Doors",
+          "Windows and glazing"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "finishes",
+        "summary": "Finishes is worth 6 percent of the exam and covers two objectives, Walls, Ceilings, and Floors and Finish and Trim. Candidates should study both objectives and be ready to move between the broad surfaces covered by the first objective and the detail work covered by the second.",
+        "study_focus": [
+          "Walls, ceilings, and floors",
+          "Finish and trim"
+        ],
+        "source_ids": [
+          "nascla-commercial-general-study"
+        ]
+      },
+      {
+        "domain_id": "specialty-equipment-and-conveyance-systems",
+        "summary": "Specialty Equipment and Conveyance Systems is worth 2 percent of the exam and is presented in the outline as a single objective of the same name. Candidates should cover the whole domain as one unit and give it proportionate study time, since it carries the smallest share of the outline.",
+        "study_focus": [
+          "Specialty equipment",
+          "Conveyance systems"
         ],
         "source_ids": [
           "nascla-commercial-general-study"
         ]
       }
     ],
-    "exam_day_guidance": "Arrive at the computer-based testing center early with proper identification. Manage your time carefully across the 100 questions during the 180 minutes allowed to ensure successful completion.",
+    "exam_day_guidance": "Arrive at the computer-based testing center early with proper identification. The examination allows 330 minutes for its 125 questions, so pace yourself to leave time to review flagged items.",
     "faq": [
       {
         "question_title": "How many questions are on the exam?",
-        "answer_text": "The exam consists of exactly 100 multiple-choice questions administered in a secure, computer-based format at authorized PSI testing centers nationwide for all registered candidates seeking their professional contractor license."
+        "answer_text": "The exam consists of 125 multiple-choice questions, of which 115 are scored and a maximum of 10 are pretest (unscored) items. It is administered in a secure, computer-based format at authorized PSI testing centers nationwide for all registered candidates seeking their professional contractor license."
       },
       {
         "question_title": "What is the passing score?",
-        "answer_text": "The standard passing score requirement is set at 70 percentage, though specific state licensing boards may enforce their own unique regulatory guidelines for all participating exam applicants."
+        "answer_text": "PSI's NASCLA candidate information bulletin lists a minimum passing score of 81 on the 115 scored questions. For states that have a required passing score set in statute, the examination uses scaled scoring so that the required passing score corresponds to the passing score derived during the standard setting workshop, so check with the state licensing board that will issue your license for the score it reports."
       },
       {
         "question_title": "How long is the exam?",
-        "answer_text": "You are given a total of 180 minutes to complete all questions within the computer-based testing environment at a designated PSI location during your scheduled appointment time."
+        "answer_text": "PSI's NASCLA candidate information bulletin allows 330 minutes for the examination. The introductory tutorial on the computer, up to 15 minutes, does not count as examination time. Plan to work through all 125 questions, 115 scored and up to 10 unscored pretest items, within that time."
       },
       {
         "question_title": "What is the cost of the exam?",
-        "answer_text": "The official exam registration price is established at 90.0 USD, which must be paid directly when scheduling your test appointment at the center to secure your testing slot."
+        "answer_text": "The NASCLA application fee is $65.00 per application, paid through the National Examination Database (ned.nascla.org), and each state transcript is $45. The examination fee of $130 is paid to PSI, which NASCLA contracts to deliver the exam, and is valid for one year from the date of payment."
       }
     ],
     "methodology": {
