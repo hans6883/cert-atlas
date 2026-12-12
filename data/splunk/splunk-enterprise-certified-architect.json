@@ -3,22 +3,21 @@
   "exam_name": "Splunk Enterprise Certified Architect",
   "exam_code": "SPLK-1004",
   "certifying_body": "Splunk",
-  "certification_name": null,
+  "certification_name": "Splunk Enterprise Certified Architect",
   "version": null,
   "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing)",
-  "total_questions": 65,
+  "total_questions": 85,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response"
+    "multiple choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 75,
+  "exam_format": "85 multiple choice questions",
+  "duration_minutes": 90,
   "exam_price_usd": 130.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$130 USD per exam attempt",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -27,21 +26,58 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored (OnVUE): must be alone in room, no second monitors, no virtual machines or remote desktop. SPLK-1002 prereq: Core Certified User recommended. SPLK-1004 prereq: Enterprise Certified Admin recommended.",
+  "id_requirements": "Must provide valid photo ID and a second form of identification showing legal name (e.g. credit card, military ID, student ID, etc.) at the time of exam.",
+  "exam_rules": "Splunk Certification exams are not open-note. This means that any reference material (notes, course documentation, access to Splunk Docs or Splunk Answers, etc.) is strictly prohibited.",
   "certification_validity_years": 3,
   "renewal_required": true,
   "renewal_options": "Recertify by passing the current version of the exam before expiry.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "Splunk Architects are highly sought-after professionals in the job market with uncommon, expert knowledge of the Splunk Enterprise platform.",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "Splunk Core Certified Power User",
+      "is_required": true,
+      "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Splunk Enterprise Certified Admin",
+      "is_required": true,
+      "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Architecting Splunk Enterprise Deployments",
+      "is_required": true,
+      "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Troubleshooting Splunk Enterprise",
+      "is_required": true,
+      "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Splunk Cluster Administration",
+      "is_required": true,
+      "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Splunk Enterprise Deployment Practical Lab",
+      "is_required": true,
+      "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-enterprise-certified-architect.html"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 7,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between failed attempts. No limit on total attempts."
+    "notes": "Retakes beyond the 6th attempt will be considered on a case-by-case basis. Splunk reserves the right to deny a retake beyond the 6th attempt."
   },
   "domains": [
     {

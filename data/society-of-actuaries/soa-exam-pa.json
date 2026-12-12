@@ -4,31 +4,30 @@
   "exam_code": "PA",
   "certifying_body": "Society of Actuaries",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.soa.org/education/exam-req/edu-exam-pa-detail/",
+  "version": "October 2026 Syllabus with Learning Objectives/Outcomes and Readings",
+  "source_url": "https://www.soa.org/globalassets/assets/files/edu/2026/fall/syllabi/2026-10-exam-pa-syllabus.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Written Answer"
+    "written responses"
   ],
-  "exam_format": "Linear",
+  "exam_format": "analysis of data in the context of a business problem and submission of written responses to specified tasks",
   "duration_minutes": 315,
-  "exam_price_usd": 650.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 1234,
+  "exam_price_notes": "Fee $1,234*",
   "voucher_url": null,
-  "exam_registration_url": "https://www.soa.org/education/exam-req/registration/",
+  "exam_registration_url": "https://www.soa.org/education/exam-req/edu-exam-pa-detail/",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/soa",
-      "notes": "Computer-based testing (CBT) at Pearson VUE test centers; offered multiple times per year"
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": "Government-issued photo ID required. Name on ID must match SOA registration exactly.",
-  "exam_rules": "Closed-book. No personal calculators unless on approved list. Approved calculators: BA-35, BA II Plus, TI-30XS Multiview, TI-30X IIS, TI-30Xa, TI-36X Pro only. No other electronic devices permitted. Scratch paper provided by testing center.",
+  "exam_rules": "There is no scheduled break for candidates. Candidates will have access to a computer equipped with Microsoft Word and Microsoft Excel.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "Passed exams do not expire. Passing scores are set by the SOA grading committee after each sitting. Candidates must meet all exam and educational requirements to earn the ASA or FSA designation.",
@@ -37,8 +36,15 @@
     "English"
   ],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Exam PA assumes knowledge of probability, mathematical statistics, and selected analytical techniques as covered in Exam P (Probability), VEE Mathematical Statistics, and Exam SRM (Statistics for Risk Modeling).",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "knowledge of probability, mathematical statistics, and selected analytical techniques as covered in Exam P (Probability), VEE Mathematical Statistics, and Exam SRM (Statistics for Risk Modeling)",
+      "is_required": true,
+      "source_url": "https://www.soa.org/globalassets/assets/files/edu/2026/fall/syllabi/2026-10-exam-pa-syllabus.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 90,
     "max_attempts_per_year": 3,
@@ -47,44 +53,101 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Data Exploration and Preparation",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "2",
-      "name": "Model Building",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Decision Trees and Random Forests",
-      "weight_percent": 15.0,
-      "objectives": [],
+      "id": "",
+      "name": "Predictive Analytics Problem Definition",
       "weight_min": 10.0,
-      "weight_max": 20.0
+      "weight_max": 20.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Candidate will be able to identify the business problem, how the available data relates to possible analyses, and use the information to propose an appropriate modeling approach.",
+          "sub_objectives": [
+            "Assess whether descriptive, predictive, and prescriptive analytics applies to a business problem.",
+            "Describe the characteristics of predictive modeling problems.",
+            "Explain the concepts of bias, variance, model complexity, and the bias-variance trade-off.",
+            "Translate a vague question into one that can be analyzed with statistics and predictive analytics to solve a business problem.",
+            "Consider factors such as available data and technology, significance of business impact, and implementation challenges to define the problem.",
+            "Assess what additional information or next steps would improve the ability to apply predictive analytics to a business problem."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
+      "name": "Data Exploration and Visualization",
+      "weight_min": 20.0,
+      "weight_max": 30.0,
+      "weight_percent": 25.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Candidate will be able to work with various data types, understand principles of data design, and construct a variety of common visualizations for exploring data.",
+          "sub_objectives": [
+            "Identify structured and unstructured data types.",
+            "Identify the types of variables and terminology used in predictive modeling.",
+            "Evaluate effective data design with respect to time frame, sampling, and granularity.",
+            "Apply the key principles of constructing graphs.",
+            "Apply univariate data exploration techniques.",
+            "Apply bivariate data exploration techniques."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Data Transformations and Unsupervised Learning Techniques",
+      "weight_min": 10.0,
+      "weight_max": 20.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Candidate will be able to transform data, including application of unsupervised learning techniques, to improve predictive modeling outcomes.",
+          "sub_objectives": [
+            "Create features from existing data that may add value.",
+            "Apply principal components analysis to transform data.",
+            "Apply K-means and hierarchical clustering to transform data."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Generalized Linear Models",
-      "weight_percent": 30.0,
-      "objectives": [],
       "weight_min": 25.0,
-      "weight_max": 35.0
+      "weight_max": 35.0,
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Candidate will be able to select and validate a generalized linear model (GLM) and apply related modeling concepts as appropriate for a given business problem.",
+          "sub_objectives": [
+            "Select and validate a GLM as appropriate for a business problem.",
+            "Apply offsets and weights as appropriate.",
+            "Interpret model coefficients, including interaction terms.",
+            "Select appropriate hyperparameters for regularized regression."
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Model Evaluation and Selection",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Communication of Results",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Tree-Based Models",
+      "weight_min": 10.0,
+      "weight_max": 20.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Candidate will be able to apply tree-based models as appropriate for a business problem.",
+          "sub_objectives": [
+            "Construct, prune, and validate regression and classification trees.",
+            "Apply bagging and random forests as appropriate.",
+            "Apply boosting as appropriate."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.soa.org/globalassets/assets/files/edu/2026/fall/syllabi/2026-10-exam-pa-syllabus.pdf",

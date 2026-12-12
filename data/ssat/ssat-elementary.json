@@ -5,57 +5,150 @@
   "certifying_body": "SSAT",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ssat.org/test/elementary",
+  "source_url": "https://www.admission.org/help/whats-on-the-elementary-level-ssat",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 60,
-  "question_types": [],
-  "exam_format": "Multiple-choice (Verbal, Quantitative, Reading) + unscored Writing Sample; wrong answers penalized (-1/4 point)",
-  "duration_minutes": 110,
-  "exam_price_usd": 135.0,
-  "exam_price_notes": "$135 standard registration. $240 flex test (take at your own school). Additional fees for late registration.",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "Paper-based Testing",
+  "duration_minutes": 125,
+  "exam_price_usd": 112,
+  "exam_price_notes": "All pricing is in U.S. dollars.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.ssat.org/about/about-the-ssat",
   "testing_centers": [],
   "online_proctoring_available": false,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "Students aren't permitted to use calculators in this section.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "Elementary (Grades 3–4)",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Grades 3-4 (applying to grades 4-5)",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "Elementary Level (grades 3-4)",
+      "is_required": true,
+      "source_url": "https://www.ssat.org/about/about-the-ssat"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "max_attempts_per_year": 3,
+    "notes": "The testing year that defines the maximum number of SSAT tests students can take runs from August 1 through July 31."
+  },
   "domains": [
     {
-      "id": "1",
-      "name": "Verbal (Analogies)",
-      "weight_percent": 33.0,
-      "objectives": []
-    },
-    {
-      "id": "2",
+      "id": "",
       "name": "Quantitative (Math)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "question_count": 30,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic addition, subtraction, multiplication, and division",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Place value",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ordering of numbers (greater than, less than)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fractions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Basic concepts of geometry (shapes and their attributes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Basic concepts of measurement",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpretation of graphs",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 34.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Reading Comprehension",
-      "weight_percent": 34.0,
-      "objectives": []
+      "id": "",
+      "name": "Verbal",
+      "question_count": 30,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Synonyms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analogies",
+          "sub_objectives": [
+            "Opposites or antonyms:",
+            "Synonyms or words with identical or similar meanings:",
+            "Characteristic:",
+            "Part to the whole:",
+            "Uses:",
+            "Users:",
+            "Category:",
+            "Product to Producer:",
+            "Degree:",
+            "Homonyms:"
+          ]
+        }
+      ],
+      "weight_percent": 34.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Reading",
+      "question_count": 28,
+      "objectives": [
+        {
+          "id": "",
+          "title": "locate information and find meaning by skimming and close reading",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "demonstrate literal, inferential, and evaluative comprehension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "demonstrate an understanding of key ideas and details to determine the text's main idea",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "determine the meaning of words and phrases, distinguishing literal from nonliteral language",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 31.8,
+      "weight_basis": "question_count"
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.admission.org/help/whats-on-the-elementary-level-ssat",
   "official_study_resources": [],
   "aliases": [
     "ssat elementary",
