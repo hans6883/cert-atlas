@@ -3,16 +3,16 @@
   "exam_name": "CCRN — Adult Critical Care Registered Nurse",
   "exam_code": "CCRN",
   "certifying_body": "AACN",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "CCRN",
+  "version": "Adult CCRN Test Plan",
   "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf",
   "passing_score": 87,
-  "passing_score_scale": null,
+  "passing_score_scale": "raw number",
   "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based testing",
   "duration_minutes": 180,
   "exam_price_usd": 280.0,
   "exam_price_notes": "AACN member price $280. Non-member price $430.",
@@ -23,24 +23,19 @@
       "provider": "PSI",
       "scheduling_url": "https://candidate.psiexams.com/",
       "notes": "Computer-based testing at PSI test centers for most AACN exams."
-    },
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Pearson VUE test centers available for select AACN credentials."
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "One government-issued photo ID with full name and signature. Name must match AACN registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. Linear computer-based exam. Unscored pretest items are distributed randomly throughout the exam.",
-  "certification_validity_years": 5,
+  "online_proctoring_available": true,
+  "id_requirements": "A government-issued identification (ID) is required to gain admission to the exam. The ID must be current and include your photograph and signature.",
+  "exam_rules": "No books, papers, dictionaries, other reference materials or personal items, including purses, briefcases, headwear, hooded apparel (with the exception of religious apparel), coats, etc., may be taken into the testing center and must be left in a vehicle or at home.",
+  "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn 100 CERPs (Continuing Education Recognition Points) every 5 years including required clinical practice hours, OR retake and pass the certification exam. Annual maintenance fee applies.",
+  "renewal_options": "Renewal by Synergy CERPs or Renewal by Exam, or you may choose Inactive, Retired or Alumnus status",
   "continuing_education_units": 100,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "the nurse providing care to or influencing the care of acutely/critically ill adult, pediatric or neonatal patients",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -56,46 +51,148 @@
   ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 4,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between attempts. Full exam fee required for each retake attempt."
+    "notes": "Candidates may apply for and take the same certification exam up to 4 times in a rolling 12-month period. After 12 months signing a new honor statement is required."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Cardiovascular",
-      "weight_percent": 13.0,
-      "objectives": []
+      "id": "",
+      "name": "CLINICAL JUDGMENT",
+      "weight_percent": 80.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cardiovascular",
+          "sub_objectives": [
+            "Acute coronary syndrome",
+            "Aortic aneurysm, dissection, rupture (i.e. thoracic, abdominal)",
+            "Cardiac infection and inflammatory diseases",
+            "Cardiac surgery",
+            "Cardiac tamponade",
+            "Cardiac trauma",
+            "Cardiac/vascular catheterization",
+            "Cardiogenic shock",
+            "Cardiomyopathy",
+            "Dysrhythmias",
+            "Heart failure",
+            "Hypertensive crisis",
+            "Myocardial conduction system defects (e.g., prolonged QT interval, Wolff-Parkinson-White)",
+            "Structural heart defects (acquired and congenital, including valvular disease)",
+            "Vascular disorders (e.g., arterial/venous stenosis)",
+            "Vascular interventions (e.g., stents, fem-pop bypass, carotid endarterectomy)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Respiratory",
+          "sub_objectives": [
+            "Acute pulmonary edema",
+            "Acute pulmonary embolus",
+            "Acute respiratory distress syndrome (ARDS)",
+            "Acute respiratory failure",
+            "Acute respiratory infection (e.g., pneumonia)",
+            "Chronic conditions (e.g., COPD, asthma, bronchitis, emphysema)",
+            "Mechanical ventilation complications",
+            "Pleural space abnormalities (e.g., pneumothorax, hemothorax, empyema, pleural effusions)",
+            "Pulmonary hemorrhage",
+            "Pulmonary hypertension",
+            "Status asthmaticus",
+            "Thoracic and airway trauma (e.g., fractured rib, lung contusion, tracheal perforation)",
+            "Thoracic surgery"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
+          "sub_objectives": [
+            "Endocrine",
+            "Hematology and Immunology",
+            "Gastrointestinal",
+            "Renal and Genitourinary",
+            "Integumentary"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Musculoskeletal, Neurological, Behavioral/Psychosocial",
+          "sub_objectives": [
+            "Musculoskeletal",
+            "Neurological",
+            "Behavioral and Psychosocial"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Multisystem",
+          "sub_objectives": [
+            "Acid-base imbalance",
+            "Anoxic injury",
+            "Burns",
+            "Comorbidity in patients with transplant history",
+            "Palliative care",
+            "End-of-life",
+            "Failure to thrive",
+            "Fluid and electrolyte imbalances",
+            "Healthcare-associated infections",
+            "Infectious diseases",
+            "Life-threatening maternal/fetal complications (e.g., eclampsia, HELLP syndrome, maternal/fetal transfusion, placental abruption, placenta previa)",
+            "Multi-organ dysfunction syndrome (MODS)",
+            "Obesity related complications",
+            "Pain",
+            "Rhabdomyolysis",
+            "Sepsis",
+            "Shock states (e.g., distributive, obstructive)",
+            "Sleep disruption (including sensory overload)",
+            "Submersion injuries (near-drowning)",
+            "Systemic inflammatory response syndrome (SIRS)",
+            "Thermoregulation",
+            "Toxic ingestion/inhalations/exposure"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Respiratory",
-      "weight_percent": 8.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
-      "weight_percent": 21.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Musculoskeletal, Neurological, Behavioral/Psychosocial",
-      "weight_percent": 18.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Multisystem",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "6",
+      "id": "",
       "name": "PROFESSIONAL CARING & ETHICAL PRACTICE",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advocacy/Moral Agency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Caring Practices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinical Inquiry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Collaboration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facilitation of Learning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Response to Diversity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems Thinking",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf",

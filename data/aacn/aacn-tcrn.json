@@ -3,93 +3,350 @@
   "exam_name": "TCRN — Trauma Certified Registered Nurse",
   "exam_code": "TCRN",
   "certifying_body": "AACN",
-  "certification_name": null,
+  "certification_name": "Trauma Certified Registered Nurse (TCRN®)",
   "version": null,
-  "source_url": "https://www.bcen.org/exams/tcrn/",
-  "passing_score": null,
-  "passing_score_scale": null,
+  "source_url": "https://bcen.org/wp-content/uploads/2026/02/BCEN-TCRN-ECO-2025-Public-effective-11-2025.pdf",
+  "passing_score": 96,
+  "passing_score_scale": "96 of the 150 scored items",
   "total_questions": 175,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear (computer-based)",
-  "duration_minutes": 210,
-  "exam_price_usd": 280.0,
-  "exam_price_notes": "AACN member price $280. Non-member price $430. Administered by BCEN.",
-  "voucher_url": null,
-  "exam_registration_url": "https://www.aacn.org/certification",
+  "exam_format": "Exams are delivered by computer at PSI Testing Centers, or at home via Live Remote Proctoring (LRP).",
+  "duration_minutes": 180,
+  "exam_price_usd": 285,
+  "exam_price_notes": "the fee is $285 for professional association members and $380 for non-members",
+  "voucher_url": "https://bcen.org/tcrn/",
+  "exam_registration_url": "https://bcen.org/tcrn/eligibility/",
   "testing_centers": [
     {
       "provider": "PSI",
       "scheduling_url": "https://candidate.psiexams.com/",
       "notes": "Computer-based testing at PSI test centers for most AACN exams."
-    },
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Pearson VUE test centers available for select AACN credentials."
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "One government-issued photo ID with full name and signature. Name must match AACN registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. Linear computer-based exam. Unscored pretest items are distributed randomly throughout the exam.",
-  "certification_validity_years": 5,
+  "online_proctoring_available": true,
+  "id_requirements": "you must present a valid, unexpired and acceptable ID. It must be a government-issued ID with your name, photo and signature. The first and last name you use to register for the exam must match exactly with the first and last name on the ID you present at the testing center or to the remote proctor.",
+  "exam_rules": "No conversing or any other form of communication among test-takers is permitted once you enter the examination area.",
+  "certification_validity_years": 4,
   "renewal_required": true,
-  "renewal_options": "Earn 100 CERPs (Continuing Education Recognition Points) every 5 years including required clinical practice hours, OR retake and pass the certification exam. Annual maintenance fee applies.",
+  "renewal_options": "Retake certification exam or accrue required continuing education (CE) hours.",
   "continuing_education_units": 100,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "nurses practicing across the continuum of trauma care who want to demonstrate their expertise and knowledge in trauma nursing",
+  "recommended_experience": "BCEN recommends candidates have at least two years of experience in their specialty area before scheduling a certification exam; however, this is not required.",
   "prerequisites": [
     {
-      "prerequisite_type": "license",
-      "description": "Current, unencumbered RN license",
-      "is_required": true
-    },
-    {
-      "prerequisite_type": "experience",
-      "description": "2 years of trauma nursing experience and 1,750 hours of trauma nursing practice within the past 2 years",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "you must hold a current, unencumbered Registered Nurse license in either the United States, a U.S. Territory, Canada or Australia",
+      "is_required": true,
+      "source_url": "https://bcen.org/tcrn/eligibility/"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 90,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between attempts. Full exam fee required for each retake attempt."
+    "notes": "Unlimited testing is allowed if you are unsuccessful; however, you are required to wait 90 days after a failed attempt before re-testing."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Assessment and Diagnosis",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Clinical Practice: Head and Neck",
+      "question_count": 31,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Neurologic trauma",
+          "sub_objectives": [
+            "Traumatic brain injuries",
+            "Spinal cord injuries",
+            "Secondary injury prevention"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Maxillofacial and neck trauma",
+          "sub_objectives": [
+            "Facial fractures",
+            "Ocular trauma",
+            "Neck trauma"
+          ]
+        }
+      ],
+      "weight_percent": 20.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Resuscitation and Initial Management",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Clinical Practice: Trunk and Pelvis",
+      "question_count": 38,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Thoracic trauma",
+          "sub_objectives": [
+            "Chest wall injuries",
+            "Pulmonary injuries",
+            "Cardiac injuries",
+            "Great vessel injuries"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Abdominal trauma",
+          "sub_objectives": [
+            "Hollow organ injuries",
+            "Solid organ injuries",
+            "Diaphragmatic injuries",
+            "Retroperitoneal injuries"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pelvic and Genitourinary trauma",
+          "sub_objectives": [
+            "Fracture patterns",
+            "Vascular injuries",
+            "Bladder and urethral injuries"
+          ]
+        }
+      ],
+      "weight_percent": 25.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Surgical Interventions",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Clinical Practice: Musculoskeletal and Wound",
+      "question_count": 13,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Vertebral injuries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Extremity injuries",
+          "sub_objectives": [
+            "Compartment syndrome",
+            "Amputations",
+            "Extremity fractures",
+            "Soft-tissue injuries",
+            "Dislocations"
+          ]
+        }
+      ],
+      "weight_percent": 8.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Critical Care",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Special Populations",
+      "question_count": 22,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Geriatric",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pediatric",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pregnant patients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Burn patients",
+          "sub_objectives": [
+            "Chemical burns (any body part, including the eye)",
+            "Electrical burns",
+            "Thermal burns",
+            "Inhalation injuries"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bariatric",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Victims of violence",
+          "sub_objectives": [
+            "Intimate partner violence",
+            "Child abuse",
+            "Elder abuse",
+            "Human trafficking",
+            "Evidence collection and preservation",
+            "Chain of custody",
+            "Patients with intentional self-inflicted injuries"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Comorbidities and pre-existing conditions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Substance use disorder",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 14.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Rehabilitation and Discharge",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Continuum of Care for Trauma",
+      "question_count": 36,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Resuscitation",
+          "sub_objectives": [
+            "Primary survey",
+            "Secondary survey",
+            "Blood administration/massive transfusion",
+            "Coagulant therapy",
+            "Damage control",
+            "Trauma diamond of death",
+            "Pre-intubation optimization (e.g., apneic oxygenation, medications)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Shock",
+          "sub_objectives": [
+            "Hypovolemic",
+            "Obstructive (e.g., tamponade, tension pneumothorax)",
+            "Distributive (e.g., neurogenic, septic)",
+            "Cardiogenic"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Acute care",
+          "sub_objectives": [
+            "Reassessment",
+            "Consequences of resuscitation (e.g., TRALI, TACO)",
+            "Tertiary exam"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Complications and hospital events",
+          "sub_objectives": [
+            "Disease states (e.g., ARDS, AKI, stroke/CVA)",
+            "Infections (e.g., CLABSI, CAUTI, VAP, surgical site infection, sepsis)",
+            "Delirium, falls and withdrawal"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychosocial issues related to trauma (e.g., trauma-informed care)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rehabilitation and multi-disciplinary care (PT, OT, Speech, Dietary)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "End-of-life",
+          "sub_objectives": [
+            "Organ/tissue donation",
+            "Advanced directives",
+            "Family presence",
+            "Palliative care",
+            "Brain death"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Injury prevention",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pre-hospital care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Patient transfer",
+          "sub_objectives": [
+            "Intrafacility (within a facility, across departments)",
+            "Interfacility (from one facility to another)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Discharge planning",
+          "sub_objectives": [
+            "Patient/Family education",
+            "Complications or barriers",
+            "Home readiness (e.g., safety concerns, transition of care)"
+          ]
+        }
+      ],
+      "weight_percent": 24.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Professional Practice",
+      "question_count": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Disaster management",
+          "sub_objectives": [
+            "Triage (e.g., MCI, Disaster Planning/Emergency Preparedness)",
+            "Decontamination"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Trauma quality improvement",
+          "sub_objectives": [
+            "Performance improvement",
+            "Trauma registry (e.g., data collection)",
+            "Outcomes follow-up and feedback (e.g., referring facilities, EMS)",
+            "Evidence-based practice (e.g., best practice guidelines)",
+            "Debriefing/team support"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Patient safety",
+          "sub_objectives": [
+            "Patient handoff (e.g., SBAR)",
+            "Event reporting"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Regulations and standards",
+          "sub_objectives": [
+            "HIPAA/privacy",
+            "EMTALA",
+            "Workplace violence",
+            "Designation/verification (e.g., trauma center/trauma systems)"
+          ]
+        }
+      ],
+      "weight_percent": 6.7,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://bcen.org/tcrn/about-the-exam/",

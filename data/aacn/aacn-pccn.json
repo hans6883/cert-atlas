@@ -3,16 +3,16 @@
   "exam_name": "PCCN — Progressive Care Certified Nurse (Adult)",
   "exam_code": "PCCN",
   "certifying_body": "AACN",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "PCCN",
+  "version": "PCCN Test Plan",
   "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/pccnexamhandbook.pdf",
   "passing_score": 70,
-  "passing_score_scale": null,
-  "total_questions": 125,
+  "passing_score_scale": "not a percentage but a raw number",
+  "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based testing",
   "duration_minutes": 150,
   "exam_price_usd": 230.0,
   "exam_price_notes": "AACN member price $230. Non-member price $380.",
@@ -23,25 +23,20 @@
       "provider": "PSI",
       "scheduling_url": "https://candidate.psiexams.com/",
       "notes": "Computer-based testing at PSI test centers for most AACN exams."
-    },
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Pearson VUE test centers available for select AACN credentials."
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "One government-issued photo ID with full name and signature. Name must match AACN registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. Linear computer-based exam. Unscored pretest items are distributed randomly throughout the exam.",
-  "certification_validity_years": 5,
+  "online_proctoring_available": true,
+  "id_requirements": "A government-issued identification (ID) is required to gain admission to the exam. The ID must be current and include your photograph and signature.",
+  "exam_rules": "No books, papers, dictionaries, other reference materials or personal items, including purses, briefcases, headwear, hooded apparel (with the exception of religious apparel), coats, etc., may be taken into the testing center and must be left in a vehicle or at home.",
+  "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn 100 CERPs (Continuing Education Recognition Points) every 5 years including required clinical practice hours, OR retake and pass the certification exam. Annual maintenance fee applies.",
+  "renewal_options": "Renewal by Synergy CERPs or Renewal by Exam, or you may choose Inactive, Retired or Alumnus status",
   "continuing_education_units": 100,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "progressive care nurses providing care to or influencing the care of acutely ill adult patients",
+  "recommended_experience": "Practice as an RN or APRN for 1,750 hours in direct care of acutely ill adult patients during the previous 2 years, with 875 of those hours accrued in the most recent year preceding application.",
   "prerequisites": [
     {
       "prerequisite_type": "license",
@@ -56,82 +51,568 @@
   ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 4,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between attempts. Full exam fee required for each retake attempt."
+    "notes": "Candidates may apply for and take the same certification exam up to 4 times in a rolling 12-month period. After 12 months signing a new honor statement is required."
   },
   "domains": [
     {
       "id": "1",
       "name": "Cardiovascular",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute coronary syndromes",
+          "sub_objectives": [
+            "Non-ST segment elevation myocardial infarction",
+            "ST segment elevation myocardial infarction",
+            "Unstable angina"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Acute inflammatory disease (e.g., myocarditis, endocarditis, pericarditis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Aneurysms (dissecting or ruptured)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiac surgery (e.g., post ICU care)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiac tamponade",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiac/vascular catheterization",
+          "sub_objectives": [
+            "Diagnostic",
+            "Interventional"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cardiogenic shock",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiomyopathies",
+          "sub_objectives": [
+            "Dilated (e.g., ischemic/non-ischemic)",
+            "Hypertrophic",
+            "Restrictive",
+            "Takotsubo cardiomyopathy"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Dysrhythmias",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Heart failure",
+          "sub_objectives": [
+            "Acute exacerbations (e.g., pulmonary edema)",
+            "Chronic"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hypertension (uncontrolled)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypertensive crisis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Structural heart procedures (e.g., TAVR, mitral clip)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Valvular heart disease",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vascular disease",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Respiratory",
       "weight_percent": 14.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute respiratory distress syndrome (ARDS)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Asthma (severe)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "COPD exacerbation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Minimally-invasive thoracic surgery (e.g., VATS)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sleep apnea",
+          "sub_objectives": [
+            "Obstructive",
+            "Central"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pleural space complications (e.g., pneumothorax, hemothorax, pleural effusion, empyema, chylothorax)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pulmonary embolism",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pulmonary fibrosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pulmonary hypertension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Connective tissue disorders (e.g., sarcoidosis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Respiratory depression (e.g., medication-induced, decreased-LOC induced)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Respiratory failure",
+          "sub_objectives": [
+            "Acute",
+            "Chronic",
+            "Failure to wean"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Respiratory infections (e.g., pneumonia)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thoracic surgery (e.g., pneumonectomy, lobectomy)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Endocrine",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Diabetes mellitus",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diabetic ketoacidosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hyperosmolar hyperglycemic state (HHS)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Syndrome of inappropriate antidiuretic hormone diabetic secretion (SIADH)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diabetes insipidus",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hyperglycemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypoglycemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thyroid disorders",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Hematology/Immunology/Oncology",
       "weight_percent": 3.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Anemia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coagulopathies: medication induced (e.g., Coumadin, platelet inhibitors, heparin [HIT])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Autoimmune disorders (e.g., lupus, Guillain-Barre syndrome, ALS, multiple sclerosis)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Neurology",
       "weight_percent": 7.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Encephalopathy (e.g., hypoxic ischemic, metabolic, infectious, hepatic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Seizure disorders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stroke",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traumatic brain injury (TBI)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Space-occupying lesions (e.g., brain tumors, subdural hematomas, abscesses)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Altered mental status",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Delirium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dementia",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Gastrointestinal",
       "weight_percent": 7.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "GI motility disorders (e.g., obstruction, ileus, diabetic gastroparesis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "GI bleed",
+          "sub_objectives": [
+            "Lower",
+            "Upper"
+          ]
+        },
+        {
+          "id": "",
+          "title": "GI infections (e.g., C. difficile)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "GI surgeries (e.g., resections, esophagogastrostomy)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bariatric surgery",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hepatic disorders (e.g., cirrhosis, hepatitis, portal hypertension)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ischemic bowel",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Malnutrition (e.g., failure to thrive, malabsorption disorders)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pancreatitis",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Renal",
       "weight_percent": 4.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute kidney injury (AKI)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chronic kidney disease (CKD)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrolyte imbalances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "End-stage renal disease (ESRD)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Musculoskeletal",
       "weight_percent": 2.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Functional issues (e.g., immobility, falls, gait disorders)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compartment syndrome",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Multisystem",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "End-of-life",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Healthcare-acquired infections",
+          "sub_objectives": [
+            "Catheter-associated urinary tract infections (CAUTI)",
+            "Central-line-associated bloodstream infection (CLABSI)",
+            "Surgical site infection (SSI)",
+            "Hospital-acquired pneumonia"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Infectious diseases",
+          "sub_objectives": [
+            "Influenza",
+            "Multi-drug resistant organisms (e.g., MRSA, VRE, CRE, ESBL)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pain (acute and chronic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Palliative care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pandemic management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pressure injuries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rhabdomyolysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sepsis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Shock states",
+          "sub_objectives": [
+            "Anaphylactic",
+            "Hypovolemic"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Toxic ingestion/inhalation/drug overdose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wounds (e.g., infectious, surgical, trauma)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Alcohol withdrawal syndrome",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Substance withdrawal",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Behavioral / Psychosocial",
       "weight_percent": 3.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Disruptive behaviors, aggression, violence",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Psychological disorders",
+          "sub_objectives": [
+            "Anxiety",
+            "Depression"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Substance use disorder",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
       "name": "Advocacy/Caring Practices/Response to Diversity/Facilitation of Learning",
       "weight_percent": 11.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advocacy / Moral Agency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Caring Practices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Response to Diversity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facilitation of Learning",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12",
       "name": "Collaboration/Systems Thinking/Clinical Inquiry",
       "weight_percent": 9.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Collaboration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems Thinking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinical Inquiry",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/pccnexamhandbook.pdf",

@@ -3,43 +3,413 @@
   "exam_name": "ABHP Health Physics Part I Examination",
   "exam_code": null,
   "certifying_body": "American Board of Health Physics (ABHP)",
+  "certification_name": "Certified Health Physicists (CHP)",
   "version": null,
   "source_url": "https://www.aahp-abhp.org/certification/examination-prep-guide/",
-  "passing_score": "95 questions correct",
+  "passing_score": 95,
+  "passing_score_scale": "95 correct questions out of 150",
   "total_questions": 150,
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "computer based",
   "duration_minutes": 180,
+  "exam_price_notes": "Candidates, please note the Part I exam requires an additional site examination fee which is not included in the application fee nor the examination registration fee.",
+  "exam_registration_url": "https://app.prolydian.com/organizations/abhp",
+  "testing_centers": [
+    {
+      "provider": "testing centers worldwide",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "exam_rules": "These Part I testing centers will typically provide a calculator program on the testing center computer. As such, candidates may not bring their own calculators to Part I.",
+  "certification_validity_years": 4,
+  "renewal_required": true,
+  "renewal_options": "The requirements for continued active certification are: (1) to be engaged substantially and currently in professional health physics practice and/or the management of those in professional health physics; (2) to have earned during the preceding four-year period sufficient continuing education credits by participation in approved courses, meetings, and other activities; and (3) to have met such other requirements, including payment of fees or assessments, as may generally be imposed.",
+  "target_audience": "Part I of the examination is constructed to test the knowledge of the fundamental aspects of health physics expected of a well-prepared and knowledgeable early career health physicist.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "As a minimum, the applicant must submit evidence in their application (for example, official college transcripts or certified translations of official transcripts directly from the educational institution(s)) of earning a bachelor's or graduate degree from an accredited* college or university in physical science or engineering or in a biological science with a minimum of 20 semester hours in physical science**.",
+      "is_required": true,
+      "source_url": "https://www.aahp-abhp.org/wp-content/uploads/2026/09/ABHP-Prospectus-June_2026.pdf"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "applicants are admitted to Part I of the examination if they (1) have fulfilled the academic requirements for the master’s degree in health physics or a closely related field (e.g. radiation science, nuclear engineering, medical physics, industrial hygiene, etc.) with no experience required or (2) have received a bachelor’s degree in health physics and have one year of professional health physics experience at the time of the examination, or (3) have another acceptable bachelor’s degree and two years of professional health physics experience at the time of the examination.",
+      "is_required": true,
+      "source_url": "https://www.aahp-abhp.org/wp-content/uploads/2026/09/ABHP-Prospectus-June_2026.pdf"
+    }
+  ],
+  "retake_policy": {
+    "notes": "A candidate who fails or elects to postpone an examination must re-apply for eligibility for any future attempts. Exam applications are only valid for the year they are approved. Each attempt at the exam requires a new application with the application fee and the examination registration fee both paid."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Measurements and Instrumentation",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Types of Measurements",
+          "sub_objectives": [
+            "Criticality Monitoring and Dosimetry",
+            "Radiation Fields, Ionizing and Nonionizing",
+            "External Radiation Dose",
+            "Surface Contamination",
+            "Airborne Radioactivity Levels",
+            "Internal Deposition including bioassay and whole body counting",
+            "Process and Effluent Samples (Liquids, Solids, and Gases)",
+            "Environmental Media",
+            "Specify appropriateness of methods based on radionuclides and general workplace characteristics and operations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 Selection of Instruments",
+          "sub_objectives": [
+            "Response to different types and energies of radiation",
+            "Limitations of instruments",
+            "In-line instruments versus laboratory analyses",
+            "Interpretation of instrument indications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 Analytical Techniques for Sampling",
+          "sub_objectives": [
+            "Application of statistical methods to data analysis",
+            "Measuring removable and fixed contamination",
+            "Frisking and scanning techniques",
+            "Use of air sampling devices",
+            "Testing of exhaust hoods, air flow paths, and exhaust filters",
+            "Use of collection media for tritium, radioiodine, particulates",
+            "Exposure pathways",
+            "Selection of media to be sampled considering radionuclides and processes used",
+            "Representative sampling for process, effluent, and environmental media",
+            "Release of equipment and facilities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.4 Measurement Methods",
+          "sub_objectives": [
+            "Proper use of instruments to evaluate hazards based on radiation type, source characteristics, required sensitivity, and accuracy and precision",
+            "Analyzing swipe samples",
+            "Dosimetry processing methods",
+            "Proper location of dosimetry",
+            "Uptake and internal dose measurements and calculations",
+            "Analysis of various air samples",
+            "Calculation of DAC-hours",
+            "Calculation of effluent concentrations and resulting dose",
+            "Calculation of environmental media concentrations and resulting dose",
+            "Appropriate inventory of health physics instruments used for radiation monitoring and measuring"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.5 Interpretation and Reporting of Results",
+          "sub_objectives": [
+            "Use of models",
+            "Account for ingrowth of decay products, decay of radionuclides, activation and radioactive decay chains, in all facets of radiation protection",
+            "Application of counting statistics",
+            "Evaluate background counting data to determine proper operation of radiation measurement systems",
+            "Evaluation of radiation fields and stay-times from survey measurements",
+            "Evaluation of whole body and organ dose from dosimetry results",
+            "Evaluation of interferences",
+            "Evaluation of sample results including lower limit of detection, decision level, Type I and Type II measurement errors"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.6 Quality Control and Data Quality Objectives",
+          "sub_objectives": [
+            "Develop control charts for a counting system",
+            "Evaluate adequacy of data management practices",
+            "Identify data quality objectives for license termination/unconditional release survey",
+            "Establish bias and precision performance indices"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.7 Instrument Calibration, Maintenance, and Performance Testing",
+          "sub_objectives": [
+            "Specify appropriate standards for calibration and calibration methods",
+            "Effects of geometry, self absorption, energy and count rate",
+            "Calibration frequency",
+            "Use of standards, blanks and spiked samples in analyses",
+            "Specify performance tests for radiation monitoring and measuring instruments",
+            "Identify improperly operating instruments used for radiation monitoring and measuring"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Standards and Requirements",
-      "weight_percent": 15.0,
-      "objectives": []
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Maintenance of Licenses, Permits and Regulations",
+          "sub_objectives": [
+            "Adequacy of information contained in license, permit, application or registration documents",
+            "Evaluate surveys, monitoring, and records necessary to comply with license, permit or registration document requirements",
+            "Determine need for a license"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 History and Development",
+          "sub_objectives": [
+            "Evaluate historical records of operation and determine compliance with requirements in effect at that time",
+            "Knowledge of current regulations and standards",
+            "Measuring external radiation",
+            "Personnel external exposures",
+            "Contamination",
+            "Uptakes and internal doses",
+            "Air sampling and evaluation of air sample results",
+            "Process and effluent monitoring and analysis of samples",
+            "Environmental monitoring and analysis of samples",
+            "Waste management",
+            "Radioactive shipments, packaging and transportation",
+            "Explain the evolution of radiation protection standards",
+            "Identify the basis of dose level in terms of risk"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Use and Application",
+          "sub_objectives": [
+            "Calculate TEDE from a mixture of internal and external radiation sources",
+            "Assess implementation of regulatory requirements in the field",
+            "Assess compliance status from external dosimetry results, including deep-dose, shallow-dose, and neutron dose",
+            "Design a safety program for",
+            "EMR, RF, and microwave radiation",
+            "IR and UV sources",
+            "Waste minimization and management program",
+            "Determining Compliance by assessing adequacy of radiation control program"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 Types of Regulations",
+          "sub_objectives": [
+            "Identify the types of regulations that may apply to a facility process of activity",
+            "Explain the hierarchy of radiation protection recommendations, regulations and standards",
+            "Identify the regulatory agency or agencies having jurisdiction over a facility, process or operation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.5 Interpretation and Knowledge",
+          "sub_objectives": [
+            "Identify the appropriate regulations and standards for the facility, process, or operation",
+            "Determine compliance with basic regulations and standards by using workplace information and results of survey and monitoring"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Hazards Analysis and Controls",
-      "weight_percent": 25.0,
-      "objectives": []
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Hazard Identification",
+          "sub_objectives": [
+            "Identify those hazards (such as physical, chemical, criticality) that could result in radiological consequences for a facility, process or operation",
+            "Identify design basis accident for a facility, process, or operation using radioactive material or radiation producing machines",
+            "Analyze controls for unique or first-time operations involving radioactive material or radiation producing machines",
+            "Identify common industrial hygiene or safety problems associate with facilities using radioactive material or radiation producing machines (ozone, e.g.)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Evaluate and Assess Significance/Consequence",
+          "sub_objectives": [
+            "Evaluate and assess the consequences of a set of hazards identified for a facility using radioactive material or radiation producing machines using fault tree or similar analysis tools",
+            "Analyze potential for failure of protective systems and radiological consequences of failure",
+            "Evaluate facilities, processes or operations to determine challenges to radioactive material control barriers",
+            "Recommend appropriate mechanical protective devices such as shielding, interlocks, ventilation controls, remotely operated equipment, and devices to minimize time of exposure"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.3 Devise and Implement Controls",
+          "sub_objectives": [
+            "Devise technical specifications, operational safety requirements, or limiting conditions for operation in response to hazards identified in an hazards analysis or safety analysis report",
+            "Determine compliance with minimum safety requirements for a set of operational parameters and technical specifications, operational safety requirements, or limiting conditions for operation",
+            "Implement double contingency controls for nuclear criticality safety"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.4 Types of Engineered Controls",
+          "sub_objectives": [
+            "Specify the major components and design of air cleaning systems for particulates, radioiodines, and noble gases",
+            "Recognize routes of exposure to radiation and radioactive material arising from a facility, process or operation",
+            "Specify a program for the shielding requirements for permanent and temporary installation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.5 Designs and Specifications",
+          "sub_objectives": [
+            "Determine requirements for containment or other contamination protocols within the characteristics of a process or operation",
+            "Evaluate shielding requirements for radiation sources",
+            "Optimize shielding for a facility, process, or operation",
+            "Specify decontamination methods for facilities, materials, and equipment",
+            "Explain the basic methods used to assume nuclear criticality safety and determine compliance with criticality safety specifications",
+            "Explain the double contingency principle as applied to nuclear criticality safety",
+            "Specify a comprehensive inventory control program for radioactive materials",
+            "Design a laser safety program"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.6 Selection and Evaluations",
+          "sub_objectives": [
+            "Specify personal protective equipment and clothing (PPE) program for contamination control including criteria for selection and procedures for donning, doffing, and survey",
+            "Specify personal protective equipment(PPE) program for control of irradiation from external sources, including lead aprons, thyroid collars, leaded gloves, and beta shielding glasses",
+            "Select the appropriate engineered controls for radioactive surface contamination and airborne radioactivity control given the characteristics of a process or operation",
+            "Specify the appropriate air cleaning technology given a description of the process and limitations on effluents to the environment",
+            "Identify limitations in the use of temporary shielding (e.g., excess weight, seismic concerns, etc.)",
+            "Evaluate the effectiveness of different decontamination methods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.7 Use and Operations",
+          "sub_objectives": [
+            "Determine if engineered controls are adequately implemented considering a description or diagram of a process or work location",
+            "Assess the effectiveness of engineered controls using the results of workplace surveys and monitoring",
+            "Identify safety requirements for the use of engineered controls (e.g., radiation monitoring of filters, traps, allowable differential pressure, drainage, etc.)",
+            "Specify methods of source reduction (e.g., decontamination, material substitution) to minimize dose"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.8 Document and Communicate",
+          "sub_objectives": [
+            "Prepare a hazards analysis report",
+            "Explain the conclusions of a hazards analysis report to a non-technical audience"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Operations and Procedures",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Standard Operating Practices and Procedures",
+          "sub_objectives": [
+            "Specify the minimum set of health physics procedures for a given facility, process, or operation",
+            "Specify appropriate radiological cautions into operating procedures for a facility, process or operation involving radioactive material or radiation-producing machines",
+            "Specify radiation protection practices in the aftermath of a terrorist attach using a nuclear weapon or radioactive contamination using an improvised device",
+            "Specify contamination control practices for a particular process or operation",
+            "Work with other disciplines to develop appropriate processes and procedures",
+            "Conduct periodic (announced and unannounced) audits or personnel implementing procedures to determine compliance",
+            "Prepare an emergency response exercise scenario package for a nuclear facility or transportation scenario"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 Emergency Response",
+          "sub_objectives": [
+            "Develop an emergency response plan for a facility, process or operation involving the use of involving radioactive material or radiation-producing machines",
+            "Develop methods and procedures for recovery of lost radioactive sources",
+            "Perform rapid assessment of potential off-site doses from an accident at a nuclear facility",
+            "Develop appropriate protective action recommendations to off-site authorities",
+            "Establish dose controls for emergency workers",
+            "Specify procedures for handling of radioactively contaminated persons, including decontamination and decorporation",
+            "Define graded responses for each type of emergency category",
+            "Evaluate the conduct of emergency response drills and exercises",
+            "Perform a “quick sort” procedure to evaluate personnel doses in a nuclear criticality accident"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.3 Basis for Operations and Program",
+          "sub_objectives": [
+            "Explain the basis for radiation protection program requirements considering the characteristics of the facility, operation, or process",
+            "Provide a technical justification for the frequency of surveys, monitoring, and personnel monitoring for a specified facility, operation, or process"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.4 Program Types",
+          "sub_objectives": [
+            "Propose administrative practices to maintain personnel exposures as low as reasonably achievable using the characteristics of a facility, process, or operation",
+            "Specify a respiratory protection program that encompasses respirator or other respiratory protective device (fresh-air hood, bubble suit, etc.) selection, fit testing, and maintenance record keeping",
+            "Specify an access control program for a facility using radioactive material or radiation-producing machines",
+            "Specify a radiological environmental monitoring program for a nuclear facility",
+            "Specify a program for control of sealed radioactive sources",
+            "Specify a radiation safety program for industrial radiography operations using sealed radioactive sources"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.5 Records",
+          "sub_objectives": [
+            "Specify the radiation protection records required for a facility, process or operation, to demonstrate compliance with license, permit or registration requirements",
+            "Specify the minimum content of the following types of health physics records:",
+            "Instrument calibration",
+            "Radiation/contamination survey",
+            "Air sample analysis",
+            "Process or effluent sample results",
+            "Reconstruct estimates of releases using historical records of processes, effluents, and meteorological data",
+            "Communication – Explain the risks and significance of radiation exposure"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Fundamentals and Education",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Skills of the Trade – explain",
+          "sub_objectives": [
+            "Linear no-threshold model and its application to radiation protection",
+            "Basis for current radiation protection standards",
+            "Effects of chronic and acute exposure to ionizing radiation",
+            "Risk of radiation exposure to embryo/fetus",
+            "Difference between high and low level radioactive waste and the types of controls necessary for the safe disposal of each",
+            "Dose-response model for deterministic radiation health effects",
+            "Health effects of exposure to lasers, UV radiation, and RF radiation",
+            "Heritable ill-health, teratogenesis, and carcinogenesis in the contest of radiation exposure",
+            "Principles of radiation protection for practices and interventions",
+            "Dependence of biological effects on radiation “quality,” LET, lineal energy, and microdosimetry",
+            "How neutrons interact with tissue (e.g., thermal, fast)",
+            "Why alpha particles differ in their effects (per unit energy deposited) from beta, gamma, and x-rays",
+            "What is known about the natural radiation environment as a function of geography and altitude, solar cycle, and solar flares",
+            "Technogenic additions to the radiation environment (e.g., fallout, nuclear accidents, releases from routine operations, technological enhancement, and deliberate production of radiation)",
+            "Known effects of major radiological incidents and accidents (e.g., criticality accidernts, Three Mile Island, Chernobyl)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.2 Types",
+          "sub_objectives": [
+            "Determine the minimum training and education requirements for radiological workers",
+            "Determine qualification criteria for radiological control/health physics/radiation protection technicians",
+            "Develop a radiation training program for general employees, industrial radiography operation using sealed radioactive sources, emergency response personnel",
+            "Perform a job-task analysis to determine job-specific training requirements"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.aahp-abhp.org/certification/examination-prep-guide/",
   "aliases": [
     "ABHP Health Physics Part I Examination"
   ],
@@ -201,6 +571,5 @@
     "examination": true,
     "verified_at": "2026-09-20T08:13:32Z",
     "evidence_url": "https://www.aahp-abhp.org/certification/examination-prep-guide/"
-  },
-  "official_objectives_url": "https://www.aahp-abhp.org/certification/examination-prep-guide/"
+  }
 }

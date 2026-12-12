@@ -3,72 +3,344 @@
   "exam_name": "ABPM American Board of Podiatric Medicine Certification",
   "exam_code": null,
   "certifying_body": "American Board of Podiatric Medicine (ABPM)",
+  "certification_name": "ABPM Board Certification",
   "version": null,
   "source_url": "https://my.podiatryboard.org/files/General%20Examination%20Information.pdf?v=1600196121",
+  "passing_score_scale": "pass both sections in one sitting",
   "total_questions": 125,
+  "question_types": [
+    "multiple-choice questions",
+    "clinical scenarios"
+  ],
+  "exam_format": "Completed in a single 400-minute exam session",
   "duration_minutes": 400,
+  "exam_price_usd": 1750,
+  "exam_price_notes": "A non-refundable application fee of $250 is due upon submission.",
+  "exam_registration_url": "https://podiatryboard.org/board-examinations/",
+  "testing_centers": [
+    {
+      "provider": "Pearson",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "id_requirements": "A primary government issued photo ID such a driver’s license or passport (must not be expired) A secondary ID with either your signature or photograph such as a Social Security card or credit/ATM card. Your name must match exactly to what ABPM has on file or you will not be allowed to test.",
+  "exam_rules": "The exam consists of two 200 minute sections. There is a scheduled 20 minute break between the sections. You make take unscheduled breaks as needed, but the time will continue to run on your exam.",
+  "certification_validity_years": 10,
+  "renewal_required": true,
+  "renewal_options": "Diplomates are required to complete an annual Continuing Certification process. Diplomates are also required to pay annual dues.",
+  "target_audience": "podiatric physicians who have completed a 36-month CPME-approved Podiatric Medicine and Surgery Residency (PMSR)",
+  "recommended_experience": "complete at least three years of CPME-approved residency training",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "complete at least three years of CPME-approved residency training",
+      "is_required": true,
+      "source_url": "https://podiatryboard.org/board-examinations/"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "must provide evidence of an active license to practice podiatric medicine to be granted board certified classification",
+      "is_required": true,
+      "source_url": "https://podiatryboard.org/frequently-asked-questions/"
+    }
+  ],
+  "retake_policy": {
+    "notes": "If you fail one part of the exam you must take the entire exam over again the next time it is offered in the Fall."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Podiatric Medicine",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pathomechanics",
+          "sub_objectives": [
+            "Interpretation of a biomechanical and gait exam",
+            "Orthotics and Prosthetics",
+            "Footwear/Pedorthics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Podopediatrics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Podiatric trauma & sports medicine",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Medical Imaging",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Plain radiography",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Advanced imaging (nuclear imaging, CT, MRI, PET, bone densitometry)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diagnostic ultrasound",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vascular imaging and diagnostics",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Pathology",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Laboratory studies",
+          "sub_objectives": [
+            "Hematology, blood chemistries, coagulation studies, urinalysis",
+            "Serology/immunology, synovial fluid analysis",
+            "Toxicology/Drug screens",
+            "Blood gas analysis",
+            "Microbiology"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anatomic and cellular pathology",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Public health",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Behavioral Science",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Professionalism (legal and ethical obligations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Research and biostatistics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Addiction medicine",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Internal Medicine & Medical Subspecialties",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Endocrine",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cardiology & Pulmonology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Critical Care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gastroenterology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Geriatrics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hematology & Oncology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Infectious disease",
+          "sub_objectives": [
+            "Systemic",
+            "Lower extremity (soft tissue and bone infection)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Nephrology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Neurology",
+          "sub_objectives": [
+            "Electrodiagnostic studies",
+            "CNS disorders",
+            "PNS disorders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rheumatology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dermatology",
+          "sub_objectives": [
+            "General dermatology",
+            "Lower extremity dermatology"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pain management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Physical medicine and rehabilitation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Wound Care",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Principles (including debridement, offloading, dressings)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Adjunctive therapies (including NPWT and HBOT)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Emergency Medicine",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "General emergencies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lower extremity emergencies",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Anesthesiology",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Perioperative evaluation and risk assessment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Local anesthesia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "General, spinal, and regional anesthesia",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conscious sedation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Podiatric Surgery",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Surgical indications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identification and management of complications",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "General Surgery and Subspecialties",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Perioperative management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "General surgery principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vascular surgery principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plastic surgery principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Orthopedic surgery principles",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://my.podiatryboard.org/files/General%20Examination%20Information.pdf?v=1600196121",
   "aliases": [
     "ABPM American Board of Podiatric Medicine Certification"
   ],
