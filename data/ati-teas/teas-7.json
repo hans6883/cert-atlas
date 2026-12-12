@@ -4,13 +4,19 @@
   "exam_code": null,
   "certifying_body": "ATI TEAS",
   "certification_name": null,
-  "version": "7",
-  "source_url": "https://www.atitesting.com/teas/register",
+  "version": "ATI TEAS, Version 7",
+  "source_url": "https://www.atitesting.com/docs/default-source/teas-resources/ati_teas7_content_outline.pdf?sfvrsn=a043f912_3",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 170,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based); 170 scored questions + 20 unscored pilot items",
+  "question_types": [
+    "Multiple-choice",
+    "multiple-select",
+    "fill-in-the-blank numeric",
+    "hot spot",
+    "ordered response"
+  ],
+  "exam_format": "Multiple-choice, multiple-select, fill-in-the-blank numeric, hot spot & ordered response",
   "duration_minutes": 209,
   "exam_price_usd": 115.0,
   "exam_price_notes": "$115 at ATI testing center. School-administered sittings may vary.",
@@ -30,8 +36,10 @@
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": "nursing and allied health schools",
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "adult health science program applicant populations",
   "recommended_experience": "allowing at least 6 weeks of preparation prior to taking the TEAS",
   "prerequisites": [
     {
@@ -48,28 +56,172 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Reading (Key Ideas, Craft and Structure, Integration of Knowledge)",
+      "id": "",
+      "name": "READING",
       "weight_percent": 26.0,
-      "objectives": []
+      "question_count": 39,
+      "objectives": [
+        {
+          "id": "",
+          "title": "R.1 Key Ideas and Details",
+          "sub_objectives": [
+            "R.1.1\nSummarize a multi-paragraph text.",
+            "R.1.2\nMake inferences and draw conclusions about a text's purpose and meaning.",
+            "R.1.3\nDemonstrate comprehension of written directions.",
+            "R.1.4\nLocate specific information in a text.",
+            "R.1.5\nAnalyze, interpret, and apply information from charts, graphs, and other visuals.",
+            "R.1.6\nInterpret events in a sequence."
+          ]
+        },
+        {
+          "id": "",
+          "title": "R.2 Craft and Structure",
+          "sub_objectives": [
+            "R.2.1\nDistinguish between fact and opinion to identify misconceptions and biases.",
+            "R.2.2\nInterpret the meaning of words and phrases using context.",
+            "R.2.3\nEvaluate the author's purpose in a given text.",
+            "R.2.4\nEvaluate the author's point of view or perspective in a given text."
+          ]
+        },
+        {
+          "id": "",
+          "title": "R.3 Integration of Knowledge and Ideas",
+          "sub_objectives": [
+            "R.3.1\nUse evidence from the text to make predictions, inferences, and draw conclusions.",
+            "R.3.2\nCompare and contrast the themes expressed in one or more texts.",
+            "R.3.3\nEvaluate an argument.",
+            "R.3.4\nEvaluate and integrate data from multiple sources across various formats,including media."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Mathematics (Numbers/Algebra, Measurement/Data)",
-      "weight_percent": 22.0,
-      "objectives": []
+      "id": "",
+      "name": "MATH",
+      "weight_percent": 23.0,
+      "question_count": 34,
+      "objectives": [
+        {
+          "id": "",
+          "title": "M.1 Number and Algebra",
+          "sub_objectives": [
+            "M.1.1\nConvert among non-negative fractions, decimals, and percentages.",
+            "M.1.2\nPerform arithmetic operations with rational numbers.",
+            "M.1.3\nCompare and order rational numbers.",
+            "M.1.4\nSolve equations with one variable.",
+            "M.1.5\nSolve real-world problems using one-or multi-step operations with real numbers",
+            "M.1.6\nSolve real-world problems involving percentages.",
+            "M.1.7\nApply estimation strategies and rounding rules to real-world problems.",
+            "M.1.8\nSolve real-world problems involving proportions.",
+            "M.1.9\nSolve real-world problems involving ratios and rates of change.",
+            "M.1.10\nSolve real-world situations using expressions, equations, and inequalities."
+          ]
+        },
+        {
+          "id": "",
+          "title": "M.2 Measurement and Data",
+          "sub_objectives": [
+            "M.2.1\nInterpret relevant information from tables, charts, and graphs.",
+            "M.2.2\nEvaluate the information in data sets, tables, charts, and graphs using statistics.",
+            "M.2.3\nExplain the relationship between two variables.",
+            "M.2.4\nCalculate geometric quantities.",
+            "M.2.5\nConvert within and between standard and metric systems."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Science (Life Science, Physical Science, Scientific Reasoning)",
+      "id": "",
+      "name": "SCIENCE",
       "weight_percent": 29.0,
-      "objectives": []
+      "question_count": 44,
+      "objectives": [
+        {
+          "id": "",
+          "title": "S.1 Human Anatomy and Physiology",
+          "sub_objectives": [
+            "S.1.1\nDemonstrate knowledge of the generalorientation of human anatomy.",
+            "S.1.2\nDescribe the anatomy and physiology of the respiratory system.",
+            "S.1.3\nDescribe the anatomy and physiology of the cardiovascular system.",
+            "S.1.4\nDescribe the anatomy and physiology of the digestive system.",
+            "S.1.5\nDescribe the anatomy and physiology of the nervous system.",
+            "S.1.6\nDescribe the anatomy and physiology of the muscular system.",
+            "S.1.7\nDescribe the anatomy and physiology of the male and female reproductive system.",
+            "S.1.8\nDescribe the anatomy and physiology of the integumentary system.",
+            "S.1.9\nDescribe the anatomy and physiology of the endocrine system.",
+            "S.1.10\nDescribe the anatomy and physiology of the urinary system.",
+            "S.1.11\nDescribe the anatomy and physiology of the immune system.",
+            "S.1.12\nDescribe the anatomy and physiology of the skeletal system."
+          ]
+        },
+        {
+          "id": "",
+          "title": "S.2 Biology",
+          "sub_objectives": [
+            "S.2.1\nDescribe cell structure, function, and organization.",
+            "S.2.2\nDescribe the relationship between genetic material and the structure of proteins",
+            "S.2.3\nApply concepts underlying Mendel's laws of inheritance.",
+            "S.2.4\nDescribe structure and function of the basic macromolecules in a biological system.",
+            "S.2.5\nDescribe the role of microorganisms in disease."
+          ]
+        },
+        {
+          "id": "",
+          "title": "S.3 Chemistry",
+          "sub_objectives": [
+            "S.3.1\nRecognize basic atomic structure.",
+            "S.3.2\nExplain the physical properties and changes of matter.",
+            "S.3.3\nDescribe chemical reactions.",
+            "S.3.4\nDemonstrate how conditions affect chemical reactions.",
+            "S.3.5\nUnderstand properties of solutions.",
+            "S.3.6\nDescribe concepts of acids and bases."
+          ]
+        },
+        {
+          "id": "",
+          "title": "S.4 Scientific Reasoning",
+          "sub_objectives": [
+            "S.4.1\nUse basic scientific measurements and measurement tools.",
+            "S.4.2\nApply logic and evidence to a scientific explanation.",
+            "S.4.3\nPredict relationships among events, objects, and processes.",
+            "S.4.4\nApply the scientific method to interpret a scientific investigation."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "English and Language Usage (Conventions, Knowledge of Language, Vocabulary)",
+      "id": "",
+      "name": "English & Language Usage",
       "weight_percent": 22.0,
-      "objectives": []
+      "question_count": 33,
+      "objectives": [
+        {
+          "id": "",
+          "title": "E.1 Conventions of Standard English",
+          "sub_objectives": [
+            "E.1.1\nUse conventions of standard English spelling.",
+            "E.1.2\nUse conventions of standard English punctuation.",
+            "E.1.3\nUse correct sentence structures."
+          ]
+        },
+        {
+          "id": "",
+          "title": "E.2 Knowledge of Language",
+          "sub_objectives": [
+            "E.2.1\nUse grammar to enhance clarity in writing.",
+            "E.2.2\nEvaluate if language meets the needs of an audience for a provided rhetorical context.",
+            "E.2.3\nDevelop a well-organized paragraph."
+          ]
+        },
+        {
+          "id": "",
+          "title": "E.3 Using Language and Vocabulary to Express Ideas in Writing",
+          "sub_objectives": [
+            "E.3.1\nApply basic knowledge of the elements of the writing process to communicate effectively.",
+            "E.3.2\nDetermine the meaning of words by analyzing word parts."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.atitesting.com/teas/exam-details",
