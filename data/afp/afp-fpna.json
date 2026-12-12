@@ -4,28 +4,32 @@
   "exam_code": "FP&A",
   "certifying_body": "AFP",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.afponline.org/certifications/fpna",
-  "passing_score": 70,
-  "passing_score_scale": null,
-  "total_questions": 120,
-  "question_types": [],
-  "exam_format": null,
-  "duration_minutes": 180,
+  "version": "2025B–2031A",
+  "source_url": "https://fpacert.financialprofessionals.org/exam/fp-a-exam-quick-look",
+  "passing_score": 500,
+  "passing_score_scale": "Scaled score from 200 to 800, with 500 required to pass.",
+  "total_questions": 195,
+  "question_types": [
+    "Multiple Choice",
+    "Spreadsheet Task-Based Simulation",
+    "Case Analysis"
+  ],
+  "exam_format": "Two parts. Part I has 140 multiple-choice questions, with 155 minutes to answer in a 180-minute appointment. Part II has 55 questions, including 45 spreadsheet task-based simulations and 10 case analysis sets, with 245 minutes to answer in a 270-minute appointment.",
+  "duration_minutes": 400,
   "exam_price_usd": 695.0,
   "exam_price_notes": "$695 USD for AFP members; $895 USD for non-members. Application fee required in addition to exam fee.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/test-takers/search/afp",
-      "notes": null
+      "provider": "Pearson VUE",
+      "scheduling_url": "https://www.pearsonvue.com/AFP",
+      "notes": "Schedule after AFP issues the Authorization to Test."
     }
   ],
-  "online_proctoring_available": true,
+  "online_proctoring_available": null,
   "id_requirements": "Two forms of ID required at the test center: one must be a government-issued photo ID (passport, driver's license, national ID). The name must match exactly the name on the exam registration.",
-  "exam_rules": "Exams are administered at Prometric test centers or via online proctoring. No notes, calculators, or reference materials are permitted unless provided by the exam. A basic financial calculator may be available via the testing software. Candidates must arrive 30 minutes early for check-in at test centers. Scores are reported on a scaled basis; passing score is 70.",
+  "exam_rules": "AFP uses Pearson testing centers. Candidates may request a four-function calculator at the test center. The testing software offers a basic and a scientific calculator on multiple-choice items. Books, other reference materials, and personal calculators are prohibited.",
   "certification_validity_years": 3,
   "renewal_required": true,
   "renewal_options": "CTP: 36 Recertification Credit Hours (RCHs) within the 3-year certification period. FP&A: 30 RCHs within the 3-year certification period. RCHs are earned through AFP conference attendance, webinars, academic courses, and other approved continuing education activities. Alternatively, lapsed credential holders may retake the exam.",
@@ -50,55 +54,361 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Financial Planning and Forecasting",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "I.A",
+      "name": "Concepts of Business and Finance",
+      "part": "Part I – Financial Acumen",
+      "weight_percent": null,
+      "weight_min": 52,
+      "weight_max": 55,
+      "objectives": [
+        {
+          "id": "I.A.1",
+          "title": "Knowledge of types of budgets and their application (e.g., zero based, annual budgets, rolling forecasts, stretch budgets, etc.)"
+        },
+        {
+          "id": "I.A.2",
+          "title": "Knowledge of tools and resources available for various types of assessments"
+        },
+        {
+          "id": "I.A.3",
+          "title": "Knowledge of the accounting close process"
+        },
+        {
+          "id": "I.A.4",
+          "title": "Knowledge of strategic frameworks (e.g., SWOT Analysis, Porter's Five forces, growth share matrix, etc.)"
+        },
+        {
+          "id": "I.A.5",
+          "title": "Knowledge of sources of information about tax policies and their implications on projections"
+        },
+        {
+          "id": "I.A.6",
+          "title": "Knowledge of sources of information about business models, ratios and metrics of the industry"
+        },
+        {
+          "id": "I.A.7",
+          "title": "Knowledge of sources of historical information about an organization and its industry"
+        },
+        {
+          "id": "I.A.8",
+          "title": "Knowledge of risk factors and concepts (e.g., value at risk, hedging, insurance, interest rate risk, diversification, etc.)"
+        },
+        {
+          "id": "I.A.9",
+          "title": "Knowledge of managerial accounting/reporting principles"
+        },
+        {
+          "id": "I.A.10",
+          "title": "Knowledge of generally accepted accounting principles"
+        },
+        {
+          "id": "I.A.11",
+          "title": "Knowledge of general financial concepts and common financial formulas (for example, time value, opportunity costs, debt structures and covenants, earnings per share (EPS), cost of capital, etc.)"
+        },
+        {
+          "id": "I.A.12",
+          "title": "Knowledge of general business terminology, practices, processes (e.g., organization structures, compensation structures, stock options, regulatory compliance, etc.)"
+        },
+        {
+          "id": "I.A.13",
+          "title": "Knowledge of finance principles and processes"
+        },
+        {
+          "id": "I.A.14",
+          "title": "Knowledge of cost accounting principles (e.g., costs throughout the production process, fixed and variable costs, cost allocation contribution margins, etc.)"
+        },
+        {
+          "id": "I.A.15",
+          "title": "Knowledge of basic micro-economics (e.g., marginal costs, margin analysis, pricing, supply and elasticity concepts of demand, etc.)"
+        },
+        {
+          "id": "I.A.16",
+          "title": "Knowledge of basic macro-economic values (e.g., CPI, GDP, exchange rates, etc.)"
+        },
+        {
+          "id": "I.A.17",
+          "title": "Knowledge of accounting concepts and practices (e.g., accrual accounting, cash accounting, etc.)"
+        },
+        {
+          "id": "I.A.18",
+          "title": "Ability to read and interpret corporate annual reports"
+        },
+        {
+          "id": "I.A.19",
+          "title": "Ability to determine peer groups and competitors"
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Budgeting",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "I.B",
+      "name": "Systems and Technology",
+      "part": "Part I – Financial Acumen",
+      "weight_percent": null,
+      "weight_min": 15,
+      "weight_max": 20,
+      "objectives": [
+        {
+          "id": "I.B.1",
+          "title": "Knowledge of user acceptance testing (UAT) during software implementation"
+        },
+        {
+          "id": "I.B.2",
+          "title": "Knowledge of spreadsheet and database structures and functions"
+        },
+        {
+          "id": "I.B.3",
+          "title": "Knowledge of software/data version control concepts and techniques (e.g., naming conventions, annotations, comments, protocols and documentation, etc.)"
+        },
+        {
+          "id": "I.B.4",
+          "title": "Ability to identify processes that can be automated and communicate desired output to the implementation team"
+        },
+        {
+          "id": "I.B.5",
+          "title": "Ability to create templates for information gathering"
+        },
+        {
+          "id": "I.B.6",
+          "title": "Ability to assess existing systems and reporting tools"
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Financial Reporting and Analysis",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "I.C",
+      "name": "Business Partnering",
+      "part": "Part I – Financial Acumen",
+      "weight_percent": null,
+      "weight_min": 28,
+      "weight_max": 34,
+      "objectives": [
+        {
+          "id": "I.C.1",
+          "title": "Knowledge of the strategic planning process"
+        },
+        {
+          "id": "I.C.2",
+          "title": "Ability to understand corporate structure and functions (e.g., hierarchy, corporate groups, the value of the group to the organization, etc.)"
+        },
+        {
+          "id": "I.C.3",
+          "title": "Ability to review a completed task and identify continuous improvement opportunities"
+        },
+        {
+          "id": "I.C.4",
+          "title": "Ability to provide input or support financial close and reporting activities"
+        },
+        {
+          "id": "I.C.5",
+          "title": "Ability to identify and quantify the benefits, pitfalls and interdependencies in strategic opportunity assessment"
+        },
+        {
+          "id": "I.C.6",
+          "title": "Ability to engage with stakeholders to achieve management expectations"
+        },
+        {
+          "id": "I.C.7",
+          "title": "Ability to define, incorporate and report on financial and/or non-financial key performance indicators"
+        },
+        {
+          "id": "I.C.8",
+          "title": "Ability to define and schedule project/work flow elements and their interaction"
+        },
+        {
+          "id": "I.C.9",
+          "title": "Ability to coordinate FP&A tasks with the corporate finance calendar or the assigned deadline"
+        },
+        {
+          "id": "I.C.10",
+          "title": "Ability to coordinate and communicate deadlines, deliverables and expectations in the work flow process"
+        },
+        {
+          "id": "I.C.11",
+          "title": "Ability to conduct surveys (e.g., to assess process efficiency, to gather qualitative data from sales force, to identify trends, etc.)"
+        },
+        {
+          "id": "I.C.12",
+          "title": "Ability to collect information about operations and determine the information needed to support operations"
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Business Acumen and Strategy",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "II.A",
+      "name": "Analysis and Projections",
+      "part": "Part II – Financial Analysis and Business Support",
+      "weight_percent": null,
+      "weight_min": 40,
+      "weight_max": 50,
+      "objectives": [
+        {
+          "id": "II.A.1",
+          "title": "Ability to synthesize information to create conclusions, alternatives and recommendations"
+        },
+        {
+          "id": "II.A.2",
+          "title": "Ability to select the appropriate financial formula for a given situation"
+        },
+        {
+          "id": "II.A.3",
+          "title": "Ability to perform variance analysis and reporting (e.g., actuals v. prior periods, actuals v. plan, actuals v. forecast, etc.)"
+        },
+        {
+          "id": "II.A.4",
+          "title": "Ability to perform PVM analyses (price volume mix)"
+        },
+        {
+          "id": "II.A.5",
+          "title": "Ability to perform competitive analysis (e.g., benchmarking, peer group analysis, ratios, etc.)"
+        },
+        {
+          "id": "II.A.6",
+          "title": "Ability to perform common statistical functions (e.g., standard deviation, expected value, correlation, regression, means, modes, etc.)"
+        },
+        {
+          "id": "II.A.7",
+          "title": "Ability to perform a risk analysis"
+        },
+        {
+          "id": "II.A.8",
+          "title": "Ability to perform and interpret capital investment calculations; such ROI, DCF and NPV"
+        },
+        {
+          "id": "II.A.9",
+          "title": "Ability to create specific customer/deal/product projections"
+        },
+        {
+          "id": "II.A.10",
+          "title": "Ability to create sales volume/revenue projections"
+        },
+        {
+          "id": "II.A.11",
+          "title": "Ability to create financial statement projections - (P&L/income statement, cash flow, balance sheet, equity statements, etc.)"
+        },
+        {
+          "id": "II.A.12",
+          "title": "Ability to create expense and head count projections (staffing)"
+        },
+        {
+          "id": "II.A.13",
+          "title": "Ability to create a financial ratio analysis (such as debt/equity, account receivable days, liquidity ratios"
+        },
+        {
+          "id": "II.A.14",
+          "title": "Ability to create a capital expenditure/investment analysis"
+        },
+        {
+          "id": "II.A.15",
+          "title": "Ability to create and perform sensitivity analyses and scenario analyses, including \"what-if\" scenarios and analyses"
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Leadership and Communication",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "II.B",
+      "name": "Models and Analytics",
+      "part": "Part II – Financial Analysis and Business Support",
+      "weight_percent": null,
+      "weight_min": 35,
+      "weight_max": 40,
+      "objectives": [
+        {
+          "id": "II.B.1",
+          "title": "Knowledge of the interactions/interrelationships of common financial statements"
+        },
+        {
+          "id": "II.B.2",
+          "title": "Ability to interpret common statistical functions (e.g., standard deviation, expected value, correlation, regression, means, modes, etc.)"
+        },
+        {
+          "id": "II.B.3",
+          "title": "Ability to test and validate a model (e.g., cross-footing, consistency testing, reasonableness assessment, etc.)"
+        },
+        {
+          "id": "II.B.4",
+          "title": "Ability to perform an information gap analysis (i.e., determine the information that is missing or needed to complete the task)"
+        },
+        {
+          "id": "II.B.5",
+          "title": "Ability to integrate information and data into analysis"
+        },
+        {
+          "id": "II.B.6",
+          "title": "Ability to identify outliers in data and determine the causes (i.e., data that does not seem to fit, etc.)"
+        },
+        {
+          "id": "II.B.7",
+          "title": "Ability to document models (i.e., create supporting information and protocols, document functionality and structure, etc.)"
+        },
+        {
+          "id": "II.B.8",
+          "title": "Ability to distill (combine and/or aggregate data while excluding irrelevant data) from numerous sources to create meaningful information"
+        },
+        {
+          "id": "II.B.9",
+          "title": "Ability to determine and assess the seasonality of an industry"
+        },
+        {
+          "id": "II.B.10",
+          "title": "Ability to communicate with and gather information from business partners"
+        },
+        {
+          "id": "II.B.11",
+          "title": "Ability to assess the applicability/acceptability of existing tools, processes, models, etc."
+        },
+        {
+          "id": "II.B.12",
+          "title": "Ability to assess reasonableness of conclusions and to test conclusion against various scenarios"
+        }
+      ]
+    },
+    {
+      "id": "II.C",
+      "name": "Business Communication",
+      "part": "Part II – Financial Analysis and Business Support",
+      "weight_percent": null,
+      "weight_min": 13,
+      "weight_max": 17,
+      "objectives": [
+        {
+          "id": "II.C.1",
+          "title": "Knowledge of effective communication techniques"
+        },
+        {
+          "id": "II.C.2",
+          "title": "Ability to tailor communication style for individuals at different levels of the organization"
+        },
+        {
+          "id": "II.C.3",
+          "title": "Ability to adjust a presentation to incorporate feedback from the audience"
+        },
+        {
+          "id": "II.C.4",
+          "title": "Ability to communicate assumptions, supporting information and conclusions"
+        },
+        {
+          "id": "II.C.5",
+          "title": "Ability to create effective presentations with common presentation software"
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://fpacert.financialprofessionals.org/exam/specifications",
   "official_study_resources": [
     {
       "resource_type": "guide",
-      "title": "AFP CTP Exam Study Guide",
-      "url": "https://www.afponline.org/certifications/ctp/prepare",
-      "provider": null,
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": null
+      "title": "FPAC Test Specifications",
+      "url": "https://fpacert.financialprofessionals.org/exam/specifications",
+      "is_official": true
     },
     {
       "resource_type": "guide",
-      "title": "AFP FP&A Exam Study Guide",
-      "url": "https://www.afponline.org/certifications/fpna/prepare",
-      "provider": null,
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": null
+      "title": "FPAC Candidate Handbook",
+      "url": "https://fpacert.financialprofessionals.org/about-exam/CCH",
+      "is_official": true
+    },
+    {
+      "resource_type": "guide",
+      "title": "FPAC Exam Functionality Tutorial",
+      "url": "https://fpacert.financialprofessionals.org/preparation/tutorial",
+      "is_official": true
     }
   ],
   "aliases": [

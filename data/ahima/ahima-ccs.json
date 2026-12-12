@@ -3,20 +3,21 @@
   "exam_name": "Certified Coding Specialist (CCS)",
   "exam_code": "CCS",
   "certifying_body": "AHIMA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.ahima.org/certification-careers/certifications-info/ccs/",
-  "passing_score": 70,
-  "passing_score_scale": null,
-  "total_questions": null,
+  "certification_name": "Certified Coding Specialist (CCS)",
+  "version": "Certified Coding Specialist (CCS) Exam Content Outline (effective 05/01/2024)",
+  "source_url": "https://www.ahima.org/media/ecklaulp/css-exam-content-outline-1-1.pdf",
+  "passing_score": 300,
+  "passing_score_scale": "scale of 100 to 400",
+  "total_questions": 107,
   "question_types": [
-    "Multiple Choice",
-    "Medical Record Coding"
+    "multiple choice",
+    "multiple choice, multiple response",
+    "scenarios"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based format",
   "duration_minutes": 240,
-  "exam_price_usd": 329.0,
-  "exam_price_notes": "AHIMA member price $329. Non-member price $399.",
+  "exam_price_usd": 399,
+  "exam_price_notes": "The cost of the CCS exam is $299 for AHIMA members and $399 for non-members. Test re-take fees are the same as the cost of the exam.",
   "voucher_url": null,
   "exam_registration_url": "https://www.ahima.org/certification-careers/certifications-info/",
   "testing_centers": [
@@ -27,8 +28,8 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "One government-issued photo ID with full name. Name must match AHIMA registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials. On-screen calculator available. CCS exam includes medical record coding section using actual patient records presented on screen.",
+  "id_requirements": "To be allowed to test, candidates must present a primary form of ID containing their signature and picture, and a second form of ID showing their signature. The name on the primary and secondary forms of ID must match the name appearing on the ATT letter.",
+  "exam_rules": "No reference or study materials may be brought into the examination room",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Complete required CEUs (Continuing Education Units) every 2 years and pay annual certification maintenance fee. CEUs earned through AHIMA-approved education, conferences, and professional activities.",
@@ -36,8 +37,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "The CCS certification is a natural progression for professionals experienced in coding inpatient and outpatient records, or those with a CCA.",
+  "recommended_experience": "Minimum of two (2) years of related coding experience directly applying codes",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -46,35 +47,186 @@
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 60,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "60-day waiting period between attempts. Full exam fee required for retake."
+    "notes": "To re-take an exam, candidates need to submit a new application along with the relevant exam fee."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "ICD-10-CM/PCS Coding",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Coding Knowledge and Skills",
+      "weight_min": 39.0,
+      "weight_max": 41.0,
+      "weight_percent": 40.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Assign diagnosis and procedure codes based on the provider’s documentation in the health record",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify principal/first-listed diagnosis and procedure based on the respective guidelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply coding conventions/guidelines and regulatory guidance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Attach CPT/HCPCS modifiers to outpatient procedures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine appropriate sequencing of diagnoses and procedure codes based on the case scenario",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply present on admission (POA) guidelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge of coding edits (e.g., NCCI, Medical Necessity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge of reimbursement methodologies (e.g., DRG, APC)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Abstract applicable data from the health record",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify major co-morbid conditions (MCC) and co-morbid conditions (CC)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "CPT/HCPCS Level II Coding",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Coding Documentation",
+      "weight_min": 18.0,
+      "weight_max": 22.0,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Resolve conflicting documentation in the health record (e.g., admission type, laterality)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ensure all required documentation for assigning a specified code is available within the body of the health record",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Verify and validate documentation within the health record",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Reimbursement Methodology",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Provider Queries",
+      "weight_min": 9.0,
+      "weight_max": 11.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify elements of an ethical compliant query",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine if a provider query is compliant (e.g., non-leading, contains appropriate clinical indicators)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze current documentation to identify query opportunities",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Medical Terminology and Anatomy",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Regulatory Compliance",
+      "weight_min": 18.0,
+      "weight_max": 22.0,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ensure completeness and accuracy of health records",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand payer-specific guidelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify patient safety indicators (PSIs) and hospital-acquired conditions (HACs) based on the provider’s documentation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ensure compliance with HIPAA guidelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ensure adherence to AHIMA Standards of Ethical Coding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ensure compliance with the Uniform Hospital Discharge Data Set (UHDDS)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Information Technologies",
+      "weight_min": 9.0,
+      "weight_max": 11.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Distinguish various types of Electronic Health Records (EHR)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstrate a basic understanding of encoding and grouper software",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Exhibit an understanding of computer-assisted coding (CAC) software and its impact on coding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ensure compliance with HITECH guidelines",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.ahima.org/media/ecklaulp/css-exam-content-outline-1-1.pdf",

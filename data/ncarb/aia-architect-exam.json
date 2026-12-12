@@ -5,46 +5,552 @@
   "certifying_body": "NCARB",
   "version": null,
   "source_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf",
+  "passing_score_scale": "pass/fail",
   "total_questions": 490,
+  "question_types": [
+    "multiple choice",
+    "check-all-that-apply",
+    "hotspot"
+  ],
   "duration_minutes": 1190,
+  "testing_centers": [
+    {
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "Your identification must be valid (not expired) and include your full name, photo, and signature. The first and last name on the identification must be the same as the first and last name that appears in your NCARB Record.",
+  "exam_rules": "You must accept the ARE Candidate Agreement, which will bind you to maintain the confidentiality of ARE content.",
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "candidates seeking architectural licensure",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "If you meet the ARE eligibility requirements in the jurisdiction where you want to be licensed to practice architecture, the board will provide your exam eligibility",
+      "is_required": true,
+      "source_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 60,
+    "max_attempts_per_year": 3
+  },
   "domains": [
     {
       "id": "1",
       "name": "Practice Management",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 65,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Assess resources within the practice (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply the regulations and requirements governing the work environment (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply ethical standards to comply with accepted principles within a given situation (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply appropriate Standard of Care within a given situation (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the financial well-being of the practice (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify practice policies and methodologies for risk, legal exposures, and resolutions (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select and apply practice strategies for a given business situation and policy (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze and determine response for client services requests (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze applicability of contract types and delivery methods (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand potential project risks and how a practice can mitigate those risks (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and compare practice and business structures relevant to an architectural practice (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and compare processes, policies, and resources used in the design, coordination, and documentation of different project types (A/E)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 13.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Project Management",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 75,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine criteria required to assemble team (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess criteria required to allocate and manage project resources (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop and maintain project work plan (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine criteria required to develop and maintain project schedule (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine appropriate communication to project team – owner, contractor, consultants and internal staff (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate and verify adherence to owner/architect agreement (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret key elements of, and verify adherence to architect/consultant agreement (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret key elements of the owner/contractor agreement (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret key elements of the owner/architect agreement to integrate an owner’s consultant’s work into the project (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Monitor the project throughout its design and documentation for compliance with the construction budget (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate and address changes in scope of work and scope creep (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement appropriate policies and procedures to document a project for a specified delivery method (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and conform with the requirements set forth by authorities having jurisdiction in order to obtain approvals for the project (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply procedures required for adherence to laws and regulations relating to the project (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify processes, policies, and resources for quality control and risk reduction in the project (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement quality control processes to ensure project coordination and constructability (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement quality control processes to maintain integrity of design objectives (A/E)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Programming & Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 75,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluate site-specific environmental and socio-cultural opportunities (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate site-specific environmental constraints (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine optimal use of onsite resources by incorporating sustainability principles (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify relevant code requirements for building and site types (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify relevant zoning and land use requirements (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify relevant local and site-specific requirements (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate relevant qualitative and quantitative attributes of a site as they relate to a program (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Synthesize site reports with other documentation and analysis (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze graphical representations regarding site analysis and site programming (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate relevant qualitative and quantitative attributes of a new or existing building as they relate to the program (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate documentation, reports, assessments, and analyses to inform the building program (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and prioritize components of the building program (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess spatial and functional relationships for the building program (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Review and assess the feasibility of the project budget and schedule to meet the project scope (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify alternatives for building and structural systems for given programmatic requirements, preliminary budget, and schedule (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze graphical representations regarding building analysis and building programming (A/E)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Project Planning & Design",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 100,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine location of building and site improvements based on site analysis (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine sustainable principles to apply to design (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine impact of neighborhood context on the project design (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply zoning and environmental regulations to site and building design (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply building codes to building design (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrate multiple codes to a project design (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine mechanical, electrical, and plumbing systems (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine structural systems (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine special systems such as acoustics, communications, lighting, security, conveying, and fire suppression (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine materials and assemblies to meet programmatic, budgetary, and regulatory requirements (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine building configuration (A/E )",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrate building systems in the project design (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrate program requirements into a project design (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrate environmental and contextual conditions in the project design (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate design alternatives based on the program (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate cost estimates based on the project design (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the project design based on cost considerations (A/E)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.4,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Project Development & Documentation",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 100,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Analyze the integration of architectural systems and technologies to meet project goals (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine the size of mechanical, electrical, and plumbing systems and components to meet project goals (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine the size of structural systems to meet project goals (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrate specialty systems such as acoustics, lighting, fire suppression, conveying, security, and communications to meet project goals (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine how to detail the integration of multiple building systems and technologies (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coordinate mechanical, electrical, plumbing, structural, and specialty systems and technologies (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine appropriate documentation of building design (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine appropriate documentation of site features (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine appropriate documentation of detailed building drawings within individual architectural systems (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply standards required to assemble a set of clear and coordinated construction documentation (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine impact of project changes on documentation requirements and methods to communicate those changes to owner and design team (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and prioritize components required to write, maintain, and refine project manual (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and prioritize components required to write, maintain, and refine project specifications (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coordinate specifications with construction documentation (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine adherence to building regulatory requirements (IBC) at detail level (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine adherence with specialty regulatory requirements at the detail level (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze construction cost estimates to confirm alignment with project design (A/E)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.4,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Construction & Evaluation",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 75,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the architect’s role and responsibilities in advising the client during the bidding process based on project delivery method (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze criteria for selecting contractors (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze aspects of the contract or design to adjust project costs (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the architect’s role during construction activities (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate construction conformance with contract documents, codes, regulations, and sustainability requirements (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine construction progress (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine appropriate additional information to supplement contract documents (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate submittals including shop drawings, samples, mock-ups, product data, and test results (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the contractor’s application for payment (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate responses to non-conformance with contract documents (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply procedural concepts to complete close-out activities (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate building design and performance (A/E)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.3,
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf",
   "aliases": [
     "ARE 5.0 Architect Registration Examination"
   ],
@@ -222,6 +728,5 @@
     "examination": true,
     "verified_at": "2026-09-19T23:25:51Z",
     "evidence_url": "https://www.ncarb.org/pass-the-are"
-  },
-  "official_objectives_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf"
+  }
 }
