@@ -10,17 +10,15 @@
   "passing_score_scale": null,
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Select All That Apply",
-    "Numeric Entry",
-    "Essay (constructed response)"
+    "selected-response",
+    "constructed-response"
   ],
-  "exam_format": "Computer-based; at Prometric test centers",
+  "exam_format": "Computer delivered",
   "duration_minutes": 120,
   "exam_price_usd": 146.0,
   "exam_price_notes": "$146 USD per attempt. Available in four grade-band versions: Early Childhood, K-6, 5-9, 7-12.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.ets.org/praxis/register",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -29,16 +27,25 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required for all ETS exams. Name on ID must exactly match the name used during registration. A second form of ID may be required at some centers.",
+  "id_requirements": "be asked to provide proper identification at the test center",
   "exam_rules": "No personal items, notes, books, or electronic devices permitted in the testing room. ETS ScoreSelect option available for GRE: choose which scores to send to institutions. For at-home GRE and TOEFL: must be alone in a quiet room, no second monitors, must use ETS-approved browser with lockdown software installed. Scratch paper provided at test centers; online whiteboard provided for at-home.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "ETS exam scores are not certifications requiring renewal. GRE scores are valid for 5 years from the test date. TOEFL iBT scores are valid for 2 years from the test date. Candidates may retake exams to obtain more recent scores.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "a new teacher",
+  "recommended_experience": "Examinees taking Principles of Learning and Teaching (PLT) will typically have completed, or will have nearly completed, an undergraduate education program",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "will typically have completed, or will have nearly completed, an undergraduate education program",
+      "is_required": false,
+      "source_url": "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5622.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 21,
     "max_attempts_per_year": 5,

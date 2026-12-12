@@ -5,53 +5,56 @@
   "certifying_body": "Pearson PTE",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.pearsonpte.com/pte-academic-ukvi",
+  "source_url": "https://www.pearsonpte.com/pte-academic-ukvi/",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "10–90 scale, using the Global Scale of English",
   "total_questions": null,
   "question_types": [],
-  "exam_format": "Computer-based; fully AI scored; results within 48 hours",
-  "duration_minutes": 130,
+  "exam_format": "Single 2-hour computer-based test",
+  "duration_minutes": 120,
   "exam_price_usd": 265.0,
-  "exam_price_notes": "~$265 USD (price varies by country). UKVI-approved test centres only.",
+  "exam_price_notes": "Find your test price\nSelect where you would like to take your test to see your local price.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.pearsonpte.com/pte-academic-ukvi/",
   "testing_centers": [],
-  "online_proctoring_available": true,
-  "id_requirements": null,
-  "exam_rules": null,
+  "online_proctoring_available": false,
+  "id_requirements": "You must provide a valid, non-expired passport to take PTE Academic or PTE Academic UKVI.",
+  "exam_rules": "You must arrive at least 30 minutes before your test and sign in at the test center reception. If you arrive late you will not be allowed to take the test and you will lose your test fee.",
   "certification_validity_years": 2,
-  "renewal_required": null,
-  "renewal_options": null,
+  "renewal_required": true,
+  "renewal_options": "If your score expires, you will need to take the PTE Academic UKVI test again to obtain a new valid score.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "For UK student visas\nAccepted for UK Student visa applications (Student route, formerly Tier 4 General), including\n:\nStudy\nbelow degree level\n, such as foundation and pathway courses\nCourses at institutions that are\nnot\nHigher Education Institutions (HEIs)\nFor UK work visas\nTake PTE Academic UKVI to prove your English for UK work visa applications, including:\nSkilled Worker visa\n(formerly known as the Tier 2 General work visa)\nInnovator Founder visa\nMinister of Religion visa\n(Tier 2)",
+  "recommended_experience": "We recommend that all test takers prepare for PTE Academic, even if English is your first language.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Must be taken at a UKVI-approved test centre",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "You must provide a valid, non-expired passport to take PTE Academic or PTE Academic UKVI.",
+      "is_required": true,
+      "source_url": "https://www.pearsonpte.com/content/dam/ELL/pte/pearsonpte/pdfs/test-taker-handbook-pte-academic.pdf"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "max_attempts_per_year": 12,
+    "notes": "You can only book your new test once you have received the scores from your last test"
+  },
   "domains": [
     {
       "id": "1",
-      "name": "Speaking and Writing",
-      "weight_percent": 30.0,
+      "name": "Speaking & Writing",
       "objectives": []
     },
     {
       "id": "2",
       "name": "Reading",
-      "weight_percent": 35.0,
       "objectives": []
     },
     {
       "id": "3",
       "name": "Listening",
-      "weight_percent": 35.0,
       "objectives": []
     }
   ],

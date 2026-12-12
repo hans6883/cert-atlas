@@ -3,55 +3,203 @@
   "exam_name": "Red Seal Plumber Exam",
   "exam_code": null,
   "certifying_body": "Red Seal (Interprovincial Standards Red Seal Program)",
+  "certification_name": "Red Seal endorsement",
   "version": null,
   "source_url": "https://red-seal.ca/eng/trades/plumbers/exam-information.shtml",
-  "passing_score": "70%",
+  "passing_score": 70,
+  "passing_score_scale": "pass mark of 70%",
   "total_questions": 125,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "multiple-choice format",
   "duration_minutes": 240,
+  "id_requirements": "government issued photo ID, proof of apprenticeship, etc.",
+  "exam_rules": "Not cheat. This will result in expulsion from the exam session and other penalties.",
+  "available_languages": [
+    "English",
+    "French"
+  ],
+  "recommended_experience": "You have to be experienced in the full scope of your trade.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "You have to be experienced in the full scope of your trade.",
+      "is_required": true,
+      "source_url": "https://red-seal.ca/eng/resources/exam-prep-guide.shtml"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "Major Work Activity A – Performs common occupational skills",
+      "question_count": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A-1 Performs safety-related functions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "A-2 Uses and maintains tools and equipment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "A-3 Organizes work",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "A-4 Performs routine trade activities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "A-5 Uses communication and mentoring techniques",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 11.2,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Major Work Activity B – Prepares and assembles tube, tubing and pipe",
+      "question_count": 13,
+      "objectives": [
+        {
+          "id": "",
+          "title": "B-6 Prepares tube, tubing and pipe",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B-7 Joins tube, tubing and pipe",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 10.4,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Major Work Activity C – Installs, tests and services sewers, sewage treatment systems and drainage, waste and vent (DWV) systems",
+      "question_count": 32,
+      "objectives": [
+        {
+          "id": "",
+          "title": "C-8 Installs, tests and services sewers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C-9 Installs, tests and services sewage treatment systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C-10 Installs, tests and services interior drainage, waste and vent (DWV) systems",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 25.6,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Major Work Activity D – Installs, tests and services water service and distribution",
+      "question_count": 24,
+      "objectives": [
+        {
+          "id": "",
+          "title": "D-11 Installs, tests and services water service",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D-12 Installs, tests and services potable water distribution systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D-13 Installs, tests and services private water pressure systems",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 19.2,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Major Work Activity E – Installs, tests and services fixtures, appliances and water treatment systems",
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "E-14 Installs, tests and services plumbing fixtures and appliances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E-15 Installs, tests and services water treatment systems",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 13.6,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Major Work Activity F – Installs, tests and services low-pressure steam and hydronic systems",
+      "question_count": 16,
+      "objectives": [
+        {
+          "id": "",
+          "title": "F-16 Installs, tests and services low-pressure steam systems - Not Common Core",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F-17 Installs, tests and services piping and components for hydronic systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F-18 Installs, tests and services hydronic heating and cooling equipment",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 12.8,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "Major Work Activity G – Installs, tests and services specialized systems",
+      "question_count": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "G-19 Installs, tests and services process piping systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "G-20 Installs, tests and services potable water fire protection systems - Not Common Core",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "G-21 Installs, tests and services other specialized systems",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 7.2,
-      "objectives": []
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://red-seal.ca/eng/trades/plumbers/exam-information.shtml",
   "aliases": [
     "Red Seal Plumber Exam"
   ],
@@ -236,6 +384,5 @@
     "examination": true,
     "verified_at": "2026-09-19T05:26:25Z",
     "evidence_url": "https://red-seal.ca/eng/trades/plumbers/exam-information.shtml"
-  },
-  "official_objectives_url": "https://red-seal.ca/eng/trades/plumbers/exam-information.shtml"
+  }
 }
