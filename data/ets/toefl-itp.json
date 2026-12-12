@@ -5,17 +5,14 @@
   "certifying_body": "ETS",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ets.org/toefl/itp/",
+  "source_url": "https://www.ets.org/toefl/itp/test-content.html",
   "passing_score": null,
   "passing_score_scale": null,
-  "total_questions": null,
+  "total_questions": 140,
   "question_types": [
-    "Multiple Choice",
-    "Select All That Apply",
-    "Numeric Entry",
-    "Essay (constructed response)"
+    "multiple-choice questions"
   ],
-  "exam_format": "Paper-based; administered by institutions (universities, language programs)",
+  "exam_format": "Available in paper or digital format",
   "duration_minutes": 115,
   "exam_price_usd": null,
   "exam_price_notes": "Institution-administered; pricing set by each institution. Not available for individual registration.",
@@ -23,9 +20,9 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/test-takers/search/ets",
-      "notes": "GRE General, TOEFL iBT, and Praxis exams available at Prometric centers worldwide. GRE Subject Tests are paper-based and available at fewer locations. TOEFL iBT and GRE General also available as at-home proctored exams."
+      "provider": "ETS Preferred Network office",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -35,34 +32,42 @@
   "renewal_required": false,
   "renewal_options": "ETS exam scores are not certifications requiring renewal. GRE scores are valid for 5 years from the test date. TOEFL iBT scores are valid for 2 years from the test date. Candidates may retake exams to obtain more recent scores.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "nonnative English speakers",
   "recommended_experience": null,
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 21,
     "max_attempts_per_year": 5,
     "max_attempts_total": null,
-    "notes": "GRE General: once every 21 days, maximum 5 times in any continuous rolling 12-month period. GRE Subject Tests: offered only 3 times per year (Sep, Oct, Apr); one attempt per administration. TOEFL iBT: once every 3 days; unlimited attempts. Praxis: retake policies vary by state; typically a 21-28 day waiting period after a failed attempt."
+    "notes": "are available in multiple test forms, allowing you to administer the tests as often as needed"
   },
   "domains": [
     {
       "id": "1",
       "name": "Listening Comprehension",
-      "weight_percent": 33.0,
-      "objectives": []
+      "question_count": 50,
+      "objectives": [],
+      "weight_percent": 35.7,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Structure and Written Expression",
-      "weight_percent": 33.0,
-      "objectives": []
+      "question_count": 40,
+      "objectives": [],
+      "weight_percent": 28.6,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Reading Comprehension",
-      "weight_percent": 34.0,
-      "objectives": []
+      "question_count": 50,
+      "objectives": [],
+      "weight_percent": 35.7,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.ets.org/toefl/itp/test-content.html",

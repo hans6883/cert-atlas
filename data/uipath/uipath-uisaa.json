@@ -3,42 +3,44 @@
   "exam_name": "UiPath Solution Architect",
   "exam_code": null,
   "certifying_body": "UiPath",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.uipath.com/rpa/certification",
-  "passing_score": null,
-  "passing_score_scale": null,
+  "certification_name": "UiPath Certified Professional Automation Solution Architect Professional",
+  "version": "V1.1 December 2025",
+  "source_url": "https://start.uipath.com/rs/995-XLT-886/images/UiPath%20Certified%20-%20Solution%20Architect%20v1.0%20Exam%20Description_v1.0.pdf?version=1",
+  "passing_score": 70,
+  "passing_score_scale": "70%",
   "total_questions": 55,
   "question_types": [
     "Multiple Choice",
-    "Multiple Select",
-    "Scenario-based"
+    "Scenario-based questions",
+    "Drag and Drop",
+    "Simulation-Based"
   ],
   "exam_format": "Linear",
-  "duration_minutes": 90,
-  "exam_price_usd": 350.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": "https://www.uipath.com/rpa/certification",
+  "duration_minutes": 120,
+  "exam_price_usd": 300,
+  "exam_price_notes": "The fee for a Professional-level exam is US$300 plus tax per attempt.",
+  "voucher_url": "https://www.uipath.com/learning/certification",
+  "exam_registration_url": "https://home.pearsonvue.com/uipath/onvue",
   "testing_centers": [
     {
-      "provider": "ExamBuilder",
-      "scheduling_url": "https://www.uipath.com/rpa/certification",
-      "notes": "Online proctored via ExamBuilder"
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match exam registration exactly.",
-  "exam_rules": "Closed-book. No notes or external resources permitted. Professional-level exams include a practical component. Proctor monitors via webcam.",
+  "id_requirements": "All IDs must be valid (unexpired) government-issued originals (i.e., not a photocopy or an electronic version)",
+  "exam_rules": "To maintain the security of the test environment, candidates are not permitted to bring reference materials of any kind into the testing center.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 3 years. Renew by retaking the current version of the exam.",
+  "renewal_options": "All UiPath Certified Professionals are expected to maintain their competitive edge by getting recertified every three years to keep pace with the technology updates.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Japanese"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Automation Architects, Solution Architects, Technical Architects",
+  "recommended_experience": "36+ months experience as an Automation Developer",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -50,38 +52,733 @@
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period after a failed attempt. Full exam fee required for each retake."
+    "notes": "For all subsequent attempts, you need to wait for one month between each attempt."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Architecture Design and Best Practices",
-      "weight_percent": 22.0,
+      "id": "",
+      "name": "UiPath Automation Developer Professional Topics",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Automation Developer Professional Topics",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Platform Architecture",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain UiPath Platform Architecture.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the difference between Automation Cloud and Automation Suite.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the information/product flow between the different products within the UiPath Platform.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize APIs to interact with different products within the UiPath Platform. (swagger, etc).",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Deployment Options",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the ways to deliver UiPath Platform: Automation Cloud, Automation Suite, and Standalone.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understanding the different deployment models: single-node, multi-node, and high availability (HA).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Management, features, functionalities in UiPath Unified Platform.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identifying the challenges and considerations associated with each deployment model.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply knowledge of the various options for deploying UiPath automations: Attended, Unattended.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain Guidelines for the usage of credential vaults, storage buckets, context grounding index.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Data Fabric",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the key concepts: Data Fabric, Entity, Entity Field, Relationship, and Entity Record.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain and apply the following concepts: Data Fabric, Entity, Entity Field, Relationship and Entity \nRecord, Tables View",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Entities to structure data in your projects. (Studio, Apps)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to insert data in new Entity Records in Data Fabric and query existing Records.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Apps",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe how UiPath Apps leverages automations and interacts with other components of the UiPath \nPlatform.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe what Action Apps are and how to use them.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize and apply relevant basic data types in UiPath Apps to meet specific requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effectively utilize VB Expressions in UiPath Apps.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize the expression editor and query builder when working with UiPath Apps.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acquire knowledge about UiPath Apps' custom VB Functions designed to encapsulate UiPath Platform-\nspecific actions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the capabilities of the editable grid feature in UiPath Apps to improve data management.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Best practices to consider while designing UiPath Apps.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Action Center",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concept of \"Human-in-the-loop.\"",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create long-running workflows in UiPath Studio to orchestrate person and robot collaboration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between various types of user access.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define tasks, actions, and processes, along with their particularities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage tasks and processes in Actions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain long-running workflows, orchestration process, asynchronous processing, long-running \nactivities, Human-in-the-loop.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain and utilize the Orchestration Process Template to create a process.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize queues for long-running activities, tasks for long-running activities, and jobs for long-running \nactivities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the best practices with orchestration process.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Document Understanding Process",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the stages of the Document Understanding Framework.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the Document Understanding Framework to build document processing workflows in UiPath \nStudio.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the Document Understanding Process template, its components, and how it contributes to \nautomation. Explain its purpose, key stages, and its role in document processing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Be aware of known issues and limitations related to the Document Understanding Process \ntemplate.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Document Understanding",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Knowledge of the various options for deploying UiPath Robots: Attended, Unattended.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between structured, unstructured, and semi-structured documents that can be \nprocessed with Document Understanding.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate between the two common types of data extraction methodologies: rule-based and \nmodel-based.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate between OCR and Document Understanding.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the usage of Modern Document Understanding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate between Classic Document Understanding and Modern Document Understanding.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the concepts of generative extraction, generative annotation, generative classification.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath AI Center",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain what UiPath AI Center is.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how RPA and AI can work together in process improvement.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between AI,ML,NLP,DL,computer vision.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe how machine learning works.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Attended Automation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Work with UI automation triggers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with Forms Triggers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with Event Driven Forms.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Working with UiPath Forms and Callouts.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Automation Ops",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the purpose and main functionalities of UiPath Automation Ops.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize UiPath utilities while creating the CI/CD pipeline.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Test Cloud",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the main concepts related to Test Cloud.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the Test Manager capabilities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Test Manager.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe creating test cases.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coded workflows/test cases.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Process Mining",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain what Process Mining is and its usefulness.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate between UiPath discovery products: Process Mining, Task Mining etc.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Task Mining (Removed)",
       "objectives": []
     },
     {
-      "id": "2",
-      "name": "Technical Pre-sales and Scoping",
-      "weight_percent": 15.0,
+      "id": "",
+      "name": "UiPath Communications Mining",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe what UiPath Communications Mining is and how it works.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between the two most common scopes of using UiPath Communications Mining.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how UiPath Communications Mining and RPA can work together.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between optimal, and sub-optimal data types that Communications Mining can interpret \nand add structure to.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Automation Hub",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe Automation Hub and its purpose in the UiPath ecosystem.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the reasons why organizations need Automation Hub for managing and scaling their \nautomation initiatives.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define automation ideas and their lifecycle phases, including submission, review, approval, and \ndevelopment.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UiPath Solution Accelerator (Removed)",
       "objectives": []
     },
     {
-      "id": "3",
-      "name": "Project Governance and Delivery",
-      "weight_percent": 18.0,
+      "id": "",
+      "name": "Implementation Methodology Fundamentals",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Outline the roles and responsibilities of a Solution Architect throughout a project implementation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the main outputs of a Solution Architect throughout a project implementation.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Business case and technical validation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply considerations in requesting application access to avoid blockers and delays downstream in \nthe project.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement best practices for assessing the technical feasibility of process automation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Estimate development time for projects.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Process Analysis",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply best practices to design, or co-design the 'to-be process' to be included in the Process \nDesign Document (PDD)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to identify inefficiencies and bottlenecks in the as-is process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the best practices for license estimation.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Solution Design",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the best practices for creating code repository.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define what the Solution Design Document (SDD) is and its most typical components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the Solution design principles.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the considerations to be taken into account when designing solution architecture and \nprocess flow diagrams.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Outline the general recommendations and best practices in preparation for the development and \ntesting stage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe critical security and compliance considerations in the solution design.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Development and Testing",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define why Workflow Analyzer helps ensure following best practices during code development.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe considerations a Solution Architect should keep in mind during code review.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify code that does not meet automation development best practices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between solutions that follow or do not follow work breakdown principles.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between code that follows or does not follow naming convention best practices.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "UAT",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain what a Process Manual and Runbook are and emphasize their significance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess the automation runbook to verify its consistency with both the PDD and SDD within the \ncontext of solution architecture.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how a Solution Architect can support the developer throughout deployment and hypercare.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess the implementation of best practices in code review and the automation process.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Hands-On experience",
       "objectives": []
     },
     {
-      "id": "4",
-      "name": "Technical Architecture and Infrastructure",
-      "weight_percent": 28.0,
+      "id": "",
+      "name": "Integration services scenarios",
       "objectives": []
     },
     {
-      "id": "5",
-      "name": "Deployment, Operations, and Support",
-      "weight_percent": 17.0,
+      "id": "",
+      "name": "UiPath Insights",
       "objectives": []
+    },
+    {
+      "id": "",
+      "name": "Agentic Architecture Principles",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the agentic architecture components and their interaction - context grounding, tools, \nactivities, escalations, prompts, evaluations etc.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the usage of context grounding.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the usage of tools.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the usage of escalations, Human-in-the-loop.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the usage of prompts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the usage of evaluations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the design principles and best practices for agentic implementations. (include prompt \nengineering, evaluation types)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Building the agent definition document.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the usage of Coded Agents.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Maestro",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the usage of Maestro workflow.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe Process Modeling in the context of Maestro. (BPMN)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maestro Process Implementation - deploying, upgrading, using files",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maestro Process Operations and Monitoring - dashboard, incidents, instance management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maestro Process Optimizations - process graph, KPIs, process inefficiencies, process tracking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solution Design for Maestro.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Autopilot",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Work with Automation Tool Framework.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to install and configure A4E.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The creation and configuration of Specialized Autopilot",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Solutions Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the creation and management of a solution.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the deployment of a solution.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://start.uipath.com/rs/995-XLT-886/images/UiPath%20Certified%20-%20Solution%20Architect%20v1.0%20Exam%20Description_v1.0.pdf?version=11",

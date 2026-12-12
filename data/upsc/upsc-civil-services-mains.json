@@ -1,21 +1,23 @@
 {
   "exam_id": "upsc-civil-services-mains",
   "exam_name": "Civil Services Main Examination",
-  "exam_code": "CSE Mains",
+  "exam_code": "CSE",
   "certifying_body": "UPSC (Union Public Service Commission)",
   "certification_name": null,
-  "version": null,
+  "version": "Civil Services Examination- 2026 Rules",
   "source_url": "https://upsc.gov.in/examinations/civil-services-examination",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
-  "question_types": [],
-  "exam_format": null,
-  "duration_minutes": null,
+  "question_types": [
+    "conventional essay type"
+  ],
+  "exam_format": "Written Examination and an Interview/Personality Test",
+  "duration_minutes": 180,
   "exam_price_usd": 0.0,
-  "exam_price_notes": "No separate fee for Mains; Prelims application fee (INR 100) covers both stages. Candidates must qualify Prelims to appear in Mains.",
+  "exam_price_notes": "Candidates admitted to the Civil Services (Main) Examination, 2026 will be required to pay a further fee of Rs. 200/- (Rupees Two hundred only) (Except exempted category i.e. SC/ST/PwBD/Women) through a window of 10 (Ten) days to be provided after declaration of Result of Civil Services (Preliminary) Examination.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://upsconline.nic.in",
   "testing_centers": [
     {
       "provider": "UPSC Examination Centres",
@@ -24,26 +26,36 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid government-issued photo ID required on exam day: Aadhaar card, passport, voter ID, or driving licence. Admit card (hall ticket) is mandatory and must be downloaded from the UPSC OTR portal before the exam.",
+  "id_requirements": "The candidate should have details of one Photo ID Card viz. Aadhaar Card/Voter Card (EPIC)/PAN Card/Passport/Driving Licence/Any other Photo ID Card issued by the State/Central Government.",
   "exam_rules": "OMR-based objective papers (where applicable). Negative marking: 1/3 mark deducted per wrong answer. Unattempted questions carry no penalty. No calculators or electronic devices permitted. Dark blue or black ballpoint pen only (not gel or ink pens). Candidates must report 30 minutes before commencement. Mobile phones strictly prohibited.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [
-    "English",
-    "Hindi"
+    "Hindi",
+    "English"
   ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Must qualify UPSC Civil Services Preliminary Examination (CSE Prelims) in the same year. Same citizenship and educational eligibility as Prelims.",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "A candidate must hold a Graduate degree of any of the Universities incorporated by an Act of the central or State Legislature in India or other educational institutions established by an Act of Parliament or declared to be deemed as a University under Section 3 of the University Grants Commission Act, 1956 or possess an equivalent qualification.",
+      "is_required": true,
+      "source_url": "https://www.upsc.gov.in/sites/default/files/Notif-CSP-2026-Engl-060226Rev.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Only those candidates who are declared by the Commission to have qualified in the Civil Services (Preliminary) Examination in the year will be eligible for admission to the Civil Services (Main) Examination of that year provided they are otherwise eligible for admission to the Civil Services (Main) Examination.",
+      "is_required": true,
+      "source_url": "https://www.upsc.gov.in/sites/default/files/Notif-CSP-2026-Engl-060226Rev.pdf"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "max_attempts_total": 6,
+    "notes": "An attempt at a Preliminary Examination shall be deemed to be an attempt at the Civil Services Examination."
+  },
   "domains": [
     {
       "id": "1",

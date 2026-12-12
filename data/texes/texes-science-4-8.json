@@ -7,7 +7,7 @@
   "version": null,
   "source_url": "https://www.tx.nesinc.com/TestView.aspx?f=HTML_FRAG/TX_116_TestPage.html",
   "passing_score": 240,
-  "passing_score_scale": null,
+  "passing_score_scale": "scale ranging from 100 to 300 with a scaled passing score of 240",
   "total_questions": 100,
   "question_types": [],
   "exam_format": "Computer-based; multiple-choice; some tests include constructed-response",
@@ -16,7 +16,13 @@
   "exam_price_notes": "$116.",
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
+  "testing_centers": [
+    {
+      "provider": "Pearson",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": false,
   "id_requirements": null,
   "exam_rules": null,
@@ -29,9 +35,10 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Required to teach Science in grades 4-8 in Texas public schools",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "educator candidates must be approved by their EPP",
+      "is_required": true,
+      "source_url": "https://www.tx.nesinc.com/content/Docs/TX_TechnicalAdministrationManual_20232024.pdf"
     }
   ],
   "retake_policy": null,
