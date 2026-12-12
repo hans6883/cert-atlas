@@ -4,7 +4,7 @@
   "exam_code": "SC-200",
   "certifying_body": "Microsoft",
   "certification_name": null,
-  "version": null,
+  "version": "Skills measured as of July 28, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -41,7 +41,7 @@
   "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -57,8 +57,8 @@
     "Arabic",
     "Indonesian"
   ],
-  "target_audience": "Security operations analysts who reduce organizational risk by performing triage, responding to incidents, hunting for threats, and engineering detections.",
-  "recommended_experience": "Familiarity with Microsoft security, compliance, and identity solutions, Microsoft 365, Azure cloud services, AI agents and Copilots, Windows, Linux, and mobile operating systems.",
+  "target_audience": "a security operations analyst who reduces organizational risk by performing triage, responding to incidents, hunting for threats, and engineering detections",
+  "recommended_experience": "Microsoft security, compliance, and identity solutions Microsoft 365 Azure cloud services AI agents and Copilots Windows, Linux, and mobile operating systems",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -76,237 +76,252 @@
     {
       "id": "1.0",
       "name": "Manage a security operations environment",
-      "weight_percent": 40.0,
+      "weight_min": 40.0,
+      "weight_max": 45.0,
+      "weight_percent": 42.5,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Configure automation for Microsoft Defender XDR and Microsoft Sentinel",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Configure email notifications in Microsoft Defender XDR, including incidents, actions, and threat analytics",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Configure alert notifications in Microsoft Defender XDR, including tuning, suppression, and correlation",
           "sub_objectives": []
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Configure Microsoft Defender for Endpoint advanced features",
           "sub_objectives": []
         },
         {
-          "id": "1.5",
+          "id": "",
           "title": "Configure rules settings in Microsoft Defender for Endpoint",
           "sub_objectives": []
         },
         {
-          "id": "1.6",
+          "id": "",
           "title": "Configure custom data collection in Microsoft Defender for Endpoint",
           "sub_objectives": []
         },
         {
-          "id": "1.7",
+          "id": "",
           "title": "Configure security policies for Microsoft Defender for Endpoint, including attack surface reduction (ASR) rules",
           "sub_objectives": []
         },
         {
-          "id": "1.8",
+          "id": "",
           "title": "Manage automated investigation and response capabilities in Microsoft Defender XDR",
           "sub_objectives": []
         },
         {
-          "id": "1.9",
+          "id": "",
           "title": "Configure automatic attack disruption in Microsoft Defender XDR",
           "sub_objectives": []
         },
         {
-          "id": "1.10",
+          "id": "",
           "title": "Configure and manage device groups, permissions, and automation levels in Microsoft Defender for Endpoint",
           "sub_objectives": []
         },
         {
-          "id": "1.11",
+          "id": "",
           "title": "Create and configure automation rules in Microsoft Sentinel",
           "sub_objectives": []
         },
         {
-          "id": "1.12",
+          "id": "",
           "title": "Create and configure Microsoft Sentinel playbooks",
           "sub_objectives": []
         },
         {
-          "id": "1.13",
+          "id": "",
           "title": "Configure the Microsoft Sentinel SIEM and platform",
           "sub_objectives": []
         },
         {
-          "id": "1.14",
+          "id": "",
           "title": "Specify Microsoft Sentinel roles",
           "sub_objectives": []
         },
         {
-          "id": "1.15",
+          "id": "",
           "title": "Manage data retention for XDR and Microsoft Sentinel tables, including Analytics, Data lake, and XDR tiers",
           "sub_objectives": []
         },
         {
-          "id": "1.16",
+          "id": "",
           "title": "Create and configure Microsoft Sentinel workbooks",
           "sub_objectives": []
         },
         {
-          "id": "1.17",
+          "id": "",
           "title": "Optimize the Microsoft Sentinel platform, including SOC optimization recommendations",
           "sub_objectives": []
         },
         {
-          "id": "1.18",
+          "id": "",
           "title": "Ingest data into the Microsoft Sentinel SIEM and platform",
           "sub_objectives": []
         },
         {
-          "id": "1.19",
+          "id": "",
           "title": "Select data connectors based on data source requirements, including Windows logs and security events",
           "sub_objectives": []
         },
         {
-          "id": "1.20",
+          "id": "",
           "title": "Configure collection of Windows Security events by using Windows Security Events via AMA, including data collection rules",
           "sub_objectives": []
         },
         {
-          "id": "1.21",
+          "id": "",
           "title": "Plan and configure collection of Windows Security events by using Windows Event Forwarding (WEF)",
           "sub_objectives": []
         },
         {
-          "id": "1.22",
+          "id": "",
           "title": "Plan and configure Syslog via AMA and Common Event Format (CEF) via AMA connectors",
           "sub_objectives": []
         },
         {
-          "id": "1.23",
+          "id": "",
           "title": "Configure collection of Azure activities by using Azure Policy and resource diagnostic settings",
           "sub_objectives": []
         },
         {
-          "id": "1.24",
+          "id": "",
           "title": "Ingest threat indicators into Microsoft Sentinel",
           "sub_objectives": []
         },
         {
-          "id": "1.25",
+          "id": "",
           "title": "Create custom log tables in the workspace to store ingested data",
           "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure detections",
+          "sub_objectives": [
+            "Create custom detection rules by using Advanced Hunting in Microsoft Defender XDR",
+            "Manage custom detection rules in Microsoft Defender XDR",
+            "Configure and manage analytics rules in Microsoft Sentinel SIEM, including scheduled, near-real time (NRT), threat intelligence, and machine learning",
+            "Analyze attack vector coverage by using the MITRE ATT&CK matrix",
+            "Configure anomalies in Microsoft Sentinel"
+          ]
         }
       ]
     },
     {
       "id": "2.0",
       "name": "Respond to security incidents",
-      "weight_percent": 35.0,
+      "weight_min": 35.0,
+      "weight_max": 40.0,
+      "weight_percent": 37.5,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Respond to alerts and incidents in Microsoft Defender XDR",
           "sub_objectives": []
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Investigate and remediate threats by using Microsoft Defender for Office 365, including automatic attack disruption",
           "sub_objectives": []
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Investigate and remediate threats or compromised entities identified by Microsoft Purview",
           "sub_objectives": []
         },
         {
-          "id": "2.4",
+          "id": "",
           "title": "Investigate and remediate alerts and incidents identified by Microsoft Defender for Cloud workload protections",
           "sub_objectives": []
         },
         {
-          "id": "2.5",
+          "id": "",
           "title": "Investigate and remediate security risks identified by Microsoft Defender for Cloud Apps",
           "sub_objectives": []
         },
         {
-          "id": "2.6",
+          "id": "",
           "title": "Investigate and remediate compromised identities that are identified by Microsoft Entra ID",
           "sub_objectives": []
         },
         {
-          "id": "2.7",
+          "id": "",
           "title": "Investigate and remediate security alerts from Microsoft Defender for Identity",
           "sub_objectives": []
         },
         {
-          "id": "2.8",
+          "id": "",
           "title": "Investigate and remediate alerts and incidents identified by Microsoft Sentinel",
           "sub_objectives": []
         },
         {
-          "id": "2.9",
-          "title": "Investigate incidents by using agentic AI, including embedded Copilot for Security",
+          "id": "",
+          "title": "Investigate incidents by using agentic AI, including embedded Microsoft Security Copilot",
           "sub_objectives": []
         },
         {
-          "id": "2.10",
+          "id": "",
           "title": "Investigate complex attacks, such as multi-stage, multi-domain, and lateral movement",
           "sub_objectives": []
         },
         {
-          "id": "2.11",
+          "id": "",
           "title": "Manage security incidents by using case management",
           "sub_objectives": []
         },
         {
-          "id": "2.12",
+          "id": "",
           "title": "Respond to alerts and incidents in Microsoft Defender for Endpoint",
           "sub_objectives": []
         },
         {
-          "id": "2.13",
+          "id": "",
           "title": "Investigate device timelines",
           "sub_objectives": []
         },
         {
-          "id": "2.14",
+          "id": "",
           "title": "Perform actions on the device, including live response and collecting investigation packages",
           "sub_objectives": []
         },
         {
-          "id": "2.15",
+          "id": "",
           "title": "Perform evidence and entity investigation",
           "sub_objectives": []
         },
         {
-          "id": "2.16",
+          "id": "",
           "title": "Investigate and remediate incidents identified by automatic attack disruption",
           "sub_objectives": []
         },
         {
-          "id": "2.17",
+          "id": "",
           "title": "Investigate Microsoft 365 activities to identify threats",
           "sub_objectives": []
         },
         {
-          "id": "2.18",
-          "title": "Investigate threats by using Audit from Microsoft Purview",
+          "id": "",
+          "title": "Investigate threats by using Microsoft Purview Audit",
           "sub_objectives": []
         },
         {
-          "id": "2.19",
-          "title": "Investigate threats by using Content Search in Microsoft Purview",
+          "id": "",
+          "title": "Investigate threats by using Content search in Microsoft Purview eDiscovery",
           "sub_objectives": []
         },
         {
-          "id": "2.20",
+          "id": "",
           "title": "Investigate threats by using Microsoft Graph activity logs",
           "sub_objectives": []
         }
@@ -315,65 +330,67 @@
     {
       "id": "3.0",
       "name": "Perform threat hunting",
-      "weight_percent": 20.0,
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Detect threats by using Microsoft Defender XDR",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Identify the appropriate table to use in a KQL query",
           "sub_objectives": []
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Identify threats by using Kusto Query Language (KQL)",
           "sub_objectives": []
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Create Advanced Hunting queries",
           "sub_objectives": []
         },
         {
-          "id": "3.5",
+          "id": "",
           "title": "Interpret threat analytics in Microsoft Defender XDR",
           "sub_objectives": []
         },
         {
-          "id": "3.6",
+          "id": "",
           "title": "Create hunting graphs, including blast radius",
           "sub_objectives": []
         },
         {
-          "id": "3.7",
+          "id": "",
           "title": "Analyze relationships between entities by using Sentinel Graph",
           "sub_objectives": []
         },
         {
-          "id": "3.8",
+          "id": "",
           "title": "Detect threats by using the Microsoft Sentinel platform",
           "sub_objectives": []
         },
         {
-          "id": "3.9",
+          "id": "",
           "title": "Create and monitor hunting queries",
           "sub_objectives": []
         },
         {
-          "id": "3.10",
+          "id": "",
           "title": "Create and manage KQL jobs in Data lake",
           "sub_objectives": []
         },
         {
-          "id": "3.11",
+          "id": "",
           "title": "Create and manage Summary rule tables for querying",
           "sub_objectives": []
         },
         {
-          "id": "3.12",
+          "id": "",
           "title": "Hunt for threats by using Notebooks, including connection to the Sentinel MCP Server",
           "sub_objectives": []
         }

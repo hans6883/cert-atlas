@@ -4,7 +4,7 @@
   "exam_code": "MB-500",
   "certifying_body": "Microsoft",
   "certification_name": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
-  "version": "as of January 30, 2026",
+  "version": "Skills measured as of January 30, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -41,7 +41,7 @@
   "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
   "certification_validity_years": 1,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -57,8 +57,8 @@
     "Arabic",
     "Indonesian"
   ],
-  "target_audience": "Developers who work with finance and operations apps in Microsoft Dynamics 365 to implement and extend applications that meet the requirements of a business",
-  "recommended_experience": "Deep knowledge and experience using the underlying framework, data structures, and objects associated with the finance and operations solutions. Experience with products and services that include Microsoft Visual Studio, Azure, Power Platform, Azure DevOps, Lifecycle Services tools, Power Platform admin center, Implementation portal, Copilot, Postman, Microsoft 365, reporting tools (for example, SQL Server Reporting Services [SSRS], Power BI), and SQL Server Management Studio",
+  "target_audience": "a developer who works with finance and operations apps in Microsoft Dynamics 365 to implement and extend applications that meet the requirements of a business",
+  "recommended_experience": "a deep knowledge and experience using the underlying framework, data structures, and objects associated with the finance and operations solutions",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -76,10 +76,12 @@
     {
       "id": "1.0",
       "name": "Plan the architecture and solution design",
-      "weight_percent": 5.0,
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Plan for the major components of finance and operations apps",
           "sub_objectives": [
             "Differentiate between the cloud and on-premises versions of finance and operations apps",
@@ -98,10 +100,12 @@
     {
       "id": "2.0",
       "name": "Apply developer tools",
-      "weight_percent": 5.0,
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Customize finance and operations apps by using Visual Studio",
           "sub_objectives": [
             "Create and manage extension models",
@@ -123,10 +127,12 @@
     {
       "id": "3.0",
       "name": "Design and develop AOT elements",
-      "weight_percent": 15.0,
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Create and extend UI elements",
           "sub_objectives": [
             "Create and extend forms",
@@ -135,7 +141,7 @@
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Create and extend the data model",
           "sub_objectives": [
             "Create and extend tables",
@@ -144,7 +150,7 @@
           ]
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Create classes and extend AOT elements",
           "sub_objectives": [
             "Create and extend classes",
@@ -157,10 +163,12 @@
     {
       "id": "4.0",
       "name": "Develop and test code",
-      "weight_percent": 20.0,
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Develop X++ code",
           "sub_objectives": [
             "Implement common structured programming constructs of X++",
@@ -189,10 +197,12 @@
     {
       "id": "5.0",
       "name": "Implement reporting",
-      "weight_percent": 10.0,
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Select reporting tools in finance and operations apps",
           "sub_objectives": [
             "Create and modify report data sources and supporting classes",
@@ -215,10 +225,12 @@
     {
       "id": "6.0",
       "name": "Integrate and manage data solutions",
-      "weight_percent": 15.0,
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
       "objectives": [
         {
-          "id": "6.1",
+          "id": "",
           "title": "Evaluate data integration patterns and scenarios",
           "sub_objectives": [
             "Contrast data integration patterns",
@@ -250,10 +262,12 @@
     {
       "id": "7.0",
       "name": "Implement security and optimize performance",
-      "weight_percent": 10.0,
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "7.1",
+          "id": "",
           "title": "Implement security policies and requirements",
           "sub_objectives": [
             "Create and extend duties and roles",
@@ -263,7 +277,7 @@
           ]
         },
         {
-          "id": "7.2",
+          "id": "",
           "title": "Apply fundamental performance optimization techniques",
           "sub_objectives": [
             "Apply caching mechanisms for tables and forms",
