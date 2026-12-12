@@ -3,23 +3,22 @@
   "exam_name": "Okta Certified Workflows",
   "exam_code": "OKWF1",
   "certifying_body": "Okta",
-  "certification_name": null,
+  "certification_name": "Okta Certified Workflows - Specialty certification",
   "version": null,
-  "source_url": "https://certification.okta.com/okta-workflows-specialty-certification-exam",
+  "source_url": "https://certification.okta.com/page/workflowscertexamstudyguide",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for most exams)",
+  "passing_score_scale": "Pass or Fail",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Board Defense (OCTA)"
+    "Multiple-Choice",
+    "performance-based, hands-on use cases"
   ],
-  "exam_format": "Linear (online proctored via Examity)",
+  "exam_format": "This exam has two parts.",
   "duration_minutes": null,
   "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 250 (USD 100 for each subsequent retake)",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://certification.okta.com/",
   "testing_centers": [
     {
       "provider": "Examity",
@@ -29,45 +28,214 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored via Examity: must be alone in room, no second monitors, no virtual machines or remote desktop. All candidates must accept the Okta Certification Program Agreement before taking any exam. OCTA is a board defense exam format, not a multiple-choice exam.",
+  "exam_rules": "During Part II of your exam, you are allowed to access the Okta Help Center.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 2 years. Maintenance exams cost $100 USD (first attempt), $0 (second), alternating. Individuals who earn OCTA receive a 1-year extension on all their lower-level certs. Renew at certification.okta.com.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Two years of experience in a technical role, working in security and/or identity management",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "One year of on-the-job experience working with the Okta service",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/workflowscertexamstudyguide"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Six months of on-the-job experience working with Okta Workflows",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/workflowscertexamstudyguide"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between failed attempts. Retake price is $100 USD per attempt (vs. $250 for first attempt). OCTA retake is $2,500 USD. Missing or canceling appointments can forfeit attempts."
+    "notes": "USD 250 (USD 100 for each subsequent retake)"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Workflow Design and Automation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Workflows Overview",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand Workflows capabilities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand types of flows (e.g., App Event, API Endpoint, Scheduled, Delegated, Helper) and their purpose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand different workflow cards (e.g., Event, Action, Function) and their purpose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand important Workflow elements (e.g., triggering events, connectors, inputs, outputs, mapping, notes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the difference between flows that are exposed as a webhook versus flows that are exposed as a public service",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand concepts related to execution limits (e.g., flow throttling, data streaming, low-latency flows, flow limits)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand what JSON is and how it works",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Connectors and API Actions",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Architecting Flows",
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine what tasks you are trying to accomplish",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plan your flow including the apps, data, transformations and fields you will use, and when and how you will run the flow",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Logic and Conditions",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Building Flows",
+      "weight_percent": 43.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Authenticate your Okta account with Okta Workflows OAuth",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Establish connections with the applications needed for your flow by completing the required fields for that connection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the triggering event and add it to your flow (include delegate a flow to another admin)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add actions and functions to your flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Customize cards by editing properties, selecting/deselecting fields, renaming inputs and outputs, and modifying the schedule settings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Set up data streaming on an action card to search for or list records",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Boolean logic and operators to evaluate and interact with your data",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Number and Text functions to manipulate inputs in your flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Set explicit error handling using If-Error for the cards in a flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with helper flows as subroutines with a return value and as a processor for a streaming card",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Store and retrieve data with tables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with objects and lists",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Testing and Debugging",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Running and Maintaining Flows",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Activate a flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Invoke a flow with an API endpoint",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Save data and review data with Execution History",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand system limitations in Workflows (e.g., numbers of table rows, API rate limits, webhooks, low-latency flows).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Best practices for building flows",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Troubleshooting Flows",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Repair an invalid flow by evaluating required inputs, field mappings, data type mismatches, incorrectly named variables, and error handling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand how to address common error messages (e.g., array index out of bounds, cache error, invalid type conversion, method timeout exceeded, API errors)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use HTTP error codes and error messages to troubleshoot a flow",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://certification.okta.com/page/workflowscertexamstudyguide",

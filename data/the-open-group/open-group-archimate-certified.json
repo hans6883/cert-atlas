@@ -3,17 +3,16 @@
   "exam_name": "ArchiMate® 3 Certified",
   "exam_code": "OGA-032",
   "certifying_body": "The Open Group",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "ArchiMate 3 Practitioner",
+  "version": "Version 3.2",
   "source_url": "https://www.opengroup.org/certifications/archimate-individual-certification",
-  "passing_score": 60,
-  "passing_score_scale": "Percentage; 60% required to pass",
-  "total_questions": null,
+  "passing_score": 65,
+  "passing_score_scale": "65% (26 out of 40 points)",
+  "total_questions": 8,
   "question_types": [
-    "Multiple Choice",
-    "Scenario-based Essay"
+    "Scenario Based, Complex Multiple Choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Scenario Based, Complex Multiple Choice",
   "duration_minutes": 90,
   "exam_price_usd": 495.0,
   "exam_price_notes": "$495 via PeopleCert or Pearson VUE.",
@@ -21,19 +20,14 @@
   "exam_registration_url": "https://www.opengroup.org/certifications/togaf-individual-certification",
   "testing_centers": [
     {
-      "provider": "PeopleCert",
-      "scheduling_url": "https://www.peoplecert.org",
-      "notes": "Online proctored and test center delivery for TOGAF and ArchiMate exams"
-    },
-    {
       "provider": "Pearson VUE",
       "scheduling_url": "https://home.pearsonvue.com/opengroup",
       "notes": "Test center and online proctored delivery for select Open Group exams"
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "One valid, government-issued photo ID with full name. Name must match registration exactly.",
-  "exam_rules": "TOGAF Level 1 (Foundation) is closed-book. TOGAF Level 2 (Certified) and Combined Part 2 are open-book: the TOGAF Standard v10 document is permitted. No expiry on Open Group certifications. CBP (Certified Business Professional) pathway available for TOGAF.",
+  "id_requirements": "In order to take an exam you require a valid, government‑issued ID that meets Pearson's global identification standards.",
+  "exam_rules": "This exam is open book and covers the complete Level 2 learning outcomes.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "Open Group certifications do not expire and do not require renewal.",
@@ -41,20 +35,21 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Individuals who require to demonstrate practical usage and knowledge of the ArchiMate modeling language",
+  "recommended_experience": "To prepare for a certification exam The Open Group recommends to attend an Accredited Training Course prior to taking the exam.",
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "ArchiMate 3 Foundation certification required",
-      "is_required": true
+      "description": "ArchiMate 3 Foundation or a pass of the ArchiMate 3 Part 1 Exam on the same day at the same test center",
+      "is_required": true,
+      "source_url": "https://certification.opengroup.org/docs/datasheets/archimate-exams.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake policies are set by the delivery partner (PeopleCert or Pearson VUE). Check with the relevant provider."
+    "notes": "Candidates who fail an examination are not allowed to retake ANY ArchiMate examination again for a period of one (1) month. A result received before one month will be VOID."
   },
   "domains": [
     {

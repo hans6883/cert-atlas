@@ -1,7 +1,7 @@
 {
   "exam_id": "okta-certified-developer",
   "exam_name": "Okta Certified Developer",
-  "exam_code": "OCD",
+  "exam_code": "OKDEV1",
   "certifying_body": "Okta",
   "certification_name": null,
   "version": null,
@@ -10,39 +10,45 @@
   "passing_score_scale": "Percentage (70% passing for most exams)",
   "total_questions": 65,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Board Defense (OCTA)"
+    "Discrete Option Multiple-Choice (DOMC)",
+    "Performance-Based, Hands-on Use Cases"
   ],
-  "exam_format": "Linear (online proctored via Examity)",
+  "exam_format": "This exam has two parts.",
   "duration_minutes": 105,
   "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 250 (USD 100 for each subsequent retake)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Examity",
-      "scheduling_url": "https://certification.okta.com/",
-      "notes": "Online proctored exams via Examity. Schedule at certification.okta.com. Requires a one-time Examity profile setup."
+      "provider": "ProctorU by Meazure Learning",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored via Examity: must be alone in room, no second monitors, no virtual machines or remote desktop. All candidates must accept the Okta Certification Program Agreement before taking any exam. OCTA is a board defense exam format, not a multiple-choice exam.",
+  "exam_rules": "Each part is timed separately. Any time left over from Part I does NOT carry over to Part II.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 2 years. Maintenance exams cost $100 USD (first attempt), $0 (second), alternating. Individuals who earn OCTA receive a 1-year extension on all their lower-level certs. Renew at certification.okta.com.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "Okta Certified Developers are technically proficient at building secure, seamless experiences, using Okta APIs and SDKs.",
+  "recommended_experience": "Okta Certified Developers have experience working with RESTful APIs and developing web applications.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "we strongly recommend that you attend the Development: Series I (Okta) in preparation for this exam",
+      "is_required": false,
+      "source_url": "https://certification.okta.com/page/okta-developer-wic-exam-study-guide"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between failed attempts. Retake price is $100 USD per attempt (vs. $250 for first attempt). OCTA retake is $2,500 USD. Missing or canceling appointments can forfeit attempts."
+    "notes": "USD 250 (USD 100 for each subsequent retake)"
   },
   "domains": [
     {
@@ -76,7 +82,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://certification.okta.com/page/okta-developer-wic-exam-study-guide",
   "official_study_resources": [
     {
       "resource_type": "study_guide",

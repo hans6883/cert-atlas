@@ -3,71 +3,182 @@
   "exam_name": "Okta Certified Access Gateway Specialist",
   "exam_code": "OKAG1",
   "certifying_body": "Okta",
-  "certification_name": null,
+  "certification_name": "Okta Certified Access Gateway - Specialty Certification",
   "version": null,
-  "source_url": "https://certification.okta.com/okta-certified-access-gateway-specialty-certification-exam",
+  "source_url": "https://certification.okta.com/page/okta-access-gateway-specialty-certification-exam-study-guide",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for most exams)",
-  "total_questions": null,
+  "total_questions": 50,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Board Defense (OCTA)"
+    "Discrete Option Multiple Choice (DOMC)"
   ],
-  "exam_format": "Linear (online proctored via Examity)",
-  "duration_minutes": null,
+  "exam_format": "Discrete Option Multiple Choice (DOMC) questions",
+  "duration_minutes": 90,
   "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 250 (USD 100 for each subsequent retake)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Examity",
-      "scheduling_url": "https://certification.okta.com/",
-      "notes": "Online proctored exams via Examity. Schedule at certification.okta.com. Requires a one-time Examity profile setup."
+      "provider": "ProctorU",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored via Examity: must be alone in room, no second monitors, no virtual machines or remote desktop. All candidates must accept the Okta Certification Program Agreement before taking any exam. OCTA is a board defense exam format, not a multiple-choice exam.",
+  "exam_rules": "There is no scheduled break during this exam. You may request a brief break from your proctor, but the exam timer will not be stopped while you are away. When you return from your break, your proctor can request an additional scan of your room.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 2 years. Maintenance exams cost $100 USD (first attempt), $0 (second), alternating. Individuals who earn OCTA receive a 1-year extension on all their lower-level certs. Renew at certification.okta.com.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "Candidates for the Okta Certified Access Gateway - Specialty Certification should meet the following requirements at minimum:",
+  "recommended_experience": "5+ years of experience in the area of Identity and Access Management\n2+ years of experience implementing Okta across a number of different projects\n1+ year of experience implementing Okta Access Gateway\n2+ years of Core TCP/IP networking experience\nExperience with secure DMZ operations and architecture\nExposure to traditional web application management/HTTP header security",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "There are no prerequisite certifications for this Specialty certification.",
+      "is_required": false,
+      "source_url": "https://certification.okta.com/page/okta-access-gateway-specialty-certification-exam-study-guide"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Successful completion of the recommended training or self-study using the preparation resources listed in the Okta Certified Access Gateway - Specialty Certification Exam subject areas table at the end of this page",
+      "is_required": false,
+      "source_url": "https://certification.okta.com/page/okta-access-gateway-specialty-certification-exam-study-guide"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between failed attempts. Retake price is $100 USD per attempt (vs. $250 for first attempt). OCTA retake is $2,500 USD. Missing or canceling appointments can forfeit attempts."
+    "notes": "USD 250 (USD 100 for each subsequent retake)"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "OAG Architecture and Deployment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Planning an Okta Access Gateway Implementation",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Network Planning",
+          "sub_objectives": [
+            "Determine DNS hostnames",
+            "Decide whether to use a DMZ network, internal network, or both"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Capacity Planning",
+          "sub_objectives": [
+            "Understand capacity planning concepts"
+          ]
+        },
+        {
+          "id": "",
+          "title": "High Availability Planning",
+          "sub_objectives": [
+            "Determine the number of environments that will be needed for implementing high availability",
+            "Determine disaster recovery plans given number of data centers and a customers' needs for time to recovery"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Application Integration and Configuration",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Installation and Initial Configuration of Okta Access Gateway",
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Install and configure OAG",
+          "sub_objectives": [
+            "Know the prerequisites to complete the initial installation of OAG",
+            "Install and configure the management console",
+            "Post-deployment tasks",
+            "Complete initial configuration of OAG Admin UI"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Authentication and SSO",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Configuring Okta Access Gateway",
+      "weight_percent": 74.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure Applications",
+          "sub_objectives": [
+            "Configure the OAG SSO Admin application",
+            "Know which \"Advanced\" and \"Behaviors\" settings to configure given a scenario",
+            "Configure Application Load Balancers",
+            "Understand when to use the OAG load balancer vs when to use the customer's load balancer",
+            "Configure application load balancing",
+            "Set priority and health check settings",
+            "Integrate a header-based application",
+            "Integrate Generic Applications",
+            "Integrate a Kerberos application",
+            "Integrate a SAML or OIDC pass through application",
+            "Understand split DNS, which icons to display, and the double log in process when integrating SAML and OIDC pass through applications",
+            "Integrate Third-Party Applications",
+            "Configure an Oracle E-Business Suite application",
+            "Configure an Oracle PeopleSoft application"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage OAG Security",
+          "sub_objectives": [
+            "Understand where to do SSL termination",
+            "Understand how to secure header-based authentication"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure OAG for High Availability, load balancers, and DNS",
+          "sub_objectives": [
+            "Understand how OAG high availability works",
+            "Know how to nominate Admin and worker nodes",
+            "Reset the key associated with an Access Gateway node",
+            "Know how to configure a load balancer to connect to the worker nodes",
+            "Know how to deploy an OAG cluster for disaster recovery",
+            "Perform admin renomination",
+            "Know how to back up OAG",
+            "Perform restores",
+            "Know when to use an OAG data store",
+            "Know how to configure LDAP and database data stores",
+            "Understand how to use LDAP and database data stores with an application",
+            "Administer data stores"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Troubleshooting and Maintenance",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Monitoring and Troubleshooting Okta Access Gateway",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Monitoring",
+          "sub_objectives": [
+            "Understand how to configure open telemetry",
+            "Understand how to configure SNMP",
+            "Understand how to configure log forwarding"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshooting",
+          "sub_objectives": [
+            "Understand how to debug an OAG application",
+            "Understand how to debug Kerberos"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://certification.okta.com/page/okta-access-gateway-specialty-certification-exam-study-guide",

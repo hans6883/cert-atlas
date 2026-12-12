@@ -3,33 +3,32 @@
   "exam_name": "Okta Certified Consultant",
   "exam_code": "OKCON1",
   "certifying_body": "Okta",
-  "certification_name": null,
+  "certification_name": "Okta Certified Consultant",
   "version": null,
-  "source_url": "https://certification.okta.com/okta-certified-consultant-hands-on-configuration-exam",
+  "source_url": "https://certification.okta.com/page/occ-hoc-exam-study-guide",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for most exams)",
   "total_questions": 65,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Board Defense (OCTA)"
+    "Discrete Option Multiple Choice (DOMC)",
+    "Performance-Based, Hands-on Use Cases"
   ],
-  "exam_format": "Linear (online proctored via Examity)",
-  "duration_minutes": 90,
+  "exam_format": "This exam has two parts.",
+  "duration_minutes": 180,
   "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 250 (USD 100 for each subsequent retake)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Examity",
-      "scheduling_url": "https://certification.okta.com/",
-      "notes": "Online proctored exams via Examity. Schedule at certification.okta.com. Requires a one-time Examity profile setup."
+      "provider": "ProctorU by Meazure Learning",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored via Examity: must be alone in room, no second monitors, no virtual machines or remote desktop. All candidates must accept the Okta Certification Program Agreement before taking any exam. OCTA is a board defense exam format, not a multiple-choice exam.",
+  "exam_rules": "During the exam, one or more configuration tasks in Part II will require the use of an email address you can access from the system you use to take the exam. If you take the exam on a device that is locked down, you may have to use a work email address. Use of your personal or work email is limited to the configuration tasks that require it.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 2 years. Maintenance exams cost $100 USD (first attempt), $0 (second), alternating. Individuals who earn OCTA receive a 1-year extension on all their lower-level certs. Renew at certification.okta.com.",
@@ -37,43 +36,362 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "Active, unexpired Okta Certified Professional and Okta Certified Administrator certifications",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/occ-hoc-exam-study-guide"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Successful completion of the recommended training or self-study using the preparation resources listed in the Consultant Exam subject areas table at the end of this page",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/occ-hoc-exam-study-guide"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between failed attempts. Retake price is $100 USD per attempt (vs. $250 for first attempt). OCTA retake is $2,500 USD. Missing or canceling appointments can forfeit attempts."
+    "notes": "USD 250 (USD 100 for each subsequent retake)"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Solution Architecture",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Implementing Advanced Sourcing",
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "\"As a Source\" setup and configuration flow",
+          "sub_objectives": [
+            "Configure attribute level sourcing and configure the priority of the profile sources in an Okta org",
+            "Demonstrate understanding of the priority of the profile sources in an Okta org"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Advanced Sourcing Concepts",
+          "sub_objectives": [
+            "Understand the architecture of advanced sourcing (Example: the flow of attribute data), including how to deploy, test, and troubleshoot common sourcing configurations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Data Migration Strategy",
+          "sub_objectives": [
+            "Know the common data migration patterns, including the steps to migrate user data and passwords from an existing system to Okta"
+          ]
+        },
+        {
+          "id": "",
+          "title": "HR-as-a-Source (scenarios)",
+          "sub_objectives": [
+            "Know how to deploy, test and troubleshoot common sourcing configurations, including HR as a source options such as OIN, API as a source, and CSV directory, and understand the flow of attribute data"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Profile Mappings (Profile Editor)",
+          "sub_objectives": [
+            "Know how to map attributes from source systems to target systems, how to identify basic attribute transformations, and how to troubleshoot common attribute mapping issues"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Advanced Application Integration",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Implementing Advanced SSO Strategies",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advanced SAML implementation scenarios",
+          "sub_objectives": [
+            "Know how to use the SAML Wizard and how to perform attribute mappings on SAML assertions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Advanced Server Access concepts and overview",
+          "sub_objectives": [
+            "Understand what Advanced Server Access management is and be able to speak to its common use cases"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Okta Access Gateway (OAG)",
+          "sub_objectives": [
+            "Understand what Okta Access Gateway management is and be able to speak to its common use cases"
+          ]
+        },
+        {
+          "id": "",
+          "title": "OIDC Flows",
+          "sub_objectives": [
+            "Know the OAuth 2.0 roles of the authorization server, resource server, and resource owner",
+            "Know when to use the various OIDC flows based on the type of application (Example: mobile apps, single page applications, web applications on the server side)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Okta RADIUS Agent for an SSO Solution",
+          "sub_objectives": [
+            "Know when to use the Okta RADIUS Agent",
+            "Know how to configure the Okta RADIUS Agent for an SSO Solution (e.g., to connect from Okta to a VPN); understand the nuances of RADIUS; know which protocols are supported"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Testing and Troubleshooting SSO Integrations",
+          "sub_objectives": [
+            "Know the various error codes, including the types of tools that Okta recommends to use for troubleshooting SSO integrations, as well as the tools used during each step"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Advanced Lifecycle Management",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Implementing Custom Configuration Options with Okta",
+      "weight_percent": 19.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Architecture, capabilities, and common use cases of OPP",
+          "sub_objectives": [
+            "Understand the common use cases for OPP and know the supported OPP features such as create, update, deactivate, and sync password"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Custom Email Domain",
+          "sub_objectives": [
+            "Know the common use cases for custom email domain"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Deployment Models & the Authentication API",
+          "sub_objectives": [
+            "Know what's possible with the out of the box sign-in screen vs sign-in widget, custom vanity login UI, etc.",
+            "Know the pros and cons of the different deployment models"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Custom URL Domain",
+          "sub_objectives": [
+            "Know when custom URL domain should be used",
+            "Know the difference between BYO and Okta managed certificate, including the pros and cons of each"
+          ]
+        },
+        {
+          "id": "",
+          "title": "MFA as a service",
+          "sub_objectives": [
+            "Know how to implement, test and troubleshoot configuration of MFA as a Service (MFA for Active Directory Federation Service)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Okta Hooks",
+          "sub_objectives": [
+            "Know the various use cases and differences between the different types of hooks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "SCIM App Wizard",
+          "sub_objectives": [
+            "Know how to implement, test and troubleshoot the SCIM App Wizard"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Advanced Authentication and Authorization",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Implementing Directory Solutions",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Active Directory Integration",
+          "sub_objectives": [
+            "Know how to size the Okta Active Directory Agent deployment, configure the Okta Active Directory agent to communicate with multiple domains, configure the Okta Active Directory agent for throughput, configure verbose logging, and configure the proxy settings",
+            "Know how to test and troubleshoot common configuration issues in multi-forest/multi-domain environments"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Advanced configuration with DSSO",
+          "sub_objectives": [
+            "Know how to implement, test, and troubleshoot Agentless Desktop SSO"
+          ]
+        },
+        {
+          "id": "",
+          "title": "LDAP Integration",
+          "sub_objectives": [
+            "Know the common use cases for LDAP Agent such as delegated authentication and provisioning to existing LDAP environments, as well as the process to integrate LDAP with Okta",
+            "Know the functional differences between Active Directory integration and LDAP integration"
+          ]
+        },
+        {
+          "id": "",
+          "title": "LDAP Interface",
+          "sub_objectives": [
+            "Understand the existence of the LDAP interface and how it can be used"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Security and Compliance",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Implementing Inbound Federation with Okta",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "IdP Discovery",
+          "sub_objectives": [
+            "Know how to deploy, test and troubleshoot IdP discovery when configured in Okta, including configuring IdP policy, and IdP routing rules based on user attributes, group membership, etc."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Okta as a service provider with a 3rd party IdP",
+          "sub_objectives": [
+            "Know when to use Okta as a service provider (SP) with a 3rd party identity provider (IdP)",
+            "Know how to generate IDP-initiated URLs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Social Identity Providers",
+          "sub_objectives": [
+            "Know how to implement social login with Okta, including configuring the various components required for social login, such as OAuth 2.0 client in the social provider, an identity provider in Okta, and an OIDC application in Okta"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Inbound Federation",
+          "sub_objectives": [
+            "Know how to troubleshoot Inbound Federation",
+            "Understand how account linking functions",
+            "Understand best practices for Inbound Federation",
+            "Know when to use Okta Org2Org and how to configure it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Implementing Okta Policies",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Okta FastPass",
+          "sub_objectives": [
+            "Know how OktaFastPass works, the benefits, and the end user experience"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Global Session Policy with Behavioral Detection",
+          "sub_objectives": [
+            "Know how to explain, deploy, and troubleshoot Behavioral Detection for Global Session Policy",
+            "Know how to explain, deploy, and troubleshoot Behavioral Detection for Global Session Policy"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Authentication Policies",
+          "sub_objectives": [
+            "Know how to explain, deploy, and troubleshoot authentication policies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pre-Authn Sign-on Evaluation Policy",
+          "sub_objectives": [
+            "Understand the benefits of the Pre-authn sign-on evaluation policy"
+          ]
+        },
+        {
+          "id": "",
+          "title": "ThreatInsight",
+          "sub_objectives": [
+            "Understand when to use ThreatInsights and know how to configure it",
+            "Know the capabilities/supported systems that Okta can ingest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Working with Okta APIs",
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "API Code Collection",
+          "sub_objectives": [
+            "Know the common use cases for Okta APIs, including options for accessing Okta APIs",
+            "Know which APIs are in the Okta API collection, the commonly used ones and what they are used for; but not the exact calls"
+          ]
+        },
+        {
+          "id": "",
+          "title": "OAuth/API AM wrt best practices",
+          "sub_objectives": [
+            "Know why API AM should be used and why a customer would want a custom authorization server and the security the customer gains by using it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Working with API Access Management",
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "API Code Collection",
+          "sub_objectives": [
+            "Know the common use cases for API Access Management, how to create a custom authorization server, and how to properly add claims"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Entitlement architecture - Claims vs. Scopes and Their Relationship",
+          "sub_objectives": [
+            "Know the differences between claims and scopes and how claims and scopes are used in the context of OIDC"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure API AM Access Policies",
+          "sub_objectives": [
+            "Configure API AM Access Policies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "OAuth Grant Types (Including Interaction Flow)",
+          "sub_objectives": [
+            "Know when to use the various OAuth grant types"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Okta SDKs",
+          "sub_objectives": [
+            "Know when to use the various OAuth grant types"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://certification.okta.com/page/occ-hoc-exam-study-guide",

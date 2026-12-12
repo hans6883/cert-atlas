@@ -6,15 +6,15 @@
   "certification_name": "OSCP+",
   "version": null,
   "source_url": "https://www.offsec.com/documentation/penetration-testing-with-kali.pdf",
-  "passing_score": 70,
-  "passing_score_scale": null,
+  "passing_score": 400,
+  "passing_score_scale": "scaled score range of 100 to 500",
   "total_questions": null,
   "question_types": [
-    "Practical/Hands-On (exploit vulnerable machines, submit proof.txt files)"
+    "performance test"
   ],
-  "exam_format": "Practical / Penetration Test Lab",
-  "duration_minutes": 1440,
-  "exam_price_usd": 1499.0,
+  "exam_format": "simulates a live network in a private VPN",
+  "duration_minutes": 1425,
+  "exam_price_usd": 1699,
   "exam_price_notes": "OSCP+ Standalone Exam",
   "voucher_url": null,
   "exam_registration_url": "https://www.offsec.com/courses/pen-200/",
@@ -27,28 +27,29 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Valid government-issued photo ID shown to proctor via webcam at exam start.",
-  "exam_rules": "Fully open-book/open-internet exam — research is allowed and expected. Automated tools like Metasploit are restricted (limited use for OSCP). Must write a professional penetration test report submitted within 24 hours after exam. AI-assisted answer generation is prohibited. Proctor monitors via webcam throughout.",
+  "exam_rules": "You cannot use any of the following on the exam: Spoofing (IP, ARP, DNS, NBNS, etc) Commercial tools or services (Metasploit Pro, Burp Pro, etc.) Automatic exploitation tools (e.g. db_autopwn, browser_autopwn, SQLmap, SQLninja etc.) Mass vulnerability scanners (e.g. Nessus, NeXpose, OpenVAS, Canvas, Core Impact, SAINT, etc.) AI Chatbots (OffSec KAI, ChatGPT, YouChat, etc.)",
   "certification_validity_years": 3,
-  "renewal_required": false,
-  "renewal_options": "OffSec certifications do not expire.",
+  "renewal_required": true,
+  "renewal_options": "Take and pass a recertification exam within 6 months of the + expiration date Take and pass another qualifying OffSec certification exam before your + expires. List of qualifying exams: OSEP (OffSec Experienced Penetration Tester) OSWA (OffSec Web Assessor) OSED (OffSec Exploit Developer) OSEE (OffSec Exploitation Expert) Successful completion of OffSec’s new CPE program .",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": "Infosec professionals transitioning into penetration testing, ethical hackers, pen testers, and security professionals.",
-  "recommended_experience": "Solid understanding of TCP/IP networking, reasonable Windows and Linux administration experience, familiarity with basic Bash and/or Python scripting.",
+  "target_audience": "Infosec professionals transitioning into penetration testing Ethical hackers seeking to master penetration testing certficiations Pen testers seeking an industry-recognized pentesting certification Those interested in a penetration testing career path Security professionals Network administrators Other technology professionals",
+  "recommended_experience": "A solid understanding of TCP/IP networking Reasonable Windows and Linux administration experience Familiarity with basic Bash and/or Python scripting",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Solid understanding of TCP/IP networking, basic Linux/Windows command line, basic scripting (Bash, Python or Perl)",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "While there are no formal prerequisites, it is strongly recommended that you have: A solid understanding of TCP/IP networking Reasonable Windows and Linux administration experience Familiarity with basic Bash and/or Python scripting",
+      "is_required": false,
+      "source_url": "https://www.offsec.com/courses/pen-200/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake attempts can be purchased separately. No mandatory waiting period. Retake pricing varies by course bundle."
+    "notes": "All exams have a cooling-off period in between attempts."
   },
   "domains": [
     {

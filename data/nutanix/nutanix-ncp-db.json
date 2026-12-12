@@ -3,41 +3,50 @@
   "exam_name": "NCP-DB (Nutanix Certified Professional - Database Automation)",
   "exam_code": "NCP-DB",
   "certifying_body": "Nutanix",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation-v6-10",
+  "certification_name": "NCP-DB 7 certification",
+  "version": "NCP-DB 7.5 Exam",
+  "source_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-db.pdf",
   "passing_score": 3000,
-  "passing_score_scale": "1000-6000 (3000 passing for NCA/NCP exams); pass/fail for NCM-MCI lab",
+  "passing_score_scale": "scaled scoring method. The scale is from 1000-6000",
   "total_questions": 75,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Practical Lab (NCM-MCI)"
+    "multiple-choice",
+    "multiple-response"
   ],
-  "exam_format": "Linear (NCA/NCP); Hands-on Live Lab (NCM-MCI)",
+  "exam_format": "delivered via remote proctoring or in-person at select test centers",
   "duration_minutes": 120,
   "exam_price_usd": 200.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "The cost for the NCP-DB 7.5 exam is $200 USD",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/nutanix",
-      "notes": "In-person test centers and online proctored (OnVUE) available for NCA and NCP exams. NCM-MCI is a live lab exam."
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items or notes permitted in the testing area. NCA and NCP exams are multiple-choice via Pearson VUE. NCM-MCI is a hands-on live lab exam (180 minutes, 16-20 scenarios). NCM-MCI requires any non-expired NCP or NCM-level certification as a prerequisite.",
+  "id_requirements": "you will need to arrive at the test center 15 minutes prior to the exam start time with a valid government-issued ID",
+  "exam_rules": "Nutanix reserves the right to refuse certifying a candidate who violates exam security policies. This includes copying and redistribution of exam material, using any type of study material during the exam itself, attempting to photograph exam items and taking an exam using a false identity",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Recertify by passing the current version of the exam before expiry. A one-year grace period may be available for recertification.",
+  "renewal_options": "renew your existing certification, pass an equivalent NCP-level exam within another certification track, or pass the NCM-MCI exam",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English",
+    "Japanese"
+  ],
+  "target_audience": "database administrators or developers, automation engineers, Nutanix channel partner personnel that perform NDB-related functions, or Nutanix OEM vendors who manage databases on the Nutanix Platform (on-prem and within the public cloud)",
+  "recommended_experience": "approximately 1-2 years of database experience with at least 6 months of NDB experience on the Nutanix Platform (on-prem and public cloud)",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "While it is not required that you attend a course, Nutanix provides training that covers the objectives on the exam",
+      "is_required": false,
+      "source_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-db.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
@@ -46,40 +55,237 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Describe NDB Concepts",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
       "id": "2",
       "name": "Deploy and Configure an NDB Solution",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Objective 1.1: Deploy an NDB VM",
+          "sub_objectives": [
+            "Download, import, create, and run the installation wizard",
+            "Determine and configure network settings",
+            "Determine when and how to assign a static IP address to the NDB VM by using the console"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 1.2: Configure an NDB instance",
+          "sub_objectives": [
+            "Logging on to NDB",
+            "Perform Basic Configuration",
+            "Change the Language Settings",
+            "Configure an SSL Certificate",
+            "Change NTP/DNS from NDB Server CLI",
+            "Configure SMTP"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 1.3: Deploy and configure NDB High Availability",
+          "sub_objectives": [
+            "Deploy NDB High Availability",
+            "Configure High Availability",
+            "Discuss service resiliency",
+            "Enable multi-cluster"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Monitor Alerts and Storage Usage Within an NDB Implementation",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Monitor Alerts and Storage Usage within an NDB Implementation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Objective 2.1: Manage Alerts",
+          "sub_objectives": [
+            "Monitor alerts",
+            "Resolve alerts",
+            "Manage alert policies",
+            "Configure alert retention"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 2.2: Monitor and manage storage usage",
+          "sub_objectives": [
+            "Identify database source and clone size",
+            "Monitor database storage efficiency",
+            "Monitor the number and size of snapshots",
+            "Scale or extend storage for a database",
+            "Leverage Time Machine dashboard for storage utilization monitoring"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Operate and Maintain an NDB Environment",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Protect NDB-managed Databases Using Time Machine",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Objective 3.1: Register database server VMs and databases",
+          "sub_objectives": [
+            "Verify prerequisites",
+            "Download scripts to verify Windows or Linux VMs",
+            "Reference Nutanix release notes to validate supportability",
+            "Provide OS and database instance credentials",
+            "Select Nutanix cluster for registration",
+            "Discover the database instance",
+            "Select one or more database(s)",
+            "Provide credentials to connect to the database",
+            "Manage logs with NDB vs third-party backup"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 3.2: Provision databases",
+          "sub_objectives": [
+            "Select database engine",
+            "Select single instance or HA instance",
+            "Select Nutanix cluster(s) for provisioning",
+            "Select profiles",
+            "Provide name and size of database"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 3.3: Patch NDB-managed entities",
+          "sub_objectives": [
+            "Determine when and how to create and associate maintenance window",
+            "Perform patching",
+            "Create software profile versions",
+            "Image based",
+            "Incremental package",
+            "Publish  software profile versions",
+            "Test patches according to vendor-specific processes",
+            "Apply patches",
+            "Immediately",
+            "Scheduled",
+            "Maintenance Windows"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 3.4: Troubleshoot NDB operations",
+          "sub_objectives": [
+            "Analyze alerts",
+            "Review and interpret operation logs",
+            "Generate diagnostics bundle"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 3.5: Clone databases",
+          "sub_objectives": [
+            "Determine business requirements for clones",
+            "Create Clones",
+            "Authorize existing VMs",
+            "Configure pre and post create scripts",
+            "Determine target VM for clone",
+            "Create from manual snapshot or point-in-time",
+            "Clone from a remote cluster",
+            "Refresh Clones",
+            "Manage refresh schedule",
+            "Execute manual refresh"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 3.6: Restore source databases",
+          "sub_objectives": [
+            "Restore from a snapshot",
+            "Restore to a point in time",
+            "Restore from a remote cluster"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 3.7: Manage Time Machine",
+          "sub_objectives": [
+            "Determine Time Machine requirements",
+            "Determine number of snapshots",
+            "Determine schedule retention policies",
+            "Determine storage requirements based on policy",
+            "Create custom SLAs",
+            "Manage Data Access Management (DAM) policy",
+            "Create Data Access Management policy",
+            "Replicate snapshots and logs to remote clusters",
+            "Protect databases",
+            "Apply SLA to databases",
+            "Create manual snapshot"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Administer an NDB Environment",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Objective 4.1: Manage NDB profiles",
+          "sub_objectives": [
+            "Create Profiles",
+            "Software",
+            "Compute",
+            "Network",
+            "Database parameters",
+            "Windows domain",
+            "Manage profile status",
+            "Identify OOB software profiles",
+            "Replicate software profile to a remote cluster"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 4.2: Perform NDB software upgrades",
+          "sub_objectives": [
+            "Perform upgrade of NDB",
+            "Perform a manual upgrade of NDB"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 4.3: Add Nutanix clusters to NDB",
+          "sub_objectives": [
+            "Verify prerequisites",
+            "Register cluster",
+            "Configure storage containers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 4.4: Manage networks in NDB",
+          "sub_objectives": [
+            "Determine when to use an NDB-managed network",
+            "Create an NDB-managed network",
+            "Add a VLAN"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 4.5: Manage access controls",
+          "sub_objectives": [
+            "Integrate with Active Directory",
+            "Manage permissions and roles",
+            "Create custom roles",
+            "Map users and groups",
+            "Create users and groups",
+            "Share entities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Objective 4.6: Use NDB APIs and end clients",
+          "sub_objectives": [
+            "Select appropriate tools",
+            "Use API equivalent button",
+            "Use CLI",
+            "Use API"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation-v6-10",
