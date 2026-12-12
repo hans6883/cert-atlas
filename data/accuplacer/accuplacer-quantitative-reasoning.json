@@ -10,28 +10,37 @@
   "passing_score_scale": null,
   "total_questions": 20,
   "question_types": [],
-  "exam_format": "Adaptive multiple-choice (computer-based)",
+  "exam_format": "computer-adaptive test",
   "duration_minutes": 60,
   "exam_price_usd": null,
   "exam_price_notes": "Typically free or $10-25; set by institution.",
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
-  "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "testing_centers": [
+    {
+      "provider": "college or university test centers or testing offices, or a quiet, proctored room in high schools",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "Verify the identity of every test taker before the administration of a test. In the event a test taker leaves the testing center for any reason during testing, identification must be re-verified upon their return to the testing center or upon receiving their Individual Student Report (ISR).",
+  "exam_rules": "Institutions using ACCUPLACER are required to sign a License Agreement that requires all testing be done in a secure and proctored setting.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "students entering many non-STEM fields of study or for students who are undecided on a major",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Typically required for new students enrolling in college. No prior preparation required.",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "The QAS Test assesses test takers’ developed ability for mathematics content suited for students entering many non-STEM fields of study or for students who are undecided on a major.",
+      "is_required": false,
+      "source_url": "https://accuplacer.collegeboard.org/accuplacer/pdf/technical-manual.pdf"
     }
   ],
   "retake_policy": null,

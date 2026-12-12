@@ -1,50 +1,83 @@
 {
   "exam_id": "acf-executive-chef",
-  "exam_name": "ACF Certified Executive Chef",
-  "exam_code": "",
-  "certifying_body": "American Culinary Federation (ACF)",
-  "version": null,
+  "exam_name": "Certified Executive Chef (CEC)",
+  "exam_code": "CEC®",
+  "certifying_body": "American Culinary Federation",
+  "certification_name": "Certified Executive Chef® (CEC®)",
+  "version": "Updated 9/1/2021",
   "source_url": "https://www.acfchefs.org/Downloads/Certification/CEC-Candidate-Handbook.pdf",
+  "passing_score": 75,
+  "passing_score_scale": "Score of 75 is required to pass",
   "total_questions": 100,
+  "exam_format": "taken through the ACF Online Learning Center",
   "duration_minutes": 90,
+  "exam_price_notes": "Members: $250 - Nonmembers: $490",
+  "testing_centers": [
+    {
+      "provider": "ACF approved test site",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "Confirm the applicant’s identity by using a photo identification such as a driver’s license.",
+  "certification_validity_years": 5,
+  "renewal_required": true,
+  "renewal_options": "earn a minimum of 80 continuing education hours (CEH) during the five-year certification period",
+  "continuing_education_units": 80,
+  "target_audience": "Earners of this designation have demonstrated they have reached a benchmark of knowledge, skills and culinary experience of an advanced level in food preparation.",
+  "recommended_experience": "a minimum of five years of work experience as a Chef de Cuisine, Executive Sous Chef, Pastry Chef, or chef in charge of food production in a foodservice operation, supervising at least five full-time people in the preparation and production of food",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "A candidate should show a minimum of five years of work experience as a Chef de Cuisine, Executive Sous Chef, Pastry Chef, or chef in charge of food production in a foodservice operation, supervising at least five full-time people in the preparation and production of food.",
+      "is_required": true,
+      "source_url": "https://www.acfchefs.org/Downloads/Certification/CEC-Candidate-Handbook.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Candidates should provide documentation of five 30-hour courses-Nutrition, Food Safety and Sanitation, Cost Control Management, Beverage Management and Supervisory Management.",
+      "is_required": true,
+      "source_url": "https://www.acfchefs.org/Downloads/Certification/CEC-Candidate-Handbook.pdf"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 14,
+    "notes": "There is a 14 day waiting period required before scheduling any additional exam attempts. Testing fees are assessed for each attempt."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Advanced Cooking",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 40
     },
     {
       "id": "2",
       "name": "Safety and Sanitation",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 10
     },
     {
       "id": "3",
       "name": "Baking and Pastry",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 5
     },
     {
       "id": "4",
       "name": "Nutrition",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 9
     },
     {
       "id": "5",
       "name": "Finance and Operations Management",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 18
     },
     {
       "id": "6",
       "name": "Team Management and Leadership",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 18
     }
   ],
+  "official_objectives_url": "https://www.acfchefs.org/Downloads/Certification/CEC-Candidate-Handbook.pdf",
   "aliases": [
     "ACF Certified Executive Chef"
   ],

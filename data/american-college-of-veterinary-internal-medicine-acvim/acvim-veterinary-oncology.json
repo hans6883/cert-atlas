@@ -1,42 +1,501 @@
 {
   "exam_id": "acvim-veterinary-oncology",
   "exam_name": "ACVIM Veterinary Oncology",
-  "exam_code": "",
+  "exam_code": "ONCO",
   "certifying_body": "American College of Veterinary Internal Medicine (ACVIM)",
-  "version": null,
-  "source_url": "https://www.acvim.org/sites/default/files/2025-10/2023%20Oncology%20Job%20Task%20Analysis%20Report.pdf",
+  "certification_name": "ACVIM Diplomate (Oncology)",
+  "version": "Test Specifications",
+  "source_url": "https://www.acvim.org/sites/default/files/2025-10/Oncology-Exam-Blueprint00075717-b543-4976-a3ea-e3c11b5bcf38.pdf",
+  "passing_score": 600,
+  "passing_score_scale": "scaled score that ranges from 200 to 800",
+  "total_questions": 250,
+  "question_types": [
+    "Multiple-Choice"
+  ],
+  "exam_format": "single compensatory exam",
+  "exam_price_usd": 1495,
+  "exam_price_notes": "Specialty Exam: $1,495 new / $1,095 retake",
+  "certification_validity_years": 10,
+  "renewal_options": "The oncology maintenance of credentials (MOC) committee maintains a list of acceptable continuing education experiences and their associated points that count toward renewal of oncology credentials by the ACVIM.",
+  "target_audience": "residents, Candidates, Sponsoring Institutions (SIs), training sites, Program Directors (PDs), Residency Advisors (RAs), Supervising Diplomates (SDs), Secondary Supervising Diplomates, and other institutional officials and personnel involved in the certification processes of the American College of Veterinary Internal Medicine’s (ACVIM’s) oncology specialty and ACVIM-accredited oncology Residency Training Programs (RTPs)",
+  "recommended_experience": "The ACVIM-approved oncology RTP requires a minimum of 106 weeks of intensive clinical training, following at least 1 year of training (internship or equivalent) in general veterinary medicine and surgery.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "All ACVIM oncology Candidates must pass the ACVIM General Examination(s), in order to be eligible to attain Diplomate status.",
+      "is_required": true,
+      "source_url": "https://www.acvim.org/sites/default/files/2025-10/Specialty-Manual---Oncology-2025-20260ff418c6-686e-4378-b328-71e1307335aa.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Credentials approval, or conditional approval of credentials, is a prerequisite for taking the oncology Specialty Examination(s).",
+      "is_required": true,
+      "source_url": "https://www.acvim.org/sites/default/files/2025-10/Specialty-Manual---Oncology-2025-20260ff418c6-686e-4378-b328-71e1307335aa.pdf"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "Principles of Cancer Biology",
       "weight_percent": 22.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cancer Genome",
+          "sub_objectives": [
+            "Describe normal DNA replication and protein synthesis (e.g., chromosome structure, DNA transcription and binding domains, RNA transcription and translation)",
+            "Describe common DNA mutations and discuss how these relate to oncogenesis and cancer treatment",
+            "Define aneuploidy and its significance in cancer",
+            "Discuss proto-oncogenes, their normal function, their role in carcinogenesis, and list key examples",
+            "Discuss tumor suppressor genes, their normal function, their role in carcinogenesis, and list key examples",
+            "Define single nucleotide polymorphisms and copy number variations and recognize their significance in cancer"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Genomic Instability",
+          "sub_objectives": [
+            "Identify chromosomal translocation, deletion, insertion, inversion, single strand breaks, double strand breaks and their significance in cancer",
+            "Identify internal tandem duplication, its significance in cancer, and list key examples",
+            "Recognize the significance of somatic and germline mutations and list key examples",
+            "Define microsatellite instability and its significance in cancer",
+            "Describe mismatch repair, nucleotide excision repair, and base excision repair, and the role of deficiencies in repair processes in cancer"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Epigenetics",
+          "sub_objectives": [
+            "Define histone modification and implications for tumorigenesis and therapy (e.g., methylation, acetylation)",
+            "Define gene silencing/activation and implications for tumorigenesis and therapy (e.g., methylation, acetylation)",
+            "Recognize extra-chromosomal elements and their impact on DNA and RNA expression (e.g., complimentary DNA, long non-coding RNA, RNA interference, silencing RNAs)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cellular Senescence & Immortalization",
+          "sub_objectives": [
+            "Describe the structure and function of a telomere",
+            "Define cellular senescence and the role of telomerase and alternate lengthening of telomeres (ALT)",
+            "Recognize the role of telomeres in tumorigenesis and implications for therapy"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cell Cycle",
+          "sub_objectives": [
+            "Describe the phases of the cell cycle",
+            "Recognize:",
+            "cell cycle checkpoints",
+            "mechanisms of regulation of cell cycle transitions",
+            "Discuss cell cycle regulators and mechanisms of dysregulation",
+            "Identify methods to determine cell cycle phase and growth fraction (e.g., flow cytometry, mitotic count)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Growth Factors, Receptors & Cell Signaling",
+          "sub_objectives": [
+            "Outline growth factors, their target receptors, and their significance in cancer",
+            "Describe kinases and the role of phosphorylation/dephosphorylation in cell signaling",
+            "Outline signaling pathways and their significance in cancer (e.g., JAK/STAT, MAPK (Ras-Raf-MEK), TGF-ß, Wnt)",
+            "Define endocrine, autocrine, and paracrine signaling"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cell Death",
+          "sub_objectives": [
+            "Describe the mechanisms of cell death and the pathways that regulate them (e.g., apoptosis, autophagy, ferroptosis, necrosis)",
+            "Describe cell survival pathways",
+            "Outline the pathways that regulate apoptosis and mechanisms of dysregulation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cancer Metabolism",
+          "sub_objectives": [
+            "Describe altered metabolic pathways in cancer (e.g., hypoxic pathways, Warburg Effect)",
+            "Describe the clinical tools for studying cancer metabolism (e.g., FDG/PET imaging, metabolic assays)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Angiogenesis",
+          "sub_objectives": [
+            "Outline the sequential steps involved in angiogenesis",
+            "List the intrinsic molecular mediators and inhibitors of angiogenesis",
+            "Recognize triggers that drive angiogenesis",
+            "Describe the difference between angiogenesis and neo-angiogenesis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Invasion & Metastasis",
+          "sub_objectives": [
+            "List the steps in the metastatic cascade",
+            "Describe the selective pressures for metastasis",
+            "Describe the principles of epithelial-to-mesenchymal transition and vice versa",
+            "Contrast the seed and soil hypothesis vs. hemodynamic pattern of metastasis",
+            "List metastasis associated genes"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tumor Microenvironments",
+          "sub_objectives": [
+            "Describe the normal interaction between a cell and its microenvironment",
+            "Discuss the role that cellular adhesion molecules play in a normal state and how these can be altered in cancer progression",
+            "Describe the process of cellular migration",
+            "Describe drivers of cellular migration (e.g., hypoxia, inflammation, pH)",
+            "Discuss the role of proteolytic enzymes and their inhibitors in the tumor microenvironment"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tumor Immunology",
+          "sub_objectives": [
+            "Summarize the immune response to tumors",
+            "Identify the immune cell types and their role within tumor (e.g., tumor infiltrating leukocytes, T-Reg)",
+            "Recognize the role of molecular markers in identifying cell types (e.g., CDs, FoxP3)",
+            "Recognize the mechanisms by which tumors evade the immune system",
+            "Recognize the mechanisms by which tumors modulate the immune system (e.g., anergy, tolerance)",
+            "Describe the development of antigen specificity in lymphocytes"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cancer Stem Cells",
+          "sub_objectives": [
+            "Describe cancer stem cell theory",
+            "Describe the features of cancer stem cells (e.g., diagnostic markers, metabolic properties, role in treatment resistance)",
+            "Describe the role of tumor heterogeneity in tumor growth and response",
+            "Discuss the role of cancer stem cells in tumor resistance"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Carcinogenesis",
+          "sub_objectives": [
+            "Describe initiation, promotion, and progression of neoplasia",
+            "Recognize types of carcinogens and mechanisms of carcinogenesis (including known specific tumor type risk factors)",
+            "Chemical",
+            "Hormonal",
+            "Physical",
+            "Viral",
+            "Discuss the role of inflammation in the promotion of cancer",
+            "Recognize inherited susceptibilities that allow for the development of cancer (e.g., BRCA 1 & 2)"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Research Principles",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluate clinical trials, study design, and statistics",
+          "sub_objectives": [
+            "Define the advantages and limitations of different study designs (e.g., cohort, observational, prospective, retrospective, randomized)",
+            "Evaluate the design and interpret the results of phase 0 – IV clinical trials",
+            "Identify the components of trials conducted under good clinical practice (GCP) standards",
+            "Interpret statistical analyses (e.g., Kaplan-Meier, multivariable, ROC curves, confidence interval)",
+            "Analyze study methods for biases, strengths and weaknesses in power, and statistical conclusions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain test methodologies and analyze results, utility, and limitations (e.g., cell death assays, flow cytometry, next generation sequencing, PCR/RT-PCR, western blotting)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret data from pharmacokinetic, pharmacogenetic, and pharmacodynamic analyses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret genome-wide association studies in relation to our understanding of cancer in specific breeds",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Tumor Behavior, Diagnostics & Prognostic Indicators",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply significant findings from a physical exam to establish a differential diagnosis list and diagnostic recommendations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose diagnostic tests to evaluate for non-neoplastic differentials (e.g., infectious disease, endocrine)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe grading schemes for a given histologic tumor type",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe staging schemes for a given histologic tumor type",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret results of a provided cytology report or image and advise on next steps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret results of a provided histology report and advise on next steps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Summarize available literature regarding biologic behavior for a given histologic tumor type (e.g., metastatic rate/pattern, time to progression)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the pathophysiology and incidence of paraneoplastic syndromes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify clinical, cytologic, histopathologic, and molecular prognostic factors for a given tumor type",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply the results of diagnostic tests toward the clinical management of cancer patients",
+          "sub_objectives": [
+            "Interpret hematological, biochemical, urinalysis, and culture results",
+            "Compare utility of flow cytometry, PARR, IHC, ICC, and histology",
+            "Recommend histologic stains and/or markers to define a specific tumor type or prognosis",
+            "Discuss the role of molecular testing (e.g., tumor profiling, liquid biopsy) in cancer case management",
+            "Interpret discordant test results in a given scenario"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Evaluate potential risks & limitations associated w/ sampling of specific anatomic sites & tumor types (e.g., thoracocentesis, nasal biopsy, bone biopsy)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate diagnostic imaging tests and interpret results",
+          "sub_objectives": [
+            "Describe the technology used and interpret images in various modalities (e.g., CT, MRI, PET, radiographs, scintigraphy, ultrasound)",
+            "Compare indications for and limitations of specific imaging techniques"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Cancer Treatment Modalities",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Surgical Oncology",
+          "sub_objectives": [
+            "Describe indications for excisional vs. incisional biopsy",
+            "Describe the recommended margin for specific histologic tumor types and location",
+            "Weigh patient-specific factors that impact surgical dose recommendations",
+            "Explain how post-surgical factors influence margin measurement",
+            "Describe sentinel lymph node mapping techniques and indications",
+            "Discuss how patient comorbidities, imaging results, and anatomic and histopathology features can influence surgical planning and outcome for a given tumor histology",
+            "Discuss risks, benefits, and outcomes of minimally invasive surgery techniques (e.g., microwave ablation, video-assisted surgery)",
+            "Cite published outcomes of surgery (e.g., AE, DFI, PFI, MST) for a specific tumor type"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Radiation Oncology",
+          "sub_objectives": [
+            "Describe the effects of ionizing radiation on neoplastic and normal tissues",
+            "List the five Rs of radiation and their effect on treatment planning and outcome",
+            "Cite published outcomes of radiation therapy (e.g., DFI, PFI, response rate) for specific tumor types",
+            "Define gross tumor volume, clinical target volume, planning target volume, and radiation dosing unit",
+            "Define acute and late responding tissues and the impact on response and toxicity (e.g., α/β ratio)",
+            "Apply VRTOG criteria in the evaluation of a patient",
+            "Discuss the pros and cons of radiosensitizers and list agents",
+            "Compare stereotactic body radiation therapy, intensity modulated radiation therapy, tomotherapy, plesiotherapy, brachytherapy, and electron therapy",
+            "Assess the treatment plan (e.g., dose volume histogram, contouring, dose color wash) and explain implications on normal and tumor tissue, recurrence, and morbidity",
+            "Discuss the goals, indications, and toxicity of different radiation protocols (e.g., accelerated, coarse fractionated, definitive, palliative radiation, SRT, re-irradiation)",
+            "Weigh patient-specific factors that impact radiation recommendations",
+            "Discuss the use of radiopharmaceuticals in cancer management (e.g., I-131 and Sm-153)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interventional & Other Local Therapies",
+          "sub_objectives": [
+            "Discuss mechanism, indications, and toxicity of electrochemotherapy for various tumor types",
+            "Discuss indications, outcome, and complications of stent placement for various tumor locations",
+            "Discuss mechanism, indications, outcome, and complications of intervention radiology procedures for various tumor types (e.g., embolization, ethanol ablation)",
+            "Discuss mechanism, indications, outcome, and toxicity of intralesional treatment for various tumor types (e.g., chemotherapy impregnated beads, tigilanol tiglate, chemotherapy)",
+            "Evaluate literature for use of additional local therapies (e.g., cryotherapy, hyperthermia, inhalational, photodynamic therapy, laser ablation)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Immunotherapy",
+          "sub_objectives": [
+            "Define the types of immunotherapy (e.g., active, passive, specific, nonspecific) and list examples",
+            "Describe the potential advantages of immunotherapy",
+            "Describe the limitations of immunotherapy",
+            "Discuss the principles of target, tumor type, and tumor burden when considering immunotherapy",
+            "Discuss the advantages, disadvantages, indications, outcomes, and potential treatment of Aes of the following immunotherapeutic strategies:",
+            "Anti-tumor vaccines",
+            "Allogeneic",
+            "Autologous",
+            "Xenogeneic",
+            "Cytokines",
+            "Immune check-point inhibitors",
+            "Monoclonal antibodies",
+            "Bispecific antibodies (e.g., bacterial, chemotherapy, and cytokine conjugates)",
+            "Oncolytic viruses",
+            "Immune cellular therapeutics (e.g., adoptive T-cells, CAR-T)",
+            "Non-specific immune stimulants (e.g., bacterial cell wall products, imiquimod)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Molecular/Targeted Therapeutics",
+          "sub_objectives": [
+            "Interpret a molecular profile and identify potential targeted therapies",
+            "Evaluate mechanisms of action, target, resistance, and toxicities for targeted therapies",
+            "Apply available literature addressing targeted therapies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Chemotherapy Principles",
+          "sub_objectives": [
+            "Explain the theory of body surface area formulas and their utility and limitations",
+            "Explain the cell kill hypothesis in relation to chemotherapy",
+            "Explain the Goldie-Coldman hypothesis",
+            "Explain the Gompertzian growth model",
+            "Explain the principles of maximal tolerated dose, dose intensity, and dose density",
+            "Explain the mechanism of metronomic chemotherapy dosing",
+            "Explain the mechanisms of action for a given cytotoxic agent",
+            "Explain the mechanisms of resistance for a given cytotoxic agent",
+            "Outline the pathways responsible for metabolism for a given cytotoxic agent",
+            "Describe the impact of each of the following as they relate to a given cytotoxic agent",
+            "pharmacokinetics",
+            "pharmacodynamics",
+            "pharmacogenomics (e.g., ABCB1 mutations, cytochrome p450)",
+            "Explain the toxicity profile for a given cytotoxic agent",
+            "Discuss beneficial and detrimental interactions between cytotoxic agents (e.g., carboplatin/gemcitabine, L-asparaginase/vincristine)",
+            "Discuss chemoprotectants (e.g., dexrazoxane, vitamin B6, MESNA, Tavocept)",
+            "Describe biosafety considerations when handling cytotoxic agents and oncology patients (e.g., closed systems, PPE, metabolites)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Chemotherapy Practice",
+          "sub_objectives": [
+            "Calculate appropriate dose and indicate route of administration for a given cytotoxic agent (e.g., canine, feline, equine)",
+            "Describe dose modifications when combining cytotoxic and/or targeted agents",
+            "Describe dose or protocol modifications based on patient comorbidities",
+            "Recommend chemotherapy dose, interval, and protocol adjustments based on dose-limiting toxicity",
+            "Describe response rate for given cytotoxic agent/protocol and given tumor characteristics (e.g., DFI, PFI, MST, OST)",
+            "Describe and compare available rescue protocols and their efficacy for a given tumor type"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bone Marrow Transplant Protocols",
+          "sub_objectives": [
+            "Discuss indications, risks, limitations, and outcomes for bone marrow transplant protocols",
+            "Describe the types of bone marrow transplant (e.g., allogeneic, autologous)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Integrative Medicine and Nutrition",
+          "sub_objectives": [
+            "Analyze current literature for evidence of efficacy of nutraceuticals (e.g., mushroom-derived products, sulforaphanes, Yunnan Baiyao, hepato-rotectants, herbal supplements)",
+            "Analyze current literature for evidence of efficacy on alternative therapies (e.g., acupuncture, laser, physical therapy)",
+            "Analyze current literature for evidence on efficacy on nutritional therapies"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Management of Oncology Patients",
       "weight_percent": 18.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluation & Monitoring of Cancer Patients",
+          "sub_objectives": [
+            "Make a list of differential diagnoses and a diagnostic plan based on history and physical exam findings",
+            "Apply the following tools:",
+            "Pain scales",
+            "Quality of life / performance scales",
+            "RECIST/iRECIST criteria",
+            "Tumor volume calculation",
+            "VCOG response evaluation criteria for peripheral nodal lymphoma",
+            "WHO criteria for solid tumor response",
+            "VCOG-CTCAE criteria for toxicity",
+            "VRTOG radiation criteria for toxicity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Supportive Care",
+          "sub_objectives": [
+            "Describe principles of palliative and hospice care",
+            "Describe principles of appropriate antimicrobial stewardship in the care of cancer patients",
+            "Discuss the mechanisms of action, indications, and toxicity of",
+            "aminobisphosphonates",
+            "antidiarrheals, antiemetics, appetite stimulants, and gastroprotectants",
+            "anxiolytics, antidepressants, and sedatives",
+            "corticosteroids",
+            "hematopoietic growth factors",
+            "blood products",
+            "multimodal analgesia",
+            "NSAIDs",
+            "Supplements and vitamins"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Paraneoplastic Syndromes",
+          "sub_objectives": [
+            "Discuss the management of patients with paraneoplastic syndromes"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Complications of Cytotoxic Drug Administration",
+          "sub_objectives": [
+            "Describe the management of extravasation events",
+            "List irritants vs. vesicants",
+            "Apply appropriate treatment strategies for a given drug extravasation",
+            "Describe anticipated sequalae for a given drug extravasation",
+            "Describe the management of inappropriate dose administration",
+            "Apply appropriate treatment strategies for a given drug overdose (e.g., hematopoietic growth factors, prophylactic antibiotic therapy, plasmapheresis)",
+            "Describe anticipated sequalae for a given drug overdose",
+            "Describe the management of anaphylactic reactions secondary to antineoplastic agents",
+            "Describe the mechanism, diagnosis, and management of acute tumor lysis syndrome"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.acvim.org/sites/default/files/2025-10/Oncology-Exam-Blueprint00075717-b543-4976-a3ea-e3c11b5bcf38.pdf",
   "aliases": [
     "ACVIM Veterinary Oncology"
   ],
