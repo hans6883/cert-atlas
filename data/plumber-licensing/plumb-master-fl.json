@@ -4,20 +4,20 @@
   "exam_code": "FL-CPC",
   "certifying_body": "Plumber Licensing",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.myfloridalicense.com/",
-  "passing_score": 70,
-  "passing_score_scale": "Percentage (typically 70%; 72% for California C-36)",
-  "total_questions": null,
+  "version": "Revised September 5, 2014",
+  "source_url": "https://www2.myfloridalicense.com/servop/testing/documents/plum_eci.pdf",
+  "passing_score": 112,
+  "passing_score_scale": "112 out of 160 possible points",
+  "total_questions": 110,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Computer-based or paper test at testing center; most states allow the relevant plumbing code book (IPC or UPC) as a reference during the exam.",
+  "exam_format": "administered in a paper/pencil format",
   "duration_minutes": null,
   "exam_price_usd": 209.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "http://www.floridaexam.com",
   "testing_centers": [
     {
       "provider": "PSI Exams",
@@ -36,9 +36,9 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Open-book allowed in most states (IPC or UPC codebook); approved calculator permitted; government-issued photo ID required. Exams are computer-based or paper-based at a testing center; no online proctoring option for most plumber license exams.",
-  "certification_validity_years": 2,
+  "id_requirements": "Two (2) forms of signature identification, one of which bears your picture, signature and is government issued: driver’s license, state identification card, passport or military identification card.",
+  "exam_rules": "No examination materials, documents, or memoranda of any kind are to be taken from the examination room.",
+  "certification_validity_years": 4,
   "renewal_required": true,
   "renewal_options": "License renewal every 2–3 years; continuing education required (8–16 hours depending on state); plumbing code editions update every 3 years and may require code-update training.",
   "continuing_education_units": null,
@@ -47,68 +47,337 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Required experience as plumber; application approval by Florida DBPR",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "Candidates must pass all required examinations to be licensed.",
+      "is_required": true,
+      "source_url": "https://www2.myfloridalicense.com/servop/testing/documents/const_p_cib.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Typically a 30-day waiting period between failed attempts. Most states allow 3–5 attempts per year. Some states require reapplication after multiple consecutive failures."
+    "notes": "Examination candidates will be permitted four years from the date he or she initially sat for the initial licensure examination to pass all portions of the examination and will not be limited in the number of times they may re-take a test during the four year period."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "International Plumbing Code (IPC) or Uniform Plumbing Code (UPC)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Drainage",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Roof and Storm Drainage Systems",
+          "sub_objectives": [
+            "knowledge of load calculations",
+            "knowledge of accumulated roof areas",
+            "knowledge of area/pipe calculations",
+            "knowledge of flashing",
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sanitary Drainage Systems",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Waste Piping Systems",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Venting Systems (DMV)",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Chemical Waste Drainage Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions",
+            "knowledge of different types of pipes",
+            "knowledge of treating of chemical waste",
+            "knowledge of dilution tanks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Industrial Water Drainage Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions",
+            "knowledge of proper treating of industrial waste"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Plumbing System Design and Installation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Water Distribution",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Hot Water Distribution Systems",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of thermal expansions",
+            "knowledge of circulating systems",
+            "knowledge of system sizing and designing",
+            "knowledge of equipment and materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Water Distribution Systems",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system sizing and designing",
+            "knowledge of equipment and materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Water Transmission Lines (Water Mains)",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system sizing and designing",
+            "knowledge of equipment and materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions",
+            "knowledge of excavation and heavy equipment operation",
+            "knowledge of safety/shoring"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Installation of Backflow Preventions for Water Services",
+          "sub_objectives": [
+            "knowledge of installation procedures"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Drain, Waste, and Vent (DWV) Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Natural Gas Piping",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Natural Gas Venting System",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Natural Gas Piping Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions",
+            "knowledge of combustion air requirements"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Water Supply and Distribution",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Medical Gas Piping",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Medical Gasses Piping Systems (Oxygen, Helium, Nitrous Oxide, Compressed Air)",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions",
+            "knowledge of silver soldering, braising, and purging with nitrogen gas"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Medical Gasses Vacuum Piping Systems",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Fixtures and Faucets",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Industrial Piping",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Compressed Industrial Gas Piping Systems",
+          "sub_objectives": [
+            "knowledge of general plumbing skills",
+            "knowledge of system designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Industrial Vacuum Piping Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Sewage Disposal Systems (Septic Tanks, Pumps, Lift Stations, and Interceptors)",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Process Piping Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Oil and Gasoline Storage and Distribution Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Steam Distribution Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of term definitions"
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Gas Piping Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Swimming Pools, Wells, and Irrigation",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Swimming Pool Piping Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Water Wells and Irrigation Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Sizing and Hydraulics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Solar",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Solar Water Heating Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        }
+      ]
     },
     {
-      "id": "8",
-      "name": "Safety and OSHA Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fire Protection",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fire Protection Systems",
+          "sub_objectives": [
+            "knowledge of system sizing and designing",
+            "knowledge of materials",
+            "knowledge of code requirements",
+            "knowledge of terms and definitions"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www2.myfloridalicense.com/servop/testing/documents/plum_eci.pdf",
   "official_study_resources": [],
   "aliases": [
     "fl-cpc",
