@@ -5,21 +5,21 @@
   "certifying_body": "CLEP",
   "certification_name": null,
   "version": null,
-  "source_url": "https://clep.collegeboard.org/clep-exams/humanities",
+  "source_url": "https://clep.collegeboard.org/clep/pdf/clep-humanities-fact-sheet.pdf",
   "passing_score": 50,
   "passing_score_scale": "0-200",
   "total_questions": 140,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Multiple-choice (computer-based)",
+  "exam_format": "internet based",
   "duration_minutes": 90,
-  "exam_price_usd": 93.0,
-  "exam_price_notes": "$93 exam fee + ~$30 test center fee. Fee waivers for military/low-income.",
+  "exam_price_usd": 97,
+  "exam_price_notes": "In addition to the exam fee, most test centers charge a nonrefundable administration fee, directly payable to the institution.",
   "voucher_url": null,
-  "exam_registration_url": "Register",
+  "exam_registration_url": "https://clep.collegeboard.org/clep-exams/humanities",
   "testing_centers": [],
-  "online_proctoring_available": null,
+  "online_proctoring_available": true,
   "id_requirements": null,
   "exam_rules": "Some of these are pretest questions that will not be scored.",
   "certification_validity_years": null,
@@ -30,7 +30,7 @@
     "English"
   ],
   "target_audience": "Test takers seeking college credit for general knowledge of classical to contemporary literature, art, and music and other performing arts.",
-  "recommended_experience": "General knowledge of literature, art, and music and the other performing arts from classical to contemporary periods.",
+  "recommended_experience": "you should know something about each of the forms of literature and fine arts from the various periods and cultures listed above",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -42,20 +42,62 @@
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Each institution reserves the right to set its own credit-granting policy."
+    "notes": "If you retake an exam within the three-month period, your administration will be considered invalid, your score will be canceled, and any test fees will be forfeited."
   },
   "domains": [
     {
       "id": "1",
-      "name": "Literature",
+      "name": "LITERATURE",
       "weight_percent": 50.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Drama",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Poetry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fiction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nonfiction (including philosophy)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "The Arts",
+      "name": "THE ARTS",
       "weight_percent": 50.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Visual arts: painting, sculpture, etc.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Visual arts: architecture",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performing arts: music",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performing arts: film, dance, etc.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://clep.collegeboard.org/clep-exams/humanities",
