@@ -1,16 +1,18 @@
 {
   "exam_id": "servicenow-certified-implementation-specialist-data-foundations-cmdb-and-csdm",
   "exam_name": "ServiceNow Certified Implementation Specialist – Data Foundations (CMDB and CSDM)",
-  "exam_code": null,
+  "exam_code": "CIS-DF (CMDB and CSDM)",
   "certifying_body": "ServiceNow",
   "certification_name": null,
   "version": "Updated November 2025",
   "passing_score": null,
-  "passing_score_scale": "Scaled score; the cut score is not publicly disclosed and is not always 70%.",
+  "passing_score_scale": "conditional pass or fail",
   "total_questions": 75,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "Drag/Drop Item",
+    "Multiple Choice (single answer)",
+    "Multiple Select (select all that apply)",
+    "Scenario Based Item"
   ],
   "exam_format": "Linear",
   "duration_minutes": 90,
@@ -35,14 +37,21 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "The ServiceNow Data Foundations (CMDB and CSDM) exam is available to ServiceNow customers, partners, employees, and others interested in implementing and operationalizing a ServiceNow CMDB supporting the CSMD framework.",
+  "recommended_experience": "General familiarity with industry standards, terminology, and acronyms\nCertified System Administrator Certification\n2+ years of experience with the CMDB\nFoundational knowledge of the CSDM model\nExperience populating data in the CMDB\nRemediation of compliance audit failure\nManaging duplicate CIs\nAddressing CI lifecycle processes (retiring or archiving stale CIs)\nFamiliarity with SN products that use CMDB\nFamiliarity with multi-source/CMDB 360",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "Certified System Administrator Certification",
+      "is_required": false,
+      "source_url": "https://nowlearning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0012913"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "A waiting period applies between attempts; the full exam fee is required for each retake. See the Credentialing Program Guide for details."
+    "notes": "The retake policy requires a waiting period between attempts and payment of the exam fee for each attempt."
   },
   "domains": [
     {
@@ -118,7 +127,7 @@
       ]
     }
   ],
-  "official_objectives_url": "https://learning.servicenow.com/kb_view.do?sys_kb_id=fe1c1bf693844f10f2d9bc686cba1007",
+  "official_objectives_url": "https://nowlearning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0012913",
   "official_study_resources": [
     {
       "resource_type": "online_course",

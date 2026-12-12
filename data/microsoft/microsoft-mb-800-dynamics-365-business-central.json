@@ -3,8 +3,8 @@
   "exam_name": "Microsoft Dynamics 365 Business Central Functional Consultant",
   "exam_code": "MB-800",
   "certifying_body": "Microsoft",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate",
+  "version": "Skills measured as of June 30, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -18,10 +18,10 @@
     "Hot Area",
     "Repeated Answer Choices"
   ],
-  "exam_format": "Linear",
+  "exam_format": "This exam will be proctored. You may have interactive components to complete as part of this exam.",
   "duration_minutes": 100,
   "exam_price_usd": 165.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "Price based on the country or region in which the exam is proctored.",
   "voucher_url": null,
   "exam_registration_url": "https://home.pearsonvue.com/microsoft",
   "testing_centers": [
@@ -29,65 +29,66 @@
       "provider": "Pearson VUE",
       "scheduling_url": "https://home.pearsonvue.com/microsoft",
       "notes": "In-person and online proctored (OnVUE)"
-    },
-    {
-      "provider": "Certiport",
-      "scheduling_url": "https://certiport.pearsonvue.com/",
-      "notes": "Available at Certiport Authorized Testing Centers (primarily academic)"
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID. Name on ID must match registration. For online: webcam required, room must be clear of people and materials.",
-  "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
+  "exam_rules": "This exam will be proctored. You may have interactive components to complete as part of this exam.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "renew your certification at no cost by passing an online assessment on Microsoft Learn",
   "continuing_education_units": null,
   "available_languages": [
     "English",
-    "Simplified Chinese",
-    "Traditional Chinese",
-    "French",
-    "German",
     "Japanese",
-    "Korean",
-    "Portuguese",
-    "Russian",
+    "Chinese (Simplified)",
+    "German",
+    "French",
     "Spanish",
-    "Arabic",
-    "Indonesian"
+    "Portuguese (Brazil)",
+    "Arabic (Saudi Arabia)"
   ],
-  "target_audience": "Candidates implement Dynamics 365 Business Central. Candidates configure the core application, create companies, migrate data and collaborate with implementation teams to ensure usability and effective business management. Candidates implement and configure Business Central modules, including: Financial management, Sales, Purchasing, Inventory, Fixed Assets. Candidates have applied experience meeting business requirements and may specialize in one or more Business Central feature areas. They configure role centers, including insights, cues, action tiles, reports and charts, and expand functionality by using extensions. Candidates configure and use Copilot capabilities in Business Central, including built-in agents. They understand how to integrate Business Central with other technologies, including Microsoft 365, Microsoft Power Platform, Microsoft Dynamics 365.",
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "As a candidate for this exam, you implement Dynamics 365 Business Central. Candidates configure the core application, create companies, migrate data and collaborate with implementation teams to ensure useability and effective business management.",
+  "recommended_experience": "Candidates have applied experience meeting business requirements and may specialize in one or more Business Central feature areas.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "Candidates have applied experience meeting business requirements and may specialize in one or more Business Central feature areas.",
+      "is_required": false,
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": 5,
     "max_attempts_total": null,
-    "notes": "No waiting period for first retake if score >= 500 on failed attempt. If score < 500: 14-day waiting period before retake. Maximum 5 attempts per exam per year (365 days). Free retake voucher sometimes included in official instructor-led training."
+    "notes": "A 14-day waiting period is imposed between all subsequent attempts (up to 5)."
   },
   "domains": [
     {
       "id": "Set up Business Central",
       "name": "Set up Business Central",
-      "weight_percent": 20.0,
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "Create and configure a company",
+          "id": "",
           "title": "Create and configure a company",
           "sub_objectives": [
             "Create a company by using Assisted Setup",
             "Create a configuration worksheet",
-            "Create and use a configuration package"
+            "Create and use a configuration package",
+            "Create journal opening balances"
           ]
         },
         {
-          "id": "Migrate data to and within Business Central",
+          "id": "",
           "title": "Migrate data to and within Business Central",
           "sub_objectives": []
         },
         {
-          "id": "Manage security",
+          "id": "",
           "title": "Manage security",
           "sub_objectives": [
             "Create and assign user profiles",
@@ -99,7 +100,7 @@
           ]
         },
         {
-          "id": "Set up core functionality",
+          "id": "",
           "title": "Set up core functionality",
           "sub_objectives": [
             "Set up reports and configure report layouts",
@@ -124,10 +125,12 @@
     {
       "id": "Configure financials",
       "name": "Configure financials",
-      "weight_percent": 30.0,
+      "weight_min": 30.0,
+      "weight_max": 35.0,
+      "weight_percent": 32.5,
       "objectives": [
         {
-          "id": "Set up financial management",
+          "id": "",
           "title": "Set up financial management",
           "sub_objectives": [
             "Configure general ledger setup",
@@ -150,7 +153,7 @@
           ]
         },
         {
-          "id": "Set up journals and bank accounts",
+          "id": "",
           "title": "Set up journals and bank accounts",
           "sub_objectives": [
             "Set up bank accounts",
@@ -160,7 +163,7 @@
           ]
         },
         {
-          "id": "Set up accounts payables",
+          "id": "",
           "title": "Set up accounts payables",
           "sub_objectives": [
             "Create vendor accounts, including payment terms, vendor bank accounts, and related records",
@@ -170,7 +173,7 @@
           ]
         },
         {
-          "id": "Set up accounts receivables",
+          "id": "",
           "title": "Set up accounts receivables",
           "sub_objectives": [
             "Create customer accounts, including payment terms, payment methods, customer bank accounts, and related records",
@@ -181,7 +184,7 @@
           ]
         },
         {
-          "id": "Configure fixed assets",
+          "id": "",
           "title": "Configure fixed assets",
           "sub_objectives": [
             "Configure fixed asset settings, including depreciation books and fixed asset classes and subclasses",
@@ -194,10 +197,12 @@
     {
       "id": "Configure sales and purchasing",
       "name": "Configure sales and purchasing",
-      "weight_percent": 10.0,
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "Set up inventory",
+          "id": "",
           "title": "Set up inventory",
           "sub_objectives": [
             "Configure inventory setup",
@@ -209,7 +214,7 @@
           ]
         },
         {
-          "id": "Configure master data for sales and purchasing",
+          "id": "",
           "title": "Configure master data for sales and purchasing",
           "sub_objectives": [
             "Configure core customer settings including shipping agents, locations, and shipping addresses",
@@ -217,7 +222,7 @@
           ]
         },
         {
-          "id": "Manage pricing and discounts",
+          "id": "",
           "title": "Manage pricing and discounts",
           "sub_objectives": [
             "Manage vendor purchase prices",
@@ -231,10 +236,12 @@
     {
       "id": "Perform Business Central operations",
       "name": "Perform Business Central operations",
-      "weight_percent": 30.0,
+      "weight_min": 30.0,
+      "weight_max": 35.0,
+      "weight_percent": 32.5,
       "objectives": [
         {
-          "id": "Perform basic tasks in Business Central",
+          "id": "",
           "title": "Perform basic tasks in Business Central",
           "sub_objectives": [
             "Differentiate between designing, customizing, and personalizing pages",
@@ -248,7 +255,7 @@
           ]
         },
         {
-          "id": "Process purchases",
+          "id": "",
           "title": "Process purchases",
           "sub_objectives": [
             "Manage quotes",
@@ -263,7 +270,7 @@
           ]
         },
         {
-          "id": "Process sales",
+          "id": "",
           "title": "Process sales",
           "sub_objectives": [
             "Manage quotes",
@@ -278,7 +285,7 @@
           ]
         },
         {
-          "id": "Process financial documents",
+          "id": "",
           "title": "Process financial documents",
           "sub_objectives": [
             "Process purchase invoices",
@@ -294,7 +301,7 @@
           ]
         },
         {
-          "id": "Process journals and payments",
+          "id": "",
           "title": "Process journals and payments",
           "sub_objectives": [
             "Process payments by using payment journals",
@@ -305,11 +312,13 @@
             "Perform bank account reconciliation",
             "Process recurring transactions by using the recurring journals",
             "Use general ledger allocations",
-            "Adjust currency exchange rates"
+            "Adjust currency exchange rates",
+            "Correct posted dimensions using the Dimension Correction Tool",
+            "Revalue general ledger account balances"
           ]
         },
         {
-          "id": "Process fixed asset transactions",
+          "id": "",
           "title": "Process fixed asset transactions",
           "sub_objectives": [
             "Process fixed asset acquisitions",
@@ -318,7 +327,7 @@
           ]
         },
         {
-          "id": "Process inventory transactions",
+          "id": "",
           "title": "Process inventory transactions",
           "sub_objectives": [
             "Process inventory receipts",
