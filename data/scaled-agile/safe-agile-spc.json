@@ -4,18 +4,18 @@
   "exam_code": "SPC",
   "certifying_body": "Scaled Agile",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://scaledagile.com/training/safe-program-consultant/",
-  "passing_score": 77,
-  "passing_score_scale": null,
-  "total_questions": 45,
+  "version": "SPC (6.0)",
+  "source_url": "https://support.scaledagile.com/en/articles/9791376-exam-study-guide-spc-6-0-safe-practice-consultant-implementing-safe",
+  "passing_score": 80,
+  "passing_score_scale": "80%",
+  "total_questions": 60,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice, single-select"
   ],
   "exam_format": "Linear (online, included with training)",
-  "duration_minutes": 90,
+  "duration_minutes": 120,
   "exam_price_usd": 2995.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "First attempt included in the course registration fee if taken within 60 days of course completion",
   "voucher_url": null,
   "exam_registration_url": "https://scaledagile.com/training/certifications/",
   "testing_centers": [
@@ -27,7 +27,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name must match registration.",
-  "exam_rules": "Closed-book. Online proctored. Exam is included with SAFe training course attendance. Must complete exam within 30 days of training.",
+  "exam_rules": "Review and acceptance of the Candidate Agreement are required to start the exam",
   "certification_validity_years": 1,
   "renewal_required": true,
   "renewal_options": "SAFe certifications expire annually. Renew by attending training, taking a renewal exam ($50 USD), or earning required Community of Practice credits.",
@@ -39,47 +39,321 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "training",
-      "description": "Attend a SAFe SPC course (4-day); SA certification required",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "Review and acceptance of the Candidate Agreement are required to start the exam",
+      "is_required": true,
+      "source_url": "https://support.scaledagile.com/en/articles/9791376-exam-study-guide-spc-6-0-safe-practice-consultant-implementing-safe"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": null,
+    "waiting_period_days": 10,
     "max_attempts_per_year": null,
     "max_attempts_total": 2,
-    "notes": "First retake included free. Subsequent retakes $50 USD each. Must complete within 30 days of training."
+    "notes": "First retake - May be taken immediately after the first failed attempt. Second retake - May be taken 10 days after the first retake. Third retake - May be taken 30 days after the second retake. All subsequent retakes require a 30-day wait."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Lean-Agile Transformation",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Thriving in the Digital Age and Business Agility",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Thriving in the Digital Age",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "SAFe® as an Operating System for Business Agility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Core competencies of Business Agility",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Coaching and Consulting",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Becoming a Lean-Agile Leader",
+      "weight_min": 12.0,
+      "weight_max": 14.0,
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Lean-Agile Mindset",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "SAFe® Core Values",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "SAFe® Principles",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "SAFe Implementation Roadmap",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Establishing Team and Technical Agility",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cross-functional Agile Teams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Built-in Quality",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Organize Agile Release Trains around the Flow of Value",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "ART Launch and Facilitation",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Building Solutions with Agile Product Delivery",
+      "weight_min": 15.0,
+      "weight_max": 17.0,
+      "weight_percent": 16.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Customer-Centricity and Design Thinking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prioritize the ART Backlog",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "PI Planning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop on Cadence; Release on Demand",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "A Continuous Delivery Pipeline with DevOps",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Business Agility Transformation",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Exploring Lean Portfolio Management",
+      "weight_min": 9.0,
+      "weight_max": 11.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "SAFe® Portfolio",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Connect the Portfolio to Enterprise Strategy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintain the Portfolio Vision",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Portfolio Vision through Epics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lean Budgets and Guardrails",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Establishing Portfolio Flow",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Leading the Change",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Leading by Example",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leading the Change",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "SAFe® Implementation Roadmap",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Reaching the SAFe® Tipping Point",
+      "weight_min": 2.0,
+      "weight_max": 4.0,
+      "weight_percent": 3.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Establish the Vision for Change",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Build a Powerful Guiding Coalition",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Designing the Implementation",
+      "weight_min": 7.0,
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify Value Streams and ARTs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Implementation Plan",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Launching an Agile Release Train",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Preparing for ART Launch",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Train Teams and Launch the ART",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Coaching ART Execution",
+      "weight_min": 5.0,
+      "weight_max": 7.0,
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Coaching the Train and the Teams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Continuously improving ART performance with Inspect and Adapt",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Enhancing the Portfolio",
+      "weight_min": 9.0,
+      "weight_max": 11.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Launching more ARTs and Value Streams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Enterprise Solution Delivery",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Agile Portfolio Operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lean governance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LPM implementation",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Accelerating to Business Agility",
+      "weight_min": 10.0,
+      "weight_max": 12.0,
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Establishing Organizational Agility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Measure and grow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coaching flow",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://scaledagile.com/certification/safe-practice-consultant/",

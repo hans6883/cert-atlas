@@ -3,22 +3,21 @@
   "exam_name": "Certified ScrumMaster (CSM)",
   "exam_code": null,
   "certifying_body": "Scrum Alliance",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster",
+  "certification_name": "Certified ScrumMaster® (CSM®) certification",
+  "version": "Learning Objectives Last Updated: January 2022",
+  "source_url": "https://www.scrumalliance.org/media/certifications/los/csm_learning_objectives_2022.pdf",
   "passing_score": 74,
-  "passing_score_scale": null,
+  "passing_score_scale": "74%",
   "total_questions": 50,
   "question_types": [
-    "Multiple Choice (for CSM)",
-    "Course Completion (for CSPO, CSD, CAL)"
+    "multiple-choice"
   ],
-  "exam_format": "Varies: online assessment (CSM) or training completion (CSPO, CSD, CAL)",
+  "exam_format": "The test is given online and is not proctored or held at an in-person location.",
   "duration_minutes": 60,
   "exam_price_usd": 0.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": "https://www.scrumalliance.org/get-certified",
+  "exam_registration_url": "https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster",
   "testing_centers": [
     {
       "provider": "Online (Scrum Alliance)",
@@ -28,54 +27,112 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "Scrum Alliance account required. Training attendance verified.",
-  "exam_rules": "Most certifications awarded upon completing certified training. CSM includes an 50-question online exam (74% pass). CSP-SM/CSP-PO require active lower-level certifications and experience.",
+  "exam_rules": "You'll have one hour to complete the test, in which you will need to answer 37 out of 50 questions correctly in order to pass.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "All certifications expire every 2 years. Renew by earning 20 SEUs (Scrum Education Units) and paying renewal fee ($100).",
+  "renewal_options": "SEUs are required for certification renewal every two years.",
   "continuing_education_units": null,
   "available_languages": [
     "English",
-    "Multiple languages depending on trainer"
+    "Spanish (Castilian)",
+    "Portuguese",
+    "French",
+    "Italian",
+    "Latin American Spanish",
+    "German",
+    "Japanese",
+    "Simplified Chinese",
+    "Danish",
+    "Czech",
+    "Polish",
+    "Russian"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "You should take the scrum master certification course if any of the following apply:",
+  "recommended_experience": "Familiarity with agile is helpful, and your instructor will provide introductory material for you to review before class.",
   "prerequisites": [
     {
-      "prerequisite_type": "training",
-      "description": "Attend a 2-day Certified ScrumMaster course from a Certified Scrum Trainer (CST)",
-      "is_required": true
+      "prerequisite_type": "education",
+      "description": "To access the CSM® test, you must first take a Certified ScrumMaster® (CSM) course with one of our Certified Scrum Trainers® (CSTs®).",
+      "is_required": true,
+      "source_url": "https://support.scrumalliance.org/hc/en-us/articles/360002112772-How-to-take-the-Certified-ScrumMaster-CSM-test"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 60,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "60-day waiting period for CSM exam retake. Retake fee $25. Unlimited retakes."
+    "notes": "Candidates are also given two free attempts to pass the CSM test. If you fail the test twice or complete it after the 90-day deadline, you'll be prompted to pay a 25 USD test attempt fee until you pass."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Scrum Framework",
-      "weight_percent": 35.0,
-      "objectives": []
+      "id": "",
+      "name": "Scrum",
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Scrum Team",
+          "sub_objectives": [
+            "describe the responsibilities and accountabilities of the scrum team.",
+            "describe the responsibilities and accountabilities of the scrum master.",
+            "describe the responsibilities and accountabilities of the developers.",
+            "describe the responsibilities and accountabilities of the product owner.",
+            "discuss at least two reasons why the product owner is a single person and neither a group nor a committee.",
+            "discuss how and why the product owner maintains authority over the product backlog while working collaboratively with developers and stakeholders."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Scrum Events and Activities",
+          "sub_objectives": [
+            "identify at least one example of how a scrum team could inspect and adapt to increase transparency at each of the scrum events.",
+            "perform a sprint planning.",
+            "perform a sprint review.",
+            "perform a sprint retrospective.",
+            "describe at least three possible effects of skipping the sprint retrospective.",
+            "explain how developers conduct a daily scrum.",
+            "discuss at least three ways the daily scrum differs from a status meeting and why the various constraints exist to support the developers.",
+            "explain under what conditions a sprint could be terminated prematurely.",
+            "explain at least three advantages of a strong definition of done.",
+            "outline at least one way to create a definition of done."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Scrum Master Role and Responsibilities",
-      "weight_percent": 30.0,
-      "objectives": []
+      "id": "",
+      "name": "Scrum Master Core Competencies",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Scrum Master Core Competencies",
+          "sub_objectives": [
+            "describe at least three situations in which the scrum master could serve the needs of the scrum team or organization through facilitation.",
+            "demonstrate at least three techniques for facilitating group decision making.",
+            "discuss how facilitating, teaching, mentoring, and coaching are different."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Team Dynamics",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Agile Principles",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Service to the Scrum Team, Product Owner, and Organization",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Service to the Scrum Team, Product Owner, and Organization",
+          "sub_objectives": [
+            "describe three scenarios where the scrum master acts as a leader for the scrum team.",
+            "explain the impact of accumulating technical debt.",
+            "list at least three development practices that could help their scrum team deliver a high-quality increment and reduce technical debt each sprint.",
+            "explain at least three ways the scrum master could support the product owner.",
+            "describe at least three organizational impediments that can affect scrum teams.",
+            "discuss at least two ways that the scrum master assists the scrum team with impediments.",
+            "apply at least one technique that could help resolve an impediment.",
+            "summarize at least one organizational design change caused by adopting scrum.",
+            "discuss why scrum does not have a project manager."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster",

@@ -3,9 +3,9 @@
   "exam_name": "Certified Scrum Developer (CSD)",
   "exam_code": "CSD",
   "certifying_body": "Scrum Alliance",
-  "certification_name": null,
+  "certification_name": "Certified Scrum Developer",
   "version": null,
-  "source_url": "https://www.scrumalliance.org/get-certified/developer-track/certified-scrum-developer",
+  "source_url": "https://www.scrumalliance.org/docs/default-source/certification/learning-objectives/csd_learning_objectives_2024.pdf?sfvrsn=a59e6845_3",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
@@ -13,12 +13,12 @@
     "Multiple Choice (for CSM)",
     "Course Completion (for CSPO, CSD, CAL)"
   ],
-  "exam_format": "Varies: online assessment (CSM) or training completion (CSPO, CSD, CAL)",
+  "exam_format": "an exam or an active classroom-based evaluation depending on the trainer's course design",
   "duration_minutes": null,
   "exam_price_usd": 0.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "The cost varies by course and provider. You can see and compare the cost of classes when you view the details in the course search listing.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.scrumalliance.org/get-certified",
+  "exam_registration_url": "https://www.scrumalliance.org/get-certified/developer-track/certified-scrum-developer",
   "testing_centers": [
     {
       "provider": "Online (Scrum Alliance)",
@@ -28,7 +28,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "Scrum Alliance account required. Training attendance verified.",
-  "exam_rules": "Most certifications awarded upon completing certified training. CSM includes an 50-question online exam (74% pass). CSP-SM/CSP-PO require active lower-level certifications and experience.",
+  "exam_rules": "Complete at least 14 hours of formal training by a Scrum Alliance-approved CSD Trainer",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "All certifications expire every 2 years. Renew by earning 20 SEUs (Scrum Education Units) and paying renewal fee ($100).",
@@ -37,13 +37,14 @@
     "English",
     "Multiple languages depending on trainer"
   ],
-  "target_audience": null,
+  "target_audience": "Most of the CSD courses are tailored to software developers and engineers who want to increase their agile engineering skill set and their expertise in scrum.",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "training",
-      "description": "Attend a CSD course; CSM or equivalent Scrum knowledge required",
-      "is_required": true
+      "prerequisite_type": "education",
+      "description": "Complete at least 14 hours of formal training by a Scrum Alliance-approved CSD Trainer",
+      "is_required": true,
+      "source_url": "https://www.scrumalliance.org/get-certified/developer-track/certified-scrum-developer"
     }
   ],
   "retake_policy": {
@@ -54,28 +55,160 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Agile Engineering Practices",
-      "weight_percent": 30.0,
-      "objectives": []
+      "id": "",
+      "name": "Lean, Agile, & Scrum",
+      "objectives": [
+        {
+          "id": "",
+          "title": "practice utilizing a sprint backlog.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "describe the responsibility of the scrum team for turning product backlog items (PBIs) in the sprint backlog into increments of value.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "practice the daily scrum.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "list at least three attributes of PBIs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "give at least three examples of how a scrum team will inspect and adapt PBIs during product backlog refinement.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "discuss at least five elements of a definition of done that ensure the increment provides information that enhances transparency and focus against which progress can be measured.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Test-Driven Development",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Collaboration & Team Dynamics",
+      "objectives": [
+        {
+          "id": "",
+          "title": "explain at least three differences between a working group and a team.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "discuss at least three attributes of effective teams.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "demonstrate “working together as one team.”",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "describe at least three benefits of developers interacting directly with customers and users.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "restate at least three ways a scrum team may collaborate with stakeholders, customers, and/or users during the sprint.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "co-create, collectively as a scrum team, a usable increment of value.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Continuous Integration and Delivery",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Architecture & Design",
+      "objectives": [
+        {
+          "id": "",
+          "title": "outline at least three benefits of technical excellence.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "explain at least one design practice on an agile team.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "list at least three principles of architecture in an agile environment.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Scrum for Developers",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Refactoring",
+      "objectives": [
+        {
+          "id": "",
+          "title": "define refactoring.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "describe at least three benefits of refactoring to an agile software development effort.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Test Driven Development (TDD)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "explain test-first as a design and development approach and list three benefits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "list at least three differences between “traditional” and “agile” testing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "explain the importance of refactoring in the TDD cycle.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "describe at least three qualities of a good agile testing approach.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Continuous Integration (CI)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "define continuous integration and list at least three benefits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "describe at least three examples of how a scrum team could benefit from using CI.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "describe at least one advantage of an automated build, test, measure pipeline.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.scrumalliance.org/docs/default-source/certification/learning-objectives/csd_learning_objectives_2024.pdf?sfvrsn=a59e6845_3",
