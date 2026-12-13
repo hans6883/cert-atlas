@@ -3,53 +3,254 @@
   "exam_name": "dbt Analytics Engineer Certification",
   "exam_code": null,
   "certifying_body": "dbt Labs",
-  "version": null,
-  "source_url": "https://www.getdbt.com/certifications/analytics-engineer-certification-exam",
-  "passing_score": "65%",
+  "certification_name": "dbt Analytics Engineering certification",
+  "version": "dbt core 1.11",
+  "source_url": "https://www.getdbt.com/dbt-assets/certifications/dbt-certificate-study-guide-version-1-12",
+  "passing_score": 65,
+  "passing_score_scale": "65% or higher",
   "total_questions": 65,
+  "question_types": [
+    "Multiple-choice",
+    "Fill-in-the-blank",
+    "Matching",
+    "Hotspot",
+    "Build list",
+    "Discrete Option Multiple Choice (DOMC)"
+  ],
+  "exam_format": "Online proctored",
   "duration_minutes": 120,
+  "exam_price_notes": "Discounts available for dbt Labs SI Partners.",
+  "exam_registration_url": "https://pages.talview.com/dbtlabs/certifications/",
+  "testing_centers": [
+    {
+      "provider": "Talview",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "Be at least 18 years of age and register under your full legal name (a valid government-issued photo ID is required)",
+  "exam_rules": "The exam is not open book. Test takers are not allowed to bring notes or resources into the exam room.",
+  "certification_validity_years": 2,
+  "renewal_required": true,
+  "renewal_options": "This exam renews existing credentials only. You must have previously earned the dbt Developer credential through the full Analytics Engineering certification exam.",
+  "available_languages": [
+    "English",
+    "French",
+    "Japanese",
+    "Portuguese",
+    "Spanish"
+  ],
+  "target_audience": "Analytics Engineers are in high demand, and certifications ensure that your value is recognized.",
+  "recommended_experience": "We recommend at least SQL proficiency and 6+ months of dbt experience before attempting the exam.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "We recommend at least SQL proficiency and 6+ months of dbt experience before attempting the exam.",
+      "is_required": false,
+      "source_url": "https://www.getdbt.com/dbt-assets/certifications/dbt-certificate-study-guide-version-1-12"
+    }
+  ],
+  "retake_policy": {
+    "notes": "If you do not pass the exam, you may schedule a retake. You will need to pay a registration fee for each retake."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Developing and optimizing dbt models",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identifying and verifying any raw object dependencies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understanding core dbt materializations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conceptualizing modularity and how to incorporate DRY principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Using commands such as build, run, test, docs, show, snapshot, and seed",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Creating a logical flow of models and building clean DAGs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Defining configurations in dbt_project.yml",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Using dbt Packages",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Creating Python Models",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Providing access to users to models with the \"grants\" config",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Creating snapshots in YA ML",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "S electing the optimal incremental strategy based on a dataset's \ncharacteristics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "V alidating model logic and schema definitions in dry-runs using the --\nempty flag",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Running models in sample mode using the --sample flag",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understanding advanced dbt materializations such as microbatch",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Managing dbt models governance",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adding contracts to models to ensure the shape of models",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Creating different versions of our models and deprecating the old ones",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Defining constraints in YAML to enforce data integrity at the platform \nlevel",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Debugging data modeling errors",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understanding logged error messages",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshooting using compiled code",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshooting .yml compilation errors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Developing and implementing a fix and testing it prior to merging",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Managing dbt behavior with flags",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Troubleshooting and optimizing dbt pipelines",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Troubleshooting and managing failure points in the DA G",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Using dbt clone",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Implementing dbt tests",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Using generic, singular, custom, custom generic, and unit tests on a wide \nvariety of models and sources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Testing assumptions for dbt models and sources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implementing various testing steps in the workflow",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
-      "name": "Implementing and Maintaining External Dependencies",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Implementing and maintaining external \ndependencies",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Implementing dbt exposures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implementing source freshness",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Leveraging the dbt state",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understanding state and state selection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Using dbt retry",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "aliases": [

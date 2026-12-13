@@ -10,13 +10,13 @@
   "passing_score_scale": null,
   "total_questions": 52,
   "question_types": [
-    "multiple_choice",
-    "constructed_response"
+    "multiple-choice",
+    "constructed-response"
   ],
-  "exam_format": "Multiple-choice and constructed-response (short essay); computer-based",
+  "exam_format": "Computer-based test (CBT) only",
   "duration_minutes": 150,
   "exam_price_usd": 99.0,
-  "exam_price_notes": "$99 per subtest.",
+  "exam_price_notes": "$99 per subtest",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -28,7 +28,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": null,
-  "exam_rules": "Review the list of materials that are prohibited at the test center. Read all testing policies and rules upon registration.",
+  "exam_rules": "When you register, you agree to abide by all testing policies and rules.",
   "certification_validity_years": 10,
   "renewal_required": null,
   "renewal_options": null,
@@ -40,9 +40,10 @@
   "recommended_experience": "None specified",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Required for California Single Subject Math or Math (Foundational-Level) credential",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "For the Single Subject Teaching Credential in Mathematics, you must pass Subtests I, II, and III",
+      "is_required": true,
+      "source_url": "https://www.ctcexams.nesinc.com/TestView.aspx?f=HTML_FRAG%2FCA_CSET211_TestPage.html"
     }
   ],
   "retake_policy": {
@@ -54,15 +55,81 @@
   "domains": [
     {
       "id": "1",
-      "name": "Geometry",
-      "weight_percent": null,
-      "objectives": []
+      "name": "GEOMETRY",
+      "objectives": [
+        {
+          "id": "",
+          "title": "0001 Plane Euclidean Geometry (SMR 3.1)",
+          "sub_objectives": [
+            "a. Apply the Parallel Postulate and its implications and justify its equivalents (e.g., the \n\nAlternate Interior Angle Theorem, the angle sum of every triangle is 180 degrees)",
+            "b. Demonstrate knowledge of complementary, supplementary, and vertical angles",
+            "c. Prove theorems, justify steps, and solve problems involving similarity and congruence",
+            "d. Apply and justify properties of triangles (e.g., the Exterior Angle Theorem, concurrence \n\ntheorems, trigonometric ratios, triangle inequality, Law of Sines, Law of Cosines, the \nPythagorean Theorem and its converse)",
+            "e. Apply and justify properties of polygons and circles from an advanced standpoint (e.g., \n\nderive the area formulas for regular polygons and circles from the area of a triangle)",
+            "f. Identify and justify the classical constructions (e.g., angle bisector, perpendicular bisector, \n\nreplicating shapes, regular polygons with 3, 4, 5, 6, and 8 sides)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "0002 Coordinate Geometry (SMR 3.2)",
+          "sub_objectives": [
+            "a. Use techniques in coordinate geometry to prove geometric theorems",
+            "b. Model and solve mathematical and real-world problems by applying geometric concepts to \n\ntwo-dimensional figures",
+            "c. Translate between the geometric description and the equation for a conic section",
+            "d. Translate between rectangular and polar coordinates and apply polar coordinates and \n\nvectors in the plane"
+          ]
+        },
+        {
+          "id": "",
+          "title": "0003 Three-Dimensional Geometry (SMR 3.3)",
+          "sub_objectives": [
+            "a. Demonstrate knowledge of the relationships between lines and planes in three dimensions \n\n(e.g., parallel, perpendicular, skew, coplanar lines)",
+            "b. Apply and justify properties of three-dimensional objects (e.g., the volume and surface area \n\nformulas for prisms, pyramids, cones, cylinders, spheres)",
+            "c. Model and solve mathematical and real-world problems by applying geometric concepts to \n\nthree-dimensional figures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "0004 Transformational Geometry (SMR 3.4)",
+          "sub_objectives": [
+            "a. Demonstrate knowledge of isometries in two- and three-dimensional space (e.g., rotation, \n\ntranslation, reflection), including their basic properties in relation to congruence",
+            "b. Demonstrate knowledge of dilations (e.g., similarity transformations or change in scale \n\nfactor), including their basic properties in relation to similarity, volume, and area"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "Probability and Statistics",
-      "weight_percent": null,
-      "objectives": []
+      "name": "PROBABILITY AND STATISTICS",
+      "objectives": [
+        {
+          "id": "",
+          "title": "0005 Probability (SMR 4.1)",
+          "sub_objectives": [
+            "a. Prove and apply basic principles of permutations and combinations",
+            "b. Illustrate finite probability using a variety of examples and models (e.g., the fundamental \n\ncounting principles, sample space)",
+            "c. Use and explain the concepts of conditional probability and independence",
+            "d. Compute and interpret the probability of an outcome, including the probabilities of \n\ncompound events in a uniform probability model",
+            "e. Use normal, binomial, and exponential distributions to solve and interpret probability \n\nproblems",
+            "f. Calculate expected values and use them to solve problems and evaluate outcomes of \n\ndecisions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "0006 Statistics (SMR 4.2)",
+          "sub_objectives": [
+            "a. Compute and interpret the mean and median of both discrete and continuous distributions",
+            "b. Compute and interpret quartiles, range, interquartile range, and standard deviation of both \n\ndiscrete and continuous distributions",
+            "c. Select and evaluate sampling methods appropriate to a task (e.g., random, systematic, \n\ncluster, convenience sampling) and display the results",
+            "d. Apply the method of least squares to linear regression",
+            "e. Apply the chi-square test",
+            "f. Interpret scatter plots for bivariate data to investigate patterns of association between two \n\nquantities (e.g., correlation), including the use of linear models",
+            "g. Interpret data on a single count or measurement variable presented in a variety of formats \n\n(e.g., dot plots, histograms, box plots)",
+            "h. Demonstrate knowledge of P-values and hypothesis testing",
+            "i. Demonstrate knowledge of confidence intervals"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.ctcexams.nesinc.com/content/docs/CSET_Prep/CS_212subtestdescription.pdf",
