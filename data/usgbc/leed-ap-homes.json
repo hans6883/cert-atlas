@@ -3,67 +3,536 @@
   "exam_name": "LEED AP Homes Accreditation",
   "exam_code": null,
   "certifying_body": "U.S. Green Building Council (USGBC)",
-  "version": null,
-  "source_url": "https://www.usgbc.org/sites/default/files/education/courses/Homes_Candidate_Handbook_2018_FINAL.pdf",
-  "passing_score": "170/200",
+  "certification_name": "LEED AP® Homes",
+  "version": "LEED AP® HOMES v4 exam specifications",
+  "source_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook",
+  "passing_score": 170,
   "total_questions": 100,
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "computer-based",
   "duration_minutes": 120,
+  "exam_price_notes": "See the LEED AP with Specialty exam page for exam pricing.",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "You are required to provide one form of valid government-issued identification that contains ALL the following four elements: Your first and last name, which must EXACTLY match the first and last name (in Roman characters) that you used to register for the exam A recent, recognizable photograph that looks like you Your signature Be unexpired and include an issue and expiration date",
+  "exam_rules": "You must remain in your seat during the exam except when authorized to leave by test center staff.",
+  "certification_validity_years": 2,
+  "renewal_required": true,
+  "renewal_options": "earning and reporting continuing education (CE) hours within their 2-year cycle or reporting period",
+  "target_audience": "A LEED AP with Specialty credential holder is an individual who possesses the knowledge and skills necessary to support the LEED certification process.",
+  "recommended_experience": "For the LEED AP with Specialty exam, prior LEED project experience is strongly recommended.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "Hold an active LEED® Green Associate™ credential upon exam registration* or, hold an active LEED AP® with Specialty credential.",
+      "is_required": true,
+      "source_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be 18 years of age or older.",
+      "is_required": true,
+      "source_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 90,
+    "max_attempts_per_year": 3,
+    "notes": "If you fail your first attempt at taking the exam, you may register and pay again in the same way as the initial registration."
+  },
   "domains": [
     {
       "id": "1",
       "name": "LEED Process",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "LEED verification process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Roles and responsibilities of verification team (e.g., green rater; energy rater; quality assurance designee)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Certification submittal requirements (e.g., to GBCI)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project eligibility (e.g., which rating system to use—Homes, Midrise or New Construction)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "In-field verification requirements (e.g., performance test; visual inspection)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Resources for LEED Interpretations and Regional Priority Credits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LEED system synergies (e.g., energy and EQ; waste management)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project boundary; LEED boundary; property boundary",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prerequisites and/or minimum program requirements for LEED certification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LEED Online",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrative process (e.g., communication between project team and verification team throughout design and construction; communication of LEED goals and requirements to multidisciplinary team members including trade contractors)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.6,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Location and Transportation",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Floodplain avoidance (e.g., general requirements for new construction and renovation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LEED ND as a pathway in the Location and Transportation category",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Site selection definitions:",
+          "sub_objectives": [
+            "Sensitive land",
+            "Infill development",
+            "Open space",
+            "Street network"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bicycle network and storage (e.g., general requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compact development (e.g., metrics associated with compact development)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Community resources (e.g., distance and measurement):",
+          "sub_objectives": [
+            "Define qualifying community resources"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Access to transit (e.g., distance to and frequency of trips)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.6,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Sustainable Sites",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Construction activity pollution prevention (e.g., erosion control; storm water management; air pollution prevention)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Invasive plants (e.g., intent and prerequisite status)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Heat island reduction (e.g., shading use; nonabsorptive materials)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rainwater management (e.g., examples of low impact development techniques)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nontoxic pest control (e.g., how to achieve credit)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.6,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Water Efficiency",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Types and quality of water (e.g., potable; graywater; blackwater; stormwater)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Indoor and total water use:",
+          "sub_objectives": [
+            "Testing for water leaks (e.g., total and indoor water use)",
+            "Define shower compartment",
+            "Water sense label interior fixtures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Outdoor water use (e.g., general requirements: decrease turf grass and increase native plants)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Irrigation demand (e.g., evapotranspiration; landscape coefficient; rainwater harvesting and storage; graywater reuse; municipal recycled water systems)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Energy and Atmosphere",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Energy performance policies (e.g., ENERGY STAR thermal bypass checklist; HERS Index; building orientation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Building components (e.g., required systems; building envelope; HVAC; service water heating; power; lighting; lighting power density; receptacle load; insulation; windows, SIP and ICF construction techniques)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "On-site renewable energy (e.g., wind; solar; passive solar; geothermal; biomass; low impact hydro; biogas)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Third-party relationships/requirements (e.g., prescriptive and performance paths for energy efficiency; LEED for Homes Green Rater; HERS Rater; energy testing and on-site verification requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Third-party alternate rating systems (e.g., HERS or alternative compliance path)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy performance measurement (e.g., ENERGY STAR Thermal Bypass Inspection Checklist; ACCA Manual J; ACCA Manual D)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy tradeoffs (e.g., integration and identification of tradeoffs in energy savings between mechanical, electrical, and building components; lighting design that considers energy use reduction and lighting power density relationship with daylighting)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy usage (e.g., building schedules; occupancy and off-hours; indoor/outdoor air usage rates and impact on energy performance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Minimum energy performance (e.g., general requirements to meet ENERGY STAR for Homes; what projects need to be commissioned; processes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy metering (e.g., metering requirements for single and multifamily projects)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Education of homeowner, tenant or building manager (e.g., content and distribution requirements for operations and maintenance manual; walk through requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Annual energy use (e.g., which option includes the home size adjuster; definition of LEED energy budget; minimum energy requirements for midrise; conditioned floor area of ENERGY STAR v3 reference home by number of bedrooms)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Efficient hot water distribution system (e.g., multifamily central circulation system; performance testing; insulation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Advance utility tracking (e.g., options for tracking and reporting energy and water use)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Active solar-ready design (e.g., photovoltaic-ready design; solar direct hot water-ready design)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Home size adjuster as a prerequisite for EA prescriptive path",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Building orientation for passive solar (e.g., basic credit requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Air infiltration (e.g., who performs the test and what is the test)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Envelop insulation (e.g., R-value; 2012 International Energy Conservation Code)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Windows (e.g., view factor; SHGC; window area and stringency)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Space heating and cooling equipment (e.g., required duct leakage rate)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Heating and cooling distribution systems (e.g., ductwork in conditioned space; ductwork in unconditioned space; hydronic systems; who conducts the duct leakage test)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Efficient domestic hot water equipment (e.g., list of qualifying systems)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lighting (e.g., lighting power density; dark skies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "High-efficiency appliances (e.g., types that qualify for credit)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Renewable energy (e.g., certificate retention; maximum points allowed)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Materials and Resources",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Building reuse (e.g., gut rehabilitation; material reuse)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Material acquisition (e.g., certified wood; recycled content; detailed framing documents and cut list/lumber order)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Certified tropical wood (e.g., definition)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Durability management (e.g., requirements of ENERGY STAR for Homes v3 check list; indoor moisture control measures)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Durability management verification (e.g., requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Environmentally preferable products (e.g., recycled materials pre-consumer; post- consumer; collection requirements; commingled and locally—regionally—harvested and manufactured materials)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Construction waste management (e.g., accounted by weight or volume; reduction strategies; baseline for LEED reference home)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Material-efficient framing (e.g., applicable strategies; thresholds)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "Indoor Environmental Quality",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 13,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Minimum ventilation requirement (e.g., indoor air quality; natural ventilation; mixed mode ventilation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Combustion venting general requirements (e.g., no unvented combustion appliances; CO monitors; fireplace measures)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Garage pollutant protection (e.g., seal, weather-strip and install carbon monoxide detectors; EPA Indoor AirPLUS Label)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Radon-resistant construction (e.g., EPA radon zone 1; radon resistant construction techniques; requirements for renovation of existing building)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Air-filtering (e.g., where filters are required)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Environmental tobacco smoke (e.g., no smoking option; multifamily - no smoking requirements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compartmentalization (e.g., intent; strategies; verification of)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Enhanced ventilation (e.g., strategies that qualify for enhanced ventilation controls; systems that qualify for enhanced whole-house ventilation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Contaminant control (e.g., strategies including walk off mats; shoe removal and storage; preoccupancy flush or EPA Indoor AirPLUS label and air testing - max contaminant concentrations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Balancing of heating and cooling distribution systems (e.g., basic requirements of Case 1 - Forced-Air Systems; Options 1-3; Case 2 - Radiative Systems, Options 1 and 2",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Combustion venting (e.g., EPA certified equipment or no fireplaces or woodstoves)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Enhanced garage pollutant protection (e.g., credit awarded for either exhaust fan or no garage/detached garage)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Low-emitting Materials (e.g., adhesives and sealants; paints; coatings; carpet; composite wood and agrifiber products; VOC’s; urea-formaldehyde, California standard 1350)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "8",
       "name": "Innovation",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Preliminary rating (e.g., who needs to be at the preliminary rating, prerequisite status in rating system and goals of preliminary rating)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Innovation (e.g., Innovation, Pilot, and Exemplary Performance strategies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LEED AP (e.g., specialty appropriate for the project)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "9",
       "name": "Regional Priority",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Regional Priority Credits - What are they and how to find them.",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.5,
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://www.usgbc.org/resources/leed-ap-specialty-candidate-handbook",
   "aliases": [
     "LEED AP Homes Accreditation"
   ],
@@ -271,6 +740,5 @@
     "examination": true,
     "verified_at": "2026-09-19T23:23:14Z",
     "evidence_url": "https://www.usgbc.org/credentials/leed-ap"
-  },
-  "official_objectives_url": "https://www.usgbc.org/resources/leed-ap-specialty-candidate-handbook"
+  }
 }

@@ -3,55 +3,386 @@
   "exam_name": "LEED AP O+M",
   "exam_code": null,
   "certifying_body": "USGBC",
-  "version": null,
+  "certification_name": "LEED AP® O+M",
+  "version": "LEED AP® O+M v5 exam specifications",
   "source_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook",
-  "passing_score": "170/200",
+  "passing_score": 170,
+  "passing_score_scale": "a score of at least 170 or higher",
   "total_questions": 100,
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "computer-based",
   "duration_minutes": 120,
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "You are required to provide one form of valid government-issued identification that contains\nALL\nthe following four elements:",
+  "exam_rules": "You must remain in your seat during the exam except when authorized to leave by test center staff.",
+  "certification_validity_years": 2,
+  "renewal_required": true,
+  "renewal_options": "by earning and reporting continuing education (CE) hours within their\n2-year cycle or reporting period",
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "an individual who possesses the knowledge and skills necessary to support the LEED certification process",
+  "recommended_experience": "prior LEED project experience is strongly recommended",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "prior LEED project experience is strongly recommended",
+      "is_required": false,
+      "source_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Hold an active LEED® Green Associate™ credential upon exam registration* or, hold an active LEED AP® with Specialty credential.",
+      "is_required": true,
+      "source_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be 18 years of age or older.",
+      "is_required": true,
+      "source_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 90,
+    "max_attempts_per_year": 3,
+    "notes": "After three unsuccessful exam attempts within 12 months, candidates must wait\n90 calendar days\nbefore submitting a new exam registration and payment to GBCI."
+  },
   "domains": [
     {
       "id": "1",
       "name": "LEED Process",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The role of LEED addenda and interpretations in certification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LEED credit categories and impact areas (e.g., decarbonization, quality of life, ecological conservation and restoration, sustainable sites, water efficiency)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Minimum Program Requirements (MPRs) for LEED certification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prerequisites for LEED certification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Exclusions to the O+M protocol (e.g., gross floor area, management, occupancy)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LEED Platinum requirements (e.g., Decarbonization and Efficiency Plans, Enhanced Energy Efficiency)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Certification process and key timelines (e.g., registration, data collection, submission, review, reporting period, ongoing reporting, certification period, recertification)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project Priorities",
+          "sub_objectives": [
+            "Regional priority",
+            "Project-type priorities",
+            "Exemplary performance (i.e., which credits have exemplary performance paths, and what are the thresholds of exemplary performance)",
+            "Pilot credits",
+            "Innovative strategies (e.g., criteria for new innovative measures)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "LEED AP",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.8,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Integrative Process Planning and Assessments",
+      "question_count": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Integrative process - early analysis and planning (e.g., support high-performance, cross-functional project outcomes, business plan, data collection)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Current Facilities Requirements and O+M plan (e.g., key document elements, operational alignment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operations Assessment and Policy (e.g., O+M policy components, site operations, materials purchasing, construction and renovations, occupant comfort, green cleaning, equipment set points)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operational Planning for Resilience (e.g., resilience planning, staff training and roles, continuity of operations, critical systems management, emergency response plan)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Climate Resilience Assessment (e.g., climate hazards, assessment components, emissions scenarios, acute and chronic stressors, O+M strategies, climate risk assessment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Human Impact Assessment (e.g., working conditions, health, equity, and community impacts, assessment components, vulnerable populations, demographic data, occupant experience)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Worker Safety and Training (e.g., safety program elements, training requirements, workforce equity)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Location and Transportation",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sustainable Transportation Performance (e.g., low carbon transportation modes, sustainable transportation rate, transportation survey, walkability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transportation Demand Management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Unbundled parking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Shared mobility options (e.g., bikeshare, car share, scooter share, other shared innovative mobility options)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bicycle infrastructure (e.g., short-/long-term bicycle parking, bicycle network facilities)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electric Vehicles (e.g., equipment, spaces, universal design)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.4,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Sustainable Sites",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Heat Island Reduction (e.g., heat island effect, vegetated roof, solar reflectance, roof and non-roof strategies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Light Pollution Reduction (e.g., limit uplight, interior and exterior lighting control, fixture shielding)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bird Collision Reduction (e.g., building façade strategies, threat factor)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Water Efficiency",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Water Metering and Reporting (e.g., reporting period, ongoing reporting, water sources)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Water Efficiency Performance (e.g., baseline water consumption, water use intensity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Advanced Water Metering (e.g., water subsystems, meter requirements)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.2,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Energy and Atmosphere",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Carbon Projection From Energy Use (e.g., Building Performance Standard (BPS), operational carbon projection, develop end-use breakdown)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy Monitoring and Reporting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Minimum and Optimized Energy Performance (e.g., EnergyStar, energy use intensity, historical baseline, minimum occupancy, benchmarking)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Peak Load Reduction Performance and Management (e.g., demand side management, electric and thermal demand reduction strategies, and building envelope performance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Commissioning (e.g., monitoring-based commissioning, retro-commissioning)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Decarbonization and Efficiency Plans (e.g., strategic decarbonization plan)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fundamental and Enhanced Refrigerant Management Performance (e.g., refrigerant policy, refrigerant inventory, ongoing tracking, rental spaces, refrigerant leakage emissions, ratio)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Greenhouse Gas (GHG) Emissions Reduction Performance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "GHG emissions from onsite combustion (e.g., Energy Star NextGen Target, historical baseline)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Renewable energy (e.g., indirect emissions, renewable energy classification, renewable energy criteria)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "GHG emissions from building energy use (e.g., GHG target)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 24.7,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Materials and Resources",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Waste Reduction Performance (e.g., waste diversion data, composting, seasonal collections and intermittent waste streams, waste prevention and reuse, construction material waste, hazardous materials, shared collections, diversion methods)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Waste Reduction Strategies (e.g., organics recycling, waste collection management and education, zero-waste audit)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.2,
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "Indoor Environmental Quality",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ventilation and filtration (e.g., natural vs. mechanical, minimum outdoor air requirements, verification process, increased ventilation, regional and local climate conditions, residential buildings, evaluate economizer operations, ventilation exhaust and filtration, air filtration)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Indoor Air Quality Performance (e.g., continuous indoor air monitoring, targeted one-time air testing, targeted one-time individual VOC testing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Resilient Spaces (e.g., management mode for respiratory diseases, management mode for episodic outdoor ambient conditions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Green Cleaning (e.g., sustainable products and materials, certified cleaning services)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrated Pest Management (e.g., integrated pest management program; certified integrated pest management services)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "No Smoking (e.g., compartmentalization of residential unit, signage, indoor and outdoor smoking, no smoking policy)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facility Stewardship Performance (e.g., facility maintenance audit, cleaning appearance audit, cleaning surface testing audit)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Occupant Experience Performance (e.g., occupant experience survey, response rate, mean satisfaction level)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 20.0,
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook",
   "aliases": [
     "LEED AP O+M"
   ],
@@ -242,6 +573,5 @@
     "examination": true,
     "verified_at": "2026-09-20T00:34:49Z",
     "evidence_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
-  },
-  "official_objectives_url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
+  }
 }

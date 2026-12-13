@@ -7,10 +7,12 @@
   "version": null,
   "source_url": "https://www.juniper.net/us/en/training/certification/tracks/security/jncia-sec.html",
   "passing_score": 70,
-  "passing_score_scale": "percentage",
+  "passing_score_scale": "Pass/fail",
   "total_questions": 65,
-  "question_types": [],
-  "exam_format": "Multiple Choice",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "65 multiple-choice questions",
   "duration_minutes": 90,
   "exam_price_usd": 200.0,
   "exam_price_notes": null,
@@ -28,10 +30,12 @@
   "exam_rules": "Closed-book exam. No notes, study materials, electronic devices, or reference materials permitted. Personal items must be stored before entering the testing area. No food or drink except water. Restroom breaks allowed but timer continues. JNCIE lab exams are hands-on practical exams in a live Juniper network environment.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Associate and Specialist certifications do not expire. Professional certifications do not expire. JNCIE (Expert) certifications are valid for 2 years and require retaking the lab exam for renewal.",
+  "renewal_options": "Juniper certifications are valid for three years. For more information, see Recertification.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "networking professionals with beginner-intermediate knowledge of the HPE Juniper Networking Junos OS for SRX Series devices",
   "recommended_experience": null,
   "prerequisites": [],
   "retake_policy": {
@@ -44,38 +48,98 @@
     {
       "id": "1",
       "name": "SRX Series Service Gateways",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify concepts or general features of SRX Series devices:",
+          "sub_objectives": [
+            "General Junos architecture",
+            "Interfaces",
+            "Hardware",
+            "Initial configuration",
+            "Traffic flow/security processing",
+            "J-Web",
+            "Juniper vSRX Virtual Firewall"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Junos OS Security Objects",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the concepts or general functionalities of security zone, screen, address, or application objects.",
+          "sub_objectives": [
+            "Zones",
+            "Screens",
+            "Addresses",
+            "Applications and Application Layer Gateways\n(ALGs)"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Security Policies",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, benefits, or operation of security policies:",
+          "sub_objectives": [
+            "Zone-based policies",
+            "Global policies",
+            "Unified security policies"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Network Address Translation",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, benefits, or operation of Network Address Translation (NAT):",
+          "sub_objectives": [
+            "Source NAT",
+            "Destination NAT",
+            "Static NAT"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Content Security",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the concepts, benefits, or operation of content security (formerly Unified Threat Management).",
+          "sub_objectives": [
+            "Content filtering",
+            "Web filtering",
+            "Antivirus",
+            "Antispam"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Monitoring and Troubleshooting",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe methods for monitoring, logging, or troubleshooting for Juniper security solutions:",
+          "sub_objectives": [
+            "Troubleshooting security policies",
+            "Validating behaviors",
+            "Monitoring the packet flow process"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.juniper.net/content/dam/www/assets/flyers/us/en/security-associate-jncia-sec.pdf",

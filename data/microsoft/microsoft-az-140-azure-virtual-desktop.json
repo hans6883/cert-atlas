@@ -3,93 +3,67 @@
   "exam_name": "Configuring and Operating Microsoft Azure Virtual Desktop",
   "exam_code": "AZ-140",
   "certifying_body": "Microsoft",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Microsoft Certified: Azure Virtual Desktop Specialty",
+  "version": "Skills measured as of July 20, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140",
   "passing_score": 700,
-  "passing_score_scale": "1-1000",
-  "total_questions": 40,
-  "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Drag and Drop",
-    "Case Study",
-    "Build List",
-    "Hot Area",
-    "Repeated Answer Choices"
-  ],
-  "exam_format": "Linear",
   "duration_minutes": 100,
-  "exam_price_usd": 165.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": "https://home.pearsonvue.com/microsoft",
+  "exam_price_notes": "Price based on the country or region in which the exam is proctored.",
+  "exam_registration_url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/microsoft",
-      "notes": "In-person and online proctored (OnVUE)"
-    },
-    {
-      "provider": "Certiport",
-      "scheduling_url": "https://certiport.pearsonvue.com/",
-      "notes": "Available at Certiport Authorized Testing Centers (primarily academic)"
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": true,
-  "id_requirements": "One valid, government-issued photo ID. Name on ID must match registration. For online: webcam required, room must be clear of people and materials.",
-  "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
-  "certification_validity_years": null,
+  "id_requirements": "We strongly recommend that you register for an exam with a personal MSA account. If you register with an organizational (work/school) AAD account, your exam records will be lost if you leave your organization and they will be unrecoverable.",
+  "exam_rules": "This exam will be proctored. You may have interactive components to complete as part of this exam.",
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
-  "continuing_education_units": null,
+  "renewal_options": "renew your certification at no cost by passing an online assessment on Microsoft Learn",
   "available_languages": [
     "English",
-    "Simplified Chinese",
-    "Traditional Chinese",
-    "French",
     "German",
-    "Japanese",
-    "Korean",
-    "Portuguese",
-    "Russian",
     "Spanish",
-    "Arabic",
-    "Indonesian"
+    "French",
+    "Japanese",
+    "Portuguese (Brazil)",
+    "Chinese (Simplified)"
   ],
-  "target_audience": "Server or desktop administrator with subject matter expertise in designing, implementing, managing, and maintaining Microsoft Azure Virtual Desktop experiences and remote apps for any device.",
-  "recommended_experience": "Experience with Azure technologies, including compute, networking, identity, storage, and resiliency. Ability to manage end-user desktop environments, including delivering applications and configuring user settings. Use of the Azure portal, templates, scripting, and command-line tools to manage an Azure Virtual Desktop deployment.",
+  "target_audience": "As a candidate for this exam, you should be a server or desktop administrator with subject matter expertise in designing, implementing, managing, and maintaining Azure Virtual Desktop experiences and remote apps for any device.",
+  "recommended_experience": "You should have experience with Azure technologies, including: Compute Networking Identity Storage Resiliency",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
-      "description": "Experience with Azure technologies, including compute, networking, identity, storage, and resiliency. Ability to manage end-user desktop environments, including delivering applications and configuring user settings. Use of the Azure portal, templates, scripting, and command-line tools to manage an Azure Virtual Desktop deployment.",
-      "is_required": true
+      "description": "You should be able to manage end-user desktop environments, including delivering applications and configuring user settings.",
+      "is_required": false,
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 0,
-    "max_attempts_per_year": 5,
-    "max_attempts_total": null,
-    "notes": "No waiting period for first retake if score >= 500 on failed attempt. If score < 500: 14-day waiting period before retake. Maximum 5 attempts per exam per year (365 days). Free retake voucher sometimes included in official instructor-led training."
+    "notes": "For subsequent retakes, the amount of time varies."
   },
   "domains": [
     {
-      "id": "1.0",
+      "id": "1",
       "name": "Plan and implement an Azure Virtual Desktop infrastructure",
-      "weight_percent": 40.0,
+      "weight_min": 40.0,
+      "weight_max": 45.0,
+      "weight_percent": 42.5,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Plan and implement networking for Azure Virtual Desktop",
+          "id": "",
+          "title": "Plan, implement, and manage networking for Azure Virtual Desktop",
           "sub_objectives": [
             "Assess network capacity and speed requirements for Azure Virtual Desktop",
             "Design network configuration for session hosts to meet requirements for Azure Virtual Desktop",
             "Plan and implement Remote Desktop Protocol (RDP) Shortpath, RDP Multipath, and quality of service (QoS) policies",
-            "Plan and implement an Azure Private Link solution for Azure Virtual Desktop"
+            "Plan and implement an Azure Private Link solution for Azure Virtual Desktop",
+            "Monitor and troubleshoot network connectivity"
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Plan and implement storage for Azure Virtual Desktop user data",
           "sub_objectives": [
             "Plan storage for Azure Virtual Desktop user data",
@@ -100,7 +74,7 @@
           ]
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Plan host pools and session hosts",
           "sub_objectives": [
             "Recommend resource groups, subscriptions, and management groups for Azure Virtual Desktop resources",
@@ -112,14 +86,19 @@
           ]
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Implement host pools and session hosts",
           "sub_objectives": [
             "Create host pools and session hosts by using the Azure portal",
             "Automate creation of Azure Virtual Desktop hosts and host pools by using PowerShell, Azure CLI, Azure Resource Manager templates (ARM templates), and Bicep files",
             "Configure host pool and session host settings",
-            "Configure licensing for session hosts, including user eligibility for Windows client access and RDS Client Access License (CAL) requirements for Windows Server",
-            "Create and manage session host images",
+            "Configure licensing for session hosts, including user eligibility for Windows client access and RDS Client Access License (CAL) requirements for Windows Server"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Create and manage session host images",
+          "sub_objectives": [
             "Create an image manually",
             "Create an image by using Azure VM Image Builder",
             "Modify an image",
@@ -132,45 +111,27 @@
       ]
     },
     {
-      "id": "2.0",
+      "id": "2",
       "name": "Plan and implement identity and security",
-      "weight_percent": 15.0,
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Plan and implement identity integration",
           "sub_objectives": [
             "Select an identity scenario for Azure Virtual Desktop, including Active Directory Domain Services (AD DS), Microsoft Entra ID, and Microsoft Entra Domain Services",
-            "Specify requirements to configure the Azure Virtual Desktop session host for an identity scenario"
+            "Specify requirements to configure the Azure Virtual Desktop session host for an identity scenario",
+            "Plan and implement Azure role-based access control (Azure RBAC) for Azure Virtual Desktop",
+            "Plan and implement Microsoft Entra Conditional Access policies for connections to Azure Virtual Desktop",
+            "Plan and implement authentication options in Azure Virtual Desktop, including passwordless, smart card, and multifactor authentication",
+            "Manage roles, groups, and rights assignments on Azure Virtual Desktop session hosts",
+            "Configure Microsoft Entra single sign-on"
           ]
         },
         {
-          "id": "2.2",
-          "title": "Plan and implement Azure role-based access control (Azure RBAC) for Azure Virtual Desktop",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.3",
-          "title": "Plan and implement Microsoft Entra Conditional Access policies for connections to Azure Virtual Desktop",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.4",
-          "title": "Plan and implement authentication options in Azure Virtual Desktop, including passwordless, smart card, and multifactor authentication",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.5",
-          "title": "Manage roles, groups, and rights assignments on Azure Virtual Desktop session hosts",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.6",
-          "title": "Configure single sign-on",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.7",
+          "id": "",
           "title": "Plan and implement security",
           "sub_objectives": [
             "Plan, implement, and manage security for Azure Virtual Desktop session hosts by using Microsoft Defender for Cloud",
@@ -178,30 +139,32 @@
             "Configure session host protection by using Microsoft Defender for Endpoint, including onboarding and scanning options",
             "Implement and manage network security for connections to Azure Virtual Desktop, including user defined routes (UDRs), network security groups (NSGs), and Azure Firewall",
             "Configure Azure Bastion or just-in-time (JIT) VM access for administrative access to session hosts",
-            "Plan for and implement Windows threat protection features on Azure Virtual Desktop session hosts, including Windows Defender Application Control and Controlled Folder Access",
+            "Plan and implement Windows threat protection features on Azure Virtual Desktop session hosts, including App Control for Business and Controlled Folder Access",
             "Plan for and implement Azure confidential VMs and Trusted Launch security features for Azure Virtual Desktop session hosts"
           ]
         }
       ]
     },
     {
-      "id": "3.0",
+      "id": "3",
       "name": "Plan and implement user environments and apps",
-      "weight_percent": 20.0,
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Plan and implement FSLogix",
           "sub_objectives": [
             "Recommend FSLogix configuration",
             "Configure FSLogix Profile Containers",
-            "Configure FSLogix Office Profile Containers (ODFC)",
+            "Configure FSLogix ODFC containers",
             "Configure FSLogix Cloud Cache",
             "Implement FSLogix application masking"
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Plan and implement user experience and client settings",
           "sub_objectives": [
             "Choose an Azure Virtual Desktop client",
@@ -213,70 +176,49 @@
             "Configure user settings through Microsoft Intune policies or Group Policy",
             "Configure Remote Desktop Protocol (RDP) properties on a host pool",
             "Configure session timeout properties",
-            "Implement the Start Virtual Machine on Connect feature"
+            "Implement the Start VM on Connect feature",
+            "Assign and unassign personal desktops to users"
           ]
         },
         {
-          "id": "3.3",
-          "title": "Assign and unassign personal desktops to users",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.4",
+          "id": "",
           "title": "Install and configure apps on a session host",
           "sub_objectives": [
             "Choose a method for deploying an app to Azure Virtual Desktop",
             "Create and configure an application group",
             "Assign users to application groups",
-            "Publish an application as a RemoteApp"
-          ]
-        },
-        {
-          "id": "3.5",
-          "title": "Implement and manage Microsoft 365 apps on Azure Virtual Desktop session hosts",
-          "sub_objectives": [
+            "Publish an application as a RemoteApp",
+            "Implement and manage Microsoft 365 Apps on Azure Virtual Desktop session hosts",
             "Implement and manage OneDrive, including multisession environments",
             "Implement and manage Microsoft Teams, including the Remote Desktop WebRTC Redirector Service",
-            "Implement and manage browsers for Azure Virtual Desktop sessions"
-          ]
-        },
-        {
-          "id": "3.6",
-          "title": "Configure dynamic application delivery by using app attach",
-          "sub_objectives": [
-            "Create an application package for app attach"
+            "Implement and manage browsers for Azure Virtual Desktop sessions",
+            "Configure dynamic application delivery by using App attach",
+            "Create an application package for App attach"
           ]
         }
       ]
     },
     {
-      "id": "4.0",
+      "id": "4",
       "name": "Monitor and maintain an Azure Virtual Desktop infrastructure",
-      "weight_percent": 10.0,
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Monitor and manage Azure Virtual Desktop services",
           "sub_objectives": [
             "Configure log collection and analysis for Azure Virtual Desktop session hosts",
             "Monitor Azure Virtual Desktop by using Azure Monitor",
-            "Customize Azure Monitor workbooks for Azure Virtual Desktop Insights"
+            "Customize Azure Monitor workbooks for Azure Virtual Desktop Insights",
+            "Optimize session host capacity and performance",
+            "Implement autoscaling in host pools",
+            "Monitor and manage active sessions and application groups"
           ]
         },
         {
-          "id": "4.2",
-          "title": "Optimize session host capacity and performance",
-          "sub_objectives": [
-            "Implement autoscaling in host pools"
-          ]
-        },
-        {
-          "id": "4.3",
-          "title": "Monitor and manage active sessions and application groups",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.4",
+          "id": "",
           "title": "Plan and implement updates, backups, and disaster recovery",
           "sub_objectives": [
             "Recommend an update strategy for session hosts",
@@ -290,26 +232,6 @@
     }
   ],
   "official_objectives_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140",
-  "official_study_resources": [
-    {
-      "resource_type": "online_course",
-      "title": "Microsoft Learn (free self-paced training)",
-      "url": "https://learn.microsoft.com/en-us/training/",
-      "provider": "Microsoft",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free official learning paths mapped to each exam"
-    },
-    {
-      "resource_type": "practice_exam",
-      "title": "Microsoft Official Practice Assessment",
-      "url": "https://learn.microsoft.com/en-us/certifications/practice-assessments-for-microsoft-certifications",
-      "provider": "Microsoft",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free official practice questions on Microsoft Learn"
-    }
-  ],
   "aliases": [
     "az-140",
     "configuring and operating microsoft azure virtual desktop",

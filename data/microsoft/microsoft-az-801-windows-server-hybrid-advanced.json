@@ -3,8 +3,8 @@
   "exam_name": "Configuring Windows Server Hybrid Advanced Services",
   "exam_code": "AZ-801",
   "certifying_body": "Microsoft",
-  "certification_name": null,
-  "version": "as of October 6, 2025",
+  "certification_name": "Microsoft Certified: Windows Server Hybrid Administrator Associate",
+  "version": "Skills measured as of October 6, 2025",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-801",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -41,7 +41,7 @@
   "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -57,8 +57,8 @@
     "Arabic",
     "Indonesian"
   ],
-  "target_audience": "Administering Windows Server as a workload in both on-premises and hybrid environments",
-  "recommended_experience": "Several years of experience with Windows Server operating systems",
+  "target_audience": "you’re responsible for administering Windows Server as a workload in both on-premises and hybrid environments",
+  "recommended_experience": "you should have several years of experience with Windows Server operating systems",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 0,
@@ -70,10 +70,12 @@
     {
       "id": "1.0",
       "name": "Secure Windows Server on-premises and hybrid infrastructures",
+      "weight_min": 25.0,
+      "weight_max": 30.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Secure Windows Server operating system",
           "sub_objectives": [
             "Configure and manage Exploit Protection",
@@ -86,7 +88,7 @@
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Secure a hybrid Active Directory infrastructure",
           "sub_objectives": [
             "Configure password policies",
@@ -101,11 +103,14 @@
             "Manage AD delegation",
             "Implement and manage Microsoft Defender for Identity",
             "Audit usage of and disable NTLM",
-            "Identify and remediate Windows Server security issues by using Azure services"
+            "Identify and remediate Windows Server security issues by using Azure services",
+            "Implement ingestion of Windows Server data into Microsoft Sentinel",
+            "Manage security for Windows Server by using Microsoft Defender for Cloud",
+            "Manage security for Windows Server by using Microsoft Defender for Servers"
           ]
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Secure Windows Server networking",
           "sub_objectives": [
             "Manage Windows Defender Firewall",
@@ -115,7 +120,7 @@
           ]
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Secure Windows Server storage",
           "sub_objectives": [
             "Manage Windows BitLocker Drive Encryption",
@@ -131,10 +136,12 @@
     {
       "id": "2.0",
       "name": "Implement and manage Windows Server high availability",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Implement a Windows Server failover cluster",
           "sub_objectives": [
             "Implement a failover cluster on-premises, hybrid, or cloud-only",
@@ -151,7 +158,7 @@
           ]
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Manage failover clustering",
           "sub_objectives": [
             "Implement cluster-aware updating",
@@ -163,7 +170,7 @@
           ]
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Implement and manage Storage Spaces Direct",
           "sub_objectives": [
             "Upgrade an S2D node",
@@ -178,10 +185,12 @@
     {
       "id": "3.0",
       "name": "Implement disaster recovery",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Manage backup and recovery for Windows Server",
           "sub_objectives": [
             "Back up and restore files and folders to Azure Recovery Services Vault",
@@ -196,7 +205,7 @@
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Implement disaster recovery by using Azure Site Recovery",
           "sub_objectives": [
             "Configure Azure Site Recovery network mapping",
@@ -219,10 +228,12 @@
     {
       "id": "4.0",
       "name": "Migrate servers and workloads",
+      "weight_min": 20.0,
+      "weight_max": 25.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Migrate on-premises storage to on-premises servers or Azure",
           "sub_objectives": [
             "Transfer files, file shares, and security configurations by using Storage Migration Service (SMS)",
@@ -232,7 +243,7 @@
           ]
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Migrate on-premises servers by using Azure Migrate",
           "sub_objectives": [
             "Deploy and configure Azure Migrate appliance",
@@ -249,7 +260,7 @@
           ]
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Migrate IIS workloads to Azure",
           "sub_objectives": [
             "Assess IIS workloads by using Azure Migrate",
@@ -258,7 +269,7 @@
           ]
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Migrate an on-premises AD forest to Windows Server 2025",
           "sub_objectives": [
             "Choose an appropriate migration method",
@@ -275,10 +286,12 @@
     {
       "id": "5.0",
       "name": "Monitor and troubleshoot Windows Server environments",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Monitor Windows Server by using Windows Server tools and Azure services",
           "sub_objectives": [
             "Monitor Windows Server by using Performance Monitor",
@@ -292,7 +305,7 @@
           ]
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Troubleshoot Windows Server issues",
           "sub_objectives": [
             "Troubleshoot connectivity",
