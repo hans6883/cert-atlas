@@ -2,7 +2,7 @@
   "exam_id": "australia-citizenship",
   "exam_name": "Australian Citizenship Test",
   "exam_code": null,
-  "certifying_body": "Citizenship and Civics Tests",
+  "certifying_body": "Australian Department of Home Affairs",
   "certification_name": null,
   "version": null,
   "source_url": "https://immi.homeaffairs.gov.au/citizenship-subsite/files/life-in-australia.pdf",
@@ -33,71 +33,71 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
       "description": "Applied for Australian citizenship; met residency requirements; English language proficiency demonstrated",
-      "is_required": false
+      "is_required": false,
+      "prerequisite_type": "recommended"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "USCIS: applicants who fail are retested within 60–90 days on the failed components only. Life in the UK: candidates may retake immediately; each attempt costs £50. Canadian citizenship test: IRCC will schedule a retake if needed. Australian citizenship test: retakes available at departmental discretion."
+    "notes": "USCIS: applicants who fail are retested within 60–90 days on the failed components only. Life in the UK: candidates may retake immediately; each attempt costs £50. Canadian citizenship test: IRCC will schedule a retake if needed. Australian citizenship test: retakes available at departmental discretion.",
+    "waiting_period_days": null
   },
   "domains": [
     {
       "id": "1",
       "name": "Australia and its People",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [],
+      "weight_percent": null
     },
     {
       "id": "2",
       "name": "Australia's Democratic Beliefs, Rights and Liberties",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [],
+      "weight_percent": null
     },
     {
       "id": "3",
       "name": "Government and the Law in Australia",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [],
+      "weight_percent": null
     },
     {
       "id": "4",
       "name": "Australian Values",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [],
+      "weight_percent": null
     }
   ],
   "official_objectives_url": "https://immi.homeaffairs.gov.au/citizenship/test-and-interview/our-common-bond",
   "official_study_resources": [
     {
+      "is_official": true,
+      "notes": "Free; includes all 100 civics questions with answers, flashcards, and audio recordings",
+      "price_usd": 0.0,
+      "provider": "USCIS",
       "resource_type": "study_guide",
       "title": "USCIS 100 Civics Questions and Answers",
-      "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
-      "provider": "USCIS",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free; includes all 100 civics questions with answers, flashcards, and audio recordings"
+      "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
     },
     {
+      "is_official": true,
+      "notes": "Free online; official study guide for the Canadian Citizenship Test",
+      "price_usd": 0.0,
+      "provider": "Immigration, Refugees and Citizenship Canada",
       "resource_type": "study_guide",
       "title": "Discover Canada: The Rights and Responsibilities of Citizenship",
-      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html",
-      "provider": "Immigration, Refugees and Citizenship Canada",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free online; official study guide for the Canadian Citizenship Test"
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html"
     },
     {
+      "is_official": true,
+      "notes": "Official study book; available for purchase; required for Life in the UK Test preparation",
+      "price_usd": null,
+      "provider": "UK Home Office",
       "resource_type": "study_guide",
       "title": "Life in the United Kingdom: A Guide for New Residents (3rd edition)",
-      "url": "https://www.gov.uk/life-in-the-uk-test/overview",
-      "provider": "UK Home Office",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official study book; available for purchase; required for Life in the UK Test preparation"
+      "url": "https://www.gov.uk/life-in-the-uk-test/overview"
     }
   ],
   "aliases": [
