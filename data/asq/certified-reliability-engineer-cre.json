@@ -3,42 +3,255 @@
   "exam_name": "CRE: Certified Reliability Engineer",
   "exam_code": "CRE",
   "certifying_body": "ASQ",
-  "version": null,
+  "certification_name": "Certified Reliability Engineer (CRE)",
+  "version": "2024 CRE BoK",
   "source_url": "https://www.asq.org/cert/resource/pdf/certification/2025-CRE-BoK.pdf",
+  "passing_score": 550,
+  "passing_score_scale": "passing exam score of 550",
   "total_questions": 165,
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "Computer Delivered - The CRE examination is a one-part, 165-question exam, and is offered in English only.",
   "duration_minutes": 258,
+  "exam_price_usd": 550,
+  "exam_price_notes": "ASQ Members Save $100 on Initial Examination Fee",
+  "exam_registration_url": "https://asq.org/cert/reliability-engineer",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "You will be required to present one valid, government-issued photo ID with a signature (e.g., driver's license or passport).",
+  "exam_rules": "All ASQ exams are open book and all reference materials (including all forms of notes) must be bound and remain bound during the exam.",
+  "certification_validity_years": 3,
+  "renewal_required": true,
+  "continuing_education_units": 18,
+  "available_languages": [
+    "English",
+    "Korean",
+    "Mandarin"
+  ],
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "Candidates must have eight years of on-the-job experience in one or more of the areas of the Certified Reliability Engineer Body of Knowledge.",
+      "is_required": true,
+      "source_url": "https://www.asq.org/cert/resource/pdf/certification/ASQ-Certification-Candidate-Handbook.pdf"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "A minimum of three years of this experience must be in a decision-making position.",
+      "is_required": true,
+      "source_url": "https://www.asq.org/cert/resource/pdf/certification/ASQ-Certification-Candidate-Handbook.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Candidates must have worked in a full-time, paid role.",
+      "is_required": true,
+      "source_url": "https://www.asq.org/cert/resource/pdf/certification/ASQ-Certification-Candidate-Handbook.pdf"
+    }
+  ],
+  "retake_policy": {
+    "notes": "There is no limit to the number of times you may retake an exam. You will, however, be charged a retake fee each time."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Reliability Fundamentals",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 29,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Leadership Foundations",
+          "sub_objectives": [
+            "Benefits of reliability engineering",
+            "Interrelationship of safety, quality, and reliability",
+            "Reliability engineer leadership responsibilities",
+            "Reliability engineer role and responsibilities in the product lifecycle",
+            "Project management in reliability engineering",
+            "Function of reliability in engineering",
+            "Ethics in reliability engineering",
+            "Supplier reliability assessments",
+            "Performance monitoring"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Reliability Foundations",
+          "sub_objectives": [
+            "Basic reliability terminology",
+            "Drivers of reliability requirements and targets",
+            "Corrective and preventive action (CAPA)",
+            "Root cause analysis",
+            "Product lifecycle engineering stages",
+            "Economics of product maintainability and availability",
+            "Cost of poor reliability",
+            "Quality triangle",
+            "Six sigma methodologies",
+            "Systems engineering and integration"
+          ]
+        }
+      ],
+      "weight_percent": 19.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Risk Management",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identification",
+          "sub_objectives": [
+            "Risk management techniques",
+            "Risk assessment",
+            "Types of risk"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Analysis",
+          "sub_objectives": [
+            "Fault tree analysis (FTA)",
+            "Failure mode and effects analysis (FMEA)",
+            "Common mode failure analysis",
+            "Hazard analysis",
+            "Risk matrix",
+            "System safety"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Mitigation",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 16.7,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Probability and Statistics for Reliability",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic Concepts",
+          "sub_objectives": [
+            "Basic statistics",
+            "Basic probability concepts",
+            "Probability distributions",
+            "Probability functions",
+            "Sampling plans for statistics and reliability testing",
+            "Statistical process control (SPC) and capability studies (Cp, Cpk, P, and Ppk).",
+            "Confidence and tolerance intervals"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Data Management",
+          "sub_objectives": [
+            "Sources and uses of reliability data",
+            "Types of data",
+            "Data collection methods",
+            "Data summary and reporting",
+            "Failure analysis methods",
+            "Failure reporting, analysis, and corrective action system (FRACAS)"
+          ]
+        }
+      ],
+      "weight_percent": 23.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Reliability Planning, Testing, and Modeling",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Planning",
+          "sub_objectives": [
+            "Reliability test strategies",
+            "Environmental factors and use conditions",
+            "Failure consequence",
+            "Failure criteria",
+            "Test environment"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Testing",
+          "sub_objectives": [
+            "Accelerated life tests (e.g., single-stress, multiple-stress, sequential stress, step-stress, HALT, and margin tests) (Evaluate)",
+            "Stress screening (e.g., ESS, HASS, and burn-in tests) (Evaluate)",
+            "Qualification / demonstration testing (e.g., sequential tests and fixed-length tests) (Evaluate)",
+            "Degradation (wear-to-failure) testing (Evaluate)",
+            "Software / firmware reliability (e.g., software design reliability, software reliability prediction, software design and development models, and software reliability allocation) (Understand)",
+            "Software testing (e.g., white-box, black-box, operational profile, fault-injection, software validation and quality assurance, software verification, qualitative versus quantitative reliability testing, built-in testing [BIT], and regression testing to verify code integrity) (Understand)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Modeling",
+          "sub_objectives": [
+            "Reliability block diagrams and models",
+            "Physics of failure and failure mechanisms",
+            "Failure models",
+            "Reliability prediction methods",
+            "Design prototyping"
+          ]
+        }
+      ],
+      "weight_percent": 23.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Lifecycle Reliability",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 26,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Reliability Design Techniques",
+          "sub_objectives": [
+            "Design evaluation techniques (validation and verification)",
+            "Stress-strength analysis",
+            "Design of experiments (DOE)",
+            "Reliability optimization",
+            "Human factors",
+            "Design for X (DFX)",
+            "Design for Reliability (DfR)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Parts and Systems Development",
+          "sub_objectives": [
+            "Materials, components, equipment, and software selection techniques",
+            "Parts standardization and system simplification"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Maintainability",
+          "sub_objectives": [
+            "Maintenance strategies",
+            "Preventive maintenance (PM) analysis",
+            "Corrective maintenance analysis"
+          ]
+        }
+      ],
+      "weight_percent": 17.3,
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://www.asq.org/cert/resource/pdf/certification/2025-CRE-BoK.pdf",
   "aliases": [
     "CRE: Certified Reliability Engineer"
   ],
@@ -204,6 +417,5 @@
     "examination": true,
     "verified_at": "2026-09-20T00:24:04Z",
     "evidence_url": "https://www.asq.org/cert/reliability-engineer"
-  },
-  "official_objectives_url": "https://www.asq.org/cert/resource/pdf/certification/2025-CRE-BoK.pdf"
+  }
 }
