@@ -5,9 +5,9 @@
   "certifying_body": "HSK",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.chinesetest.cn/HSK/2",
+  "source_url": "http://www.chinesetest.cn/userfiles/file/dagang/HSK2.pdf",
   "passing_score": 120,
-  "passing_score_scale": null,
+  "passing_score_scale": "总分120 分为合格",
   "total_questions": 60,
   "question_types": [],
   "exam_format": null,
@@ -24,22 +24,23 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Valid government-issued photo ID required (passport recommended for international candidates). Registration name must exactly match the ID presented on test day.",
+  "id_requirements": "参加考试时，考生需要带：身份证件、准考证、2B 铅笔、橡皮。",
   "exam_rules": "Available in both paper-based (PBT) and internet-based (IBT) formats. No dictionaries, notes, or electronic devices permitted during the written exam. HSKK is computer-based with audio recording; candidates speak into a microphone. Candidates must arrive at least 15 minutes before the scheduled start time.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [
-    "Mandarin Chinese (Simplified Characters)"
+    "汉语"
   ],
   "target_audience": null,
-  "recommended_experience": null,
+  "recommended_experience": "按每周2-3 课时进度学习汉语两个学期（一学年）",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "HSK 1 or equivalent (~150 vocabulary items)",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "掌握300 个最常用词语和相关语法知识",
+      "is_required": true,
+      "source_url": "http://www.chinesetest.cn/userfiles/file/dagang/HSK2.pdf"
     }
   ],
   "retake_policy": {
@@ -50,16 +51,64 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Listening",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "听力",
+      "question_count": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "第一部分",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "第二部分",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "第三部分",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "第四部分",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 58.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Reading",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "阅读",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "第一部分",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "第二部分",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "第三部分",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "第四部分",
+          "sub_objectives": [
+            "共10 题。提供20 个句子，考生要找出对应关系。"
+          ]
+        }
+      ],
+      "weight_percent": 41.7,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.chinesetest.cn/HSK/2",

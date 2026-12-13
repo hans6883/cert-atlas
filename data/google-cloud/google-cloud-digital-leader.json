@@ -3,27 +3,27 @@
   "exam_name": "Cloud Digital Leader",
   "exam_code": null,
   "certifying_body": "Google Cloud",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://cloud.google.com/learn/certification/cloud-digital-leader",
+  "certification_name": "Cloud Digital Leader",
+  "version": "new version of the exam",
+  "source_url": "https://cloud.google.com/learn/certification/guides/cloud-digital-leader",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 60,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple choice",
+    "multiple select"
   ],
-  "exam_format": "Linear",
+  "exam_format": "50-60 multiple choice and multiple select\nquestions",
   "duration_minutes": 90,
-  "exam_price_usd": 200.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 99,
+  "exam_price_notes": "$99 (plus tax where applicable)",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/googlecloud",
   "testing_centers": [
     {
-      "provider": "Kryterion / Webassessor",
-      "scheduling_url": "https://www.webassessor.com/googlecloud",
-      "notes": "In-person and online proctored via Kryterion Webassessor"
+      "provider": "testing center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -31,14 +31,17 @@
   "exam_rules": "No notes, books, electronic devices, or study materials. Online: alone in room, no dual monitors, must show room scan via webcam.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Recertify by passing the same or higher-level exam before expiry. Associate certs valid 3 years; Professional certs valid 2 years.",
+  "renewal_options": "renew by taking the standard exam, a shorter\nrenewal exam or completing designated courses or skill\nbadges in Google Skills",
   "continuing_education_units": null,
   "available_languages": [
     "English",
-    "Japanese"
+    "Japanese",
+    "Spanish",
+    "Portuguese",
+    "French"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "anyone who wishes to\ndemonstrate their knowledge of cloud computing basics\nand how Google Cloud products and services can be used\nto achieve an organization’s goals",
+  "recommended_experience": "Experience collaborating with\ntechnical professionals",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 14,
@@ -49,51 +52,282 @@
   "domains": [
     {
       "id": "1",
-      "name": "Digital Transformation with Google Cloud",
+      "name": "Digital\nTransformation with Google Cloud",
       "weight_percent": 17.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Why Cloud Technology is Transforming Business",
+          "sub_objectives": [
+            "Explain why and\nhow the cloud is revolutionizing businesses.",
+            "Define the\nterms: cloud, cloud technology, data, digital\ntransformation, cloud-native, open source, open\nstandard.",
+            "Describe\nthe differences between cloud technology and traditional\nor on-premises technology.",
+            "Explain\nthe benefits of cloud technology to a business’ digital\ntransformation: this technology is scalable, flexible,\nagile, secure, cost-effective and offers strategic\nvalue.",
+            "Describe\nthe primary benefits of on-premises infrastructure,\npublic cloud, private cloud, hybrid cloud, and\nmulticloud and differentiate between them.",
+            "Describe\nthe main business transformation benefits of Google\nCloud: intelligence, freedom, collaboration, trust, and\nsustainability.",
+            "Describe\nthe implications and risks for organizations that do not\nadopt new technology.",
+            "Describe\nthe drivers and challenges that lead organizations to\nundergo a digital transformation.",
+            "Describe\nthe transformation cloud and how it accelerates an\norganization’s digital transformation through app and\ninfrastructure modernization, data democratization,\npeople connections, and trusted transactions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 Fundamental Cloud Concepts",
+          "sub_objectives": [
+            "Explain general\ncloud concepts.",
+            "Describe\nhow transitioning to a cloud infrastructure affects\nflexibility, scalability, reliability, elasticity,\nagility, and total cost of ownership (TCO). Apply these\nconcepts to various business use cases.",
+            "Explain\nhow an organization’s transition from an on-premises\nenvironment to the cloud shifts their capital\nexpenditures (CapEx) to operational expenditures (OpEx),\nand how that affects their total cost of ownership\n(TCO).",
+            "Identify\nwhen private, hybrid, or multicloud infrastructures best\napply to different business use cases.",
+            "Define\nbasic network infrastructure terminology, including: IP\naddress; internet service provider (ISP); domain name\nserver (DNS), regions, and zones; fiber optics; subsea\ncables; network edge data centers, latency; and\nbandwidth.",
+            "Discuss\nhow Google Cloud supports digital transformation with\nglobal infrastructure and data centers connected by a\nfast, reliable network."
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 Cloud Computing Models and Shared Responsibility",
+          "sub_objectives": [
+            "Discuss the\nbenefits and tradeoffs of using infrastructure as a\nservice (IaaS); platform as a service (PaaS); and\nsoftware as a service (SaaS).",
+            "Define\nIaaS, PaaS, and SaaS.",
+            "Compare\nand contrast the benefits and tradeoffs of IaaS, PaaS,\nand SaaS including total cost of ownership (TCO),\nflexibility, shared responsibilities, management level,\nand necessary staffing and technical expertise.",
+            "Determine\nwhich computing model (IaaS, PaaS, SaaS) applies to\nvarious business scenarios and use cases.",
+            "Describe\nthe cloud shared responsibility model. Compare which\nresponsibilities are the cloud provider’s, and which\nresponsibilities are the customer’s for on-premises and\ncloud computing models (IaaS, PaaS, SaaS)."
+          ]
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "Exploring Data Transformation with Google Cloud",
+      "name": "Exploring Data\nTransformation with Google Cloud",
       "weight_percent": 16.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 The Value of Data",
+          "sub_objectives": [
+            "Describe the\nintrinsic role that data plays in an organizations’\ndigital transformation.",
+            "Explain\nhow data generates business insights, drives decision\nmaking, and creates new value.",
+            "Differentiate between basic data management concepts, in\nparticular: databases; data warehouses; data lakes.",
+            "Explain\nhow organizations can create value by using their\ncurrent data, collecting new data, and sourcing data\nexternally.",
+            "Describe\nhow the cloud unlocks business value from all types of\ndata, including structured data and previously untapped\nunstructured data.",
+            "Discuss\nthe main data value chain concepts and terms.",
+            "Explain\nhow data governance is essential to a successful data\njourney."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 Google Cloud Data Management Solutions",
+          "sub_objectives": [
+            "Determine which\nGoogle Cloud data management products are applicable to\ndifferent business use cases.",
+            "Differentiate between Google Cloud data management\noptions including data type and common business use\ncase, including: Cloud Storage; Cloud Spanner; Cloud\nSQL; Cloud Bigtable; BigQuery; Firestore.",
+            "Define key\ndata management concepts and terms, including:\nrelational; non-relational; object storage; structured\nquery language (SQL); NoSQL.",
+            "Describe\nthe benefits of using BigQuery as a serverless, managed\ndata warehouse and analytics engine that can be used in\na multicloud environment.",
+            "Differentiate between storage classes in Cloud Storage\nregarding cost and frequency of access, including:\nStandard; Nearline; Coldline; Archive.",
+            "Describe\nthe ways that an organization can migrate or modernize\ntheir current database in the cloud."
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Making Data Useful and Accessible",
+          "sub_objectives": [
+            "Discuss how\nsmart analytics, business intelligence tools, and\nstreaming analytics can add value in different business\nuse cases.",
+            "Describe\nhow Looker democratizes access to data by empowering\nindividuals to self-serve business intelligence and\ncreate insights.",
+            "Discuss\nthe value of analyzing and visualizing data from\nBigQuery in Looker to create real-time reports,\ndashboards, and integrating data into workflows.",
+            "Describe\nhow streaming analytics in real time makes data more\nuseful and generates business value.",
+            "Describe\nthe main Google Cloud products that modernize data\npipelines, including Pub/Sub and Dataflow."
+          ]
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Innovating with Google Cloud Artificial Intelligence",
+      "name": "Innovating\nwith Google Cloud Artificial Intelligence",
       "weight_percent": 16.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 AI and ML Fundamentals",
+          "sub_objectives": [
+            "Discuss the\nmain AI and ML concepts, and explain how ML can create\nbusiness value.",
+            "Define\nartificial intelligence (AI) and machine learning (ML).",
+            "Differentiate the capabilities of AI and ML from data\nanalytics and business intelligence.",
+            "Discuss\nthe types of problems that ML can solve.",
+            "Explain\nthe business value ML creates, including: ability to\nwork with large datasets; scaling business decisions;\nand unlocking unstructured data.",
+            "Explain\nwhy high-quality, accurate data is essential for\nsuccessful ML models.",
+            "Discuss\nthe importance of explainable and responsible AI"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Google Cloud’s AI and ML solutions",
+          "sub_objectives": [
+            "Discuss the\nrange of Google Cloud AI and ML solutions and products\navailable, and how to select the most appropriate\nsolution for different business use cases.",
+            "Explain\nwhich decisions and tradeoffs organizations need to\nconsider when selecting Google Cloud AI/ML solutions and\nproducts, including: speed; effort; differentiation;\nrequired expertise.",
+            "Discuss\nwhich Google Cloud AI and ML solutions and products\nmight apply given different business use cases,\nincluding: pre-trained APIs; AutoML; build custom\nmodels."
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.3 Building and using Google Cloud AI and ML solutions",
+          "sub_objectives": [
+            "Explain how\nGoogle Cloud’s pre-trained API, AutoML, and custom AI/ML\nproducts can create business value.",
+            "Discuss\nhow BigQuery ML lets users create and execute machine\nlearning models in BigQuery by using standard SQL\nqueries.",
+            "Select\nwhich Google Cloud pre-trained API best applies to\ndifferent business use cases, including: Natural\nLanguage API, Vision API, Cloud Translation API,\nSpeech-to-Text API, and Text-to-Speech API.",
+            "Explain\nhow an organization can create business value by using\ntheir own data to train custom ML models with AutoML.",
+            "Discuss\nhow building custom models by using Google Cloud’s\nVertex AI can create opportunities for business\ndifferentiation.",
+            "Recognize\nTensorFlow as an end-to-end open source set of tools for\nbuilding and training machine learning models and that\nCloud Tensor Processing Unit (TPU) is Google’s\nproprietary hardware optimized for TensorFlow and ML\nperformance."
+          ]
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "Modernize Infrastructure and Applications with Google Cloud",
+      "name": "Modernize\nInfrastructure and Applications with Google Cloud",
       "weight_percent": 17.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Cloud modernization and migration",
+          "sub_objectives": [
+            "Explain why\nmodernization and migration to the cloud are important\nsteps in an organization’s transformation journey, and\nhow each application might have a different path.",
+            "Discuss\nbenefits of infrastructure modernization and application\nmodernization by using Google Cloud.",
+            "Define the\nmain cloud migration terms, including: workload; retire;\nretain; rehost; lift and shift; replatform; move and\nimprove; refactor; reimagine."
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 Computing in the cloud",
+          "sub_objectives": [
+            "Discuss the\noptions for and advantages of running compute workloads\nin the cloud.",
+            "Define the\nmain cloud compute terms, including: virtual machines\n(VMs); containerization; containers; microservices;\nserverless computing; preemptible VMs; Kubernetes,\nautoscaling, load balancing.",
+            "Describe\nthe benefits and business value of running compute\nworkloads in the cloud.",
+            "Explain\nthe choices and constraints between different compute\noptions.",
+            "Discuss\nthe business value of using Compute Engine to create and\nrun virtual machines on Google’s infrastructure.",
+            "Discuss\nthe business value of choosing a rehost migration path\nfor specialized legacy applications."
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.3 Serverless computing",
+          "sub_objectives": [
+            "Discuss the\nadvantages of serverless computing in application\nmodernization.",
+            "Explain\nthe benefits of serverless computing.",
+            "Discuss\nthe business value of using serverless computing Google\nCloud products, including: Cloud Run; App Engine; Cloud\nFunctions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.4 Containers in the cloud",
+          "sub_objectives": [
+            "Discuss the\nadvantages of using containers in application\nmodernization.",
+            "Discuss\nthe advantages of modern cloud application development.",
+            "Differentiate between virtual machines and containers.",
+            "Discuss\nthe main benefits of containers and microservices for\napplication modernization.",
+            "Discuss\nthe business value of using Google Cloud products to\ndeploy containers, including: Google Kubernetes Engine\n(GKE); Cloud Run."
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.5 The value of APIs",
+          "sub_objectives": [
+            "Explain the\nbusiness value of application programming interfaces\n(APIs).",
+            "Define\napplication programming interface (API).",
+            "Explain\nhow organizations can create new business opportunities\nby exposing and monetizing public-facing APIs.",
+            "Discuss\nthe business value of using Apigee API Management."
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.6 Hybrid and multi-cloud",
+          "sub_objectives": [
+            "Discuss the\nbusiness reasons for choosing hybrid or multi-cloud\nstrategies and how Anthos enables these strategies.",
+            "Discuss\nthe reasons and use cases for why organizations choose a\nhybrid cloud or multi-cloud strategy.",
+            "Describe\nthe business value of using Anthos as a single control\npanel for the management of hybrid or multicloud\ninfrastructure."
+          ]
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "Trust and Security with Google Cloud",
+      "name": "Trust and\nSecurity with Google Cloud",
       "weight_percent": 17.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Trust and security in the cloud",
+          "sub_objectives": [
+            "Discuss\nfundamental cloud security concepts.",
+            "Describe\ntoday’s top cybersecurity threats and business\nimplications.",
+            "Differentiate between cloud security and traditional\non-premises security.",
+            "Describe\nthe importance of control, compliance, confidentiality,\nintegrity, and availability in a cloud security model.",
+            "Define key\nsecurity terms and concepts."
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.2 Google’s trusted infrastructure",
+          "sub_objectives": [
+            "Explain the\nbusiness value of Google’s defense-in-depth multilayered\napproach to infrastructure security.",
+            "Describe\nthe benefits of Google designing and building its own\ndata centers, using purpose-built servers, networking,\nand custom security hardware / software.",
+            "Describe\nthe role of encryption in securing an organization’s\ndata and the ways that it can protect data exposed to\nrisks in different states.",
+            "Differentiate between authentication, authorization, and\nauditing.",
+            "Describe\nthe benefits of using two-step verification (2SV) and\nIAM.",
+            "Describe\nhow an organization can protect against network attacks\nusing Google products, including distributed\ndenial-of-service (DDoS) using Google Cloud Armor.",
+            "Define\nSecurity Operations (SecOps) in the cloud and describe\nits business benefits."
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.3 Google Cloud’s trust principles and compliance",
+          "sub_objectives": [
+            "Describe how\nGoogle Cloud earns and maintains customer trust in the\ncloud.",
+            "Discuss\nhow Google Cloud's trust principles are a commitment to\nour shared responsibility for protecting and managing an\norganization’s data in the cloud.",
+            "Describe\nhow sharing transparency reports and undergoing\nindependent third-party audits support customer trust in\n​​Google.",
+            "Describe\n​​why data sovereignty and data residency may be\nrequirements and how Google Cloud offers organizations\nthe ability to control where their data is stored.",
+            "Describe\nhow Google Cloud compliance resource center and\nCompliance Reports Manager support industry and regional\ncompliance needs."
+          ]
+        }
+      ]
     },
     {
       "id": "6",
-      "name": "Scaling with Google Cloud Operations",
+      "name": "Scaling with\nGoogle Cloud Operations",
       "weight_percent": 17.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 Financial governance and managing cloud costs",
+          "sub_objectives": [
+            "Discuss how\nGoogle Cloud supports an organization's financial\ngovernance and ability to control their cloud costs.",
+            "Discuss\nhow using cloud financial governance best practices\nprovides predictability and control for cloud resources.",
+            "Define\nimportant cloud cost-management terms and concepts.",
+            "Discuss\nthe benefits of using the resource hierarchy to control\naccess.",
+            "Describe\nthe benefit of controlling cloud consumption using\nresource quota policies and budget threshold rules.",
+            "Discuss\nhow organizations can visualize their cost data by using\nCloud Billing Reports."
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.2 Operational excellence and reliability at scale",
+          "sub_objectives": [
+            "Discuss the\nfundamental concepts of modern operations, reliability,\nand resilience in the cloud.",
+            "Describe\nthe benefits of modernizing operations by using Google\nCloud.",
+            "Define\nimportant cloud operations terms.",
+            "Describe\nthe importance of designing resilient, fault-tolerant,\nand scalable infrastructure and processes for high\navailability and disaster recovery.",
+            "Define key\ncloud reliability, DevOps, and SRE terms.",
+            "Describe\nhow organizations benefit from using Google Cloud\nCustomer Care to support their cloud adoption.",
+            "Describe\nthe life of a support case during the Google Cloud\nCustomer Care process."
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.3 Sustainability with Google Cloud",
+          "sub_objectives": [
+            "Discuss how\nGoogle Cloud helps organizations meet sustainability\ngoals and reduce environmental impact.",
+            "Describe\nGoogle Cloud’s commitment to sustainability and reducing\nenvironmental impact.",
+            "Discuss how\nGoogle Cloud provides products to support organizations’\nsustainability goals."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://cloud.google.com/learn/certification/guides/cloud-digital-leader",

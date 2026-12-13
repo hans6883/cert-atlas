@@ -1,94 +1,40 @@
 {
   "exam_id": "hsk-5",
-  "exam_name": "HSK Level 5 (五级)",
-  "exam_code": null,
+  "exam_name": "HSK Level 5",
   "certifying_body": "HSK",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.chinesetest.cn/gosyllabus.do",
-  "passing_score": 180,
-  "passing_score_scale": null,
+  "source_url": "https://www.chinesetest.cn/HSK/5",
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": null,
+  "question_types": [
+    "请选出正确答案",
+    "请选出与试题内容一致的一项",
+    "完成句子",
+    "写短文"
+  ],
   "duration_minutes": 125,
-  "exam_price_usd": 65.0,
-  "exam_price_notes": "~$65–80 USD; varies by country and test centre",
-  "voucher_url": null,
-  "exam_registration_url": null,
-  "testing_centers": [
-    {
-      "provider": "Confucius Institutes and Authorised HSK Test Centres (worldwide)",
-      "scheduling_url": "https://www.chinesetest.cn/",
-      "notes": null
-    }
-  ],
-  "online_proctoring_available": true,
-  "id_requirements": "Valid government-issued photo ID required (passport recommended for international candidates). Registration name must exactly match the ID presented on test day.",
-  "exam_rules": "Available in both paper-based (PBT) and internet-based (IBT) formats. No dictionaries, notes, or electronic devices permitted during the written exam. HSKK is computer-based with audio recording; candidates speak into a microphone. Candidates must arrive at least 15 minutes before the scheduled start time.",
-  "certification_validity_years": null,
-  "renewal_required": false,
-  "renewal_options": null,
-  "continuing_education_units": null,
-  "available_languages": [
-    "Mandarin Chinese (Simplified Characters)"
-  ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [
-    {
-      "prerequisite_type": "recommended",
-      "description": "HSK 4 or equivalent; ~1,200 vocabulary items; ability to read Chinese newspapers",
-      "is_required": false
-    }
-  ],
-  "retake_policy": {
-    "waiting_period_days": 0,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "No mandatory waiting period between HSK attempts. Candidates may register for multiple test dates throughout the year. HSK is offered monthly or bi-monthly at many authorised centres."
-  },
+  "exam_price_notes": "考试报名费因世界各国货币汇率不同，具体向当地考点查询。",
+  "exam_registration_url": "http://www.chinesetest.cn",
+  "id_requirements": "参加HSK和HSKK考试的考生须携带以下一种证件：\n-身份证\n-护照\n-居留证",
+  "exam_rules": "考生须在考试开始前半小时到达指定考场。",
+  "target_audience": "HSK（五级）主要面向按每周2-3 课时进度学习汉语两年以上，掌握2500\n个常用词语的考生。",
+  "recommended_experience": "按每周2-3 课时进度学习汉语两年以上，掌握2500\n个常用词语",
   "domains": [
     {
       "id": "1",
-      "name": "Listening Comprehension (听力)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "name": "Listening",
+      "question_count": 45
     },
     {
       "id": "2",
-      "name": "Reading Comprehension (阅读)",
-      "weight_percent": 34.0,
-      "objectives": []
+      "name": "Reading",
+      "question_count": 45
     },
     {
       "id": "3",
-      "name": "Writing (书写)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "name": "Writing",
+      "question_count": 10
     }
   ],
   "official_objectives_url": "https://www.chinesetest.cn/userfiles/file/dagang/HSK5.pdf",
-  "official_study_resources": [
-    {
-      "resource_type": "syllabus",
-      "title": "HSK Official Vocabulary Lists (各级词汇表)",
-      "url": "https://www.chinesetest.cn/gosyllabus.do",
-      "provider": null,
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": null
-    },
-    {
-      "resource_type": "practice_exam",
-      "title": "HSK Official Sample Papers (样题)",
-      "url": "https://www.chinesetest.cn/",
-      "provider": null,
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": null
-    }
-  ],
   "aliases": [
     "hsk 5",
     "hsk level 5 五级",
@@ -107,5 +53,6 @@
     "examination": true,
     "verified_at": "2026-09-19T07:10:50Z",
     "evidence_url": "https://www.chinesetest.cn/HSK/5"
-  }
+  },
+  "exam_code": null
 }
