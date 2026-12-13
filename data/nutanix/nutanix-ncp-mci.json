@@ -3,80 +3,266 @@
   "exam_name": "NCP-MCI (Nutanix Certified Professional - Multicloud Infrastructure)",
   "exam_code": "NCP-MCI-6.10",
   "certifying_body": "Nutanix",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure-v6-10",
+  "certification_name": "NCP-MCI 7 certification",
+  "version": "NCP-MCI 7.5 Exam",
+  "source_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-mci.pdf",
   "passing_score": 3000,
-  "passing_score_scale": "1000-6000 (3000 passing for NCA/NCP exams); pass/fail for NCM-MCI lab",
+  "passing_score_scale": "scaled scoring method",
   "total_questions": 75,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Practical Lab (NCM-MCI)"
+    "multiple-choice",
+    "multiple-response"
   ],
-  "exam_format": "Linear (NCA/NCP); Hands-on Live Lab (NCM-MCI)",
+  "exam_format": "delivered via remote proctoring or in-person at select test centers",
   "duration_minutes": 120,
   "exam_price_usd": 200.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$200 per attempt",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/nutanix",
-      "notes": "In-person test centers and online proctored (OnVUE) available for NCA and NCP exams. NCM-MCI is a live lab exam."
+      "provider": "select test centers",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items or notes permitted in the testing area. NCA and NCP exams are multiple-choice via Pearson VUE. NCM-MCI is a hands-on live lab exam (180 minutes, 16-20 scenarios). NCM-MCI requires any non-expired NCP or NCM-level certification as a prerequisite.",
+  "id_requirements": "you will need to arrive at the test center 15 minutes prior to the exam start time with a valid government-issued ID",
+  "exam_rules": "Your identity is captured as part of the exam registration process and must be validated before you will be allowed to take the exam",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Recertify by passing the current version of the exam before expiry. A one-year grace period may be available for recertification.",
+  "renewal_options": "renew your existing certification, pass an equivalent NCP-level exam within another certification track, or pass the NCM-MCI exam",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English",
+    "Japanese"
+  ],
+  "target_audience": "IT staff, to include administrators, engineers, and operators, as well as Tier 1 or 2 support personnel and Network or Security Operations Center escalation engineers",
+  "recommended_experience": "approximately 1+ years of holistic IT infrastructure experience and equivalent Nutanix experience",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "While it is not required that you attend a course, Nutanix provides training that covers the objectives on the exam",
+      "is_required": false,
+      "source_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-mci.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 7,
     "max_attempts_per_year": null,
-    "max_attempts_total": null,
+    "max_attempts_total": 3,
     "notes": "30-day waiting period between attempts. No limit on total attempts."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Manage VMs within a Nutanix Multicloud Environment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Manage Clusters in a Multicloud Environment",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Deploy and configure clusters",
+          "sub_objectives": [
+            "Gather required configuration details",
+            "Differentiate between deployment methods",
+            "Select CVM size based on required features",
+            "Configure required services",
+            "Perform Node Imaging"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Deploy and configure Prism Central",
+          "sub_objectives": [
+            "Given scenario define Prism Central deployment",
+            "Select Prism Central size based on required features",
+            "Scale Prism Central",
+            "Enable features within Prism Central",
+            "Demonstrate understanding of Policy Engine applications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Perform network management",
+          "sub_objectives": [
+            "Given a scenario, configure virtual switch(es)",
+            "Given a scenario, deploy a virtual subnet",
+            "Choose a VPC configuration",
+            "Configure Flow Load Balancing and Traffic Mirroring"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure cluster storage",
+          "sub_objectives": [
+            "Given a scenario, address storage shortage options",
+            "Determine appropriate use case for storage resiliency",
+            "Determine when to use Reserved Capacity/Reserved Space",
+            "Determine current storage configuration and utilization",
+            "Apply data resiliency",
+            "Explain integration with external storage"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage cluster security",
+          "sub_objectives": [
+            "Troubleshoot AOS/Prism Central Security Issues, including:",
+            "Hardening using nCLI",
+            "Disablement of SSH/Bash",
+            "Filesystem Whitelists",
+            "Implement SSL Certificates",
+            "Nutanix firewall requirements",
+            "Explain Cluster Lockdown Mode",
+            "Describe Encryption Options",
+            "Implement Network Segmentation",
+            "Configure Prism Central IAM, RBAC, and System Accounts"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Manage Clusters within a Nutanix Multicloud Environment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Manage Workloads in a Multicloud Environment",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Perform VM management",
+          "sub_objectives": [
+            "Update VM Configurations",
+            "Update VM policies",
+            "Perform VM Migration within clusters and between clusters",
+            "Update NGT",
+            "Explain use of Guest Customization Profiles",
+            "Clone/restore VM from snapshots/recovery points",
+            "Explain VM Agent usage"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Perform storage container management",
+          "sub_objectives": [
+            "Identify storage savings use cases",
+            "Define storage policies",
+            "Define container storage type",
+            "Define image management policies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage workload storage",
+          "sub_objectives": [
+            "Given a scenario select the appropriate vDisk type",
+            "Change VM storage to match workload requirements",
+            "Perform vDisk live migration",
+            "Manage Volume Group"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Convert VM workloads",
+          "sub_objectives": [
+            "Install VirtIO",
+            "Identify VM migration scenarios",
+            "Describe VM migration methods",
+            "Identify supported source and target platforms",
+            "Describe Nutanix tools used for VM conversion"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Secure workloads",
+          "sub_objectives": [
+            "Enable vTPM and/or Secure Boot on a VM",
+            "Given a scenario, configure VM level encryption via a storage policy",
+            "Given a scenario, apply a microsegmentation policy",
+            "Analyze environment using capabilities of Security Central",
+            "Create approval policies"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Configure Disaster Recovery and Data Protection",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Perform DR and Data Protection in a Multicloud Environment",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Protect and recover Prism Central",
+          "sub_objectives": [
+            "Describe supported backup types and backup locations",
+            "Describe PCBR Continuous Backup",
+            "Describe PCBR Point-in-Time Backup",
+            "Describe PC Instance migration",
+            "Identify post restore requirements/recommendations",
+            "Describe PCBR recovery process"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure Prism Central-based DR for VMs and Volumes",
+          "sub_objectives": [
+            "Configure in adherence with asynchronous and near-sync requirements",
+            "Configure in adherence with CCLM and OD-CCLM requirements",
+            "Use categories and policies",
+            "Configure in adherence with Syncrep and Metro requirements",
+            "Configure in adherence with disaster recovery requirements for containers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure Prism element-based DR",
+          "sub_objectives": [
+            "Configure Protection Domains across multiple clusters",
+            "Explain network mapping and configuration for failover",
+            "Configure Remote Site(s) in PE",
+            "Execute planned and unplanned failover",
+            "Explain container mapping",
+            "Explain metro configuration with ESXi"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Troubleshoot a Nutanix Multicloud Environment",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Conduct Custom Monitoring within a Nutanix Multicloud Environment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Perform Operations and Monitoring in a Multicloud Environment",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manage capacity",
+          "sub_objectives": [
+            "Predict and plan for growth capacity, limits, and risks",
+            "Configure proactive monitoring and alerting",
+            "Determine resource optimizations",
+            "Given a failure, DR, or incident scenario, validate capacity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage platform and performance",
+          "sub_objectives": [
+            "Configure Storage QoS in accordance with business requirements",
+            "Automate resolution of performance alerts",
+            "Analyze VM performance results",
+            "Analyze audit logs",
+            "Use system logs to troubleshoot platform or performance issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Perform cluster maintenance tasks",
+          "sub_objectives": [
+            "Expand a cluster",
+            "Eject node(s) from a cluster",
+            "Diagnose and address an NCC error",
+            "Execute the LCM process",
+            "Plan for LCM upgrades",
+            "Create custom reports"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure-v6-10",
+  "official_objectives_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-mci.pdf",
   "official_study_resources": [],
   "aliases": [
     "ncp-mci",

@@ -4,18 +4,18 @@
   "exam_code": "OSED",
   "certifying_body": "OffSec",
   "certification_name": "OffSec Exploit Developer (OSED)",
-  "version": null,
-  "source_url": "https://manage.offsec.com/app/uploads/2023/01/EXP-301-Syllabus-Google-Docs.pdf",
-  "passing_score": 75,
-  "passing_score_scale": null,
+  "version": "EXP-301 v1.0",
+  "source_url": "https://www.offsec.com/documentation/EXP301-syllabus.pdf",
+  "passing_score": 60,
+  "passing_score_scale": "60 points out of a possible 100 points",
   "total_questions": null,
   "question_types": [
-    "Practical/Hands-On (exploit vulnerable machines, submit proof.txt files)"
+    "three independent tasks related to exploit development"
   ],
-  "exam_format": "Practical / Penetration Test Lab",
-  "duration_minutes": 1440,
+  "exam_format": "All OSED exams are proctored.",
+  "duration_minutes": 2865,
   "exam_price_usd": 1499.0,
-  "exam_price_notes": "Yearly subscription price",
+  "exam_price_notes": "Includes 90 days of access to one 200 or 300-level course, hands-on labs, and a single exam attempt",
   "voucher_url": null,
   "exam_registration_url": "https://www.offsec.com/courses/pen-200/",
   "testing_centers": [
@@ -27,7 +27,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Valid government-issued photo ID shown to proctor via webcam at exam start.",
-  "exam_rules": "Fully open-book/open-internet exam — research is allowed and expected. Automated tools like Metasploit are restricted (limited use for OSCP). Must write a professional penetration test report submitted within 24 hours after exam. AI-assisted answer generation is prohibited. Proctor monitors via webcam throughout.",
+  "exam_rules": "You cannot use commercial software such as Metasploit Pro, Cobalt Strike, Core Impact, or Burp Suite Pro.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "OffSec certifications do not expire.",
@@ -36,98 +36,644 @@
     "English"
   ],
   "target_audience": "Individuals with a solid foundation in penetration testing and programming",
-  "recommended_experience": "Strong skills in penetration testing and programming, with a strong understanding of C programming, assembly language, operating system internals (Windows), and debugging tools (such as WinDbg and Immunity Debugger)",
+  "recommended_experience": "A strong understanding of C programming, assembly language, operating system internals (Windows), and debugging tools (such as WinDbg and Immunity Debugger) is highly recommended.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "OSCP or solid understanding of Windows internals and x86 assembly",
-      "is_required": false
+      "prerequisite_type": "experience",
+      "description": "Familiarity with debuggers such as ImmunityDBG and OllyDBG.",
+      "is_required": false,
+      "source_url": "https://help.offsec.com/hc/en-us/articles/49001669093908-OSED-Windows-User-Mode-Exploit-Development-EXP-301-FAQ"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Understanding of basic exploitation concepts on 32-bit systems.",
+      "is_required": false,
+      "source_url": "https://help.offsec.com/hc/en-us/articles/49001669093908-OSED-Windows-User-Mode-Exploit-Development-EXP-301-FAQ"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Ability to write Python 3 code.",
+      "is_required": false,
+      "source_url": "https://help.offsec.com/hc/en-us/articles/49001669093908-OSED-Windows-User-Mode-Exploit-Development-EXP-301-FAQ"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake attempts can be purchased separately. No mandatory waiting period. Retake pricing varies by course bundle."
+    "notes": "All exams have a cooling off period in between attempts."
   },
   "domains": [
     {
       "id": "1",
       "name": "Windows User Mode Exploit Development: General Course Information",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "About the EXP-301 Course",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provided Materials",
+          "sub_objectives": [
+            "EXP-301 Course Materials",
+            "Access to the Internal VPN Lab Network",
+            "The Offensive Security Student Forum",
+            "Live Support and RocketChat",
+            "OSED Exam Attempt"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Overall Strategies for Approaching the Course",
+          "sub_objectives": [
+            "Welcome and Course Information Emails",
+            "Course Materials",
+            "Course Exercises"
+          ]
+        },
+        {
+          "id": "",
+          "title": "About the EXP-301 VPN Labs",
+          "sub_objectives": [
+            "Control Panel",
+            "Reverts",
+            "Kali Virtual Machine",
+            "Lab Behavior and Lab Restrictions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "About the OSED Exam",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "WinDbg and x86 Architecture",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Introduction to x86 Architecture",
+          "sub_objectives": [
+            "Program Memory",
+            "CPU Registers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Introduction to Windows Debugger",
+          "sub_objectives": [
+            "What is a Debugger?",
+            "WinDbg Interface",
+            "Understanding the Workspace",
+            "Debugging Symbols"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Accessing and Manipulating Memory from WinDbg",
+          "sub_objectives": [
+            "Unassemble from Memory",
+            "Reading from Memory",
+            "Dumping Structures from Memory",
+            "Writing to Memory",
+            "Searching the Memory Space",
+            "Inspecting and Editing CPU Registers in WinDbg"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Controlling the Program Execution in WinDbg",
+          "sub_objectives": [
+            "Software Breakpoints",
+            "Unresolved Function Breakpoint",
+            "Breakpoint-Based Actions",
+            "Hardware Breakpoints",
+            "Stepping Through the Code"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Additional WinDbg Features",
+          "sub_objectives": [
+            "Listing Modules and Symbols in WinDbg",
+            "Using WinDbg as a Calculator",
+            "Data Output Format",
+            "Pseudo Registers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Exploiting Stack Overflows",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Stack Oveflows Introduction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Installing the Sync Breeze Application",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Crashing the Sync Breeze Application",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Win32 Buffer Overflow Exploitation",
+          "sub_objectives": [
+            "A Word About DEP, ASLR, and CFG",
+            "Controlling EIP",
+            "Locating Space for Our Shellcode",
+            "Checking for Bad Characters",
+            "Redirecting the Execution Flow",
+            "Finding a Return Address",
+            "Generating Shellcode with Metasploit",
+            "Getting a Shell",
+            "Improving the Exploit"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Exploiting SEH Overflows",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Installing the Sync Breeze Application",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Crashing Sync Breeze",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyzing the Crash in WinDbg",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Introduction to Structured Exception Handling",
+          "sub_objectives": [
+            "Understanding SEH",
+            "SEH Validation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Structured Exception Handler Overflows",
+          "sub_objectives": [
+            "Gaining Code Execution",
+            "Detecting Bad Characters",
+            "Finding a P/P/R Instruction Sequence",
+            "Island-Hopping in Assembly",
+            "Obtaining a Shell"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Introduction to IDA Pro",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "IDA Pro 101",
+          "sub_objectives": [
+            "Installing IDA Pro",
+            "The IDA Pro User Interface",
+            "Basic Functionality",
+            "Search Functionality"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Working with IDA Pro",
+          "sub_objectives": [
+            "Static-Dynamic Analysis Synchronization",
+            "Tracing Notepad"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Overcoming Space Restrictions: Egghunters",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Crashing the Savant Web Server",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyzing the Crash in WinDbg",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Detecting Bad Characters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gaining Code Execution",
+          "sub_objectives": [
+            "Partial EIP Overwrite",
+            "Changing the HTTP Method",
+            "Conditional Jumps"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Finding Alternative Places to Store Large Buffers",
+          "sub_objectives": [
+            "The Windows Heap Memory Manager"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Finding our Buffer - The Egghunter Approach",
+          "sub_objectives": [
+            "Keystone Engine",
+            "System Calls and Egghunters",
+            "Identifying and Addressing the Egghunter Issue",
+            "Obtaining a Shell"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Improving the Egghunter Portability Using SEH",
+          "sub_objectives": [
+            "Identifying the SEH-Based Egghunter Issue",
+            "Porting the SEH Egghunter to Windows 10"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Creating Custom Shellcode",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Calling Conventions on x86",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The System Call Problem",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Finding kernel32.dll",
+          "sub_objectives": [
+            "PEB Method",
+            "Assembling the Shellcode"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Resolving Symbols",
+          "sub_objectives": [
+            "Export Directory Table",
+            "Working with the Export Names Array",
+            "Computing Function Name Hashes",
+            "Fetching the VMA of a Function"
+          ]
+        },
+        {
+          "id": "",
+          "title": "NULL-Free Position-Independent Shellcode (PIC)",
+          "sub_objectives": [
+            "Avoiding NULL Bytes",
+            "Position-Independent Shellcode"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Reverse Shell",
+          "sub_objectives": [
+            "Loading ws2_32.dll and Resolving Symbols",
+            "Calling WSAStartup",
+            "Calling WSASocket",
+            "Calling WSAConnect",
+            "Calling CreateProcessA"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Reverse Engineering for Bugs",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Installation and Enumeration",
+          "sub_objectives": [
+            "Installing Tivoli Storage Manager",
+            "Enumerating an Application"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interacting with Tivoli Storage Manager",
+          "sub_objectives": [
+            "Hooking the recv API",
+            "Synchronizing WinDbg and IDA Pro",
+            "Tracing the Input",
+            "Checksum, Please"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Reverse Engineering the Protocol",
+          "sub_objectives": [
+            "Header-Data Separation",
+            "Reversing the Header",
+            "Exploiting Memcpy",
+            "Getting EIP Control"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Digging Deeper to Find More Bugs",
+          "sub_objectives": [
+            "Switching Execution",
+            "Going Down 0x534"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Stack Overflows and DEP Bypass",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Data Execution Prevention",
+          "sub_objectives": [
+            "DEP Theory",
+            "Windows Defender Exploit Guard"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Return Oriented Programming",
+          "sub_objectives": [
+            "Origins of Return Oriented Programming Exploitation",
+            "Return Oriented Programming Evolution"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Gadget Selection",
+          "sub_objectives": [
+            "Debugger Automation: Pykd",
+            "Optimized Gadget Discovery: RP++"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bypassing DEP",
+          "sub_objectives": [
+            "Getting The Offset",
+            "Locating Gadgets",
+            "Preparing the Battlefield",
+            "Making ROP’s Acquaintance",
+            "Obtaining VirtualAlloc Address",
+            "Patching the Return Address",
+            "Patching Arguments",
+            "Executing VirtualAlloc",
+            "Getting a Reverse Shell"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Stack Overflows and ASLR Bypass",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "ASLR Introduction",
+          "sub_objectives": [
+            "ASLR Implementation",
+            "ASLR Bypass Theory",
+            "Windows Defender Exploit Guard and ASLR"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Finding Hidden Gems",
+          "sub_objectives": [
+            "FXCLI_DebugDispatch",
+            "Arbitrary Symbol Resolution",
+            "Returning the Goods"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Expanding our Exploit (ASLR Bypass)",
+          "sub_objectives": [
+            "Leaking an IBM Module",
+            "Is That a Bad Character?"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bypassing DEP with WriteProcessMemory",
+          "sub_objectives": [
+            "WriteProcessMemory",
+            "Getting Our Shell",
+            "Handmade ROP Decoder",
+            "Automating the Shellcode Encoding",
+            "Automating the ROP Decoder"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
       "name": "Format String Specifier Attack Part I",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Format String Attacks",
+          "sub_objectives": [
+            "Format String Theory",
+            "Exploiting Format String Specifiers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Attacking IBM Tivoli FastBackServer",
+          "sub_objectives": [
+            "Investigating the EventLog Function",
+            "Reverse Engineering a Path",
+            "Invoke the Specifiers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Reading the Event Log",
+          "sub_objectives": [
+            "The Tivoli Event Log",
+            "Remote Event Log Service",
+            "Read From an Index",
+            "Read From the Log",
+            "Return the Log Content"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Bypassing ASLR with Format Strings",
+          "sub_objectives": [
+            "Parsing the Event Log",
+            "Leak Stack Address Remotely",
+            "Saving the Stack",
+            "Bypassing ASLR"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12",
       "name": "Format String Specifier Attack Part II",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Write Primitive with Format Strings",
+          "sub_objectives": [
+            "Format String Specifiers Revisited",
+            "Overcoming Limitations",
+            "Write to the Stack",
+            "Going for a DWORD"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Overwriting EIP with Format Strings",
+          "sub_objectives": [
+            "Locating a Target",
+            "Obtaining EIP Control"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Locating Storage Space",
+          "sub_objectives": [
+            "Finding Buffers",
+            "Stack Pivot"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Getting Code Execution",
+          "sub_objectives": [
+            "ROP Limitations",
+            "Getting a Shell"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "13",
       "name": "Trying Harder: The Labs",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Challenge 1",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Challenge 2",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Challenge 3",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wrapping Up",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://manage.offsec.com/app/uploads/2023/01/EXP-301-Syllabus-Google-Docs.pdf",

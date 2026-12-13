@@ -3,10 +3,30 @@
   "exam_name": "NRC Reactor Operator License Exam",
   "exam_code": null,
   "certifying_body": "U.S. Nuclear Regulatory Commission (NRC)",
-  "version": null,
+  "version": "Revision 12 of NUREG-1021",
   "source_url": "https://www.ecfr.gov/current/title-10/chapter-I/part-55/subpart-E/section-55.41",
-  "passing_score": "80% or better on the written examination and pass the operating test",
+  "passing_score": 80,
+  "passing_score_scale": "80 percent or greater",
   "total_questions": 75,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "written examination and operating test",
+  "duration_minutes": 360,
+  "id_requirements": "You may be asked to provide the examiner with some form of positive identification.",
+  "exam_rules": "Cheating on any part of the examination will result in a denial of your application or action against your license.",
+  "target_audience": "licensees and applicants for reactor operator and senior reactor operator licenses at power reactor facilities",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "the applicant must have performed five significant control manipulations on the facility for which the license is sought or on a plant-referenced simulator",
+      "is_required": true,
+      "source_url": "https://www.nrc.gov/docs/ML2125/ML21256A276.pdf"
+    }
+  ],
+  "retake_policy": {
+    "notes": "The applicant may file the second application 2 months after the date of denial of the first application; the third application 6 months after the date of denial of the second application; and successive applications 2 years after the date of each subsequent denial."
+  },
   "domains": [
     {
       "id": "1",

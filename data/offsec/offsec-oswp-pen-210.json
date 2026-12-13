@@ -7,7 +7,7 @@
   "version": null,
   "source_url": "https://manage.offsec.com/app/uploads/2023/01/PEN-210-Syllabusv1.2.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass/fail",
   "total_questions": null,
   "question_types": [
     "Practical/Hands-On (exploit vulnerable machines, submit proof.txt files)"
@@ -30,14 +30,21 @@
   "exam_rules": "Fully open-book/open-internet exam — research is allowed and expected. Automated tools like Metasploit are restricted (limited use for OSCP). Must write a professional penetration test report submitted within 24 hours after exam. AI-assisted answer generation is prohibited. Proctor monitors via webcam throughout.",
   "certification_validity_years": null,
   "renewal_required": false,
-  "renewal_options": "OffSec certifications do not expire.",
+  "renewal_options": "the OffSec Wireless Professional (OSWP) certification does not expire",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": "Penetration Testers and Security Professionals seeking to expand their skillset to include wireless security policies and assessments",
-  "recommended_experience": "Comfort using the Linux command line, solid understanding of TCP/IP networking, basic knowledge of wireless networking concepts (e.g., 802.11 protocols, encryption)",
-  "prerequisites": [],
+  "target_audience": "PEN-210 is ideal for penetration testers and security professionals seeking to expand their skill set to include wireless security policies and assessments",
+  "recommended_experience": "it’s strongly recommended that you have experience using the Linux command line, a solid understanding of TCP/IP networking, basic knowledge of wireless networking concepts (e.g., 802.11 protocols, encryption), and some familiarity with the standard skills of penetration testing",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "the learner will need to purchase a dedicated wireless Access Point and a wireless card that supports traffic injection",
+      "is_required": true,
+      "source_url": "https://help.offsec.com/hc/en-us/articles/360046454712--PEN-210-Foundational-Wireless-Network-Attacks-FAQ"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
