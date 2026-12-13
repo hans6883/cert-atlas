@@ -1,102 +1,178 @@
 {
   "exam_id": "ptcb-ptce",
-  "exam_name": "PTCB Exam (PTCE)",
+  "exam_name": "PTCE Pharmacy Technician Certification Examination",
   "exam_code": "PTCE",
   "certifying_body": "PTCB",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://ptcb.org/credentials/certification/certified-pharmacy-technician/",
+  "certification_name": "Certified Pharmacy Technician (CPhT)",
+  "version": "PTCE Content Outline v1.4 - August 2024",
+  "source_url": "https://ptcb.org/wp-content/uploads/2025/07/PTCE-Content-Outline.pdf",
   "passing_score": 1400,
-  "passing_score_scale": "1400/1600 scaled score",
   "total_questions": 90,
   "question_types": [
-    "Multiple Choice (single best answer)"
+    "multiple-choice"
   ],
-  "exam_format": "Linear fixed-form computer-based test (CBT)",
-  "duration_minutes": 110,
-  "exam_price_usd": 129.0,
-  "exam_price_notes": "$129 exam fee; retake fee also $129.",
-  "voucher_url": null,
-  "exam_registration_url": "https://ptcb.org/i-want-to-be-a-cpht/",
-  "testing_centers": [
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/ptcb",
-      "notes": "Computer-based testing at Pearson VUE test centers nationwide"
-    }
-  ],
-  "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must exactly match registration. Secondary ID may be requested.",
-  "exam_rules": "Closed-book. On-screen calculator provided. No personal items permitted in testing room. PTCE includes 80 scored items and 10 unscored pretest items (not identified). Score scale: 1000–1600; passing is 1400.",
+  "exam_format": "computer-based exam",
+  "exam_price_usd": 129,
+  "exam_price_notes": "The cost to apply for CPhT Certification and take the PTCE is $129.",
+  "online_proctoring_available": false,
+  "id_requirements": "Bring an approved form of identification that matches your name as it appears on your PTCB Account. You will not be allowed to take the exam without proper identification.",
+  "exam_rules": "Arrive at the designated Pearson test center 30 minutes prior to your appointment.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "2-year certification cycle. Renewal requires 20 pharmacy-related CE hours per 2-year cycle, including 1 hour in pharmacy law and 1 hour in patient safety. Online renewal application submitted through PTCB portal.",
-  "continuing_education_units": null,
-  "available_languages": [
-    "English"
-  ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [
-    {
-      "prerequisite_type": "education",
-      "description": "High school diploma or equivalent; PTCB-recognized education/training program or equivalent work experience",
-      "is_required": true
-    }
-  ],
-  "retake_policy": {
-    "waiting_period_days": 90,
-    "max_attempts_per_year": null,
-    "max_attempts_total": 5,
-    "notes": "Candidates must wait 90 days before retaking any PTCB exam. PTCE has a lifetime maximum of 5 attempts. Full exam fee required for each attempt."
-  },
+  "renewal_options": "PTCB CPhTs are required to renew their certification every 2 years to maintain their credential.",
+  "target_audience": "pharmacy technicians",
+  "recommended_experience": "Equivalent work experience as a pharmacy technician (min. 500 hours).",
   "domains": [
     {
       "id": "1",
       "name": "Medications",
-      "weight_percent": 40.0,
-      "objectives": []
+      "weight_percent": 35.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Generic names, brand names, and classifications of medications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Therapeutic duplications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Common or life-threatening drug interactions and contraindications (e.g., drug-drug, drug-dietary supplement, drug-laboratory, drug-nutrient, drug-disease)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Strengths/doses, dosage forms, routes of administration, special handling and administration instructions, and duration of drug therapy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Common or severe medication side effects, adverse effects, and allergies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Indications of medications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Drug stability (e.g., oral suspensions, insulins, reconstitutables, injectables, vaccinations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Proper storage of medications (e.g., temperature ranges, light sensitivity, restricted access)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Federal Requirements",
-      "weight_percent": 12.5,
-      "objectives": []
+      "weight_percent": 18.75,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Federal requirements for storage, handling, and disposal of non-hazardous, hazardous (e.g., P-list), and pharmacological substances and wastes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Federal requirements for controlled substance prescriptions (i.e., new, refill, transfer) and DEA controlled substance schedules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Federal requirements for receiving, storing, ordering, labeling, dispensing, returning, take-back programs for, loss or theft of, and destroying controlled substances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Federal restricted drug programs and related medication-processing requirements (e.g., pseudoephedrine, Risk Evaluation and Mitigation Strategies [REMS])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "FDA requirements for medication recalls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "FDA product serialization, tracking, tracing, handling, and quarantining requirements (i.e., Drug Supply Chain Security Act [DSCSA])",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Patient Safety and Quality Assurance",
-      "weight_percent": 26.25,
-      "objectives": []
+      "weight_percent": 23.75,
+      "objectives": [
+        {
+          "id": "",
+          "title": "High-alert/risk medications and look-alike/sound-alike (LASA) medications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Error prevention strategies (e.g., prescription or medication order to correct patient, Tall Man lettering, separating inventory, leading and trailing zeros, bar code usage, limit use of error-prone abbreviations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Issues that require pharmacist intervention (e.g., drug utilization review [DUR], adverse drug event [ADE], OTC recommendation, therapeutic substitution, misuse, adherence, post-immunization delivery care, allergies, drug interactions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Event reporting procedures (e.g., medication errors, adverse effects, product integrity, MedWatch, VAERS, near miss, root-cause analysis [RCA], continuous quality improvement [CQI])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Types of prescription errors (e.g., incorrect dose, quantity, patient, drug, route of administration)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Infection prevention procedures and cleaning standards (e.g., handwashing, personal protective equipment [PPE], cleaning counting trays, countertops, and equipment)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Order Entry and Processing",
-      "weight_percent": 21.25,
-      "objectives": []
+      "weight_percent": 22.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Formulas, calculations, ratios, proportions, conversions, Sig codes (e.g., b.i.d., t.i.d., Roman numerals), abbreviations, medical terminology, and symbols for days supply, quantity, dose, concentration, dilutions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Equipment and supplies required for drug administration (e.g., diabetic supplies, inhaler spacers, oral syringes, injectable syringes, filters, dilution solutions, immunization supplies, nebulizers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lot numbers, expiration dates, and National Drug Code (NDC) numbers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Procedures for identifying and returning dispensable, non-dispensable, and expired medications and supplies (e.g., credit return, return to stock, reverse distribution)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://ptcb.org/credentials/certification/certified-pharmacy-technician/",
-  "official_study_resources": [
-    {
-      "resource_type": "pdf",
-      "title": "PTCE Content Outline",
-      "url": "https://ptcb.org/wp-content/uploads/2025/07/PTCE-Content-Outline.pdf",
-      "provider": "PTCB",
-      "is_official": true,
-      "price_usd": 0.0,
-      "notes": "Free downloadable content outline with knowledge domain breakdown; linked from the credential page"
-    },
-    {
-      "resource_type": "practice_exam",
-      "title": "PTCB Practice Exam",
-      "url": "https://ptcb.org/official-ptcb-practice-tools/",
-      "provider": "PTCB",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official practice exam available through PTCB"
-    }
-  ],
   "aliases": [
     "cpht exam",
     "pharmacy technician certification",

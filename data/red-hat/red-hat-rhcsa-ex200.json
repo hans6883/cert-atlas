@@ -1,125 +1,428 @@
 {
   "exam_id": "red-hat-rhcsa-ex200",
-  "exam_name": "Red Hat Certified System Administrator (RHCSA) – EX200",
+  "exam_name": "RHCSA Red Hat Certified System Administrator (EX200)",
   "exam_code": "EX200",
   "certifying_body": "Red Hat",
   "certification_name": "Red Hat Certified System Administrator",
-  "version": "Based on Red Hat Enterprise Linux 10",
-  "source_url": "https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam",
-  "passing_score": 210,
-  "passing_score_scale": "0–300; 210 required to pass",
-  "total_questions": null,
-  "question_types": [
-    "Performance-Based (hands-on tasks in live RHEL environment)"
-  ],
-  "exam_format": "Performance-Based / Practical",
-  "duration_minutes": 150,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": "https://www.redhat.com/en/services/certification",
+  "source_url": "https://training-lms.redhat.com/public_content/redhat/training/Red%20Hat%20Certification%20Exam%20Objectives%20by%20Version.pdf",
+  "passing_score_scale": "pass/fail",
+  "exam_format": "100% hands-on",
+  "exam_price_usd": 500,
+  "exam_price_notes": "The price of a Red Hat Exam might vary based on your region.",
   "testing_centers": [
     {
-      "provider": "Red Hat Remote Exams",
-      "scheduling_url": "https://www.redhat.com/en/services/certification/rhcsa",
-      "notes": "Remote kiosk-based exams via Red Hat's own platform. Also available at Red Hat partner test centers."
+      "provider": "authorized Red Hat testing facility",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match Red Hat Learning Subscription / Red Hat customer account exactly.",
-  "exam_rules": "Performance-based: tasks completed in a live RHEL environment. Access to man pages and documentation is allowed during the exam. No internet access to external sites. No notes or books. All work done in the exam's provided terminal/environment.",
+  "id_requirements": "test takers must upload a valid, government-issued photo identification for verification",
+  "exam_rules": "All work must persist across a system reboot. Tasks that do not survive a reboot will not receive credit.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Red Hat certifications are valid for 3 years. Renew by passing any Red Hat exam tied to the current major version of RHEL, or by passing the same exam again.",
-  "continuing_education_units": null,
-  "available_languages": [
-    "English",
-    "Chinese",
-    "Japanese"
-  ],
-  "target_audience": "Experienced Red Hat Enterprise Linux system administrators, students who have attended RH124 and RH134, IT professionals, DevOps professionals, and RHCEs seeking recertification.",
-  "recommended_experience": "Completion of Red Hat System Administration I (RH124) and Red Hat System Administration II (RH134) or equivalent experience.",
-  "prerequisites": [],
+  "renewal_options": "Maintain certifications with flexible renewal paths.",
   "retake_policy": {
-    "waiting_period_days": 0,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "No mandatory waiting period between attempts. Full exam fee required for retake."
+    "notes": "Red Hat provides one free second attempt for every paid first attempt on the same exam."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Understand and use essential tools",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Access a shell prompt and issue commands with correct syntax",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use input-output redirection (>, >>, |, 2>, etc.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use grep and regular expressions to analyze text",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Access remote systems using SSH",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Log in and switch users in multi-user targets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Archive, compress, unpack, and uncompress files using tar, gzip, and bzip2",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and edit text files",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create, delete, copy, and move files and directories",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create hard and soft links",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "List, set, and change standard ugo/rwx permissions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Locate, read, and use system documentation including man, info, and files in /usr/share/doc",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Manage software",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
+      "id": "",
       "name": "Create simple shell scripts",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Conditionally execute code (use of: if, test, [], etc.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Looping constructs (for, etc.) to process file, command line input",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Process script inputs ($1, $2, etc.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Processing output of shell commands within a script",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Operate running systems",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Boot, reboot, and shut down a system normally",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Boot systems into different targets manually",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interrupt the boot process in order to gain access to a system",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify CPU/memory intensive processes and kill processes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Adjust  process scheduling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage tuning profiles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Locate and interpret system log files and journals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Preserve system journals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Start, stop, and check the status of network services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Securely transfer files between systems",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Configure local storage",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "List, create, and delete partitions on GPT disks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and remove physical volumes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assign physical volumes to volume groups",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and delete logical volumes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure systems to mount file systems at boot by universally unique ID (UUID) or label",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add new partitions and logical volumes, and swap to a system non-destructively",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
+      "id": "",
       "name": "Create and configure file systems",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create, mount, unmount, and use vfat, ext4, and xfs file systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mount and unmount network file systems using NFS",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure autofs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Extend existing logical volumes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and configure set-GID directories for collaboration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diagnose and correct file permission problems",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
+      "id": "",
       "name": "Deploy, configure, and maintain systems",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Schedule tasks using at and cron",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Start and stop services and configure services to start automatically at boot",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure systems to boot into a specific target automatically",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure time service clients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Install and update software packages from Red Hat Content Delivery Network, a remote repository, or from the local file system",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modify the system bootloader",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "8",
+      "id": "",
       "name": "Manage basic networking",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure IPv4 and IPv6 addresses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure hostname resolution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure network services to start automatically at boot",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Restrict network access using firewall-cmd/firewalld",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "9",
+      "id": "",
       "name": "Manage users and groups",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create, delete, and modify local user accounts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Change passwords and adjust password aging for local user accounts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create, delete, and modify local groups and group memberships",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure privileged  access",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "10",
+      "id": "",
       "name": "Manage security",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure firewall settings using firewall-cmd/firewalld",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage default file permissions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure key-based authentication for SSH",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Set enforcing and permissive modes for SELinux",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "List and identify SELinux file and process context",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Restore default file contexts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage SELinux port labels",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use boolean settings to modify system SELinux settings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diagnose and address routine SELinux policy violations",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Manage containers",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Find and retrieve container images from a remote registry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inspect container images",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform container management using commands such as podman and skopeo",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform basic container management such as running, starting, stopping, and listing running containers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Run a service inside a container",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure a container to start automatically as a systemd service",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Attach persistent storage to a container",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam",
-  "official_study_resources": [
-    {
-      "resource_type": "online_course",
-      "title": "Red Hat Learning Subscription",
-      "url": "https://www.redhat.com/en/services/training",
-      "provider": "Red Hat",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official Red Hat training courses aligned to certification exams"
-    }
-  ],
   "aliases": [
     "ex200",
     "red hat certified system administrator",

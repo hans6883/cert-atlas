@@ -4,398 +4,446 @@
   "exam_code": "EX280",
   "certifying_body": "Red Hat",
   "certification_name": "Red Hat Certified System Administrator in OpenShift",
-  "version": "based on Red Hat OpenShift Container Platform 4.18",
-  "source_url": "https://www.redhat.com/en/services/training/ex280-red-hat-certified-specialist-openshift-administration-exam",
+  "version": "EX280V414K",
+  "source_url": "https://training-lms.redhat.com/public_content/redhat/training/Red%20Hat%20Certification%20Exam%20Objectives%20by%20Version.pdf",
   "passing_score": 210,
-  "passing_score_scale": "0–300; 210 required to pass",
+  "passing_score_scale": "pass/fail",
   "total_questions": null,
   "question_types": [
-    "Performance-Based (hands-on tasks in live RHEL environment)"
+    "hands-on, practical"
   ],
-  "exam_format": "Performance-Based / Practical",
-  "duration_minutes": 240,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": null,
+  "exam_format": "hands-on, practical exam",
+  "duration_minutes": 180,
+  "exam_price_usd": 500,
+  "exam_price_notes": "The standard list price for a Red Hat certification exam is $500 USD. The price of a Red Hat Exam might vary based on your region. You will see the accurate price reflected in your shopping cart.",
   "voucher_url": null,
   "exam_registration_url": "https://www.redhat.com/en/services/certification",
   "testing_centers": [
     {
-      "provider": "Red Hat Remote Exams",
-      "scheduling_url": "https://www.redhat.com/en/services/certification/rhcsa",
-      "notes": "Remote kiosk-based exams via Red Hat's own platform. Also available at Red Hat partner test centers."
+      "provider": "Red Hat testing facility (kiosk)",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match Red Hat Learning Subscription / Red Hat customer account exactly.",
-  "exam_rules": "Performance-based: tasks completed in a live RHEL environment. Access to man pages and documentation is allowed during the exam. No internet access to external sites. No notes or books. All work done in the exam's provided terminal/environment.",
+  "id_requirements": "Before taking a Red Hat individual exam, test takers must upload a valid, government-issued photo identification for verification. Test takers can choose between AI ID verification or manual verification.",
+  "exam_rules": "All work must persist across a system reboot. Tasks that do not survive a reboot will not receive credit.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Red Hat certifications are valid for 3 years. Renew by passing any Red Hat exam tied to the current major version of RHEL, or by passing the same exam again.",
+  "renewal_options": "Retake your highest-level exam Renews all certifications at or below that level for another three years. Earn a cert at the same level Renews all certifications at the same level or below. Retake the original exam Renews that specific certification for another three years.",
   "continuing_education_units": null,
   "available_languages": [
     "English",
     "Chinese",
     "Japanese"
   ],
-  "target_audience": "System and Software Architects, System Administrators, Cluster Operators, Site Reliability Engineers, Developers",
-  "recommended_experience": "Experience with container technology is recommended. Candidates should have taken Red Hat System Administration I (RH124) or have comparable experience. Red Hat Certified System Administrator (RHCSA) is strongly recommended but not required. Candidates should have taken Red Hat OpenShift Administration I (DO180) and Red Hat OpenShift Administration II (DO280) courses or have comparable work experience using OpenShift Container Platform.",
+  "target_audience": "System Administrators who need to support the initial setup, configuration, and ongoing maintenance of an OpenShift cluster, including managing authentication, users, and network security.",
+  "recommended_experience": "Have taken Red Hat System Administration I (RH124) or have comparable experience.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended_certification",
-      "description": "RHCSA recommended",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "Have taken Red Hat System Administration I (RH124) or have comparable experience.",
+      "is_required": false,
+      "source_url": "https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Red Hat Certified System Administrator (RHCSA) is strongly recommended but not required.",
+      "is_required": false,
+      "source_url": "https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Have taken Red Hat OpenShift Administration I: Containers & Kubernetes (DO180) course or have comparable work experience using OpenShift Container Platform",
+      "is_required": false,
+      "source_url": "https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Have taken Red Hat OpenShift Administration II: Operating a Production Kubernetes Cluster (DO280) course or have comparable work experience using OpenShift Container Platform",
+      "is_required": false,
+      "source_url": "https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "No mandatory waiting period between attempts. Full exam fee required for retake."
+    "notes": "Red Hat provides one free second attempt for every paid first attempt on the same exam. If you do not pass on your first try, you may schedule a free retake at no additional cost."
   },
   "domains": [
     {
-      "id": "1.0",
+      "id": "",
       "name": "Manage OpenShift Container Platform",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Use the web console to manage and configure an OpenShift cluster",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Use the command-line interface to manage and configure an OpenShift cluster",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Create and delete projects",
           "sub_objectives": []
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Locate and examine container images",
           "sub_objectives": []
         },
         {
-          "id": "1.5",
-          "title": "Identify images using tags and digests",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.6",
+          "id": "",
           "title": "Query, format, and filter attributes of Kubernetes resources",
           "sub_objectives": []
         },
         {
-          "id": "1.7",
+          "id": "",
           "title": "Import, export, and configure Kubernetes resources",
           "sub_objectives": []
         },
         {
-          "id": "1.8",
+          "id": "",
           "title": "Examine resources and cluster status",
           "sub_objectives": []
         },
         {
-          "id": "1.9",
+          "id": "",
           "title": "Monitor cluster events and alerts",
           "sub_objectives": []
         },
         {
-          "id": "1.10",
+          "id": "",
           "title": "View logs",
           "sub_objectives": []
         },
         {
-          "id": "1.11",
+          "id": "",
           "title": "Assess the health of an OpenShift cluster",
           "sub_objectives": []
         },
         {
-          "id": "1.12",
+          "id": "",
           "title": "Troubleshoot common container, pod, and cluster events and alerts",
           "sub_objectives": []
         },
         {
-          "id": "1.13",
+          "id": "",
           "title": "Use product documentation",
           "sub_objectives": []
-        },
-        {
-          "id": "1.14",
-          "title": "Be prepared to perform all tasks of a Red Hat Certified Technologist in OpenShift",
-          "sub_objectives": []
         }
       ]
     },
     {
-      "id": "2.0",
-      "name": "Work with resource manifests",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "2.1",
-          "title": "Deploy applications from YAML resource manifests",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.2",
-          "title": "Update application deployments",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.3",
-          "title": "Deploy applications using Kustomize",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.4",
-          "title": "Work with Kustomize overlays",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.5",
-          "title": "Create and use secrets",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.6",
-          "title": "Create and use configuration maps",
-          "sub_objectives": []
-        }
-      ]
-    },
-    {
-      "id": "3.0",
+      "id": "",
       "name": "Deploy applications",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Deploy applications from templates and Helm charts",
+          "id": "",
+          "title": "Deploy applications from resource manifests",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
+          "id": "",
+          "title": "Use Kustomize overlays to modify application configurations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy applications from images, OpenShift templates, and Helm charts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy jobs to perform one-time tasks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
           "title": "Manage application deployments",
           "sub_objectives": []
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Work with replica sets",
           "sub_objectives": []
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Work with labels and selectors",
           "sub_objectives": []
         },
         {
-          "id": "3.5",
+          "id": "",
           "title": "Configure services",
           "sub_objectives": []
         },
         {
-          "id": "3.6",
-          "title": "Expose applications to external access",
+          "id": "",
+          "title": "Expose both HTTP and non-HTTP applications to external access",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with operators such as MetalLB and Multus",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "4.0",
-      "name": "Manage authentication and authorization",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
+      "id": "",
+      "name": "Manage storage for application configuration and data",
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
+          "title": "Create and use secrets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and use configuration maps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provision persistent storage volumes for block and file-based data",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use storage classes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage non-shared storage with stateful sets",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Configure applications for reliability",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure and use health probes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reserve and limit application compute capacity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Scale applications to meet increased demand",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Manage application updates",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify images using tags and digests",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Roll back failed deployments",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage image streams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use triggers to manage images",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Manage authentication and authorization",
+      "objectives": [
+        {
+          "id": "",
           "title": "Configure the HTPasswd identity provider for authentication",
           "sub_objectives": []
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Create and delete users",
           "sub_objectives": []
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Modify user passwords",
           "sub_objectives": []
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Create and manage groups",
           "sub_objectives": []
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Modify user and group permissions",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "5.0",
+      "id": "",
       "name": "Configure network security",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Configure networking components",
           "sub_objectives": []
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Troubleshoot software defined networking",
           "sub_objectives": []
         },
         {
-          "id": "5.3",
+          "id": "",
           "title": "Create and edit external routes",
           "sub_objectives": []
         },
         {
-          "id": "5.4",
+          "id": "",
           "title": "Control cluster network ingress",
           "sub_objectives": []
         },
         {
-          "id": "5.5",
+          "id": "",
           "title": "Secure external and internal traffic using TLS certificates",
           "sub_objectives": []
         },
         {
-          "id": "5.6",
+          "id": "",
           "title": "Configure application network policies",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.7",
-          "title": "Expose non-HTTP/SNI Applications",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.8",
-          "title": "Configure a load balancer service",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.9",
-          "title": "Configure external application access",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "6.0",
+      "id": "",
       "name": "Enable developer self-service",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "6.1",
+          "id": "",
           "title": "Configure cluster resource quotas",
           "sub_objectives": []
         },
         {
-          "id": "6.2",
+          "id": "",
           "title": "Configure project quotas",
           "sub_objectives": []
         },
         {
-          "id": "6.3",
+          "id": "",
           "title": "Configure project resource requirements",
           "sub_objectives": []
         },
         {
-          "id": "6.4",
+          "id": "",
           "title": "Configure project limit ranges",
           "sub_objectives": []
         },
         {
-          "id": "6.5",
+          "id": "",
           "title": "Configure project templates",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "7.0",
+      "id": "",
       "name": "Manage OpenShift operators",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "7.1",
+          "id": "",
           "title": "Install an operator",
           "sub_objectives": []
         },
         {
-          "id": "7.2",
+          "id": "",
           "title": "Uninstall an operator",
           "sub_objectives": []
         },
         {
-          "id": "7.3",
+          "id": "",
           "title": "Delete an operator",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "8.0",
+      "id": "",
       "name": "Configure application security",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "8.1",
+          "id": "",
           "title": "Configure and manage service accounts",
           "sub_objectives": []
         },
         {
-          "id": "8.2",
+          "id": "",
           "title": "Run privileged applications",
           "sub_objectives": []
         },
         {
-          "id": "8.3",
+          "id": "",
           "title": "Manage and apply permissions using security context constraints",
           "sub_objectives": []
         },
         {
-          "id": "8.4",
+          "id": "",
           "title": "Create and apply secrets to manage sensitive information",
           "sub_objectives": []
         },
         {
-          "id": "8.5",
+          "id": "",
           "title": "Configure application access to Kubernetes APIs",
           "sub_objectives": []
         },
         {
-          "id": "8.6",
-          "title": "Deploy jobs to perform one-time tasks",
+          "id": "",
+          "title": "Configure Kubernetes cron jobs",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Update OpenShift",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Update an OpenShift cluster",
           "sub_objectives": []
         },
         {
-          "id": "8.7",
-          "title": "Configure Kubernetes cron jobs",
+          "id": "",
+          "title": "Identify deprecated Kubernetes API usage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Update OpenShift operators",
           "sub_objectives": []
         }
       ]

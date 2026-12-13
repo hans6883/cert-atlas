@@ -1,9 +1,254 @@
 {
   "exam_id": "red-hat-rhca-ex288",
   "exam_name": "Red Hat Exam EX288",
-  "exam_code": "EX288",
+  "exam_code": "EX288K",
   "certifying_body": "Red Hat",
-  "domains": [],
+  "certification_name": "Red Hat Certified Specialist in OpenShift Application Development",
+  "source_url": "https://training-lms.redhat.com/public_content/redhat/training/Red%20Hat%20Certification%20Exam%20Objectives%20by%20Version.pdf",
+  "domains": [
+    {
+      "id": "",
+      "name": "Work with Red Hat OpenShift Container Platform",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and work with multiple OpenShift projects",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and deploy single container and multi-container applications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use application health monitoring",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand basic Git usage and work with Git in the context of deploying applications in OpenShift",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure the OpenShift internal registry to meet specific requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage applications with the web console",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Deploy multi-container applications",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and use Helm charts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Customizing deployments with Kustomize",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with container images in OpenShift Container Platform",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand how to create container images based on pre-built images",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand and work with image builds and image build configurations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with custom builder workflows to create images to use with OpenShift Container Platform",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Publish container images to a the OpenShift image registry",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Troubleshoot application builds and deployment issues",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Diagnose and correct minor issues with application deployment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diagnose and correct minor issues with build process",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with image streams",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create custom image streams to deploy applications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pull applications from existing Git repositories",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Trigger updates on image stream changes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Debug minor issues with application deployment",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with configuration maps and secrets",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create configuration maps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create secret resources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use configuration maps to inject data into applications",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with the source-to-image (S2I) framework",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Build and deploy applications using S2I framework",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Customize existing S2I builder images",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with build hooks and build triggers",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create a build hook that runs a provided script",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Test and confirm proper operation of the hook",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage and trigger application builds",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with templates",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create an OpenShift template",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use pre-existing templates written in either JSON or YAML format",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with multi-container templates",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add custom parameters to a template",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with OpenShift Pipelines",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understanding CI/CD process inside of OpenShift",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand and work with standard Tekton custom resource definitions (CRDs) for defining CI/CD pipelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and define, and troubleshoot CI/CD workflows for applications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and trigger Pipeline workflows for applications",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Work with Operators accessible for users to run in their applications",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Creating applications from installed Operators",
+          "sub_objectives": []
+        }
+      ]
+    }
+  ],
+  "official_objectives_url": "https://training-lms.redhat.com/public_content/redhat/training/Red%20Hat%20Certification%20Exam%20Objectives%20by%20Version.pdf",
   "aliases": [
     "ex188",
     "red hat certified developer in cloud-native applications",

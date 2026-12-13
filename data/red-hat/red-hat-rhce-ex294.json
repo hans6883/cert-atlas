@@ -1,155 +1,363 @@
 {
   "exam_id": "red-hat-rhce-ex294",
-  "exam_name": "Red Hat Certified Engineer (RHCE) – EX294 (Ansible)",
+  "exam_name": "Red Hat Certified Advanced System Administrator in Ansible (EX294)",
   "exam_code": "EX294",
   "certifying_body": "Red Hat",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Red Hat Certified Advanced System Administrator in Ansible",
   "source_url": "https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux",
-  "passing_score": 210,
-  "passing_score_scale": "0–300; 210 required to pass",
-  "total_questions": null,
-  "question_types": [
-    "Performance-Based (hands-on tasks in live RHEL environment)"
-  ],
-  "exam_format": "Performance-Based / Practical",
-  "duration_minutes": 240,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": "https://www.redhat.com/en/services/certification",
-  "testing_centers": [
-    {
-      "provider": "Red Hat Remote Exams",
-      "scheduling_url": "https://www.redhat.com/en/services/certification/rhcsa",
-      "notes": "Remote kiosk-based exams via Red Hat's own platform. Also available at Red Hat partner test centers."
-    }
-  ],
-  "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match Red Hat Learning Subscription / Red Hat customer account exactly.",
-  "exam_rules": "Performance-based: tasks completed in a live RHEL environment. Access to man pages and documentation is allowed during the exam. No internet access to external sites. No notes or books. All work done in the exam's provided terminal/environment.",
-  "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "Red Hat certifications are valid for 3 years. Renew by passing any Red Hat exam tied to the current major version of RHEL, or by passing the same exam again.",
-  "continuing_education_units": null,
-  "available_languages": [
-    "English",
-    "Chinese",
-    "Japanese"
-  ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [
-    {
-      "prerequisite_type": "required_certification",
-      "description": "Active RHCSA certification required before attempting RHCE",
-      "is_required": true
-    }
-  ],
-  "retake_policy": {
-    "waiting_period_days": 0,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "No mandatory waiting period between attempts. Full exam fee required for retake."
-  },
+  "exam_format": "This hands-on, practical exam requires you to use Red Hat Ansible Automation Platform (AAP) playbooks to perform real-world tasks.",
+  "exam_rules": "Internet access is not provided during the exam, and you will not be permitted to bring any hard copy or electronic documentation into the exam.",
+  "target_audience": "Experienced Red Hat Enterprise Linux system administrators seeking validation of their skills or require a certification either by their organization or based on a mandate (DoD 8570 directive)",
+  "recommended_experience": "Have taken Red Hat Enterprise Linux Automation with Ansible (AU294) or have comparable work experience",
   "domains": [
     {
       "id": "1",
       "name": "Be able to perform all tasks expected of a Red Hat Certified System Administrator",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand and use essential tools",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operate running systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure local storage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and configure file systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy, configure, and maintain systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage users and groups",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Be able to analyze simple shell scripts",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Understand core components of Ansible",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Inventories",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Variables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Loops",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conditional tasks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plays",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Handling task failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Playbooks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configuration files",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Roles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use provided documentation to look up specific information about Ansible modules and commands",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Configure Ansible",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and modify ansible.cfg",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Modify ansible-navigator.yml",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a static host inventory file",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and use static inventories to define groups of hosts",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Configure Ansible managed nodes",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and distribute SSH keys to managed nodes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure privilege escalation on managed nodes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy files to managed nodes",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "Create and distribute SSH keys to managed nodes",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Run playbooks",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to run playbooks with ansible-navigator and ansible-playbook",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use ansible-navigator to find new modules in available Ansible Content Collections and use them",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use ansible-navigator to create inventories and configure the Ansible environment",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
-      "name": "Configure privilege escalation on managed nodes",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Perform basic source control operations using Git",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Clone a Git repository",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add files to a Git repository",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
-      "name": "Deploy files to managed nodes",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Be familiar with Visual Studio Code (VS Code) and be able to perform the following tasks from within the editor:",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create playbooks and push them to a Git repository",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure ansible-navigator",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Run playbooks using an Ansible development container",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
-      "name": "Run playbooks",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Create Ansible plays and playbooks",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to work with commonly used Ansible modules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use variables to retrieve the results of running a command",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use conditionals to control play execution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure error handling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create playbooks to configure systems to a specified state",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
-      "name": "Perform basic source control operations using Git",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Use roles and Ansible Content Collections",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and work with roles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Install roles and use them in playbooks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Install Content Collections and use them in playbooks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Obtain a set of related roles, supplementary modules, and other content from content collections, and use them in a playbook.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
-      "name": "Be familiar with Visual Studio Code (VS Code) and be able to perform the following tasks from within the editor:",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Automate standard RHCSA tasks using Ansible modules that work with:",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Software packages and repositories",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Firewall rules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "File systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Storage devices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "File content",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Archiving",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Task scheduling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Users and groups",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
-      "name": "Create Ansible plays and playbooks",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "12",
-      "name": "Use roles and Ansible Content Collections",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "13",
-      "name": "Automate standard RHCSA tasks using Ansible modules that work with:",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "14",
       "name": "Manage content",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and use templates to create customized configuration files",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Ansible Vault in playbooks to protect sensitive data",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.redhat.com/en/services/training/ex294-red-hat-certified-engineer-rhce-exam-red-hat-enterprise-linux",
-  "official_study_resources": [
-    {
-      "resource_type": "online_course",
-      "title": "Red Hat Learning Subscription",
-      "url": "https://www.redhat.com/en/services/training",
-      "provider": "Red Hat",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official Red Hat training courses aligned to certification exams"
-    }
-  ],
   "aliases": [
     "ex294",
     "red hat certified engineer rhce",
