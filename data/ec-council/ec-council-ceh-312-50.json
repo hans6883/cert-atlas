@@ -1,477 +1,79 @@
 {
   "exam_id": "ec-council-ceh-312-50",
-  "exam_name": "Certified Ethical Hacker (CEH)",
+  "exam_name": "Certified Ethical Hacker (CEH, 312-50)",
   "exam_code": null,
   "certifying_body": "EC-Council",
-  "certification_name": "Certified Ethical Hacker (CEH)",
-  "version": "v13",
-  "source_url": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
-  "passing_score": 70,
-  "passing_score_scale": "60% to 85%",
+  "certification_name": "Certified Ethical Hacker credential",
+  "version": "CEH Exam Blueprint v5.0 (New Exam Blueprint effective April 10th, 2024)",
+  "source_url": "https://cert.eccouncil.org/wp-content/uploads/2024/04/CEH-Exam-Blueprint-v5.pdf",
   "total_questions": 125,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Multiple Choice",
   "duration_minutes": 240,
-  "exam_price_usd": 550.0,
-  "exam_price_notes": "Pricing for certification courses is listed as $1,699 for Single On-Demand, $2,499 for Single Live Online, and $3,999 for Unlimited On-Demand. Exam fees are not explicitly stated.",
-  "voucher_url": null,
-  "exam_registration_url": "https://eccexam.com/",
+  "voucher_url": "https://store.eccouncil.org",
   "testing_centers": [
     {
-      "provider": "EC-Council ECC Exam Portal",
-      "scheduling_url": "https://eccexam.com/",
-      "notes": "Online proctored via EC-Council's own portal"
+      "provider": "VUE",
+      "scheduling_url": null,
+      "notes": null
     },
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/ec-council",
-      "notes": "In-person at Pearson VUE authorized test centers"
+      "provider": "EC-Council Test Centers",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": true,
-  "id_requirements": "One valid, government-issued photo ID with full name and photo. ID must match the name used during registration.",
-  "exam_rules": "No notes, books, or electronic devices. No internet access during exam. Scratch paper may be provided. Proctor monitors via webcam.",
+  "exam_rules": "Prior to attempting an EC-Council exam, candidates are required to agree to EC-Council NDA terms.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn 120 ECE (EC-Council Continuing Education) credits over 3-year cycle. ECE credits earned through courses, conferences, publications, or EC-Council activities.",
+  "renewal_options": "The credits can be earned in many ways including attending conferences, writing research papers, preparing for training classes in a related domain (for instructors), reading materials on related subject matters, taking an exam of a newer version of the certification, attending webinars, and many others.",
   "continuing_education_units": 120,
-  "available_languages": [
-    "English"
-  ],
-  "target_audience": "Cybersecurity professionals, teams and organizations, government and military, educators",
-  "recommended_experience": "Minimum of 2 years of IT security experience is recommended before attempting CEH AI.",
-  "prerequisites": [
-    {
-      "prerequisite_type": "experience",
-      "description": "2 years of information security work experience (waived with official EC-Council training)",
-      "is_required": false
-    }
-  ],
   "retake_policy": {
-    "waiting_period_days": 0,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "No official waiting period specified between retakes. Full exam fee required for each retake."
+    "waiting_period_days": 14,
+    "max_attempts_per_year": 5,
+    "notes": "If a candidate is not able to pass the exam on the first attempt, no cooling or waiting period is required to attempt the exam for the second time ( 1st retake)."
   },
   "domains": [
     {
-      "id": "1.0",
-      "name": "Introduction to Ethical Hacking",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "1.1",
-          "title": "Understand the fundamentals of information security, ethical hacking, and relevant laws.",
-          "sub_objectives": [
-            "Elements of Information Security",
-            "Classification of Attacks",
-            "Ethical Hacking",
-            "AI-Driven Ethical Hacking",
-            "Cyber Kill Chain Methodology",
-            "MITRE ATT&CK Framework",
-            "Risk Management",
-            "Threat Intelligence Lifecycle",
-            "Incident Management",
-            "Compliance Standards (e.g., PCI DSS, GDPR)"
-          ]
-        }
-      ]
+      "id": "1",
+      "name": "Information Security and Ethical Hacking Overview"
     },
     {
-      "id": "2.0",
-      "name": "Footprinting and Reconnaissance",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "2.1",
-          "title": "Perform footprinting and reconnaissance using advanced techniques and tools.",
-          "sub_objectives": [
-            "Footprinting using search engines, social media, and internet research services",
-            "Footprinting using AI",
-            "Whois, DNS, and email footprinting",
-            "Dark Web Footprinting",
-            "Competitive Intelligence Gathering",
-            "Footprinting through social engineering",
-            "AI-Powered OSINT Tools"
-          ]
-        }
-      ]
+      "id": "2",
+      "name": "Reconnaissance Techniques"
     },
     {
-      "id": "3.0",
-      "name": "Scanning Networks",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "3.1",
-          "title": "Perform network scanning techniques and countermeasures.",
-          "sub_objectives": [
-            "Host, port, service, and OS discovery",
-            "Scanning beyond IDS and firewall",
-            "Scanning using AI",
-            "Service version discovery",
-            "OS discovery",
-            "Scanning detection and prevention"
-          ]
-        }
-      ]
+      "id": "3",
+      "name": "System Hacking Phases and Attack Techniques"
     },
     {
-      "id": "4.0",
-      "name": "Enumeration",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "4.1",
-          "title": "Perform enumeration techniques on network services and systems.",
-          "sub_objectives": [
-            "NetBIOS, SNMP, LDAP, NFS, DNS, SMTP, RPC, SMB, and FTP enumeration",
-            "Enumeration using AI",
-            "DNS cache snooping",
-            "NFS, SMTP, and DNSSEC zone walking",
-            "Enumeration countermeasures"
-          ]
-        }
-      ]
+      "id": "4",
+      "name": "Network and Perimeter Hacking"
     },
     {
-      "id": "5.0",
-      "name": "Vulnerability Analysis",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "5.1",
-          "title": "Identify vulnerabilities and assess their impact.",
-          "sub_objectives": [
-            "Vulnerability classification",
-            "Vulnerability scoring systems",
-            "Vulnerability management lifecycle",
-            "Vulnerability research",
-            "Vulnerability scanning and analysis",
-            "AI-Powered vulnerability assessment tools"
-          ]
-        }
-      ]
+      "id": "5",
+      "name": "Web Application Hacking"
     },
     {
-      "id": "6.0",
-      "name": "System Hacking",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "6.1",
-          "title": "Perform system hacking to exploit vulnerabilities.",
-          "sub_objectives": [
-            "Password cracking",
-            "Buffer overflow attacks",
-            "Privilege escalation",
-            "Steganography and steganalysis",
-            "Covering tracks and clearing logs",
-            "AI-Powered vulnerability exploitation"
-          ]
-        }
-      ]
+      "id": "6",
+      "name": "Wireless Network Hacking"
     },
     {
-      "id": "7.0",
-      "name": "Malware Threats",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "7.1",
-          "title": "Understand and analyze malware and countermeasures.",
-          "sub_objectives": [
-            "Malware types (e.g., Trojan, ransomware, worms)",
-            "APT and fileless malware",
-            "Malware analysis techniques",
-            "AI-Powered malware detection tools",
-            "Malware countermeasures"
-          ]
-        }
-      ]
+      "id": "7",
+      "name": "Mobile Platform, IoT, and OT Hacking"
     },
     {
-      "id": "8.0",
-      "name": "Sniffing",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "8.1",
-          "title": "Perform sniffing techniques and countermeasures.",
-          "sub_objectives": [
-            "MAC flooding, ARP poisoning, and MITM attacks",
-            "Network sniffing using tools",
-            "Detecting ARP poisoning",
-            "Sniffer detection techniques",
-            "Promiscuous detection tools"
-          ]
-        }
-      ]
+      "id": "8",
+      "name": "Cloud Computing"
     },
     {
-      "id": "9.0",
-      "name": "Social Engineering",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "9.1",
-          "title": "Understand social engineering techniques and countermeasures.",
-          "sub_objectives": [
-            "Phishing, impersonation, and identity theft",
-            "Social engineering using AI",
-            "Mobile-based social engineering",
-            "Countermeasures against phishing and social engineering"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "10.0",
-      "name": "Denial-of-Service",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "10.1",
-          "title": "Perform DoS and DDoS attacks and countermeasures.",
-          "sub_objectives": [
-            "DoS and DDoS attack techniques",
-            "Botnets and attack toolkits",
-            "DoS/DDoS detection and protection",
-            "DDoS protection services"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "11.0",
-      "name": "Session Hijacking",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "11.1",
-          "title": "Perform session hijacking and countermeasures.",
-          "sub_objectives": [
-            "Session hijacking techniques",
-            "TCP/IP hijacking",
-            "Session hijacking detection",
-            "Prevention techniques"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "12.0",
-      "name": "Evading IDS, Firewalls, and Honeypots",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "12.1",
-          "title": "Perform evasion techniques against IDS, firewalls, and honeypots.",
-          "sub_objectives": [
-            "IDS/Firewall evasion techniques",
-            "Honeypot deployment",
-            "Bypassing firewall rules using tunneling",
-            "IDS/Firewall evasion countermeasures"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "13.0",
-      "name": "Hacking Web Servers",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "13.1",
-          "title": "Perform attacks on web servers and countermeasures.",
-          "sub_objectives": [
-            "Web server reconnaissance",
-            "Web server footprinting",
-            "Web server attacks",
-            "Web server security tools"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "14.0",
-      "name": "Hacking Web Applications",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "14.1",
-          "title": "Perform attacks on web applications and countermeasures.",
-          "sub_objectives": [
-            "OWASP Top 10 application security risks",
-            "Web application vulnerability scanning",
-            "Web application attacks",
-            "Web API hacking",
-            "Web application security testing"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "15.0",
-      "name": "SQL Injection",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "15.1",
-          "title": "Perform SQL injection attacks and countermeasures.",
-          "sub_objectives": [
-            "SQL injection techniques",
-            "Error-based and blind SQL injection",
-            "SQL injection detection tools",
-            "SQL injection countermeasures"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "16.0",
-      "name": "Hacking Wireless Networks",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "16.1",
-          "title": "Perform attacks on wireless networks and countermeasures.",
-          "sub_objectives": [
-            "Wireless network footprinting",
-            "Wireless traffic analysis",
-            "Cracking WPA2 networks",
-            "Wi-Fi encryption cracking",
-            "Wireless attack countermeasures"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17.0",
-      "name": "Hacking Mobile Platforms",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "17.1",
-          "title": "Perform attacks on mobile platforms and countermeasures.",
-          "sub_objectives": [
-            "OWASP Top 10 mobile risks",
-            "Android and iOS hacking",
-            "Mobile device management",
-            "Mobile security guidelines",
-            "Mobile security tools"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "18.0",
-      "name": "IoT and OT Hacking",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "18.1",
-          "title": "Perform attacks on IoT and OT systems and countermeasures.",
-          "sub_objectives": [
-            "IoT architecture and threats",
-            "IoT hacking methodologies",
-            "OT vulnerabilities and attacks",
-            "IoT and OT security tools"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "19.0",
-      "name": "Cloud Computing",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "19.1",
-          "title": "Perform attacks on cloud computing systems and countermeasures.",
-          "sub_objectives": [
-            "Cloud computing threats",
-            "Container vulnerabilities",
-            "Cloud network security",
-            "Cloud security controls",
-            "Cloud security tools"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "20.0",
-      "name": "Cryptography",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": [
-        {
-          "id": "20.1",
-          "title": "Understand encryption algorithms and cryptography tools.",
-          "sub_objectives": [
-            "Cryptography ciphers",
-            "Public Key Infrastructure (PKI)",
-            "Email and disk encryption",
-            "Cryptanalysis methods",
-            "Cryptography attacks"
-          ]
-        }
-      ]
+      "id": "9",
+      "name": "Cryptography"
     }
   ],
   "official_objectives_url": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
-  "official_study_resources": [
-    {
-      "resource_type": "online_course",
-      "title": "EC-Council Official Courseware",
-      "url": "https://www.eccouncil.org/train-certify/",
-      "provider": "EC-Council",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Instructor-led and iLearn self-paced options"
-    }
-  ],
   "aliases": [
     "312-50",
     "ceh",

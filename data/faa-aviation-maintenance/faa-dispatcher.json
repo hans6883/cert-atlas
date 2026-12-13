@@ -3,8 +3,8 @@
   "exam_name": "FAA Aircraft Dispatcher Knowledge Test (ADX)",
   "exam_code": "ADX",
   "certifying_body": "FAA Aviation Maintenance",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Aircraft Dispatcher Certificate",
+  "version": "FAA Airman Knowledge Testing Matrix, Effective April 24, 2023",
   "source_url": "https://www.faa.gov/mechanics/become/",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for all knowledge tests)",
@@ -12,12 +12,12 @@
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear (computer-based at PSI/CATS testing centers)",
+  "exam_format": "The FAA testing system is supported by a series of supplement publications.",
   "duration_minutes": null,
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://faa.psiexams.com/FAA/login",
   "testing_centers": [
     {
       "provider": "PSI Exams (CATS — Computer Assisted Testing Service)",
@@ -27,20 +27,29 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Appropriate aircraft maintenance manuals and Advisory Circulars (ACs) may be available as FAA-approved test supplements at the testing center. Approved calculators permitted. No personal electronic devices or personal reference materials.",
+  "exam_rules": "Validation questions are NON-scored questions, and do NOT count for or against the applicant’s \nfinal test score.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "FAA AMT/A&P certificates do not expire. Mechanics must stay current with aircraft they maintain; training and currency requirements apply per 14 CFR Part 65 and employer requirements.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "14 CFR part 65, subpart C provides certification prerequisites.",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/training_testing/testing/acs/aircraft_dispatcher_pts_10.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 14,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period required after a failed attempt. No limit on total number of attempts."
+    "notes": "ADX: Retests do not require a 30-day waiting period, if the applicant presents a signed statement from an airman holding the \ncertificate and the rating sought by the applicant, certifying that the airman has given the applicant additional instruction in each of \nthe failed subjects, and that the airman considers the applicant ready for retesting."
   },
   "domains": [
     {
@@ -86,7 +95,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.faa.gov/training_testing/testing/acs/aircraft_dispatcher_pts_10.pdf",
   "official_study_resources": [
     {
       "resource_type": "study_guide",
