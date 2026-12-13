@@ -1,125 +1,329 @@
 {
   "exam_id": "ima-cma-part-1",
-  "exam_name": "CMA Exam Part 1 – Financial Planning, Performance, and Analytics",
-  "exam_code": "CMA Part 1",
+  "exam_name": "CMA Part 1: Financial Planning, Performance, and Analytics",
+  "exam_code": "Part 1",
   "certifying_body": "IMA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.imanet.org/cma-certification/cma-exam-overview",
-  "passing_score": 360,
-  "passing_score_scale": "0-500 scaled score; 360 required to pass",
-  "total_questions": 100,
+  "certification_name": "Certified Management Accountant (CMA®)",
+  "source_url": "https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf",
   "question_types": [
-    "Multiple Choice",
-    "Essay"
+    "multiple-choice",
+    "essay"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based",
   "duration_minutes": 240,
-  "exam_price_usd": 415.0,
-  "exam_price_notes": "IMA member price $311. Non-member price $415. Annual IMA membership fee separate.",
-  "voucher_url": null,
-  "exam_registration_url": "https://www.imanet.org/cma-certification/cma-exam-overview",
+  "exam_registration_url": "https://www.prometric.com/exams/icma/",
   "testing_centers": [
     {
       "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/ima",
-      "notes": "Computer-based testing at Prometric authorized test centers globally"
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "One government-issued photo ID with your name, signature, and photograph. A second form of ID bearing your name and signature is recommended.",
-  "exam_rules": "Closed-book for MCQ section. Essays are open-book (access to a dictionary allowed). On-screen calculator provided. No personal calculators permitted. Scratch paper provided. Essays graded holistically by IMA-trained graders.",
-  "certification_validity_years": null,
-  "renewal_required": true,
-  "renewal_options": "Maintain active IMA membership and complete 30 hours of CPE per year (including 2 hours of ethics). Report CPE through IMA's online system.",
+  "exam_rules": "All exam appointments must be scheduled at least 72 hours in advance of the exam date. Once you are registered, you must take the exam part during your assigned testing session.",
+  "renewal_options": "report 30 hours of CPE on an annual basis and a minimum of two hours must be in the field of ethics",
   "continuing_education_units": 30,
-  "available_languages": [
-    "English",
-    "Chinese",
-    "Spanish"
-  ],
-  "target_audience": null,
-  "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "2 years of continuous professional experience in management accounting or financial management",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "Active IMA membership",
+      "is_required": true,
+      "source_url": "https://www.imaglobal.org/certifications/cma/how-to"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "A bachelor's degree from an accredited college/university or a related professional certification",
+      "is_required": true,
+      "source_url": "https://www.imaglobal.org/certifications/cma/how-to"
     },
     {
       "prerequisite_type": "experience",
-      "description": "Bachelor's degree from an accredited institution",
-      "is_required": true
+      "description": "Complete two continuous years of professional experience in management accounting or financial management. This requirement may be completed prior to or within seven years of passing the examination.",
+      "is_required": true,
+      "source_url": "https://www.imaglobal.org/certifications/cma/how-to"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 0,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "CMA exam offered during three testing windows per year: January/February, May/June, September/October. Both parts must be completed within 3 years of enrollment."
+    "notes": "If, for any reason, you are unable to schedule an exam appointment during the assigned testing window, you will need to pay another registration fee. Appointments cannot be rescheduled to another testing window."
   },
   "domains": [
     {
       "id": "1",
       "name": "External Financial Reporting Decisions",
       "weight_percent": 15.0,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 15.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Financial statements",
+          "sub_objectives": [
+            "Balance sheet",
+            "Income statement",
+            "Statement of changes in equity",
+            "Statement of cash flows",
+            "Consolidated statements",
+            "Integrated reporting"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recognition, measurement, and valuation",
+          "sub_objectives": [
+            "Asset valuation",
+            "Valuation of liabilities",
+            "Equity transactions",
+            "Revenue recognition",
+            "Income measurement",
+            "Major differences between U.S. GAAP and IFRS"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Planning, Budgeting, and Forecasting",
       "weight_percent": 20.0,
-      "objectives": [],
-      "weight_min": 20.0,
-      "weight_max": 20.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Strategic planning",
+          "sub_objectives": [
+            "Analysis of external and internal factors affecting strategy",
+            "Long-term mission and goals",
+            "Alignment of tactics with long-term strategic goals",
+            "Strategic planning models and analytical techniques",
+            "Characteristics of successful strategic planning process"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Budgeting concepts",
+          "sub_objectives": [
+            "Operations and performance goals",
+            "Characteristics of a successful budget process",
+            "Resource allocation",
+            "Other budgeting concepts"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Forecasting techniques",
+          "sub_objectives": [
+            "Regression analysis",
+            "Learning curve analysis",
+            "Expected value"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Budgeting methodologies",
+          "sub_objectives": [
+            "Annual business plans (master budgets)",
+            "Project budgeting",
+            "Activity-based budgeting",
+            "Zero-based budgeting",
+            "Continuous (rolling) budgets",
+            "Flexible budgeting"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Annual profit plan and supporting schedules",
+          "sub_objectives": [
+            "Operational budgets",
+            "Financial budgets",
+            "Capital budgets"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Top-level planning and analysis",
+          "sub_objectives": [
+            "Pro forma income",
+            "Financial statement projections",
+            "Cash flow projections"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Performance Management",
       "weight_percent": 20.0,
-      "objectives": [],
-      "weight_min": 20.0,
-      "weight_max": 20.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cost and variance measures",
+          "sub_objectives": [
+            "Comparison of actual to planned results",
+            "Use of flexible budgets to analyze performance",
+            "Management by exception",
+            "Use of standard cost systems",
+            "Analysis of variation from standard cost expectations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Responsibility centers and reporting segments",
+          "sub_objectives": [
+            "Types of responsibility centers",
+            "Transfer pricing",
+            "Contribution margin",
+            "Reporting of organizational segments"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Performance measures",
+          "sub_objectives": [
+            "Product profitability analysis",
+            "Business unit profitability analysis",
+            "Customer profitability analysis",
+            "Return on investment (ROI)",
+            "Residual income",
+            "Investment base issues",
+            "Key performance indicators (KPIs)",
+            "Balanced scorecard"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Cost Management",
       "weight_percent": 15.0,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 15.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Measurement concepts",
+          "sub_objectives": [
+            "Types of cost and cost behavior",
+            "Actual and normal costs",
+            "Standard costs",
+            "Absorption (full) costing",
+            "Variable (direct) costing",
+            "Joint and by-product costing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Costing systems",
+          "sub_objectives": [
+            "Job order costing",
+            "Activity-based costing",
+            "Life-cycle costing",
+            "Other costing systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Overhead costs",
+          "sub_objectives": [
+            "Fixed and variable overhead expenses",
+            "Corporate vs. departmental overhead",
+            "Determination of allocation base",
+            "Allocation of service department costs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Supply chain management",
+          "sub_objectives": [
+            "Lean resource management techniques",
+            "Enterprise resource planning (ERP)",
+            "Capacity management and analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Business process improvement",
+          "sub_objectives": [
+            "Value chain analysis",
+            "Value-added concepts",
+            "Process analysis, redesign, and standardization",
+            "Continuous improvement concepts",
+            "Benchmarking and best practice analysis",
+            "Cost of quality analysis"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Internal Controls",
       "weight_percent": 15.0,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 15.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Governance, risk, and compliance",
+          "sub_objectives": [
+            "Internal control structure and management philosophy",
+            "Internal control policies for safeguarding and assurance",
+            "Internal control risk",
+            "Testing methods for internal controls",
+            "Control deficiency remediation",
+            "Corporate governance",
+            "External audit requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "System controls and security measures",
+          "sub_objectives": [
+            "General accounting system controls",
+            "Application and transaction controls",
+            "Technology controls",
+            "Backup controls",
+            "Business continuity planning"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Technology and Analytics",
       "weight_percent": 15.0,
-      "objectives": [],
-      "weight_min": 15.0,
-      "weight_max": 15.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Information systems",
+          "sub_objectives": [
+            "Accounting information systems",
+            "Enterprise resource planning systems",
+            "Enterprise performance management systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Data governance",
+          "sub_objectives": [
+            "Data policies and procedures",
+            "Life cycle of data",
+            "Data management",
+            "Controls against security breaches"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Technology-enabled finance transformation",
+          "sub_objectives": [
+            "System development life cycle",
+            "Process automation",
+            "Innovative applications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Data analytics",
+          "sub_objectives": [
+            "Business intelligence",
+            "Data mining",
+            "Types of data analytics",
+            "Data visualization"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
-  "official_study_resources": [
-    {
-      "resource_type": "official_study_guide",
-      "title": "IMA CMA Learning System",
-      "url": "https://www.imanet.org/cma-certification/cma-study-resources",
-      "provider": "IMA",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official comprehensive study materials and practice tests"
-    }
-  ],
+  "official_objectives_url": "https://www.imaglobal.org/assets/static/cma-content-specification-outlines-2024.Cr1Ox4aS.pdf",
   "aliases": [
     "certified management accountant",
     "cma exam part 1 financial planning performance and analytics",

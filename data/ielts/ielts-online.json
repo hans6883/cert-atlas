@@ -5,53 +5,62 @@
   "certifying_body": "IELTS",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ielts.org/about-ielts/ielts-online",
+  "source_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-online",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
   "question_types": [],
-  "exam_format": "Paper-based and computer-delivered; Listening, Reading, Writing, Speaking components",
+  "exam_format": "the same test format and duration as IELTS Academic taken in a test centre",
   "duration_minutes": 165,
   "exam_price_usd": 255.0,
   "exam_price_notes": "~$255 USD; taken from home with remote proctoring.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-online",
   "testing_centers": [],
-  "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "online_proctoring_available": true,
+  "id_requirements": "your ID (passport)",
+  "exam_rules": "You cannot take notes using pen and paper during your test, however, you can make notes on screen during your Listening, Reading and Writing tests.",
   "certification_validity_years": 2,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "designed for international higher education",
   "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": null,
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "IELTS Online is currently available to test takers aged 18 and above.",
+      "is_required": true,
+      "source_url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-online"
+    }
+  ],
+  "retake_policy": {
+    "notes": "Yes, you can retake the test as soon as you are ready."
+  },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Listening",
-      "weight_percent": 25.0,
+      "question_count": 40,
       "objectives": []
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Academic Reading",
-      "weight_percent": 25.0,
+      "question_count": 40,
       "objectives": []
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Academic Writing",
-      "weight_percent": 25.0,
       "objectives": []
     },
     {
-      "id": "4",
-      "name": "Speaking — recorded",
-      "weight_percent": 25.0,
+      "id": "",
+      "name": "Speaking",
       "objectives": []
     }
   ],
