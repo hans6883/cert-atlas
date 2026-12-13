@@ -3,61 +3,124 @@
   "exam_name": "GIAC Network Forensic Analyst (GNFA)",
   "exam_code": "GNFA",
   "certifying_body": "GIAC",
+  "certification_name": "GIAC Network Forensic Analyst (GNFA®) certification",
   "version": null,
   "source_url": "https://www.giac.org/certifications/network-forensic-analyst-gnfa",
-  "passing_score": "70%",
+  "passing_score": 70,
+  "passing_score_scale": "70%",
   "total_questions": 66,
+  "exam_format": "hands-on exam format that replaces traditional multiple-choice testing with performance-based challenges in realistic lab environments",
   "duration_minutes": 180,
+  "testing_centers": [
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
+    },
+    {
+      "provider": "ProctorU",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "target_audience": "Incident Response team members\nForensic analysts/specialists\nThreat hunters\nLaw enforcement officers, federal agents, and detectives\nSOC personnel\nInformation security practitioners and managers\nNetwork defenders and engineers\nInformation technology professionals",
+  "recommended_experience": "Practical work experience can help ensure that you have mastered the skills necessary for certification",
+  "retake_policy": {
+    "max_attempts_per_year": 3,
+    "notes": "If you fail a GIAC Certification Exam, you may purchase a retake. The option to purchase a retake will be available for 30 days after your deadline."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Common Network Protocols",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate and understanding of the behavior, security risks and controls of common network protocols.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Encryption and Encoding",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of techniques and practices used to encode and encrypt common network traffic and common attacks on these controls.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "NetFlow Analysis and Attack Visualization",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate be familiar with the use of NetFlow data and information sources to identify network attacks.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Network Architecture",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be familiar with the process to design and deploy a network employing diverse transmission and collection technologies.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Network Protocol Reverse Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be familiar with the tools and techniques required to analyze diverse protocols and data traversing a network environment.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Open Source Network Security Proxies",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the architecture, deployment, benefits and weaknesses of network security proxies, common log formats and flow of data in a network environment.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Security Event and Incident Logging",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate be familiar with diverse log formats, protocols and the security impact of the event generating processes. They will demonstrate an understanding of the configuration and deployment strategies to secure and position logging aggregators and collection devices throughout a network environment.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Wireless Network Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be familiar with the process to identify and control the risks associated with wireless technologies, protocols and infrastructure.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.giac.org/certifications/network-forensic-analyst-gnfa",
   "aliases": [
     "GIAC Network Forensic Analyst (GNFA)"
   ],
@@ -234,6 +297,5 @@
     "examination": true,
     "verified_at": "2026-09-19T20:49:38Z",
     "evidence_url": "https://www.giac.org/certifications/network-forensic-analyst-gnfa"
-  },
-  "official_objectives_url": "https://www.giac.org/certifications/network-forensic-analyst-gnfa"
+  }
 }

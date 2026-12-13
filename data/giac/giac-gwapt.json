@@ -3,19 +3,19 @@
   "exam_name": "GWAPT (GIAC Web Application Penetration Tester)",
   "exam_code": "GWAPT",
   "certifying_body": "GIAC",
-  "certification_name": "GIAC Web Application Penetration Tester",
+  "certification_name": "GIAC Web Application Penetration Tester (GWAPT®)",
   "version": null,
   "source_url": "https://www.giac.org/certifications/web-application-penetration-tester-gwapt/",
   "passing_score": 71,
-  "passing_score_scale": "percentage",
-  "total_questions": 115,
+  "passing_score_scale": "71%",
+  "total_questions": 82,
   "question_types": [
     "performance-based"
   ],
-  "exam_format": "Multiple Choice",
+  "exam_format": "1 proctored exam",
   "duration_minutes": 180,
-  "exam_price_usd": 949.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 999,
+  "exam_price_notes": "All prices shown in USD and exclude applicable sales tax",
   "voucher_url": null,
   "exam_registration_url": "https://exams.giac.org/pages/attempts",
   "testing_centers": [
@@ -31,8 +31,8 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. ID must match the name on the exam registration. Acceptable forms include passport, driver's license, or national ID card.",
-  "exam_rules": "Open-book exam. Physical and electronic notes are permitted — building a comprehensive index is a key preparation strategy. No internet access during the exam except to pre-loaded approved materials. Proctored at Pearson VUE centers or online via ProctorU. Candidates have a 4-month window to schedule and take the exam after registration.",
+  "id_requirements": "At all times, two (2) forms of personal ID are required in order to attempt an exam at a Pearson VUE testing center. There are no exceptions to this policy under any circumstances. The two (2) forms of personal ID must be issued by the country in which you are testing. Otherwise, a passport from your country of citizenship is required as your primary form of ID in addition to a second form of ID. IDs must be current (not expired) and original (no photo or digital copies). Your primary ID requires your first and last name, your photo and your signature. Your secondary ID requires your first and last name and either your photo or your signature.",
+  "exam_rules": "GIAC exams are open book format. Allowable workstation space is limited, so please plan accordingly. You may bring an armful of hardcopy books and notes into the testing area, including but not limited to original course material and books from training you have attended, and handwritten or printed notes and an index. However, hardcopy reference materials having the appearance of practice test and/or exam questions and answers are strictly prohibited.",
   "certification_validity_years": 4,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 4 years. Renewal requires 36 CPE (Continuing Professional Education) credits earned over the 4-year period, plus a $429 renewal fee. Alternatively, candidates may retake the current exam to renew.",
@@ -40,26 +40,23 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": "Security practitioners, Penetration testers, Ethical hackers, Web application developers, Website designers and architects",
-  "recommended_experience": null,
+  "target_audience": "Security practitioners\nPenetration testers\nEthical hackers\nWeb application developers\nWebsite designers and architects",
+  "recommended_experience": "Practical work experience can help ensure that you have mastered the skills necessary for certification",
   "prerequisites": [],
   "retake_policy": {
-    "waiting_period_days": null,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "Two free practice tests are included with each exam registration. Candidates have a 4-month window to take the exam after registration. Retake fees apply after the first failed attempt. Contact GIAC for specific retake waiting periods."
+    "waiting_period_days": 30,
+    "max_attempts_per_year": 3,
+    "max_attempts_total": 3,
+    "notes": "If you fail a GIAC Certification Exam, you may purchase a retake by logging into your SANS/GIAC account and clicking on \"Certification Attempts\" and then \"Purchase Retake.\""
   },
   "domains": [
     {
       "id": "1.0",
       "name": "Cross Site Request Forgery, Cross Site Scripting and Client Injection Attack",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Demonstrate an understanding of Cross Site Request Forgery, Cross Site Scripting and Client Injection attacks and the tools and techniques used to discover and exploit vulnerabilities.",
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of Cross Site Request Forgery, Cross Site Scripting and Client Injection attacks and the tools and techniques used to discover and exploit vulnerabilities.",
           "sub_objectives": []
         }
       ]
@@ -67,13 +64,10 @@
     {
       "id": "2.0",
       "name": "Reconnaissance and Mapping",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Demonstrate an understanding of the techniques used to conduct discovery, exploration and investigation of a web site and web application features such as port scanning, identifying services and configurations, spidering, application flow charting and session analysis.",
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the techniques used to conduct discovery, exploration and investigation of a web site and web application features such as port scanning, identifying services and configurations, spidering, application flow charting and session analysis.",
           "sub_objectives": []
         }
       ]
@@ -81,13 +75,10 @@
     {
       "id": "3.0",
       "name": "Web Application Authentication Attacks",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Demonstrate a familiarity with the process and mechanisms used to secure web applications by authentication, how to enumerate users and how to bypass and exploit weak authentication.",
+          "id": "",
+          "title": "The candidate will demonstrate a familiarity with the process and mechanisms used to secure web applications by authentication, how to enumerate users and how to bypass and exploit weak authentication.",
           "sub_objectives": []
         }
       ]
@@ -95,13 +86,10 @@
     {
       "id": "4.0",
       "name": "Web Application Configuration Testing",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Demonstrate a familiarity with the tools and techniques used to audit and identify flaws in the design or implementation in the configuration of a web site.",
+          "id": "",
+          "title": "The candidate will demonstrate a familiarity with the tools and techniques used to audit and identify flaws in the design or implementation in the configuration of a web site.",
           "sub_objectives": []
         }
       ]
@@ -109,13 +97,10 @@
     {
       "id": "5.0",
       "name": "Web Application Overview",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "5.1",
-          "title": "Demonstrate an understanding of the technologies, programming languages and structures that are involved in the construction and implementation of a web site such as HTTP, HTTPS and AJAX within the context of security, vulnerabilities and basic operation.",
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the technologies, programming languages and structures that are involved in the construction and implementation of a web site such as HTTP, HTTPS and AJAX within the context of security, vulnerabilities and basic operation.",
           "sub_objectives": []
         }
       ]
@@ -123,13 +108,10 @@
     {
       "id": "6.0",
       "name": "Web Application Session Management",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "6.1",
-          "title": "Demonstrate an understanding of how a web application manages client sessions, tracks user activity and uses SSL/TLS in modern web communications as well as the attacks that can be leveraged against flaws in session state.",
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of how a web application manages client sessions, tracks user activity and uses SSL/TLS in modern web communications as well as the attacks that can be leveraged against flaws in session state.",
           "sub_objectives": []
         }
       ]
@@ -137,13 +119,10 @@
     {
       "id": "7.0",
       "name": "Web Application SQL Injection Attacks",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "7.1",
-          "title": "Demonstrate a familiarity with the techniques used to audit and test the security of web applications using SQL injection attacks and how to identify SQL injection vulnerabilities in applications.",
+          "id": "",
+          "title": "The candidate will demonstrate a familiarity with the techniques used to audit and test the security of web applications using SQL injection attacks and how to identify SQL injection vulnerabilities in applications.",
           "sub_objectives": []
         }
       ]
@@ -151,13 +130,10 @@
     {
       "id": "8.0",
       "name": "Web Application Testing Tools",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "8.1",
-          "title": "Demonstrate an understanding of the tools and techniques required to perform web application security testing on modern web-based languages such as JavaScript with AJAX including the use of proxies, fuzzing, scripting, and attacking application logic.",
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the tools and techniques required to perform web application security testing on modern web-based languages such as JavaScript with AJAX including the use of proxies, fuzzing, scripting, and attacking application logic.",
           "sub_objectives": []
         }
       ]

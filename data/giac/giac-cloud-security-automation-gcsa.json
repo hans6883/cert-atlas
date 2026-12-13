@@ -3,121 +3,227 @@
   "exam_name": "GIAC Cloud Security Automation (GCSA)",
   "exam_code": "GCSA",
   "certifying_body": "GIAC",
-  "version": null,
+  "certification_name": "GIAC Cloud Security Automation (GCSA)",
+  "version": "exam version released on or after June 29th, 2024",
   "source_url": "https://www.giac.org/certifications/cloud-security-automation-gcsa",
-  "passing_score": "66%",
+  "passing_score": 66,
+  "passing_score_scale": "66%",
   "total_questions": 75,
+  "exam_format": "1 proctored exam",
   "duration_minutes": 120,
+  "exam_price_usd": 999,
+  "exam_price_notes": "All prices shown in USD and exclude applicable sales tax",
+  "testing_centers": [
+    {
+      "provider": "PearsonVUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "target_audience": "Anyone working in a public cloud or DevOps environment",
+  "recommended_experience": "Practical work experience can help ensure that you have mastered the skills necessary for certification",
   "domains": [
     {
       "id": "1",
       "name": "Architecture and Fundamentals of Container Orchestration",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can identify the core components of container orchestration by utilizing Kubernetes. The candidate can use the kubectl command line interface to interact with Kubernetes resources.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Automated Cloud Remediation",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can explain how policy-as-code tools detect and correct cloud configuration drift. The candidate can construct rules to automatically evaluate and remediate cloud resource misconfigurations.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Cloud Compliance as Code",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate understanding of continuous compliance and policy approaches that integrate enforcement and automation directly into the DevOps toolchain.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Cloud Native Observability",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can summarize the components of microservice observability such as Kubernetes cluster's metrics, logs, and traces.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Container Lifecycle Security",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can identify the lifecycle steps towards container security. The candidate can apply various techniques towards hardening and scanning containers.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Deploying Cloud Infrastructure as Code",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can define IaC concepts and utilize typical tooling to define and deploy IaC. The candidate can identify common IaC security misconfigurations using automated scanning tools.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Edge Identity and Authentication",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can identify common approaches to authenticating external users before they reach microservices. The candidate can utilize foundational concepts such as IAM and managed identify providers and identify core components such as users, groups, and JWT best practices.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Managing Secrets",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can summarize how secrets flow through the DevOps pipeline. The candidate can utilize common secure storage approaches for secrets management.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Microservice API Gateways",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can apply the benefits of establishing intra-cluster microsegmentation using Kubernetes components such as network policy and service mesh.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Microservices Architecture and Deployment",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can identify the security implications of using microservices. The candidate can apply secure deployment changes to a running microservice environment.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
       "name": "Policy Enforcement",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can explain how application security posture management (ASPM) platforms ingest and deduplicate findings from multiple pipeline sources. The candidate can apply policy-as-code controls to enforce deployment approvals based on application security posture.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12",
       "name": "Risks, Authentication, and Access-Control of Container Orchestration",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can identify essential security controls used by Kubernetes, such as authentication and role-based access control. The candidate can identify known risks and attack vectors targeting Kubernetes clusters.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "13",
       "name": "Runtime Security in Container Orchestration",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can identify how Kubernetes admission controllers enforce security policy and prevent misconfigured or malicious workloads at runtime.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "14",
       "name": "Securing the DevOps Workflow",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can utilize security features made available in CI/CD systems. The candidate can identify secure objectives within the pre-commit and pre-merge phases. The candidate can apply workflow hardening utilizing AI-augmented controls.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "15",
       "name": "Software Supply Chain Security",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can apply standard steps towards securing the container image supply chain. The candidate can apply standard management techniques, such as artifact signing or SBOM vulnerability scanning.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "16",
       "name": "Understanding the DevOps Workflow",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can define DevOps practices and principles. The candidate can identify risks and key weaknesses to a vulnerable DevOps workflow.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "17",
       "name": "Utilizing Configuration Management",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can identify security benefits of building hardened, trusted, machine images. The candidate can utilize programs that enable the use of gold images within the DevOps pipeline.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "18",
       "name": "Workload Security in Container Orchestration",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate can summarize documented issues with how Kubernetes pods authenticate to cloud services. The candidate can utilize core solutions such as OIDC-based workload identity.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.giac.org/certifications/cloud-security-automation-gcsa",
   "aliases": [
     "GIAC Cloud Security Automation (GCSA)"
   ],
@@ -461,6 +567,5 @@
     "examination": true,
     "verified_at": "2026-09-19T23:23:01Z",
     "evidence_url": "https://www.giac.org/certifications/cloud-security-automation-gcsa"
-  },
-  "official_objectives_url": "https://www.giac.org/certifications/cloud-security-automation-gcsa"
+  }
 }

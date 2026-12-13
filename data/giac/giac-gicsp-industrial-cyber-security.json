@@ -3,73 +3,141 @@
   "exam_name": "Global Industrial Cyber Security Professional (GICSP)",
   "exam_code": "GICSP",
   "certifying_body": "GIAC",
+  "certification_name": "Global Industrial Cyber Security Professional (GICSP®) certification",
   "version": null,
   "source_url": "https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp",
-  "passing_score": "71%",
+  "passing_score": 71,
+  "passing_score_scale": "71%",
   "total_questions": 82,
+  "exam_format": "1 proctored exam",
   "duration_minutes": 180,
+  "testing_centers": [
+    {
+      "provider": "PearsonVUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "exam_rules": "All GIAC Certification exams are web-based and required to be proctored.",
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "ICS IT practitioners (includes operational technology support)",
+  "recommended_experience": "Practical work experience can help ensure that you have mastered the skills necessary for certification",
   "domains": [
     {
       "id": "1",
       "name": "Hardening & Protecting Endpoints",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to describe how to implement endpoint security software along with hardening and patching, to secure the Windows and Unix style operating systems commonly found in an ICS environment.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "ICS Components & Architecture",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to categorize assets that comprise Purdue Reference Architecture levels zero through three and describe how they can be implemented in a securable architecture. The candidate will also be able to summarize the use of levels and zones in defining a secure ICS architecture, as well as the devices deployed at each level and zone.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "ICS Overview & Concepts",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to summarize the function of high-level ICS processes as well as ICS roles and responsibilities. The candidate will also be able to compare and contrast high-level differences between ICS and IT, including physical security considerations.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "ICS Program & Policy Development",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to summarize the steps and best practices used in building a security program and creating enforceable security policies for an ICS.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Intelligence Gathering & Threat Modeling",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to determine the threat landscape of an ICS and high-level concepts of threat modeling.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "PERA Level 0 & 1 Technology Overview and Compromise",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to describe level 0 and level 1 devices and technologies and summarize how those devices and technologies are targeted and attacked.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "PERA Level 2 & 3 Technology Overview and Compromise",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to describe level 2 and level 3 devices and technologies and summarize how those devices and technologies are targeted and attacked.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Protocols, Communications, & Compromises",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to describe the basic structures, protocols, and defense of communications within an ICS and summarize how they can be compromised. This includes TCP/IP as well as ICS specific protocols. The candidate will also be able to, at a basic level, describe the cryptography used to protect communications.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Risk Based Disaster Recovery & Incident Response",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to describe how risk is measured and how it can be used to inform disaster recovery and incident response.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Wireless Technologies & Compromises",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will be able to summarize the different wireless communication technologies used in an ICS, how they are targeted, and how they can be defended.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp",
   "aliases": [
     "Global Industrial Cyber Security Professional (GICSP)"
   ],
@@ -266,6 +334,5 @@
     "examination": true,
     "verified_at": "2026-09-20T02:27:19Z",
     "evidence_url": "https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp"
-  },
-  "official_objectives_url": "https://www.giac.org/certifications/global-industrial-cyber-security-professional-gicsp"
+  }
 }
