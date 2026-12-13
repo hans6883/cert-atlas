@@ -4,76 +4,221 @@
   "exam_code": "OAT",
   "certifying_body": "ASCO (OAT)",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.optomcas.org/oat/preparing-for-the-oat",
+  "version": "2026 Candidate Guide",
+  "source_url": "https://oat.ada.org/-/media/project/ada-organization/ada/oat/files/oat_candidate_guide.pdf?rev=34e8ea863768436c8ff7fc8e5ee580de&hash=284358D44197E7862877909F1DB942E7",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "scale scores",
   "total_questions": 230,
-  "question_types": [],
-  "exam_format": "Computer-based; multiple-choice; year-round testing",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "multiple-choice test questions (items) presented in Standard American English",
   "duration_minutes": 290,
   "exam_price_usd": 475.0,
-  "exam_price_notes": "$475. Score preview available before official reporting. Can retake after 90 days.",
+  "exam_price_notes": "Fees are non-refundable and non-transferable. All fees are in US dollars. The following indicates 2026 testing fees:",
   "voucher_url": null,
-  "exam_registration_url": null,
-  "testing_centers": [],
+  "exam_registration_url": "https://oat.ada.org/",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "two original and current forms of identification (ID) — one primary and one secondary — will be required. An expired ID WILL NOT be accepted, even if that ID is accompanied by temporary identification or documentation that a new, valid ID has been requested.",
+  "exam_rules": "Candidates will not give, receive, or obtain any form of unauthorized assistance prior to the examination, during the examination (e.g., in the testing room or when on a break), or subsequent to the examination.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "Standard American English"
+  ],
+  "target_audience": "applicants seeking admission to schools and colleges of optometry",
+  "recommended_experience": "Successful participants in the OAT Program typically complete at least one year of college education, including courses in biology, general chemistry, and organic chemistry. Advanced level biology and physics are not required. Most candidates complete two or more years of college before taking the OAT.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Typically: Biology (2 semesters), General Chemistry (2 semesters), Organic Chemistry (2 semesters), Physics (2 semesters), Calculus or Statistics (1 semester)",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "Successful participants in the OAT Program typically complete at least one year of college education, including courses in biology, general chemistry, and organic chemistry.",
+      "is_required": false,
+      "source_url": "https://oat.ada.org/-/media/project/ada-organization/ada/oat/files/oat_candidate_guide.pdf?rev=34e8ea863768436c8ff7fc8e5ee580de&hash=284358D44197E7862877909F1DB942E7"
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 60,
+    "max_attempts_per_year": 4,
+    "notes": "Subsequent to the candidate’s fifth OAT attempt, the candidate may retest only once per 12-month period."
+  },
   "domains": [
     {
-      "id": "1",
-      "name": "Survey of Natural Sciences: Biology",
-      "weight_percent": 22.0,
-      "objectives": []
+      "id": "",
+      "name": "Survey of the Natural Sciences",
+      "question_count": 100,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Biology (40 items)",
+          "sub_objectives": [
+            "Cell and Molecular Biology: cell metabolism (including photosynthesis, enzymology), cellular processes (including membrane transport, signal transduction), thermodynamics, mitosis/meiosis, cell structure and function, experimental cell biology, biomolecules, and integrated relationships.",
+            "Diversity of Life: viruses, Archaebacteria, Eubacteria, Fungi, Protista, Plantae, Animalia, and integrated relationships.",
+            "Structure and Function of Systems: integumentary, skeletal, muscular, circulatory, lymphatic/immune, digestive, respiratory, urinary, nervous/sensory, endocrine, reproductive, and integrated relationships",
+            "Genetics: molecular genetics, human genetics, classical genetics, chromosomal genetics, genetic technology, developmental mechanisms, genomics, gene expression, epigenetics, and integrated relationships.",
+            "Evolution and Ecology: natural selection, population genetics/speciation, animal behavior, ecology (population, community, and ecosystem ecology), and integrated relationships."
+          ]
+        },
+        {
+          "id": "",
+          "title": "General Chemistry (30 items)",
+          "sub_objectives": [
+            "Stoichiometry and General Concepts: percent composition, empirical formulae, balancing equations, moles and molecular formulas, molar mass, density, and calculations from balanced equations",
+            "Gases: kinetic molecular theory of gases, Dalton’s, Boyle’s, Charles’s, and ideal gas law",
+            "Liquids and Solids: intermolecular forces, phase changes, vapor pressure, structures, polarity, and properties",
+            "Solutions: polarity, properties (colligative, noncolligative), forces, and concentration calculations",
+            "Acids and Bases: pH, strength, Brønsted-Lowry reactions, and calculations",
+            "Chemical Equilibria: molecular, acid/base, precipitation, calculations, and Le Chatelier’s principle",
+            "Thermodynamics and Thermochemistry: laws of thermodynamics, Hess’s law, spontaneity, enthalpies and entropies, and heat transfer",
+            "Chemical Kinetics: rate laws, activation energy, and half-life",
+            "Oxidation-Reduction Reactions: balancing equations, determination of oxidation numbers, electrochemical calculations, and electrochemical concepts and terminology",
+            "Atomic and Molecular Structure: electron configuration, orbital types, Lewis-Dot diagrams, atomic theory, quantum theory, molecular geometry, bond types, and sub-atomic particles",
+            "Periodic Properties: representative elements, transition elements, periodic trends, and descriptive chemistry",
+            "Nuclear Reactions: balancing equations, binding energy, decay processes, particles, and terminology",
+            "Laboratory: basic techniques, equipment, error analysis, safety, and data analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Organic Chemistry (30 items)",
+          "sub_objectives": [
+            "Mechanisms: Energetics and Structure - elimination, addition, free radical, substitution mechanisms, and other mechanisms and reactions",
+            "Chemical and Physical Properties of Molecules: Spectroscopy (1H NMR, 13C NMR, infrared, and multi-spectra), structure (including polarity and intermolecular forces such as solubility and melting/ boiling point), and laboratory theory and techniques (TLC, separations, etc.)",
+            "Stereochemistry (structure evaluation): Chirality, isomer relationships, and conformations",
+            "Nomenclature: IUPAC rules and functional groups in molecules",
+            "Individual Reactions of the Major Functional Groups and Combinations of Reactions to Synthesize Compounds: Alkene/alkyne, aromatic, substitution/elimination, aldehyde/ketone, carboxylic acids and derivatives, and other. For each area listed above, the following sub-areas apply: general, one-step, and multi-step",
+            "Acid Base Chemistry: Ranking acidity/basicity (structure analysis and pH/pKa data analysis), and prediction of products and equilibria",
+            "Aromatics and Bonding: Concept of aromaticity, resonance, atomic/molecular orbitals, hybridization, and bond angles/lengths"
+          ]
+        }
+      ],
+      "weight_percent": 43.5,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Survey of Natural Sciences: General Chemistry",
-      "weight_percent": 22.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Survey of Natural Sciences: Organic Chemistry",
-      "weight_percent": 11.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
+      "id": "",
       "name": "Reading Comprehension",
-      "weight_percent": 15.0,
-      "objectives": []
+      "question_count": 50,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Reading Comprehension",
+          "sub_objectives": [
+            "The Reading Comprehension Test contains three reading passages on various scientific topics. Prior understanding of the science topics is not a prerequisite to answering the test items. The reading passages require the ability to read, comprehend, and thoroughly analyze basic scientific information."
+          ]
+        }
+      ],
+      "weight_percent": 21.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Physics",
-      "weight_percent": 15.0,
-      "objectives": []
+      "question_count": 40,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Units and vectors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear kinematics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Statics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dynamics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rotational motion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy and momentum",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Simple harmonic motion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Waves",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fluid statics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thermodynamics and thermal energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrostatics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D.C. circuits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Optics",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 17.4,
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
+      "id": "",
       "name": "Quantitative Reasoning",
-      "weight_percent": 15.0,
-      "objectives": []
+      "question_count": 40,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Mathematical Problems",
+          "sub_objectives": [
+            "algebra (equations and expressions, inequalities, exponential notation, absolute value, ratios and proportions, and graphical analysis)",
+            "Data Analysis, Interpretation, and Sufficiency",
+            "Quantitative Comparison",
+            "Probability and Statistics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Applied Mathematics (Word) Problems",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 17.4,
+      "weight_basis": "question_count"
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://oat.ada.org/-/media/project/ada-organization/ada/oat/files/oat_candidate_guide.pdf?rev=34e8ea863768436c8ff7fc8e5ee580de&hash=284358D44197E7862877909F1DB942E7",
   "official_study_resources": [],
   "aliases": [
     "asco oat",

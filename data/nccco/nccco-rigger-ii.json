@@ -4,18 +4,18 @@
   "exam_code": null,
   "certifying_body": "NCCCO",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.nccco.org/certifications/rigger/",
+  "version": "RGR CH REV 01/25",
+  "source_url": "https://ccocert.org/wp-content/uploads/2026/07/rigger-candidate-handbook_112024-en.pdf",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for all written exams)",
-  "total_questions": 70,
+  "total_questions": 50,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based at Prometric for written; hands-on for practical)",
-  "duration_minutes": null,
-  "exam_price_usd": 125.0,
-  "exam_price_notes": "$125 USD written exam fee",
+  "exam_format": "Written Examination",
+  "duration_minutes": 60,
+  "exam_price_usd": 105,
+  "exam_price_notes": "Per written exam, across any modality (OPT, EOT, or TCT).",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -28,18 +28,25 @@
   "online_proctoring_available": false,
   "id_requirements": "Government-issued photo ID required at Prometric test center. Name on ID must match registration exactly.",
   "exam_rules": "No personal items, notes, or reference materials permitted. Written exams administered at Prometric; practical exams at NCCCO-authorized sites. Candidates must schedule written and practical exams separately. Both written and practical components must be passed for full certification.",
-  "certification_validity_years": 3,
+  "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 3 years. Renewal requires passing the practical re-examination. Written exam retake may also be required depending on certification type. Renew at nccco.org before certification expiration.",
+  "renewal_options": "Pass the applicable Rigger written examination",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "a certified Rigger Level II can select rigging components and procedures based on rigging capacity",
+  "recommended_experience": "Rigger Level I certificants are encouraged to “step up” to Rigger Level II when they feel they are ready for the more challenging exams.",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "NCCCO Rigger Level I certification recommended",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "for Rigger Level II certification to be valid, Rigger Level I certification must also be current",
+      "is_required": true,
+      "source_url": "https://www.nccco.org/docs/default-source/2022-handbooks-forms/rigger-candidate-handbook_120122a.pdf?sfvrsn=627dc00e_2"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age",
+      "is_required": true,
+      "source_url": "https://ccocert.org/wp-content/uploads/2026/07/rigger-candidate-handbook_112024-en.pdf"
     }
   ],
   "retake_policy": {
@@ -50,34 +57,271 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Advanced Rigging Hardware and Slings",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Scope of the Rigging Activity",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to identify the load to be moved",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to identify the load’s travel path",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how load is to be positioned",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to identify load characteristics",
+          "sub_objectives": [
+            "Know how to calculate the load weight",
+            "Know how to determine the center of gravity",
+            "Know how to calculate the load dimensions",
+            "Know how to identify the attachment points",
+            "Know any special handling requirements",
+            "Know the load composition",
+            "Know the load’s structural integrity",
+            "Recognize special handling requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recognize unsafe rigging practices",
+          "sub_objectives": [
+            "Load stability"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Knowledge necessary to identify hazards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Knowledge necessary to communicate hazards",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Complex Load Weight and Center of Gravity",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Planning the Rigging Activity",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to determine rigging equipment requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know lifting characteristics of the rigging equipment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to verify that the rigging can be removed",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know the responsibilities of the signalperson",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know the responsibilities of the equipment operator",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know the responsibilities of the lift director",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Know how to calculate tensions on slings and rigging hardware",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Multi-Crane and Tandem Lifts",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Selection of Rigging Components",
+      "weight_percent": 34.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to select slings",
+          "sub_objectives": [
+            "Chain",
+            "Wire rope",
+            "Metal  mesh",
+            "Synthetic rope",
+            "Synthetic web",
+            "Synthetic round"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Know how to select rigging hardware",
+          "sub_objectives": [
+            "Shackles",
+            "Adjustable hardware",
+            "Turnbuckles",
+            "Chain hardware",
+            "Links, rings, and swivels",
+            "Rigging block",
+            "Hooks",
+            "How to select hoists",
+            "Air",
+            "Lever",
+            "Electric",
+            "Manual (chain falls)",
+            "Dollies/skates/rollers",
+            "A-frames",
+            "Trolley",
+            "Know how to select compression hardware",
+            "Wire rope clips",
+            "Wedge sockets",
+            "Beam clamps",
+            "Softeners",
+            "Eyebolts",
+            "Swivel hoist rings",
+            "Jacks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Know how to identify below-the-hook lifting devices",
+          "sub_objectives": [
+            "Structural (lifting beams)",
+            "Mechanical lifting devices (including vacuum lifting devices)",
+            "Close proximity operated lifting magnets",
+            "Remotely operated lifting magnets",
+            "Scrap and material handling grapples",
+            "Plate clamps",
+            "Beam/girder clamps"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Rigging Plans and Documentation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Technical Knowledge",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand and apply ASME non-inspection standards",
+          "sub_objectives": [
+            "ASME B30.5: Mobile and Locomotive Cranes",
+            "ASME B30.9: Slings",
+            "ASME B30.10: Hooks",
+            "ASME B30.20: Below-the-Hook Lifting Devices",
+            "ASME B30.26: Rigging Hardware"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand and apply OSHA non-inspection regulations",
+          "sub_objectives": [
+            "1910.184: Materials Handling and Storage",
+            "1926.251: Rigging Equipment for Material Handling",
+            "1926.1431: Hoisting Personnel"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "OSHA/ASME Rigging Standards",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Inspection",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know ASME periodic inspection standards",
+          "sub_objectives": [
+            "B30.9: Slings",
+            "B30.10: Hooks",
+            "B30.20: Below-the-Hook Lifting Devices",
+            "B30.26: Rigging Hardware"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Know OSHA periodic inspection regulations",
+          "sub_objectives": [
+            "1910.184: Materials Handling and Storage",
+            "1926.251: Rigging Equipment for Material Handling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Execution of Rigging Activity",
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Know how to use slings",
+          "sub_objectives": [
+            "Chain",
+            "Wire rope",
+            "Metal mesh",
+            "Synthetic rope",
+            "Synthetic web",
+            "Synthetic round"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Know how to use rigging hardware",
+          "sub_objectives": [
+            "Shackles",
+            "Adjustable hardware",
+            "Turnbuckles",
+            "Chain hardware",
+            "Links, rings, and swivels",
+            "Rigging block",
+            "Hooks",
+            "Hoists",
+            "Air",
+            "Lever",
+            "Electric",
+            "Manual",
+            "Dollies/skates/rollers",
+            "A-frames",
+            "Trolley",
+            "Compression hardware",
+            "Wire rope clips",
+            "Wedge sockets",
+            "Beam clamps (used as attachment point)",
+            "Softeners",
+            "Eyebolts",
+            "Swivel hoist rings",
+            "Jacks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Know how to use below-the-hook lifting devices",
+          "sub_objectives": [
+            "Structural (lifting beams)",
+            "Mechanical lifting devices",
+            "Close proximity operated lifting magnets",
+            "Remotely operated lifting magnets",
+            "Scrap and material handling grapples"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.nccco.org/nccco/certifications/rigger/written-exam/level-ii-exam-outline",

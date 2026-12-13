@@ -1,21 +1,21 @@
 {
   "exam_id": "topik-ii",
   "exam_name": "TOPIK II (Intermediate–Advanced — Levels 3–6)",
-  "exam_code": "TOPIK II",
+  "exam_code": "TOPIK Ⅱ",
   "certifying_body": "TOPIK",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.topik.go.kr/usr/cmm/subLocation.do?menuSeq=2110101",
+  "version": "한국어능력시험(TOPIK) 기본운영규정(2025.1.22. 규정제209호)",
+  "source_url": "https://www.niied.go.kr/convert/preview/1764682307493/index.html",
   "passing_score": 120,
   "passing_score_scale": null,
   "total_questions": null,
   "question_types": [],
-  "exam_format": null,
+  "exam_format": "PBT(Paper Based Test; 이하 ‘PBT’)",
   "duration_minutes": 180,
   "exam_price_usd": 45.0,
-  "exam_price_notes": "~₩40,000 in Korea (~$30 USD); varies abroad (~$45–70 USD depending on country); single registration covers eligibility for Levels 3–6",
+  "exam_price_notes": "국내에서 시험에 응시하고자 하는 자는 국립국제교육원장이 정하는 금액의 응시수수료를 납부하여야 한다.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.topik.go.kr/",
   "testing_centers": [
     {
       "provider": "NIIED TOPIK Official Test Centres (Korea and worldwide)",
@@ -24,51 +24,58 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid government-issued photo ID required. In Korea: Resident registration card, passport, or alien registration card. Overseas: Passport or equivalent national ID card.",
-  "exam_rules": "No electronic devices (including mobile phones) allowed in exam rooms. TOPIK I: Listening + Reading only (multiple-choice OMR). TOPIK II: Listening + Reading (multiple-choice) + Writing (short-answer and essay tasks). Candidates must arrive at least 20 minutes before exam start. Late entry is not permitted after the exam begins.",
+  "id_requirements": "국내 응시자는 국립국제교육원장이 정하는 신분증을 지참하여야 하며 이를 지참하지 않을 경우에는 시험에 응시할 수 없다.",
+  "exam_rules": "응시자는 안내된 시간 내 지정된 시험실에 입실하여야 하며, 입실 시간 이후에는 시험실에 출입할 수 없다.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [
-    "Korean"
+    "한국어"
   ],
-  "target_audience": null,
+  "target_audience": "한국어 사용 능력을 평가받고자 하는 자",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Korean proficiency at approximately TOPIK I Level 2 or above; ability to understand and use Korean in everyday and workplace contexts",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "한국어 사용 능력을 평가받고자 하는 자는 누구든지 시험에 응시할 수 있다.",
+      "is_required": false,
+      "source_url": "https://www.niied.go.kr/convert/preview/1764682307493/index.html"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": 6,
     "max_attempts_total": null,
-    "notes": "No mandatory waiting period between TOPIK attempts. In Korea, TOPIK is held approximately 6 times per year; overseas, approximately 4 times per year. Candidates may register for any available test session."
+    "notes": "시험은 국내·외에서 매년 1회 이상 시행한다."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Listening (듣기)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "듣기",
+      "question_count": 50,
+      "objectives": [],
+      "weight_percent": 48.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Writing (쓰기)",
-      "weight_percent": 34.0,
-      "objectives": []
+      "id": "",
+      "name": "쓰기",
+      "question_count": 4,
+      "objectives": [],
+      "weight_percent": 3.8,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Reading (읽기)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "읽기",
+      "question_count": 50,
+      "objectives": [],
+      "weight_percent": 48.1,
+      "weight_basis": "question_count"
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.niied.go.kr/convert/preview/1764682307493/index.html",
   "official_study_resources": [
     {
       "resource_type": "practice_exam",

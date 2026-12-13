@@ -3,21 +3,21 @@
   "exam_name": "Operations Professional Exam (Series 99)",
   "exam_code": "Series 99",
   "certifying_body": "FINRA",
-  "certification_name": null,
+  "certification_name": "Operations Professional registration",
   "version": null,
-  "source_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series99",
-  "passing_score": 69,
+  "source_url": "https://www.finra.org/sites/default/files/Series_99_Content_Outline.pdf",
+  "passing_score": 68,
   "passing_score_scale": null,
-  "total_questions": 100,
+  "total_questions": 55,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 180,
+  "exam_format": "administered via computer",
+  "duration_minutes": 90,
   "exam_price_usd": 245.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "No. You will not be charged a fee for requesting the Operations Professional (Series 99) registration if you use an eligible registration to register as an Operations Professional.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams",
+  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series99",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -27,21 +27,28 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Two forms of ID required: one government-issued photo ID (primary) and one secondary ID. Name on ID must match FINRA registration exactly.",
-  "exam_rules": "Closed-book. No personal items in exam room. On-screen calculator provided. Scratch paper provided. No phones or electronic devices. Monitored by proctor.",
+  "exam_rules": "Candidates are not permitted to bring reference materials to their testing session. Severe penalties are imposed on candidates who cheat or attempt to cheat on FINRA-administered exams.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "FINRA licenses remain active as long as registered with a member firm. Regulatory Element continuing education required within 120 days of 2-year anniversary, then every 3 years. Firm Element CE also required annually. If registration lapses, must retake exam after 2+ years of inactivity.",
+  "renewal_options": "every person registered as an Operations Professional will be subject to the Firm Element and Regulatory Element",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "entry-level registered representative to perform their job as an operations professional",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Must be sponsored by a FINRA member firm",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "Candidates must pass the Securities Industry Essentials (SIE) exam and the Series 99 exam to obtain the Operations Professional registration.",
+      "is_required": true,
+      "source_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series99"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Candidates must be associated with and sponsored by a FINRA member firm or other applicable self-regulatory organization (SRO) member firm to be eligible to take FINRA representative-level qualification exams.",
+      "is_required": true,
+      "source_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series99"
     }
   ],
   "retake_policy": {
@@ -52,28 +59,222 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Operations and Back Office Functions",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Knowledge Associated with the Securities Industry and Broker-Dealer Operations",
+      "weight_percent": 70.0,
+      "question_count": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Account Opening and Maintenance",
+          "sub_objectives": [
+            "Types of retail, institutional and prime brokerage customer accounts",
+            "Types of customer account registrations (e.g., individual, corporate)",
+            "Types of individual and employer-sponsored retirement accounts",
+            "Contribution limits and required minimum distributions (RMDs)",
+            "Transfer versus rollover",
+            "Account opening",
+            "Entities authorized to open and transact business in the account",
+            "New account paperwork and appropriate approvals",
+            "Standing settlement instructions (SSIs)",
+            "Required customer information and documentation",
+            "Customer identification program (CIP) requirements",
+            "Know your customer (KYC)",
+            "Maintenance of accounts",
+            "Securities products and product specific disclosures (e.g., illiquid securities)",
+            "Escheatment process",
+            "Updating customer account records",
+            "Restricting account activity or freezing accounts",
+            "Accounts for associated persons of member firms",
+            "Account specific disclosures (e.g., options disclosure document (ODD), mutual fund prospectus)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cashiering and Account Transfers",
+          "sub_objectives": [
+            "Movement of funds and securities",
+            "Methods of fund transfer (e.g., wires, Automated Clearing Houses (ACHs), journals)",
+            "Methods of giving instructions (e.g., letter of authorization (LOA))",
+            "Transfer processes for various account types",
+            "Medallion signature guarantee program",
+            "Currency Transaction Reports (CTRs)",
+            "Reinvestments and sweeps",
+            "Transfers or partial transfers of accounts between broker-dealers",
+            "Automated Customer Account Transfer Service (ACATS) versus non-ACATS transfers",
+            "Residual and residual credit processing",
+            "Handling checks",
+            "Characteristics of negotiable checks",
+            "Check issuance",
+            "Maintenance of a check blotter",
+            "Prohibited activities related to cashiering and account transfers",
+            "Check kiting or altering checks",
+            "Holding checks for extended periods",
+            "Not processing (or holding) account transfers for an extended period"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Custody and Control of Securities",
+          "sub_objectives": [
+            "Custody and control of securities",
+            "Safekeeping versus segregation",
+            "Custody and control",
+            "Street name",
+            "Directly held mutual fund shares",
+            "Securing customer assets",
+            "Periodic physical count of securities (“box count”)",
+            "Maintenance of a stock record and verifying securities",
+            "Securities transfers",
+            "Registered versus bearer certificates",
+            "Good delivery, transfer agent and stock/bond power",
+            "Validation of a certificate",
+            "Maintenance of a securities blotter",
+            "Handling lost certificates",
+            "Direct Registration System (DRS) and Deposit/Withdrawal at Custodian (DWAC)",
+            "Types of securities that are depository eligible",
+            "Stock legends",
+            "Impact of a legend on the negotiability of a certificate",
+            "Control and restricted securities",
+            "Holding periods for the removal of legends (reporting versus non-reporting companies)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Trade Reporting and Corrections",
+          "sub_objectives": [
+            "Trade reporting systems",
+            "Best execution, trading capacity and quotation",
+            "Trader corrections “as/of” and past settlement date",
+            "Error accounts",
+            "Prohibited activities related to trading, including front running, churning or excessive trading, market manipulation, excessive markups, prohibited breakpoint sales, and improper sharing in profits and losses with customers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Margin and Stock Loan/Securities Lending",
+          "sub_objectives": [
+            "Different margin requirements for different securities",
+            "Types of accounts that are permitted to trade on margin",
+            "Documentation and disclosure requirements",
+            "Federal and FINRA margin requirements, margin calls",
+            "Stock lending",
+            "Short sale requirements, including locating and borrowing securities",
+            "Day trading and buying power"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Settlement",
+          "sub_objectives": [
+            "Comparison of trades",
+            "Settlement service providers and methods of settlement (e.g., clearing broker-dealer versus clearing facility, institutional clearing and settlement arrangements)",
+            "Repurchase agreement (repo)/resale trades and settlements",
+            "Continuous net settlement (CNS)",
+            "Don’t know (DK) trade",
+            "Requirements to buy-in or closeout a fail",
+            "Confirmation of aged securities fails",
+            "Delivery verses payment (DVP) settlement"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Account Statements and Confirmations",
+          "sub_objectives": [
+            "Customer account statements",
+            "Types of information that appear on an account statement",
+            "Customer statement versus performance report",
+            "Confirmations",
+            "Types of information that appear on a confirmation",
+            "Confirmation delivery requirements, including electronic confirmations",
+            "Non-trade confirmations/third-party activity notices",
+            "Prospectus delivery requirements",
+            "Tax reporting",
+            "Purpose of tax forms",
+            "Cost basis",
+            "Types of optional and required tax withholding",
+            "Prohibited activities related to pricing securities on account statements and confirmations",
+            "Falsifying or withholding documents"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Regulatory Financial Requirements of Broker-Dealers",
+          "sub_objectives": [
+            "Financial and operations principal (FINOP) responsibilities",
+            "FOCUS report",
+            "General ledger",
+            "Net capital and the reserve formula calculation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Books and Records",
+          "sub_objectives": [
+            "Reconciliations",
+            "Timeline of posting entries",
+            "Retention requirements for firm documents, including requirements for electronic storage",
+            "Prohibited activities related to maintenance of books and records (e.g., falsifying records and improper maintenance/retention of records)"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Customer Accounts",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Books and Records",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Regulatory Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Professional Conduct and Ethical Considerations",
+      "weight_percent": 30.0,
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Relationships and Dealings with Customers, Vendors and Associated Persons of the Firm",
+          "sub_objectives": [
+            "Methods of communication",
+            "Nonpublic personal information",
+            "Commission management/soft dollars",
+            "Prohibition against paying commissions to unregistered persons",
+            "Due diligence for vendor selection"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Customer Privacy",
+          "sub_objectives": [
+            "Confidentiality of customer information",
+            "Exchange and control of information between departments and outside the firm",
+            "Disclosures to customers",
+            "Objecting beneficial owner (OBO) versus non-objecting beneficial owner (NOBO)",
+            "Privacy rules",
+            "Red Flags Rule"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Importance of Escalating Complaints and/or Potential Red Flags",
+          "sub_objectives": [
+            "Recognizing a complaint and/or potential red flag",
+            "Methods of escalation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Broker-Dealer Supervision and Control",
+          "sub_objectives": [
+            "Key controls and the separation/segregation of duties",
+            "Segregation of functions and supervision among departments of the broker-dealer",
+            "Information barriers",
+            "Controlling access to buildings, office spaces, files and systems",
+            "Entitlement policies",
+            "Restrictions on access to information",
+            "Written supervisory procedures (WSPs)",
+            "Compliance with WSPs",
+            "Updating",
+            "Annual compliance meeting",
+            "Business continuity plan (BCP)",
+            "Disclosure to customers"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.finra.org/sites/default/files/Series_99_Content_Outline.pdf",

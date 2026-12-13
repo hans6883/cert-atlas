@@ -3,10 +3,55 @@
   "exam_name": "AANP Family Nurse Practitioner Certification Exam",
   "exam_code": "FNP",
   "certifying_body": "American Academy of Nurse Practitioners Certification Board (AANPCB)",
-  "version": null,
+  "certification_name": "NP-C",
+  "version": "2024 FNP EXAMINATION BLUEPRINT",
   "source_url": "https://www.aanpcert.org/certify/fnp-exam/",
+  "passing_score_scale": "pass/fail",
   "total_questions": 150,
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "computer-based",
   "duration_minutes": 180,
+  "exam_price_notes": "Members of AANP may be eligible for a certification application fee discount.",
+  "exam_registration_url": "https://www.aanpcert.org/certify/fnp-exam/",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "id_requirements": "Candidates must present valid identification that exactly matches the name on their NPCB account and exam registration.",
+  "exam_rules": "All certification examinations are confidential and protected by law. Candidates are prohibited from copying, sharing, or disclosing any exam content before, during, or after the examination.",
+  "certification_validity_years": 5,
+  "renewal_required": true,
+  "continuing_education_units": 100,
+  "target_audience": "individuals applying for the Family Nurse Practitioner (FNP) certification examination",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Completion of a graduate, postgraduate, or doctoral Family Nurse Practitioner program accredited by a nursing accrediting organization recognized by the U.S. Department of Education or the Council for Higher Education Accreditation.",
+      "is_required": true,
+      "source_url": "https://www.aanpcert.org/wp-content/uploads/FNP-Candidate-Handbook-06-04-2026.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "A minimum of 500 faculty-supervised direct patient care clinical hours.",
+      "is_required": true,
+      "source_url": "https://www.aanpcert.org/wp-content/uploads/FNP-Candidate-Handbook-06-04-2026.pdf"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Current, active, professional nurse licensure in the United States or U.S. territory.",
+      "is_required": true,
+      "source_url": "https://www.aanpcert.org/wp-content/uploads/FNP-Candidate-Handbook-06-04-2026.pdf"
+    }
+  ],
+  "retake_policy": {
+    "max_attempts_per_year": 3,
+    "notes": "Candidates who do not pass the certification examination may reapply to take the exam after receiving their official score notification by email."
+  },
   "domains": [
     {
       "id": "1",
@@ -33,6 +78,7 @@
       "objectives": []
     }
   ],
+  "official_objectives_url": "https://www.aanpcert.org/certify/fnp-exam/",
   "aliases": [
     "AANP Family Nurse Practitioner Certification Exam"
   ],
@@ -181,6 +227,5 @@
     "examination": true,
     "verified_at": "2026-09-19T23:01:30Z",
     "evidence_url": "https://www.aanpcert.org/certify/fnp-exam/"
-  },
-  "official_objectives_url": "https://www.aanpcert.org/certify/fnp-exam/"
+  }
 }

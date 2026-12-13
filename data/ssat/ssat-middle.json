@@ -5,27 +5,35 @@
   "certifying_body": "SSAT",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ssat.org/test/middle",
+  "source_url": "https://www.admission.org/help/whats-on-the-middle-level-ssat",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 167,
   "question_types": [],
   "exam_format": "Multiple-choice (Verbal, Quantitative, Reading) + unscored Writing Sample; wrong answers penalized (-1/4 point)",
-  "duration_minutes": 165,
-  "exam_price_usd": 135.0,
-  "exam_price_notes": "$135 standard registration. $240 flex test.",
+  "duration_minutes": 190,
+  "exam_price_usd": 177,
+  "exam_price_notes": "Standard or school Flex: $177",
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
-  "online_proctoring_available": false,
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "Students aren't permitted to use calculators in this section.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "Middle (Grades 5–7)",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -34,34 +42,76 @@
       "is_required": false
     }
   ],
-  "retake_policy": null,
+  "retake_policy": {
+    "notes": "The testing year that defines the maximum number of SSAT tests students can take runs from August 1 through July 31."
+  },
   "domains": [
     {
-      "id": "1",
-      "name": "Verbal (Synonyms & Analogies)",
-      "weight_percent": 30.0,
-      "objectives": []
-    },
-    {
-      "id": "2",
+      "id": "",
       "name": "Quantitative (Math)",
-      "weight_percent": 30.0,
+      "question_count": 50,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ability to solve problems involving arithmetic, elementary algebra, geometry, and other concepts",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Verbal",
+      "question_count": 60,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Vocabulary, verbal reasoning, and ability to relate ideas logically",
+          "sub_objectives": [
+            "Word similarities and relationships through synonyms and analogies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Reading",
+      "question_count": 40,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Reading ability and comprehension",
+          "sub_objectives": [
+            "Recognize the main idea",
+            "Locate details",
+            "Make inferences",
+            "Derive the meaning of a word or phrase from its context",
+            "Determine the author's purpose",
+            "Determine the author's attitude and tone",
+            "Understand and evaluate opinions and arguments",
+            "Make predictions based on information in the passage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Writing Sample",
       "objectives": []
     },
     {
-      "id": "3",
-      "name": "Reading Comprehension",
-      "weight_percent": 30.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Writing Sample (unscored)",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "Experimental",
+      "question_count": 16,
+      "objectives": [
+        {
+          "id": "",
+          "title": "This section contains six verbal, five reading, and five quantitative questions",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.admission.org/help/whats-on-the-middle-level-ssat",
   "official_study_resources": [],
   "aliases": [
     "ssat middle",

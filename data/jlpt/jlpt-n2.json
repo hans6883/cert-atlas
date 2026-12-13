@@ -7,10 +7,12 @@
   "version": null,
   "source_url": "https://www.jlpt.jp/e/guideline/levelsummary.html",
   "passing_score": 90,
-  "passing_score_scale": null,
+  "passing_score_scale": "Range of scores 0〜180",
   "total_questions": null,
-  "question_types": [],
-  "exam_format": null,
+  "question_types": [
+    "multiple-choice computer-scored answer sheet"
+  ],
+  "exam_format": "multiple-choice computer-scored answer sheet",
   "duration_minutes": 155,
   "exam_price_usd": 38.0,
   "exam_price_notes": "~¥5,500–6,000 in Japan (~$38 USD); varies abroad",
@@ -18,19 +20,14 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "JLPT Official Exam Sites (Japan Foundation / JEES)",
-      "scheduling_url": "https://www.jlpt.jp/e/application/domestic_index.html",
-      "notes": null
-    },
-    {
-      "provider": "JLPT Overseas Exam Sites",
-      "scheduling_url": "https://www.jlpt.jp/e/application/overseas_index.html",
+      "provider": "Japan Educational Exchanges and Services (JEES)",
+      "scheduling_url": null,
       "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": "Valid government-issued photo ID required. In Japan: My Number Card, driver's license, passport, or health insurance card with photo. Overseas: Passport or equivalent national ID.",
-  "exam_rules": "Multiple-choice OMR (bubble sheet) answer format. No speaking or free-writing sections. No electronic devices permitted. Pencil (HB or B) and eraser required. Candidates must arrive at least 30 minutes before the exam start time. Late entry not permitted after the exam begins.",
+  "exam_rules": "Examinees pass the JLPT when they take all required test sections and (1) have a total score to be at or above the Overall Pass Mark and (2) all scores of scoring sections are to be at or above the Sectional Pass Marks.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": null,
@@ -38,20 +35,21 @@
   "available_languages": [
     "Japanese"
   ],
-  "target_audience": null,
+  "target_audience": "non-native speakers",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "N3-level Japanese or equivalent (~1,000 kanji, ~6,000 words)",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "The JLPT is open to all non-native Japanese speakers.Eligibility extends to holders of Japanese citizenship. There are no age restrictions for the JLPT.",
+      "is_required": false,
+      "source_url": "https://www.jlpt.jp/sp/e/faq/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": 2,
     "max_attempts_total": null,
-    "notes": "JLPT is held twice per year (July and December). Candidates may register for both sessions in the same year. No minimum waiting period between attempts."
+    "notes": "Twice yearly, in July and December."
   },
   "domains": [
     {
