@@ -3,55 +3,754 @@
   "exam_name": "NCMA Certified Contracts Manager Exam",
   "exam_code": "",
   "certifying_body": "NCMA",
-  "version": null,
-  "source_url": "https://www.ncmahq.org/common/Uploaded%20files/Certifications/CPCM%20Handbook.pdf",
+  "certification_name": "CPCMTM",
+  "version": "Effective Aug 14, 2026",
+  "source_url": "https://www.ncmahq.org/common/Uploaded%20files/Certifications/CPCM%20Handbook_14Aug2026.pdf",
   "passing_score": "72.2%",
+  "passing_score_scale": "72.2%",
   "total_questions": 180,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "The CPCMTM exam may be taken onsite or online.",
   "duration_minutes": 240,
+  "exam_price_usd": 135,
+  "exam_price_notes": "$135 (US & Canada) $160 (all others)",
+  "testing_centers": [
+    {
+      "provider": "Kryterion Testing Centers",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "Two forms of identification are required at the Testing Center, and they will be verified and recorded. One must be a government issued photo ID. Secondary identification must include your printed name such as a credit card, bank debit card, or employee identification card.",
+  "exam_rules": "As a candidate for this exam, you are required to follow the terms of the NCMA Exam Confidentiality Agreement (ECA) and the NCMA Code of Ethics.",
+  "certification_validity_years": 5,
+  "renewal_required": true,
+  "renewal_options": "submit recertification application and fee",
+  "continuing_education_units": 100,
+  "available_languages": [
+    "English"
+  ],
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Bachelor’s degree* (must be from a regionally accredited institution)",
+      "is_required": true,
+      "source_url": "https://www.ncmahq.org/common/Uploaded%20files/Certifications/CPCM%20Handbook_14Aug2026.pdf"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "5 years (must conform with Contract Management Standard© competencies)",
+      "is_required": true,
+      "source_url": "https://www.ncmahq.org/common/Uploaded%20files/Certifications/CPCM%20Handbook_14Aug2026.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "120 CPE (must conform with CPE Guide)",
+      "is_required": true,
+      "source_url": "https://www.ncmahq.org/common/Uploaded%20files/Certifications/CPCM%20Handbook_14Aug2026.pdf"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 10,
+    "max_attempts_total": 3,
+    "notes": "If the exam is not passed on the third attempt candidates must submit a new certification application, to include the application fee, and receive approval prior to scheduling and retaking the exam."
+  },
   "domains": [
+    {
+      "id": "",
+      "name": "CM Framework",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [],
+      "weight_percent": 3.4,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "CMBOKTM Overview",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [],
+      "weight_percent": 3.4,
+      "weight_basis": "question_count"
+    },
     {
       "id": "1",
       "name": "Leadership",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A.1 Demonstrate competence by applying oral and written communication techniques, decision-making techniques, and critical-thinking techniques to contract-related activities",
+          "sub_objectives": [
+            "Knowledge of oral and written communication techniques",
+            "Knowledge of professional correspondence standards",
+            "Knowledge of report, briefing, and executive summary formats",
+            "Knowledge of documentation clarity and completeness standards",
+            "Knowledge of decision-making techniques",
+            "Knowledge of decision criteria development",
+            "Knowledge of documenting decision rationale",
+            "Knowledge of critical-thinking techniques",
+            "Knowledge of analysis, synthesis, and evaluation of evidence",
+            "Knowledge of identifying assumptions and constraints",
+            "Knowledge of organizational governance and approval authorities",
+            "Ability to draft clear and accurate contract communications",
+            "Ability to tailor communications to stakeholder needs",
+            "Skill in analyzing alternatives using defined criteria",
+            "Skill in documenting decisions and supporting rationale",
+            "Skill in presenting complex information logically"
+          ]
+        },
+        {
+          "id": "",
+          "title": "A.2 Demonstrate character by applying self-awareness techniques and professional standards of conduct in leadership situations to include conflicts of interest.",
+          "sub_objectives": [
+            "Knowledge of self-awareness techniques",
+            "Knowledge of recognizing bias and emotional triggers",
+            "Knowledge of ethical risk factors",
+            "Knowledge of conflicts of interest, OCI (Organizational conflicts of interest)",
+            "Knowledge of undue influence and pressure situations",
+            "Knowledge of professional standards of conduct and codes of ethics",
+            "Knowledge of organizational values and governance expectations",
+            "Knowledge of ethical reporting mechanisms",
+            "Ability to recognize ethical implications of actions",
+            "Skill in managing personal reactions under pressure",
+            "Ability to apply ethical reasoning frameworks",
+            "Skill in maintaining objectivity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "A.3 Demonstrate collaboration by applying team leadership techniques, customer relationship management techniques, and networking techniques",
+          "sub_objectives": [
+            "Knowledge of team leadership techniques",
+            "Knowledge of organizational delegation",
+            "Knowledge of accountability structures",
+            "Knowledge of coaching and feedback methods",
+            "Knowledge of Customer Relationship Management (CRM) techniques",
+            "Knowledge of expectation management concepts",
+            "Knowledge of stakeholder trust development",
+            "Knowledge of networking techniques",
+            "Knowledge of professional relationship building",
+            "Knowledge of cross-functional team dynamics",
+            "Ability to lead cross-functional teams",
+            "Skill in coordinating team activities",
+            "Ability to manage stakeholder relationships",
+            "Skill in facilitating collaboration",
+            "Ability to build professional networks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "A.4 Demonstrate emotional intelligence by applying effective listening techniques and conflict management techniques",
+          "sub_objectives": [
+            "Knowledge of effective listening Techniques and principles",
+            "Knowledge of questioning and clarification techniques",
+            "Knowledge of conflict management techniques",
+            "Knowledge of de-escalation strategies",
+            "Knowledge of interest-based resolution approaches",
+            "Knowledge of escalation pathways",
+            "Skill in active listening",
+            "Ability to clarify and confirm understanding",
+            "Skill in resolving interpersonal conflict",
+            "Ability to facilitate difficult discussions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "A.5 Demonstrate vision by applying succession planning techniques to support organizational continuity",
+          "sub_objectives": [
+            "Knowledge of succession planning techniques",
+            "Knowledge of workforce development concepts",
+            "Knowledge of talent identification methods",
+            "Knowledge of capability gap analysis",
+            "Knowledge of organizational mission and strategy",
+            "Knowledge of knowledge-transfer principles",
+            "Ability to identify development needs",
+            "Skill in mentoring and coaching others",
+            "Ability to plan for leadership continuity",
+            "Talent management skills"
+          ]
+        }
+      ],
+      "weight_percent": 5.2,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Management",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 30,
+      "question_count_max": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "B.1 Manage business management activities using management tools and techniques",
+          "sub_objectives": [
+            "Knowledge of management tools, processes and techniques",
+            "Knowledge of performance measurement systems",
+            "Knowledge of key performance indicators",
+            "Knowledge of continuous improvement concepts",
+            "Knowledge of management reporting requirements",
+            "Ability to apply management tools",
+            "Skill in monitoring operational performance",
+            "Ability to implement process improvements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B.2 Manage financial management activities by applying GAAP, financial analysis, budgeting, and financial management principles",
+          "sub_objectives": [
+            "Knowledge of Generally Accepted Accounting Principles (GAAP)",
+            "Knowledge of accounting concepts affecting contracts",
+            "Knowledge of financial statements (i.e. income statements, balance sheets, and cash flow statements)",
+            "Knowledge of the principles of budgeting",
+            "Knowledge of budget planning and variance analysis",
+            "Knowledge of the principles of financial management",
+            "Knowledge of cost drivers and financial risk",
+            "Ability to analyze financial statements",
+            "Skill in budget development and control",
+            "Ability to evaluate financial impacts of decisions",
+            "Ability to forecast",
+            "Financial reporting skills"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B.3 Manage project management activities using project management principles",
+          "sub_objectives": [
+            "Knowledge of the principles of project management",
+            "Knowledge of PMBOK (Program Management Book of Knowledge)",
+            "Knowledge of project lifecycle phases",
+            "Knowledge of scheduling techniques",
+            "Knowledge of resource allocation principles",
+            "Knowledge of scope and schedule control",
+            "Ability to develop project plans",
+            "Skill in tracking milestones and deliverables",
+            "Ability to manage scope and schedule changes",
+            "Collaboration skills",
+            "Resource management skills"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B.4 Manage risk management activities using risk analysis and mitigation strategies",
+          "sub_objectives": [
+            "Knowledge of the principles of supply chain management",
+            "Knowledge of supplier relationship management",
+            "Knowledge of logistics and lead times",
+            "Knowledge of supply chain continuity planning",
+            "Knowledge of supply chain risk",
+            "Ability to coordinate supplier activities",
+            "Skill in managing supply chain dependencies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B.5 Manage change management activities as a function of the acquisition and contract life cycle using change management strategies",
+          "sub_objectives": [
+            "Knowledge of change management strategies",
+            "Knowledge of organizational readiness assessment",
+            "Knowledge of stakeholder impact analysis",
+            "Knowledge of change communication planning",
+            "Knowledge of continuous improvement planning/post integration",
+            "Ability to plan change initiatives",
+            "Skill in managing resistance to change",
+            "Negotiation skills",
+            "Effective change management",
+            "Communication skills"
+          ]
+        }
+      ],
+      "weight_percent": 16.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Guiding Principles",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 30,
+      "question_count_max": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "C.1 Define team roles and responsibilities to support contract activities",
+          "sub_objectives": [
+            "Knowledge of defining team roles and responsibilities",
+            "Knowledge of organizational structures",
+            "Knowledge of accountability frameworks",
+            "Knowledge of role clarity principles",
+            "Ability to analyze contract scope to determine required roles",
+            "Ability to define and document roles and responsibilities clearly",
+            "Skill in aligning roles with authority and responsibility",
+            "Skill in communicating role expectations to team members",
+            "Ability to adjust roles as contract needs evolve"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.2 Apply problem-solving techniques and situational assessment to resolve contract issues",
+          "sub_objectives": [
+            "Knowledge of problem-solving techniques",
+            "Knowledge of root-cause analysis methods",
+            "Knowledge of situational assessment concepts",
+            "Knowledge of constraints and trade-offs",
+            "Ability to identify and define contract-related problems",
+            "Skill in analyzing root causes and contributing factors",
+            "Ability to evaluate alternative solutions and consequences",
+            "Skill in selecting and implementing corrective actions",
+            "Ability to monitor outcomes and adjust solutions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.3 Apply strategic planning and execution to align contract actions with organizational priorities",
+          "sub_objectives": [
+            "Knowledge of strategic planning and execution",
+            "Knowledge of organizational strategy alignment",
+            "Knowledge of goal setting and performance measurement",
+            "Ability to translate strategic objectives into contract actions",
+            "Skill in aligning contract decisions with organizational priorities",
+            "Ability to align contract decision with organizational resources",
+            "Ability to establish measurable objectives and milestones",
+            "Ability to adjust actions based on performance results"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.5 Ensure regulatory compliance by applying organizational regulations, codes, policies, and procedures",
+          "sub_objectives": [
+            "Knowledge of organizational regulations, codes, policies, and procedures",
+            "Knowledge of internal controls",
+            "Knowledge of compliance monitoring requirements",
+            "Knowledge of documentation standards",
+            "Knowledge of laws and regulations that apply to the contract life cycle",
+            "Ability to identify applicable regulations and policies",
+            "Skill in integrating compliance requirements into contract actions",
+            "Ability to monitor ongoing compliance throughout the contract lifecycle",
+            "Skill in documenting compliance decisions and actions",
+            "Ability to escalate compliance concerns appropriately"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.6 Ensure standards of conduct by applying professional standards of conduct and codes of ethics",
+          "sub_objectives": [
+            "Knowledge of professional standards of conduct and codes of ethics",
+            "Knowledge of ethical decision-making frameworks",
+            "Knowledge of reporting and escalation mechanisms",
+            "Ability to recognize ethical issues and conflicts",
+            "Skill in applying ethical frameworks to decision-making",
+            "Ability to communicate ethical expectations to others",
+            "Skill in addressing unethical behavior appropriately",
+            "Ability to document and report ethical concerns"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.7  -  Not Tested",
+          "sub_objectives": [
+            "Not Tested"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.8 Verify the basis of authority of agents to act before commitments are made",
+          "sub_objectives": [
+            "Knowledge of Basis of Authority of Agents to Act",
+            "Knowledge of authority to legally bind an organization",
+            "Knowledge of organizational delegation authority",
+            "Knowledge of approval pathways",
+            "Ability to verify authority prior to contract commitments",
+            "Skill in reviewing delegations and approvals",
+            "Ability to prevent unauthorized commitments",
+            "Skill in documenting authority determinations",
+            "Negotiation skills"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.9 Apply laws related to the acquisition and contract life cycle to interpret obligations, rights, and remedies",
+          "sub_objectives": [
+            "Knowledge of laws related to the acquisition and contract life cycle",
+            "Knowledge of contract formation elements",
+            "Knowledge of enforceability concepts",
+            "Knowledge of breach and remedies",
+            "Ability to interpret contract terms and conditions",
+            "Skill in identifying legal implications of actions",
+            "Ability to apply legal principles to practical scenarios",
+            "Skill in seeking legal guidance when appropriate"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.10 Apply contract funding laws, policies, and procedures during planning and performance",
+          "sub_objectives": [
+            "Knowledge of contract funding laws, policies, and procedures",
+            "Knowledge of funding controls",
+            "Knowledge of funding approval requirements",
+            "Ability to verify availability and proper use of funds",
+            "Skill in aligning contract actions with funding limitations",
+            "Ability to document funding compliance",
+            "Skill in coordinating with financial stakeholders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "C.11 Apply intellectual property principles to protect organizational interests",
+          "sub_objectives": [
+            "Knowledge of intellectual property",
+            "Knowledge of IP ownership concepts",
+            "Knowledge of protection and confidentiality requirements",
+            "Ability to identify intellectual property issues in contracts",
+            "Skill in applying IP clauses and protections appropriately",
+            "Ability to assess IP risk and exposure",
+            "Skill in coordinating with legal or technical experts"
+          ]
+        }
+      ],
+      "weight_percent": 16.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Pre-Award",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 30,
+      "question_count_max": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "D.1 Plan solicitations by applying requirements identification techniques and elements of planning to define scope, schedule, resources, assumptions, and constraints",
+          "sub_objectives": [
+            "Knowledge of requirements identification techniques",
+            "Knowledge of stakeholder needs analysis methods",
+            "Knowledge of translating business or mission needs into contractual requirements",
+            "Knowledge of functional versus performance requirements",
+            "Knowledge of elements of planning",
+            "Knowledge of scope definition techniques",
+            "Knowledge of schedule development and milestone planning",
+            "Knowledge of resource identification and allocation",
+            "Knowledge of documenting assumptions, constraints, risks, and dependencies",
+            "Ability to elicit requirements from multiple stakeholders",
+            "Ability to analyze and reconcile conflicting requirements",
+            "Skill in documenting clear, complete, and testable requirements",
+            "Skill in developing solicitation plans",
+            "Ability to sequence planning activities logically"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D.2 Request offers/quotes by developing and issuing solicitations that incorporate market research and lifecycle management considerations",
+          "sub_objectives": [
+            "Knowledge of market research techniques, processes and tools",
+            "Knowledge of supplier market analysis",
+            "Knowledge of competitive landscape assessment",
+            "Knowledge of data sources for market intelligence",
+            "Knowledge of total cost of ownership concepts",
+            "Knowledge of sustainment, support, and transition considerations",
+            "Knowledge of acquisition",
+            "Ability to conduct and document market research",
+            "Ability to assess supplier capabilities and capacity",
+            "Skill in incorporating market research into solicitation content",
+            "Skill in issuing solicitations using approved methods",
+            "Ability to address lifecycle impacts in solicitation requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D.3 Analyzing solicitation requirements, evaluation factors, market conditions, and organizational capabilities",
+          "sub_objectives": [
+            "Knowledge of solicitation requirements and constraints",
+            "Knowledge of proposal evaluation factors",
+            "Knowledge of competitive positioning concepts",
+            "Knowledge of organizational capabilities and capacity",
+            "Knowledge of market conditions affecting sales strategy",
+            "Ability to analyze solicitation requirements from an offeror perspective",
+            "Skill in assessing organizational strengths and weaknesses",
+            "Ability to develop compliant and competitive sales strategies",
+            "Skill in aligning sales plans with evaluation criteria",
+            "Ability to conduct a business case analysis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "D.4 Prepare offers/quotes by developing proposal packages that respond to solicitation requirements and evaluation criteria",
+          "sub_objectives": [
+            "Knowledge of the elements of a proposal/quote package",
+            "Knowledge of proposal organization standards",
+            "Knowledge of compliance matrices and traceability",
+            "Knowledge of proposal documentation and submission requirements",
+            "Knowledge of quality control and review processes",
+            "Skill in preparing compliant proposal content",
+            "Ability to align proposal responses with solicitation requirements",
+            "Skill in developing compliance matrices",
+            "Ability to coordinate proposal inputs and reviews",
+            "Skill in finalizing and submitting proposals"
+          ]
+        }
+      ],
+      "weight_percent": 16.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Award",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 30,
+      "question_count_max": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "E.1 Conduct business/cost or price analysis by applying pricing principles, cost analysis techniques, and organizational policies to evaluate offer reasonableness",
+          "sub_objectives": [
+            "Knowledge of price, cost and value analysis",
+            "Knowledge of pricing and payments",
+            "Knowledge of direct and indirect cost concepts",
+            "Knowledge of price reasonableness and realism concepts",
+            "Knowledge of allowable, allocable, and reasonable cost principles",
+            "Knowledge of organizational pricing policies and approval thresholds",
+            "Knowledge of Return on Cost (ROC), Return on Investment (ROI), and Return on Sale (ROS)",
+            "Ability to analyze cost and pricing data",
+            "Ability to conduct a value analysis",
+            "Ability to identify pricing risk indicators",
+            "Skill in documenting analysis results",
+            "Skill in supporting pricing decisions",
+            "Research skills",
+            "Basic math skills"
+          ]
+        },
+        {
+          "id": "",
+          "title": "E.2 Conduct negotiations by applying contract negotiation strategies and tactics to reach mutually acceptable contract terms",
+          "sub_objectives": [
+            "Knowledge of contract negotiation strategies and tactics",
+            "Knowledge of bargaining positions and concessions",
+            "Knowledge of negotiation preparation and planning",
+            "Knowledge of negotiation ethics and conduct",
+            "Knowledge of documenting negotiation outcomes",
+            "Ability to plan negotiation objectives",
+            "Skill in conducting negotiations",
+            "Ability to manage negotiation dynamics",
+            "Skill in documenting negotiated agreements",
+            "Communication skills"
+          ]
+        },
+        {
+          "id": "",
+          "title": "E.3 Select sources by applying proposal evaluation techniques and documented evaluation criteria",
+          "sub_objectives": [
+            "Knowledge of proposal evaluation techniques",
+            "Knowledge of evaluation scoring and weighting concepts",
+            "Knowledge of evaluation documentation requirements",
+            "Knowledge of fairness, consistency, and defensibility principles",
+            "Knowledge of past performance evaluations",
+            "Ability to apply evaluation and scoring methodologies",
+            "Skill in supporting evaluation teams",
+            "Ability to document evaluation results"
+          ]
+        },
+        {
+          "id": "",
+          "title": "E.5 Apply contract format methods to prepare complete and enforceable contract documents",
+          "sub_objectives": [
+            "Knowledge of contract format methods",
+            "Knowledge of contract structure and clause organization",
+            "Knowledge of incorporation by reference concepts",
+            "Ability to prepare contract documents",
+            "Skill in verifying completeness and accuracy"
+          ]
+        },
+        {
+          "id": "",
+          "title": "E.6 Manage disagreements by applying techniques to mitigate risk and support resolution",
+          "sub_objectives": [
+            "Knowledge of documentation requirements to mitigate risk",
+            "Knowledge of issue identification and escalation practices",
+            "Knowledge of dispute avoidance principles",
+            "Knowledge of ADR techniques, negotiation, mediation and arbitration",
+            "Ability to document issues clearly",
+            "Skill in supporting resolution discussions"
+          ]
+        }
+      ],
+      "weight_percent": 16.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Post-Award",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 30,
+      "question_count_max": 35,
+      "objectives": [
+        {
+          "id": "",
+          "title": "F.1 Manage contracts by monitoring performance and enforcing contract terms and conditions",
+          "sub_objectives": [
+            "Knowledge of organizational post-award practices",
+            "Knowledge of contract administration principles",
+            "Knowledge of performance monitoring and reporting requirements",
+            "Knowledge of contract compliance obligations",
+            "Ability to monitor contract performance",
+            "Skill in enforcing contract terms",
+            "Ability to document performance issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "F.2 Manage contract changes and amendments by applying change management processes and authorization requirements",
+          "sub_objectives": [
+            "Knowledge of types of contract changes and amendments",
+            "Knowledge of contract change management",
+            "Knowledge of authority and approval thresholds",
+            "Knowledge of cost, schedule, and performance impacts",
+            "Ability to evaluate change requests",
+            "Skill in processing contract modifications",
+            "Ability to document change impacts"
+          ]
+        },
+        {
+          "id": "",
+          "title": "F.3 Ensure quality by applying inspection, acceptance, and quality management principles",
+          "sub_objectives": [
+            "Knowledge of inspection and acceptance",
+            "Knowledge of quality assurance principles",
+            "Knowledge of quality management principles",
+            "Knowledge of nonconformance and corrective action concepts",
+            "Ability to verify deliverable acceptance",
+            "Skill in monitoring quality compliance",
+            "Ability to document quality issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "F.4 Manage subcontracts by applying subcontract package elements and management techniques",
+          "sub_objectives": [
+            "Knowledge of subcontract management plans",
+            "Knowledge of elements of a subcontract package",
+            "Knowledge of subcontract management techniques",
+            "Knowledge of flow-down requirements",
+            "Knowledge of subcontract performance monitoring including past performance tracking",
+            "Ability to oversee subcontract performance",
+            "Skill in coordinating subcontract relationships",
+            "Ability to document subcontract issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "F.5 Resolve disputes by applying legal dispute resolution and alternate dispute resolution methods",
+          "sub_objectives": [
+            "Knowledge of legal dispute resolution",
+            "Knowledge of alternate dispute resolution methods",
+            "Knowledge of claims, appeals, and settlement concepts",
+            "Ability to support dispute resolution efforts",
+            "Skill in documenting dispute actions",
+            "Negotiation skills",
+            "Arbitration skills"
+          ]
+        },
+        {
+          "id": "",
+          "title": "F.6 Manage contract terminations by applying termination forms and procedural requirements",
+          "sub_objectives": [
+            "Knowledge of termination rights under the law",
+            "Knowledge of forms of contract termination",
+            "Knowledge of termination notice and documentation requirements",
+            "Knowledge of cost recovery and settlement considerations",
+            "Ability to support termination actions",
+            "Skill in documenting termination decisions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "F.7 Close out contracts by completing administrative, financial, and documentation requirements",
+          "sub_objectives": [
+            "Knowledge of types of audits",
+            "Knowledge of contract close-out procedures",
+            "Knowledge of record retention requirements",
+            "Knowledge of final payment and release processes",
+            "Knowledge of property and documentation retention policies.",
+            "Ability to complete close-out checklists",
+            "Skill in coordinating audits and final actions",
+            "Ability to verify completion"
+          ]
+        }
+      ],
+      "weight_percent": 16.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "Learn",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 6,
+      "question_count_max": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "G.1 Plan career development by applying career planning and goal-setting techniques",
+          "sub_objectives": [
+            "Knowledge of career planning and development",
+            "Knowledge of goal setting",
+            "Knowledge of career pathways in contract management",
+            "Ability to set professional goals",
+            "Skill in developing career plans"
+          ]
+        },
+        {
+          "id": "",
+          "title": "G.2 Develop individual competence by applying professional development techniques and skills gap analysis",
+          "sub_objectives": [
+            "Knowledge of professional development techniques",
+            "Knowledge of skills gap analysis",
+            "Knowledge of competency assessment methods",
+            "Ability to assess personal skill gaps",
+            "Skill in pursuing targeted development"
+          ]
+        },
+        {
+          "id": "",
+          "title": "G.3 Develop organizational capability by supporting learning organization principles and knowledge transfer",
+          "sub_objectives": [
+            "Knowledge of developing a learning organization",
+            "Knowledge of knowledge transfer evaluation techniques",
+            "Ability to share knowledge",
+            "Skill in supporting organizational learning"
+          ]
+        },
+        {
+          "id": "",
+          "title": "G.4 Apply SWOT analysis to assess individual and organizational strengths and weaknesses",
+          "sub_objectives": [
+            "Knowledge of SWOT analysis",
+            "Knowledge of strategic self-assessment",
+            "Ability to conduct SWOT analyses"
+          ]
+        },
+        {
+          "id": "",
+          "title": "G.5 Apply life balance tools and techniques to sustain long-term professional effectiveness",
+          "sub_objectives": [
+            "Knowledge of life balance tools, procedures and techniques",
+            "Knowledge of stress management and sustainability concepts",
+            "Ability to apply balance strategies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "G.6 Support innovation by applying innovation development and implementation techniques",
+          "sub_objectives": [
+            "Knowledge of innovation development and implementation techniques",
+            "Knowledge of change and adoption concepts",
+            "Ability to support innovative initiatives",
+            "Skill in implementing improvements"
+          ]
+        }
+      ],
+      "weight_percent": 4.1,
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://www.ncmahq.org/common/Uploaded%20files/Certifications/CPCM%20Handbook_14Aug2026.pdf",
   "aliases": [
     "NCMA Certified Contracts Manager Exam"
   ],

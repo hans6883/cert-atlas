@@ -3,47 +3,309 @@
   "exam_name": "CCNP Collaboration (CLCOR 350-801) Core",
   "exam_code": "350-801",
   "certifying_body": "Cisco",
-  "version": null,
-  "source_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-801-CLCOR-v2.0.pdf",
+  "certification_name": "Cisco Certified Specialist - Collaboration Core",
+  "version": "v2.0",
+  "source_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-801-CLCOR-v2.0-new.pdf",
+  "passing_score_scale": "pass/fail",
+  "question_types": [
+    "performance-based questions",
+    "multiple choice",
+    "drag-and-drop"
+  ],
   "duration_minutes": 120,
+  "exam_price_notes": "$US400, or use Cisco Learning Credits",
+  "exam_registration_url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/clcor.html",
+  "certification_validity_years": 3,
+  "renewal_required": true,
+  "renewal_options": "You can renew with Continuing Education credits or retake exams before they expire.",
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "Students preparing to take the CCNP Collaboration certification",
+  "recommended_experience": "Working knowledge of fundamental terms of computer networking, including LANs, WANs, switching, and routing",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no prerequisites for this training.",
+      "is_required": false,
+      "source_url": "https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/clcor.html"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "Infrastructure and Design",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the Cisco on-premises, hybrid, and cloud collaboration solution design elements described in the CSR/PA",
+          "sub_objectives": [
+            "Deployment offerings",
+            "Sizing",
+            "Bandwidth",
+            "Audio/video codecs features",
+            "High availability (excludes SRST)",
+            "Disaster recovery",
+            "Dial plan",
+            "Security (certificates, SRTP, TLS, OAuth, SSO, and default security features)",
+            "QoS"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose of edge devices in the Cisco collaboration architecture such as Expressway and Cisco Unified Border Element",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the cluster upgrade process for communications manager",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot security components of Cisco collaboration solutions",
+          "sub_objectives": [
+            "SSO integration",
+            "x.509 certificates",
+            "OAuth",
+            "TCP/TLS handshake",
+            "SRTP"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot network components in a Cisco collaboration solution",
+          "sub_objectives": [
+            "DNS (A/AAAA, SRV, Reverse Pointer Record (PTR))",
+            "NTP",
+            "LDAP",
+            "DHCP",
+            "CDP/LLDP"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Protocols and Endpoints",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Deploy endpoints and soft clients (*on-premises and cloud, no Skinny, no Jabber)",
+          "sub_objectives": [
+            "Manual",
+            "Self-provisioning",
+            "Bulk provisioning",
+            "Device onboarding via activation codes",
+            "Webex App (desktop and mobile)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot elements of a SIP",
+          "sub_objectives": [
+            "Call setup and tear down",
+            "SDP (audio and video) (*including SRTP)",
+            "DTMF (RFC 2833/4733)",
+            "Hold/Resume/Transfer"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot endpoint registration (*CUCM and CUBE)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "On-Premises Call Control",
       "weight_percent": 30.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the call routing process in Cisco UCM",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement toll fraud prevention in Cisco UCM",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure globalized call routing in Cisco UCM",
+          "sub_objectives": [
+            "Route patterns (traditional and +E.164), route groups, route lists",
+            "Translation patterns, transformations, and transformation patterns",
+            "Local route group",
+            "Time-of-day routing",
+            "Partitions and Calling Search Space (CSS)",
+            "Forced authorization code (FAC)",
+            "Urgent priority"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot misconfigured dial plan issues using monitoring tools",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe Cisco UCM APIs",
+          "sub_objectives": [
+            "API type",
+            "Authentication",
+            "Capabilities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure Cisco Unity Connection",
+          "sub_objectives": [
+            "Mailbox and MWI",
+            "SIP integration options for call control",
+            "Call handlers and routing rules"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure on-premises user management",
+          "sub_objectives": [
+            "UCM LDAP sync and authentication",
+            "RBAC"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Voice Gateways and Session Border Controllers",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure voice gateway and session border controller elements for on-premises and cloud calling",
+          "sub_objectives": [
+            "DTMF (RFC 2833/4733)",
+            "Voice translation rules and profiles",
+            "Codec preference list",
+            "VoIP and POTS dial peers (excludes H.323)",
+            "Redundancy features (server groups, options keepalive, DNS SRV)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot IOS XE dial plans such as dial peer matching, translation rules, SIP profiles, and tenants",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe IOS XE media resources",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Cloud and Hybrid Services",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe Webex Suite such as calling, meetings, and messages",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe call routing process in Webex Calling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement toll fraud prevention on Webex Calling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure call routing in Webex Calling",
+          "sub_objectives": [
+            "Operating modes",
+            "Locations",
+            "Numbers",
+            "Translation patterns",
+            "Trunks and route groups",
+            "Dial plans",
+            "Call permissions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure cloud meetings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure cloud messaging",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe cloud collaboration APIs (including webhooks)",
+          "sub_objectives": [
+            "API type",
+            "Authentication",
+            "Capabilities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure cloud user management (Control Hub directory connector, SCIM, and RBAC)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe Cloud Connected UC",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe Webex Hybrid Services",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Media and QoS",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Troubleshoot media quality issues such as one-way, choppy audio, video artifact",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the QoS considerations for signaling and media over wired and wireless networks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe QoS trust boundaries and their significance in LAN-based classification and marking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure LLQ (class map, policy map, service policy)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-801-CLCOR-v2.0.pdf",
   "aliases": [
     "CCNP Collaboration (CLCOR 350-801) Core"
   ],
@@ -215,6 +477,5 @@
     "examination": true,
     "verified_at": "2026-09-20T07:51:10Z",
     "evidence_url": "https://www.cisco.com/c/en/us/training-events/training-certifications/exams/current-list/clcor-350-801.html"
-  },
-  "official_objectives_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-801-CLCOR-v2.0.pdf"
+  }
 }

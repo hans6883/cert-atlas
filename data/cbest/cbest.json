@@ -6,29 +6,29 @@
   "certification_name": null,
   "version": null,
   "source_url": "https://www.ctcexams.nesinc.com/TestView.aspx?f=HTML_FRAG/CA_CBEST_TestPage.html",
-  "passing_score": 37,
-  "passing_score_scale": "20-80",
+  "passing_score": 123,
+  "passing_score_scale": "scaled score of 41",
   "total_questions": 100,
   "question_types": [
-    "multiple_choice",
+    "multiple-choice",
     "essay"
   ],
-  "exam_format": "Multiple-choice (Reading, Mathematics) + 2 essay prompts (Writing); computer-based or paper-based",
+  "exam_format": "Computer-based test, administered at a test center.",
   "duration_minutes": 240,
-  "exam_price_usd": 102.0,
-  "exam_price_notes": "$102 for full battery; $41 to retake one section; $82 to retake two sections.",
+  "exam_price_usd": 30,
+  "exam_price_notes": "$30 per section (Candidates must register and pay for each section separately.)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Test centers",
-      "scheduling_url": "Check appointment availability",
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
       "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": "When you register, you agree to abide by all testing policies and rules. Review the list of materials that are prohibited at the test center. Review the list of reasons your exam could be stopped and/or revoked.",
+  "online_proctoring_available": true,
+  "id_requirements": "You must bring to the test administration one piece of current, government-issued identification printed in English, in the name in which you registered, bearing your photograph and signature.",
+  "exam_rules": "By registering for the California Educator Credentialing Assessments, you are agreeing to abide by the Rules of Test Participation and all rules, requirements, and policies specified or referenced on the current California Educator Credentialing Assessments website",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -36,20 +36,21 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": "Individuals seeking teaching credentials in California",
+  "target_audience": "individuals who need to meet one or more of these requirements",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Required for California teaching credential, administrative services credential, or pupil personnel services credential; also required for many classified staff positions",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "you have earned, at minimum, a high school diploma, a GED, or the equivalent or if you are, or have been, a student taking courses for college credit pursuant to a career in education",
+      "is_required": true,
+      "source_url": "https://www.ctcexams.nesinc.com/PageView.aspx?f=GEN_AboutCBEST.html"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Candidates must register and pay for each section separately."
+    "notes": "If you did not pass one or more sections of the CBEST, you may retake the section(s) as many times as you choose."
   },
   "domains": [
     {
