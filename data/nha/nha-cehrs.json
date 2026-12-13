@@ -3,21 +3,21 @@
   "exam_name": "Certified Electronic Health Records Specialist (CEHRS)",
   "exam_code": "CEHRS",
   "certifying_body": "NHA",
-  "certification_name": "Certified Electronic Health Records Specialist (CEHRS)",
-  "version": null,
+  "certification_name": "Electronic Health Records Specialist Certification (CEHRS)",
+  "version": "Test Plan based on the 2019 Practice Analysis Study",
   "source_url": "https://www.nhanow.com/docs/default-source/test-plans/nha_cehrs-test-plan.pdf?sfvrsn=ad996ae5_2",
   "passing_score": 390,
   "passing_score_scale": null,
   "total_questions": 110,
   "question_types": [
-    "Multiple Choice (single best answer)"
+    "multiple choice"
   ],
-  "exam_format": "Computer-based testing (CBT), fixed-form. 100-150 questions depending on exam. Scaled scoring (390 passing out of 500).",
-  "duration_minutes": 150,
-  "exam_price_usd": 117.0,
-  "exam_price_notes": "Eligibility requirements include a high school diploma or GED, and completion of a training program or work experience in the field.",
+  "exam_format": "multiple choice exams, administered under proctored testing conditions",
+  "duration_minutes": 125,
+  "exam_price_usd": 134,
+  "exam_price_notes": "Applicable exam fees are shown on the NHA website, www.nhanow.com.",
   "voucher_url": null,
-  "exam_registration_url": "Create an Account to Get Started",
+  "exam_registration_url": "https://www.nhanow.com/certification/nha-certifications/certified-electronic-health-records-specialist-%28cehrs%29",
   "testing_centers": [
     {
       "provider": "PSI or NHA-approved test centers / online proctoring",
@@ -26,18 +26,17 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required at check-in. Must match name on registration exactly.",
-  "exam_rules": "Closed book. No notes, phones, or reference materials. Calculators provided on-screen if needed. Follow all test center or remote proctoring rules.",
+  "id_requirements": "You must have identification verified with a current government-issued photo ID before entering the examination room.",
+  "exam_rules": "All exams must be completed within a single, continuous session. You may not stop your exam administration and return to review your answers or continue the exam(s) at a later date or time.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Every 2 years via online portal. Requires 10 continuing education (CE) credits per cycle. CE can be earned through NHA courses or approved providers. Renewal fee applies.",
+  "renewal_options": "Complete 10 continuing education credits",
   "continuing_education_units": 10,
   "available_languages": [
-    "English",
-    "Spanish (select exams)"
+    "English"
   ],
-  "target_audience": "Healthcare professionals and individuals seeking to become electronic health records specialists.",
-  "recommended_experience": "Completion of an electronic health records specialist training program within the last 5 years, or 1-2 years of supervised work experience in the field.",
+  "target_audience": "individuals who will have a high-level/big picture view of how their work in EHR has a major impact on patients and the institution",
+  "recommended_experience": "Completed an electronic health records specialist training or education program within the last 5 years.",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -53,39 +52,304 @@
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "Full exam fee charged for each retake. No limit specified beyond waiting period."
+    "max_attempts_total": 3,
+    "notes": "For each repeated failure after the third attempt, you are required to wait one (1) year before attempting to take the exam again."
   },
   "domains": [
     {
       "id": "1",
       "name": "Non-Clinical Operations",
+      "question_count": 28,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Verify patient identifiers before documenting in the EHR to ensure information is recorded in the correct chart.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Collect, record, and continuously update patient information (e.g., demographic information, clinical data, coverages/financial/insurance, guarantors, patient preferences).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Generate encounter documentation (e.g., admission/face sheet, labels, armbands).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Retrieve patient information from internal databases (e.g., provider database, financial database) to integrate into a patient's EHR.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acquire patient data from external sources (e.g., diagnostic laboratories, ancillary facilities, other health care providers, other EHR systems).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Import information into the EHR from integrated devices (e.g., scanners, fax machines, e-signature pads, cameras).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintain inventory of EHR-related hardware (e.g., e-signature pads, cameras, tablets, mobile devices).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coordinate patient flow within the facility (e.g., scheduling, patient registration and verification, check-in/check-out, patient referrals).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provide initial and ongoing end-user training of EHR software to maintain competency (e.g., for new hires, upgrades and deployments).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Share information about updates to EHR software and the implications for workflow.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify data discrepancies within and among multiple EHRs, practice management systems, and other software systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Report or reconcile data discrepancies within and among multiple EHRs, practice management systems, and other software systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provide support to patients regarding their use of patient portals (e.g., basic introduction, explain utility, grant access, navigation help).",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 28.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Clinical Operations",
+      "question_count": 32,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Develop clinical templates for data capture (e.g., by diagnosis, by procedure, by practice).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Securely transmit and exchange patient data internally and externally (e.g., to pharmacies, other health care providers, other agencies) for research, analytics, and continuity of care.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Review and monitor clinical documentation to ensure completeness and accuracy (e.g., self-review, peer-to-peer).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provide point-of-care EHR support (e.g., at-the-elbow, remote) for clinical documentation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Input real-time clinical data into the EHR.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Document patient historic clinical data in the EHR (e.g., medications, immunizations, surgeries).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provide support for computerized provider order entry (CPOE).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Locate and provide patient education materials available within the EHR.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Navigate the EHR system to retrieve requested patient data.",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 32.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Revenue Cycle/Finance",
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Find codes in databases (e.g., International Statistical Classification of Diseases and Related Health Problems [ICD], Current Procedural Terminology [CPT], and Healthcare Common Procedure Coding System [HCPCS]).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Navigate the EHR to create a superbill, encounter forms, fee slips, or charge forms.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Enter the diagnosis and procedure codes billing information (e.g., from a superbill) into the EHR system for claims processing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Verify that all diagnoses and procedural descriptions for reimbursement are accurately documented in the EHR.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Verify insurance and eligibility in the EHR.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Obtain and document authorizations in the EHR.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provide estimated patient costs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Navigate the EHR to provide patient statements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Collect and post payments to a patient's account.",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 15.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Regulatory Compliance",
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adhere to professional standards of care as they pertain to health records.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintain confidentiality and security of protected health information (PHI) in compliance with the HIPAA Privacy Rule, the Health Information Technology for Economic and Clinical Health (HITECH) Act, and facility policy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Educate others regarding compliance with best practices to safeguard electronic information and assist with enforcement of compliant behaviors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify non-compliant behaviors (e.g., sharing passwords, unlocked room) that represent threats to the security of electronic information.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Allocate access controls within the EHR system based on user roles and predetermined privileges.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Verify and assist with compliance of access controls (i.e., privileges) within the EHR system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "De-identify protected health information (PHI).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Release protected health information (PHI) in accordance with the HIPAA Privacy Rule and facility policy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Participate in internal audits of the EHR (e.g., consent forms, release of information forms, signature on file).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Comply with regulations regarding the use of abbreviations in the EHR system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Initiate down-time procedures related to the EHR (e.g., data recovery).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Comply with the requirements of EHR incentive programs.",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 15.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Reporting",
+      "question_count": 10,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Run and execute standardized financial reports (e.g., aging, carriers, financial guarantor, relative value, cost of procedures, prospective payment systems).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Run and execute standardized clinical reports to track patient outcomes (e.g., by diagnosis, by procedure, by provider) for the support of continuity of care.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Generate ad hoc financial reports using fields in the EHR system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Generate ad hoc clinical reports using fields in the EHR system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Generate statistical reports for quality improvement (QI) measures, productivity, metrics, and research.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compile data from the EHR for external reporting (e.g., for Meaningful Use/Quality Payment Program [QPP]).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Verify the accuracy of generated reports prior to distribution (e.g., check for errors).",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 10.0,
-      "objectives": []
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.nhanow.com/docs/default-source/test-plans/nha_cehrs-test-plan.pdf?sfvrsn=ad996ae5_2",

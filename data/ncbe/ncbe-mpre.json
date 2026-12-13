@@ -4,32 +4,30 @@
   "exam_code": "MPRE",
   "certifying_body": "NCBE",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.ncbex.org/exams/mpre/",
+  "version": "MPRE Subject Matter Outline",
+  "source_url": "https://www.ncbex.org/sites/default/files/2023-01/MPRE_Subject_Matter_Outline.pdf",
   "passing_score": null,
-  "passing_score_scale": "Scaled score; passing score varies by jurisdiction (typically 75–86 out of ~150).",
+  "passing_score_scale": "a scale ranging from 50 (low) to 150 (high)",
   "total_questions": 60,
   "question_types": [
-    "Multiple Choice (MBE and MPRE)",
-    "Essay (MEE — 6 questions, 30 min each)",
-    "Performance Test (MPT — 2 tasks, 90 min each)"
+    "multiple-choice"
   ],
-  "exam_format": "Multi-component exam administered over two days",
+  "exam_format": "administered on computers provided by Pearson VUE at its testing centers",
   "duration_minutes": 120,
-  "exam_price_usd": 125.0,
-  "exam_price_notes": "Standalone exam fee $125. Administered separately from bar exam. Required in 53 US jurisdictions.",
+  "exam_price_usd": 185,
+  "exam_price_notes": "The fee to schedule your test appointment with Pearson VUE is $185 and must be paid by debit or credit card.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.ncbex.org/exams/registration/",
+  "exam_registration_url": "https://www.ncbex.org/exams/mpre/registration",
   "testing_centers": [
     {
-      "provider": "Prometric (MPRE) / State Bar Boards (UBE/MBE)",
-      "scheduling_url": "https://www.ncbex.org/exams",
-      "notes": "MPRE: computer-based at Prometric test centers or online proctored. UBE/MBE: administered by individual state bar boards at designated test sites; increasingly computer-based via ExamSoft."
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. ID must match bar exam or NCBE registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials. On-screen calculator provided for some calculations. UBE: essays and MPT tasks allow basic calculator. MPRE: no supplementary materials. Personal electronic devices not permitted.",
+  "exam_rules": "You will have two hours to answer all questions. The test session will terminate automatically at the end of the two-hour period.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "Bar license renewal requirements set by individual state bar boards. Typically requires Continuing Legal Education (CLE) credits annually. Annual bar dues also required.",
@@ -41,9 +39,10 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Must be enrolled in law school or a law school graduate; must register through NCBE",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "You must have an NCBE Account to begin the registration process.",
+      "is_required": true,
+      "source_url": "https://www.ncbex.org/exams/mpre/registration"
     }
   ],
   "retake_policy": {
@@ -54,92 +53,512 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Regulation of the Legal Profession",
-      "weight_percent": 9.0,
-      "objectives": [],
+      "id": "",
+      "name": "Regulation of the legal profession",
       "weight_min": 6.0,
-      "weight_max": 12.0
+      "weight_max": 12.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Powers of courts and other bodies to regulate lawyers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Admission to the profession",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Regulation after admission—lawyer discipline",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mandatory and permissive reporting of professional misconduct",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Unauthorized practice of law—by lawyers and nonlawyers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Multijurisdictional practice",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fee division with a nonlawyer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Law firm and other forms of practice",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Responsibilities of partners, managers, supervisory and subordinate lawyers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Restrictions on right to practice",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "The Client-Lawyer Relationship",
-      "weight_percent": 13.0,
-      "objectives": [],
+      "id": "",
+      "name": "The client-lawyer relationship",
       "weight_min": 10.0,
-      "weight_max": 16.0
+      "weight_max": 16.0,
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Formation of client-lawyer relationship",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Scope, objective, and means of the representation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Decision-making authority—actual and apparent",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Counsel and assistance within the bounds of the law",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Termination of the client-lawyer relationship",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Client-lawyer contracts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communications with the client",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fees",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Client Confidentiality",
-      "weight_percent": 9.0,
-      "objectives": [],
+      "id": "",
+      "name": "Client confidentiality",
       "weight_min": 6.0,
-      "weight_max": 12.0
+      "weight_max": 12.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Attorney-client privilege",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work-product doctrine",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Professional obligation of confidentiality—general rule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Disclosures expressly or impliedly authorized by client",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Other exceptions to the confidentiality rule",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Conflicts of Interest",
-      "weight_percent": 15.0,
-      "objectives": [],
+      "id": "",
+      "name": "Conflicts of interest",
       "weight_min": 12.0,
-      "weight_max": 18.0
+      "weight_max": 18.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Current client conflicts—multiple clients and joint representation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Current client conflicts—lawyer’s personal interest or duties",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Former client conflicts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prospective client conflicts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Imputed conflicts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acquiring an interest in litigation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Business transactions with clients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Third-party compensation and influence",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lawyers currently or formerly in government service",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Former judge, arbitrator, mediator, or other third-party neutral",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Competence, Legal Malpractice, and Other Civil Liability",
-      "weight_percent": 9.0,
-      "objectives": [],
+      "id": "",
+      "name": "Competence, legal malpractice, and other civil liability",
       "weight_min": 6.0,
-      "weight_max": 12.0
+      "weight_max": 12.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Maintaining competence",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Competence necessary to undertake representation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Exercising diligence and care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Civil liability to client, including malpractice",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Civil liability to nonclients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Limiting liability for malpractice",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Malpractice insurance and risk prevention",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Litigation and Other Forms of Advocacy",
-      "weight_percent": 13.0,
-      "objectives": [],
+      "id": "",
+      "name": "Litigation and other forms of advocacy",
       "weight_min": 10.0,
-      "weight_max": 16.0
+      "weight_max": 16.0,
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Meritorious claims and contentions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Expediting litigation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Candor to the tribunal",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fairness to opposing party and counsel",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impartiality and decorum of the tribunal",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Trial publicity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lawyer as witness",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Transactions and Communications with Persons Other Than Clients",
-      "weight_percent": 5.0,
-      "objectives": [],
+      "id": "",
+      "name": "Transactions and communications with persons other than clients",
       "weight_min": 2.0,
-      "weight_max": 8.0
-    },
-    {
-      "id": "8",
-      "name": "Different Roles of the Lawyer",
-      "weight_percent": 7.0,
-      "objectives": [],
-      "weight_min": 4.0,
-      "weight_max": 10.0
-    },
-    {
-      "id": "9",
-      "name": "Safekeeping Funds and Other Property",
+      "weight_max": 8.0,
       "weight_percent": 5.0,
-      "objectives": [],
-      "weight_min": 2.0,
-      "weight_max": 8.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Truthfulness in statements to others",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communications with represented persons",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communications with unrepresented persons",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Respect for rights of third persons",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "10",
-      "name": "Communications about Legal Services",
-      "weight_percent": 7.0,
-      "objectives": [],
+      "id": "",
+      "name": "Different roles of the lawyer",
       "weight_min": 4.0,
-      "weight_max": 10.0
+      "weight_max": 10.0,
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Lawyer as advisor",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lawyer as evaluator",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lawyer as negotiator",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lawyer as arbitrator, mediator, or other third-party neutral",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prosecutors and other government lawyers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lawyer appearing in nonadjudicative proceeding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lawyer representing an entity or other organization",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "11",
-      "name": "Lawyers' Duties to the Public and the Legal System",
+      "id": "",
+      "name": "Safekeeping funds and other property",
+      "weight_min": 2.0,
+      "weight_max": 8.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Establishing and maintaining client trust accounts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safekeeping funds and other property of clients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safekeeping funds and other property of third persons",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Disputed claims",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Communications about legal services",
+      "weight_min": 4.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advertising and other public communications about legal services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solicitation—direct contact with prospective clients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Group legal services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Referrals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communications regarding fields of practice and specialization",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Lawyers’ duties to the public and the legal system",
+      "weight_min": 2.0,
+      "weight_max": 4.0,
       "weight_percent": 3.0,
-      "objectives": [],
+      "objectives": [
+        {
+          "id": "",
+          "title": "Voluntary pro bono service",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Accepting appointments",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Serving in legal services organizations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Law reform activities affecting client interests",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Criticism of judges and adjudicating officials",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Political contributions to obtain engagements or appointments",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Improper influence on government officials",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assisting judicial misconduct",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Judicial conduct",
       "weight_min": 2.0,
-      "weight_max": 4.0
+      "weight_max": 8.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Maintaining the independence and impartiality of the judiciary",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performing the duties of judicial office impartially, competently, and diligently",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ex parte communications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Disqualification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Extrajudicial activities",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.ncbex.org/sites/default/files/2023-01/MPRE_Subject_Matter_Outline.pdf",
