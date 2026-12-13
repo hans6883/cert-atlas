@@ -9,110 +9,494 @@
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "internet or paper-based, multiple choice formats",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification. DANTES funded eligible military test takers must provide a valid Common Access Card (CAC).",
+  "exam_rules": "you are NOT allowed to bring reference or study materials, scratch paper, electronics such as cell phones, personal handheld devices, cameras, alarm wrist watches, or tape recorders to the testing center.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "students taking the course",
+  "recommended_experience": "It is recommended that you reference more than one textbook on the topics outlined in this fact sheet.",
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Overview of Substance Abuse and Dependence",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Terminology (e.g. abuse, use and misuse, dependency, psychological and physical addiction)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Theories and Models of Abuse and Dependence (e.g. genetic, psychological, social, cultural and environmental; moral, biopsychosocial, disease)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Statistics (e.g. age, gender, ethnicity, culture, socio-economic status)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Costs to society and associations with social problems (e.g. Short and Long Term Consequences)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diagnosis (DSM-5)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Classification of Drugs",
       "weight_percent": 4.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "DEA schedule",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Regulations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Pharmacological and Neurophysiological Principles",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Nervous system (e.g. neurotransmission; synaptic processes; receptors)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Method of Actions (e.g. dose response curve; routes of administration; metabolism)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Drug interactions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Alcohol",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determinants of Blood Alcohol Level (e.g. gender differences)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological; prenatal)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Overdose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. behavioral; pharmacological)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Anti-Anxiety, Sedative, and Hypnotics",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses and Administration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Overdose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. behavioral; pharmacological)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Inhalants",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Overdose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. behavioral; pharmacological)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Tobacco and Nicotine",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Overdose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. behavioral; pharmacological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Current Trends (e.g. vapes)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Psychomotor Stimulants",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types (including caffeine and xanthines)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses and Administration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Overdose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. behavioral; pharmacological)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Opioids",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types (including endogenous opiods)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses and Administration (therapeutic use)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Overdose",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. current trends, behavioral; pharmacological)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Cannabinoids",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types (including endogenous cannabinoids)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses and Administration (therapeutic use)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Toxicity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. behavioral; pharmacological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Current Trends",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
       "name": "Hallucinogens",
       "weight_percent": 7.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (e.g. acute; chronic; behavioral; psychological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses and Administration (therapeutic use)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance, Withdrawal, and Toxicity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dependency Issues",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Awareness, Treatment and Intervention (e.g. behavioral; pharmacological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Current Trends",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12",
       "name": "Other Drugs of Abuse",
       "weight_percent": 4.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Anabolic steroids",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Over-the-counter (OTC) drugs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Synthetic drugs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Club drugs",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "13",
       "name": "Antipsychotic Drugs",
       "weight_percent": 3.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (including side effects, adverse reactions, and toxicity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses and Administration",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "14",
       "name": "Antidepressants and Mood Stabilizers",
       "weight_percent": 4.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Effects (including side effects, adverse reactions, suicidal behaviors, and toxicity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Uses and Administration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tolerance and Withdrawal",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://getcollegecredit.com/wp-content/uploads/2024/07/Substance-Abuse-Fact-Sheet-1.pdf",

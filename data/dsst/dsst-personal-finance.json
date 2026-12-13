@@ -9,60 +9,267 @@
   "passing_score_scale": null,
   "total_questions": 100,
   "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "exam_format": "internet or paper-based, multiple choice formats",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification",
+  "exam_rules": "Only test takers should be permitted into the testing room. Unauthorized visitors are not permitted in the testing room at any time.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "students for knowledge equivalent to that learned by students taking the course",
   "recommended_experience": null,
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
       "id": "I",
       "name": "Foundations of Personal Finance",
-      "weight_percent": 6.0
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Financial planning process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Budgeting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cash management",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "II",
       "name": "Credit and Debt",
-      "weight_percent": 15.0
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Credit and debit cards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Installment loans",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interest calculations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Federal credit laws",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Creditworthiness, credit scoring and reporting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bankruptcy",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "III",
       "name": "Major Purchases",
-      "weight_percent": 15.0
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Auto, furniture, appliances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Housing",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "IV",
       "name": "Taxes",
-      "weight_percent": 15.0
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Payroll",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Income",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "IRS and audits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Estate and gift",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tax planning/estimating",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Progressive vs regressive",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Other Taxes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tax Professionals",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "V",
       "name": "Insurance",
-      "weight_percent": 15.0
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Risk management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Life policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Property and liability policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Health, disability and long-term care policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Specialty insurance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Insurance analysis and sources of information",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "VI",
       "name": "Investments",
-      "weight_percent": 21.0
+      "weight_percent": 21.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Liquid Assets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bonds",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Equities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mutual funds and Exchange Traded Funds (EFTs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Other types of Investment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sources of information",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Time value of money",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Asset/portfolio allocation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "VII",
       "name": "Retirement and Estate Planning",
-      "weight_percent": 13.0
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Terminology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Qualified retirement accounts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Social security benefits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wills, trusts and estate planning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tax-deferred annuities",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://getcollegecredit.com/wp-content/uploads/2025/11/Personal-Finance-1.pdf",

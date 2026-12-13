@@ -5,72 +5,263 @@
   "certifying_body": "DSST",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.prometric.com/dsst",
+  "source_url": "https://getcollegecredit.com/wp-content/uploads/2024/07/Management-Information-Systems-Fact-Sheet-1.pdf",
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "multiple-choice format",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "The test fee is $100 per exam. This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "Prior to the test administration, all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification. DANTES funded eligible military test takers must provide a valid Common Access Card (CAC).",
+  "exam_rules": "Regardless of the exam methodology, you are NOT allowed to bring reference or study materials, scratch paper, electronics such as cell phones, personal handheld devices, cameras, alarm wrist watches, or tape recorders to the testing center.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "students for knowledge equivalent to that learned by students taking the course",
   "recommended_experience": null,
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
-      "id": "1",
-      "name": "IS Concepts",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "2",
-      "name": "Hardware/Software",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Telecommunications",
+      "id": "",
+      "name": "Computer Hardware",
       "weight_percent": 10.0,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 10.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "History and trends",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Terminology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "System components (e.g. CPU, RAM, ROM)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hardware devices (e.g. I/O peripherals: mouse, keyboard; printer; usb drive)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Classification (e.g. computer, tablet, mobile technology, wearable technology)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Database",
+      "id": "",
+      "name": "Computer Software",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "History of computer software (e.g. MS DOS)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Programming and coding (e.g. HTML, Java)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Terminology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Types of software (e.g. operating systems, applications, utilities)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Telecommunications and Networks",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Terminology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Strategic importance to the enterprise (e.g. LAN/WAN, internet connectivity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Components of telecommunications and networks (e.g. internet, intranet, Cloud, wireless, Virtual, VPN)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Information systems security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Topology and protocols",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Business Information Systems",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Electronic commerce (e.g. digital marketing, e-business, B2B, B2C, etc.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Types/Categories of information systems (e.g. TPS, MIS, DSS, expert systems, AI, ERP, Customer Relationship Management, etc.)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Systems Analysis and Design",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Characteristics of a system",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems architecture",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems development life cycle (SDLC)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Managing Data Resources",
       "weight_percent": 12.0,
-      "objectives": [],
-      "weight_min": 12.0,
-      "weight_max": 12.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Data models (e.g. entity relationships, types, attributes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Database management systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data query and update",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Systems Development",
+      "id": "",
+      "name": "Business Decision Making",
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Knowledge management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data warehousing (i.e. Big data)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data mining (e.g. data analytics, business intelligence)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Project Management",
       "weight_percent": 10.0,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 10.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Approaches (e.g. Waterfall, Predictive, Agile, KANBAN/SCRUM)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tools (e.g. GANTT, PERT, SAFe)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Terminology (e.g. critical path, Six Sigma, work breakdown structure, Swim lanes, triple constraint)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Benefits",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Security",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "MIS and the Enterprise",
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "MIS hierarchy (levels and functions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "MIS role in the enterprise",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Importance of MIS (e.g. solutions, strategy, competitive advantage)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "MIS Issues (e.g. security, ethical/legal/social, privacy, global issues)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://getcollegecredit.com/wp-content/uploads/2024/07/Management-Information-Systems-Fact-Sheet-1.pdf",

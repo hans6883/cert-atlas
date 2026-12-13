@@ -4,22 +4,24 @@
   "exam_code": "SS524",
   "certifying_body": "DSST",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.prometric.com/dsst",
+  "version": "Rev 11/2021",
+  "source_url": "https://getcollegecredit.com/wp-content/uploads/2022/09/DSST_PrinciplesofFinance.pdf",
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "internet or paper-based, multiple choice formats",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "The test fee is $100 per exam. This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "Prior to the test administration, all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification. DANTES funded eligible military test takers must provide a valid Common Access Card (CAC). Only test takers should be permitted into the testing room. Unauthorized visitors are not permitted in the testing room at any time.",
+  "exam_rules": "If your exam requires the use of a calculator, you may bring a calculator that meets the specifications (refer to the Auxiliary Testing Materials section of this publication). For paper-based exams, you may also bring No. 2 pencils with an eraser and black ballpoint pens. Regardless of the exam methodology, you are NOT allowed to bring reference or study materials, scratch paper, electronics such as cell phones, personal handheld devices, cameras, alarm wrist watches, or tape recorders to the testing center.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -28,37 +30,201 @@
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "All test takers are eligible to retest after a 30 day wait period. NOTE: For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
-      "id": "1",
-      "name": "Financial Statements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Financial Statements and Planning",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fundamentals of financial statements (e.g., balance sheet, income statement, statement of cash flows, statement of owner equity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ratio analysis (e.g., liquidity, solvency, market prospect, profitability, dupont)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Taxes (e.g., average versus marginal tax rates, corporate tax rates)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Time Value of Money",
-      "weight_percent": null,
-      "objectives": []
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Present value (lump sum and annuity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Future value (lump sum and annuity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Annuity due versus ordinary annuity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interest rate calculations (e.g. Equivalent Annual Rate [EAR], Annualized Percentage Rate [APR])",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
+      "id": "",
+      "name": "Working Capital Management",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Short-term sources of funds",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Management of short-term assets and liabilities (e.g., inventory, account receivables, accounts payable, short-term investments)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cash budget",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Valuation and Characteristics of Stocks and Bonds",
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Bonds (e.g., debenture, sinking funds, coupon)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Common stock and preferred stock (i.e., dividend)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Capital Budgeting",
-      "weight_percent": null,
-      "objectives": []
+      "weight_percent": 12.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Capital asset (e.g., building and equipment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project cash flow forecasting and analysis (e.g., incremental, total, pro forma)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Financial analysis tools (e.g., Net Present Value, payback, Accounting Rate of Return [ARR], Internal Rate of Return [IRR])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Break even and sensitivity analysis",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Risk & Return",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
+      "id": "",
       "name": "Cost of Capital",
-      "weight_percent": null,
-      "objectives": []
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cost of debt",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost of equity (e.g., common and preferred stock)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Weighted average cost of capital",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Risk and Return",
+      "weight_percent": 12.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Expected return on an asset and a portfolio",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Measures of risk (e.g., standard deviation, beta)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determinants of interest rates (e.g., real and nominal)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Capital Asset Pricing Model (CAPM) and Security Market Line (SML) (e.g., beta and risk premium)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Diversification (e.g., market risk, company specific risk, portfolio risk)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "International Financial Management",
+      "weight_percent": 7.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Impact of exchange rates on international financial markets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Currency risk and political risk",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tools (e.g., Spot vs Forward, hedging)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://getcollegecredit.com/wp-content/uploads/2022/09/DSST_PrinciplesofFinance.pdf",

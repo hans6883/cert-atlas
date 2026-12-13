@@ -9,55 +9,215 @@
   "passing_score_scale": null,
   "total_questions": 100,
   "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "exam_format": "internet or paper-based, multiple choice formats",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification. DANTES funded eligible military test takers must provide a valid Common Access Card (CAC).",
+  "exam_rules": "you are NOT allowed to bring reference or study materials, scratch paper, electronics such as cell phones, personal handheld devices, cameras, alarm wrist watches, or tape recorders to the testing center.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "students",
   "recommended_experience": null,
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
       "id": "I",
       "name": "Computer Organization and Hardware",
-      "weight_percent": 17.0
+      "weight_percent": 17.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Processing components (e.g. CPU, Fetch, Execute Cycle)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Primary storage (e.g. RAM, ROM, virtual memory)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Peripherals (e.g. secondary storage, disk storage, I/O devices [RFID, biometrics, printers and scanners], communication hardware)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Platforms (e.g. personal computers, workstations, mainframes, mobile devices)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data representation (e.g. binary system [bits, bytes], hexadecimal, words, numbering systems, coding systems, graphic and multimedia formats)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Units of measurement (e.g. kilobytes, gigabytes, terabytes, megahertz, gigahertz, microseconds, nanoseconds, bandwidth)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "II",
       "name": "Systems Software",
-      "weight_percent": 10.0
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Operating systems (e.g. Windows, Apple Mac OS, Apple IOS, Android, Linux, Unix)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Features and functionalities (e.g. resource allocations, job scheduling, file management, virtual computing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilities (e.g. virus protection/detection, backup, disk maintenance and recovery)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "User interfaces (e.g. command line, menu-driven, graphical, voice, touch, gesture, facial interfacing, keyboard, virtual reality, augmented reality)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "III",
       "name": "Application Software",
-      "weight_percent": 22.0
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Word processing (Microsoft Word, Google Docs, Apple Pages) and desktop publishing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Spreadsheets (e.g. charts, graphs, functions, Microsoft Excel, Google Sheets, Apple Numbers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Presentation software (PowerPoint, Google Slides, Apple Keynote)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electronic communications (e.g. email, chat groups, conferencing software, social media)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Graphics (e.g. draw, CAD, image processing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Business application software (e.g. inventory management, accounting, collaboration tools)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "IV",
       "name": "Data Communications and Networks",
-      "weight_percent": 19.0
+      "weight_percent": 19.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The Internet (e.g. browsers, web pages, search engines, internet service providers [ISPs])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Network architectures (e.g. local area networks, wide area networks, peer-to-peer, network topology, Cloud infrastructure)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Protocol [http/https], FTP, SSH, SSL, TLS, TCP)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safety and security (e.g. firewalls, Intrusion Detection System (IDS)/Intrusion Prevention System (IPS), encryption schemes, identity and access management, VPN)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mobile networks (e.g. wireless, cellular)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "V",
       "name": "Software Development",
-      "weight_percent": 21.0
+      "weight_percent": 21.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Software development life cycle (e.g. planning, analysis, design, development, debugging, testing, maintenance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Programming paradigms (e.g. procedural, object-oriented, Low-Code/No-Code Programming)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Software development tools (e.g. assemblers, profilers, debuggers, compilers/interpreters)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Database (e.g. fields, records, files, relational, network, hierarchical, object, data access mechanisms)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Artificial Intelligence (Neural Networks, machine learning, large language model)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "VI",
       "name": "Social Impact and History",
-      "weight_percent": 11.0
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "History (e.g. evolution of hardware, software, and the Internet)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safety and security (e.g. hacking, malware, system access authorisation, privacy, identity theft)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Social issues (e.g. social media responsibility/etiquette [professionally and personally], globalization, development of social skills)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://getcollegecredit.com/wp-content/uploads/2024/07/Computing-Information-Technology-Fact-Sheet.pdf",

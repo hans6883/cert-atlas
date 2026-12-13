@@ -8,81 +8,263 @@
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Multiple-choice (computer-based)",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "internet or paper-based, multiple choice formats",
   "duration_minutes": 120,
-  "exam_price_usd": 85.0,
-  "exam_price_notes": "Free for eligible military via DANTES. $85 for civilians.",
+  "exam_price_usd": 100,
+  "exam_price_notes": "This fee does not include any administrative costs the testing site may require.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "all test takers must present current and valid picture identification such as a driver’s license, passport, or picture student identification",
+  "exam_rules": "Only test takers should be permitted into the testing room. Unauthorized visitors are not permitted in the testing room at any time.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
+  "target_audience": "students for knowledge equivalent to that learned by students taking the course",
   "recommended_experience": null,
   "prerequisites": [],
-  "retake_policy": null,
+  "retake_policy": {
+    "waiting_period_days": 30,
+    "notes": "For eligible military students, DANTES only funds the first attempt to pass an exam; any subsequent attempts to pass a failed exam will be the test takers’ responsibility."
+  },
   "domains": [
     {
       "id": "I",
       "name": "Definition and Origins of Religion",
-      "weight_percent": 5.0
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic dimensions of religion (e.g. ethics, ritual, doctrine)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Approaches to religion (e.g. natural and revealed theology, descriptive, historical)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "II",
       "name": "Indigenous Religions",
-      "weight_percent": 5.0
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Native North American traditions (e.g. Inuit; Lakota; Hopi; Cherokee, Navajo, terminology)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Native Central and South American traditions (e.g. Incan; Mayan, Aztec)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Native West African traditions (e.g. Yoruba; Dogon; BaVenda)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Native Middle Eastern traditions (e.g. Mesopotamian, Canaanite)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Central Asian and Siberian Traditions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "III",
       "name": "Hinduism",
-      "weight_percent": 11.0
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical Development (e.g. Vedic, Classical, Medieval, and Modern periods, terminology)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Major traditions (e.g. Theistic paths)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and Practice [e.g. major philosophical systems, spiritual disciplines (the 4 paths of Yoga); moksha; festivals, the caste system]",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "IV",
       "name": "Buddhism",
-      "weight_percent": 11.0
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical development (e.g. life of Buddha, terminology)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Major traditions (Theravada, Mahayana and Vajrayana)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and practice (e.g. Four Noble Truths, Noble Eight-Fold Path, Three Jewels, rituals, symbols, festivals)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "V",
       "name": "Confucianism",
-      "weight_percent": 5.0
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical development (e.g. ancient Chinese tradition, life of Confucius, classical Confucianism, terminology)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and practice (e.g. ritual, filial piety, loyalty, humaneness, genteel behavior, festivals)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "VI",
       "name": "Daoism",
-      "weight_percent": 4.0
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical development (e.g. ancient Chinese tradition, Lao Tzu, terminology)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and practice (e.g. Dao, wu wei, rituals)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "VII",
       "name": "Shintoism",
-      "weight_percent": 4.0
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical development (e.g. influence on Buddhism, influence within Japanese culture, WWII, terminology)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and practice (e.g. three forms of Shinto, Kami, festivals)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "VIII",
       "name": "Judaism",
-      "weight_percent": 11.0
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical development (e.g. ancient Israelites, First Temple period, Second Temple period, modern Judaism, The Holocaust, Kabbalah, Anti-Semitism, terminology )",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Denominations (e.g. Orthodox, Conservative [Masorti], Reform [Liberal/Progressive]; Reconstructionist)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and practice (e.g. Torah, Talmud, covenant, rituals, symbols, festivals)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "IX",
       "name": "Christianity",
-      "weight_percent": 17.0
+      "weight_percent": 17.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical development (e.g. life of Jesus, early church, medieval church, The Reformation, modern church, terminology)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Major traditions (e.g. Roman Catholic, Orthodox, Protestant)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and practice (e.g. Old and New Testaments, crucifixion and resurrection, Trinity, Creeds, rituals, symbols, liturgical calendar)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "X",
       "name": "Islam",
-      "weight_percent": 17.0
+      "weight_percent": 17.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Historical Development (e.g. life of Muhammad; rise of Empire; Golden Age; Ottomans/Mughals; modern Islam, terminology, Islamophobia)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Major traditions (e.g. Sunni, Shi’a, and Sufi)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Doctrine and practice (e.g. Allāh, Qur’an, Five Pillars of Islam, resurrection and judgment; predestination, Sharia/Fiqh; jihad, festivals)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "XI",
       "name": "Religious Movements and Syncretism",
-      "weight_percent": 10.0
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Before 1000 C.E. (e.g. Zoroastrianism, Jainism, Mystery Cults)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "After 1000 C.E. (e.g. Baha’l, Sikhism)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Contemporary Religious Movements (e.g. Mormonism, Jehovah's Witnesses, Scientology, New Age etc.)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://getcollegecredit.com/wp-content/uploads/2025/11/Intro-World-Relig-1.pdf",
