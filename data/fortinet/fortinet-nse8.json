@@ -3,41 +3,40 @@
   "exam_name": "NSE 8 Network Security Expert",
   "exam_code": null,
   "certifying_body": "Fortinet",
-  "certification_name": "Fortinet Certified Trainer (FCT)",
-  "version": null,
-  "source_url": "https://www.fortinet.com/training/certification/nse-8",
+  "certification_name": "NSE 8 Cybersecurity Expert",
+  "version": "2026 Program Updates | Effective July 15, 2026",
+  "source_url": "https://training.fortinet.com/local/staticpage/view.php?page=880_core_exam",
   "passing_score": 70,
-  "passing_score_scale": "percentage",
+  "passing_score_scale": "Pass or fail",
   "total_questions": 75,
-  "question_types": [],
-  "exam_format": "Multiple Choice",
+  "question_types": [
+    "Hands-on configuration, troubleshooting, drag and drop, and multiple choice"
+  ],
+  "exam_format": "Onsite at select Fortinet offices and events",
   "duration_minutes": 120,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 800,
+  "exam_price_notes": "US$800 per exam",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://training.fortinet.com/local/staticpage/view.php?page=880_core_exam",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/fortinet",
-      "notes": "NSE 4 and above via Pearson VUE test centers or OnVUE online proctoring"
-    },
-    {
-      "provider": "Fortinet Training Institute (online)",
-      "scheduling_url": "https://training.fortinet.com/",
-      "notes": "NSE 1, 2, and 3 are free self-paced online courses with proctored assessments on the Fortinet training portal"
+      "provider": "Fortinet offices and selected events",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required for Pearson VUE exams (NSE 4 and above). NSE 1-3 are completed online via the Fortinet training portal with no external ID verification.",
-  "exam_rules": "NSE 4 and above: Closed-book exam via Pearson VUE. No notes, study materials, or electronic devices permitted. Personal items must be stored. No food or drink. NSE 1-3: Free online self-paced assessments; no proctoring. NSE 8 includes a separate written exam and an 8-hour hands-on practical lab.",
-  "certification_validity_years": 3,
+  "exam_rules": "You must wait 30 days before retaking a failed exam. You cannot retake an exam you have already passed.",
+  "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "NSE 4 through NSE 8 certifications are valid for 3 years. Renewal requires earning CE credits through Fortinet's continuing education program or retaking the current exam version. NSE 1-3 are valid for 2 years and renewed by retaking the free assessments.",
-  "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": "Fortinet employees or candidates sponsored by an ATC who have submitted proof of reference and an online application form",
-  "recommended_experience": "Five years of relevant experience in network security and cybersecurity, five years of experience in training delivery in IT security, and certification in the required NSE training courses",
+  "renewal_options": "Accumulate 200 activity points. Completing NSE 4 - 7 exams contribute to earning points.",
+  "continuing_education_units": 200,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "networking and security experts who use Fortinet solutions",
+  "recommended_experience": "You should have experience with a variety of complex networks and be able to solve complicated security problems.",
   "prerequisites": [
     {
       "prerequisite_type": "recommended",
@@ -49,10 +48,234 @@
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between retake attempts for NSE 4 through NSE 7. NSE 1-3 may be retaken immediately. NSE 8 retake policies are scheduled separately through Fortinet."
+    "notes": "You cannot retake an exam you have already passed."
   },
-  "domains": [],
-  "official_objectives_url": "https://www.fortinet.com/training/certification/nse-8",
+  "domains": [
+    {
+      "id": "",
+      "name": "Infrastructure",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "High availability (HA)",
+          "sub_objectives": [
+            "Aggregation (Link Aggregation Control Protocol (LACP))",
+            "FortiGate Clustering Protocol (FGCP)",
+            "FortiGate Session Life Support Protocol (FGSP)",
+            "FortiAnalyzer HA",
+            "FortiAuthenticator HA",
+            "FortiManager HA",
+            "Virtual clustering",
+            "Virtual Router Redundancy Protocol (VRRP)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "SD-WAN architecture",
+          "sub_objectives": [
+            "Application performance",
+            "Multi-data-center deployments",
+            "Redundant connectivity",
+            "Work from anywhere"
+          ]
+        },
+        {
+          "id": "",
+          "title": "System optimization",
+          "sub_objectives": [
+            "Hardening",
+            "Performance tuning"
+          ]
+        },
+        {
+          "id": "",
+          "title": "System management",
+          "sub_objectives": [
+            "FortiGate-VM bootstrapping",
+            "Firmware management",
+            "FortiAnalyzer integration",
+            "FortiGuard",
+            "FortiManager policy packages",
+            "Log management",
+            "Multi-tenancy",
+            "Virtual domains (VDOM)",
+            "Operation modes",
+            "VM deployments",
+            "Workspace mode"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Networking",
+      "weight_percent": 40.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Service access service edge (SASE)",
+          "sub_objectives": [
+            "Secure Private Access (SPA) preparation",
+            "SD-WAN on-ramp",
+            "SPA"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Routing",
+          "sub_objectives": [
+            "Asymmetric routing",
+            "BFD",
+            "Dynamic routing",
+            "Equal-cost multi-path (ECMP)",
+            "Multicast",
+            "Policy routing",
+            "Policy-based routing (PBR)",
+            "SD-WAN routing",
+            "Static routing",
+            "Virtual routing and forwarding (VRF)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "VPN",
+          "sub_objectives": [
+            "Auto-discovery VPN (ADVPN)",
+            "Dial-up VPN",
+            "IPsec VPN",
+            "Overlay VPN",
+            "Post-quantum cryptography (PQC) for IPsec key exchange",
+            "SD-WAN",
+            "SSL VPN",
+            "Virtual eXtensible LAN (VXLAN) over IPsec",
+            "Zero trust network access (ZTNA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Next generation firewall (NGFW)",
+          "sub_objectives": [
+            "Fabric integrations",
+            "Inspection modes",
+            "IPv6",
+            "Policy modes",
+            "Proxy rules",
+            "Security profiles",
+            "Data loss prevention (DLP)",
+            "Web filtering",
+            "SSL inspection",
+            "Intrusion prevention system (IPS)",
+            "Transparent mode"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Advanced networking",
+          "sub_objectives": [
+            "Asymmetric routing",
+            "Explicit proxy",
+            "Inter-VDOM routing",
+            "IPv6",
+            "Local-in policies",
+            "Local-out routing",
+            "Network address translation (NAT)",
+            "Traffic shaping",
+            "Transparent mode",
+            "Transparent proxy",
+            "VLANs",
+            "Zones"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Authentication",
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Authentication solutions",
+          "sub_objectives": [
+            "802.1X",
+            "ADOM-scoped administrators",
+            "Advanced authentication",
+            "API authentication",
+            "Captive portal",
+            "Device and user authentication",
+            "Fabric single sign-on (SSO)",
+            "Fortinet Single Sign-On (FSSO)",
+            "Identity and access management (IAM)",
+            "LDAP",
+            "Open authorization (OAuth)",
+            "RADIUS",
+            "RADIUS single sign-on (RSSO)",
+            "SAML",
+            "SNMPv3",
+            "Single sign-on mobility agent (SSOMA)",
+            "Syslog SSO",
+            "Terminal Access Controller Access-Control System Plus (TACACs+)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Certificate management",
+          "sub_objectives": [
+            "Certificate authority",
+            "Certificate-based authentication",
+            "Certificate Management Protocol (CMP)",
+            "Online Certificate Status Protocol (OCSP)",
+            "Public key infrastructure (PKI)",
+            "Simple Certificate Enrollment Protocol (SCEP)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Fortinet Security Fabric",
+      "weight_percent": 19.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Automation",
+          "sub_objectives": [
+            "Automation parameters",
+            "Automation stitches",
+            "Automated scripts",
+            "Fortinet device APIs",
+            "Meta fields"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fabric management",
+          "sub_objectives": [
+            "Fabric integration",
+            "Fabric objects",
+            "Threat feeds"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Logging and analytics",
+          "sub_objectives": [
+            "Custom FortiAnalyzer views",
+            "Device logging",
+            "Event handlers",
+            "FortiView",
+            "Incidents and events",
+            "Log management",
+            "Network triaging",
+            "Operation modes",
+            "Reporting"
+          ]
+        }
+      ]
+    }
+  ],
+  "official_objectives_url": "https://training.fortinet.com/local/staticpage/view.php?page=880_core_exam",
   "official_study_resources": [
     {
       "resource_type": "online_course",

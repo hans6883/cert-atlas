@@ -5,19 +5,19 @@
   "certifying_body": "FINRA",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series63",
-  "passing_score": 72,
-  "passing_score_scale": null,
+  "source_url": "https://www.nasaa.org/wp-content/uploads/2023/02/Series-63-Outline-June-2023.pdf",
+  "passing_score": 43,
+  "passing_score_scale": "43/60 correct",
   "total_questions": 60,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Multiple Choice",
   "duration_minutes": 75,
   "exam_price_usd": 147.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$147 for the Series 63",
   "voucher_url": null,
-  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams",
+  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams/enroll",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -25,70 +25,246 @@
       "notes": "In-person at Prometric testing centers; online proctoring available for some exams"
     }
   ],
-  "online_proctoring_available": true,
+  "online_proctoring_available": false,
   "id_requirements": "Two forms of ID required: one government-issued photo ID (primary) and one secondary ID. Name on ID must match FINRA registration exactly.",
-  "exam_rules": "Closed-book. No personal items in exam room. On-screen calculator provided. Scratch paper provided. No phones or electronic devices. Monitored by proctor.",
-  "certification_validity_years": null,
-  "renewal_required": true,
-  "renewal_options": "FINRA licenses remain active as long as registered with a member firm. Regulatory Element continuing education required within 120 days of 2-year anniversary, then every 3 years. Firm Element CE also required annually. If registration lapses, must retake exam after 2+ years of inactivity.",
+  "exam_rules": "The Series 63 examination is conducted as a closed book test. Although not necessary, scratch paper may be used by a candidate and will be provided by a testing proctor upon request.",
+  "certification_validity_years": 2,
+  "renewal_required": false,
+  "renewal_options": "Exam validity is maintained through an active state registration in the associated category.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "broker-dealer agents",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "Must be sponsored by a FINRA member firm or applicable state-registered investment adviser",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "No. Unsponsored candidates who are not Form U4 registered or currently affiliated with a firm through FINRA’s Web CRD system can open an exam enrollment window via FINRA.org request and pay for the S63, S65, or S66 exam.",
+      "is_required": false,
+      "source_url": "https://www.nasaa.org/exams/exam-faqs/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period after first and second failed attempts. 180-day waiting period after third failed attempt and any subsequent failures. Full exam fee required for each retake."
+    "notes": "There is no limit for NASAA exams as long as the applicable waiting period requirements are met. Candidates receive one exam attempt per exam fee/window."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Regulation of Investment Advisers",
-      "weight_percent": 24.0,
-      "objectives": []
+      "id": "",
+      "name": "Regulations of Investment Advisers, Including State-Registered and Federal Covered Advisers",
+      "weight_percent": 5.0,
+      "question_count": 3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "definitions of Investment Advisers",
+          "sub_objectives": [
+            "activities requiring registration and exclusions from registration"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Regulation of Broker-Dealers",
-      "weight_percent": 23.0,
-      "objectives": []
+      "id": "",
+      "name": "Regulations of Investment Adviser Representatives",
+      "weight_percent": 5.0,
+      "question_count": 3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "definition of an Investment Adviser Representative",
+          "sub_objectives": [
+            "activities requiring registration and exclusions from registration"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Regulation of Securities and Issuers",
-      "weight_percent": 21.0,
-      "objectives": []
+      "id": "",
+      "name": "Regulations of Broker-Dealers",
+      "weight_percent": 12.0,
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "definition of a Broker-Dealer.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "registration/post-registration requirements",
+          "sub_objectives": [
+            "activities requiring registration and exclusions from registration"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Broker-Dealer Agent supervision",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
+      "name": "Regulations of Agents of Broker-Dealers",
+      "weight_percent": 13.0,
+      "question_count": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "definition of an Agent of a Broker-Dealer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "registration/post-registration",
+          "sub_objectives": [
+            "activities requiring registration and exclusions from registration",
+            "update uniform forms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Regulations of Securities and Issuers",
+      "weight_percent": 9.0,
+      "question_count": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "definition of securities and issuers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "state registration/post-registration requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "exemptions from registration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "state enforcement and antifraud authority",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Remedies and Administrative Provisions",
-      "weight_percent": 14.0,
-      "objectives": []
+      "weight_percent": 11.0,
+      "question_count": 7,
+      "objectives": [
+        {
+          "id": "",
+          "title": "authority of state securities Administrator",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "administrative actions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "other penalties and liabilities",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Communication with Customers and Prospects",
-      "weight_percent": 9.0,
-      "objectives": []
+      "weight_percent": 20.0,
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "required product disclosures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "unlawful representations concerning broker-dealer agent registration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "performance guarantees prohibition",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "customer agreements",
+          "sub_objectives": [
+            "new account",
+            "margin",
+            "options"
+          ]
+        },
+        {
+          "id": "",
+          "title": "correspondence and advertising",
+          "sub_objectives": [
+            "social media",
+            "email/digital messaging",
+            "website and internet communications"
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Ethical Practices and Fiduciary Obligations",
-      "weight_percent": 9.0,
-      "objectives": []
+      "id": "",
+      "name": "Ethical Practices and Obligations",
+      "weight_percent": 25.0,
+      "question_count": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "compensation",
+          "sub_objectives": [
+            "fees",
+            "commissions",
+            "markups",
+            "disclosure of compensation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "customer funds and securities",
+          "sub_objectives": [
+            "custody",
+            "discretion",
+            "trading authorization",
+            "applicable standard of care"
+          ]
+        },
+        {
+          "id": "",
+          "title": "conflicts of interest, criminal activities, and other ethics issues",
+          "sub_objectives": [
+            "excessive trading",
+            "loans to and from customers",
+            "sharing in profits and losses in a customer account",
+            "insider trading",
+            "selling away",
+            "market manipulation",
+            "outside securities accounts",
+            "exploitation of vulnerable adults",
+            "other prohibited activities"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.nasaa.org/wp-content/uploads/2023/02/Series-63-Outline-June-2023.pdf",
   "official_study_resources": [
     {
       "resource_type": "pdf",
