@@ -4,14 +4,14 @@
   "exam_code": null,
   "certifying_body": "College Board",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://apstudents.collegeboard.org/courses/ap-biology",
+  "version": "Effective Fall 2025",
+  "source_url": "https://apcentral.collegeboard.org/pdf/ap-biology-course-and-exam-description.pdf",
   "passing_score": 3,
-  "passing_score_scale": "1–5",
+  "passing_score_scale": "1–5 scale",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Free Response"
+    "multiple-choice questions",
+    "free-response questions"
   ],
   "exam_format": "Paper-based; two sections: multiple choice and free response. Administered at school in May. AP Studio Art/Drawing: portfolio submission. AP Research/Seminar: academic paper and oral presentation.",
   "duration_minutes": 180,
@@ -28,7 +28,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "School ID or government-issued photo ID required. Name on registration must match ID exactly.",
-  "exam_rules": "No electronic devices (including phones and smartwatches) permitted during the exam. Approved calculators allowed for some sections (e.g., AP Calculus, AP Statistics, AP Physics). AP Studio Art and AP Research/Seminar are assessed via portfolio or academic paper rather than a timed written exam. All exams are paper-based (multiple choice + free-response) except AP Computer Science Principles (some digital components).",
+  "exam_rules": "A four-function, scientific, or graphing calculator is allowed on both sections of the exam.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "AP scores never expire; once earned, scores are valid indefinitely.",
@@ -36,7 +36,14 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Students should have successfully completed high school courses in biology and chemistry.",
+      "is_required": true,
+      "source_url": "https://apcentral.collegeboard.org/pdf/ap-biology-course-and-exam-description.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": 1,
@@ -45,68 +52,376 @@
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Chemistry of Life",
-      "weight_percent": 9.5,
-      "objectives": [],
       "weight_min": 8.0,
-      "weight_max": 11.0
+      "weight_max": 11.0,
+      "weight_percent": 9.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Structure of Water and Hydrogen Bonding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.2 Elements of Life",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.3 Introduction to Macromolecules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.4 Carbohydrates",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.5 Lipids",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.6 Nucleic Acids",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.7 Proteins",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Cell Structure and Function",
+      "id": "",
+      "name": "Cells",
+      "weight_min": 10.0,
+      "weight_max": 13.0,
       "weight_percent": 11.5,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 13.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Cell Structure and Function",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.2 Cell Size",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.3 Plasma Membrane",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.4 Membrane Permeability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.5 Membrane Transport",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.6 Facilitated Diffusion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.7 Tonicity and Osmoregulation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.8 Mechanisms of Transport",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.9 Cell Compartmentalization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.10 Origins of Cell Compartmentalization",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Cellular Energetics",
-      "weight_percent": 14.0,
-      "objectives": [],
       "weight_min": 12.0,
-      "weight_max": 16.0
+      "weight_max": 16.0,
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Enzymes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.2 Environmental Impacts on Enzyme Function",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.3 Cellular Energy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.4 Photosynthesis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.5 Cellular Respiration",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Cell Communication and Cell Cycle",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Cell Communication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.2 Introduction to Signal Transduction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.3 Signal Transduction Pathways",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.4 Feedback",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.5 Cell Cycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.6 Regulation of Cell Cycle",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Heredity",
-      "weight_percent": 9.5,
-      "objectives": [],
       "weight_min": 8.0,
-      "weight_max": 11.0
+      "weight_max": 11.0,
+      "weight_percent": 9.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Meiosis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.2 Meiosis and Genetic Diversity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.3 Mendelian Genetics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.4 Non-Mendelian Genetics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.5 Environmental Effects on Phenotype",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
+      "id": "",
       "name": "Gene Expression and Regulation",
-      "weight_percent": 14.0,
-      "objectives": [],
       "weight_min": 12.0,
-      "weight_max": 16.0
+      "weight_max": 16.0,
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 DNA and RNA Structure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.2 DNA Replication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.3 Transcription and RNA Processing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.4 Translation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.5 Regulation of Gene Expression",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.6 Gene Expression and Cell Specialization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.7 Mutations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.8 Biotechnology",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
+      "id": "",
       "name": "Natural Selection",
-      "weight_percent": 16.5,
-      "objectives": [],
       "weight_min": 13.0,
-      "weight_max": 20.0
+      "weight_max": 20.0,
+      "weight_percent": 16.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "7.1 Introduction to Natural Selection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.2 Natural Selection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.3 Artificial Selection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.4 Population Genetics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.5 Hardy–Weinberg Equilibrium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.6 Evidence of Evolution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.7 Common Ancestry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.8 Continuing Evolution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.9 Phylogeny",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.10 Speciation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.11 Variations in Populations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.12 Origins of Life on Earth",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "8",
+      "id": "",
       "name": "Ecology",
-      "weight_percent": 12.5,
-      "objectives": [],
       "weight_min": 10.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "8.1 Responses to the Environment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.2 Energy Flow Through Ecosystems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.3 Population Ecology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.4 Effect of Density on Populations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.5 Community Ecology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.6 Biodiversity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.7 Disruptions in Ecosystems",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://apcentral.collegeboard.org/pdf/ap-biology-course-and-exam-description.pdf",

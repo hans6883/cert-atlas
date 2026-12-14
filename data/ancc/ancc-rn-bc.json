@@ -3,21 +3,21 @@
   "exam_name": "Medical-Surgical Nursing, Board Certified (RN-BC)",
   "exam_code": "MEDSURG-BC",
   "certifying_body": "ANCC",
-  "certification_name": null,
+  "certification_name": "Medical Surgical Nurse – Board Certified (MEDSURG-BC™)",
   "version": null,
-  "source_url": "https://www.nursingworld.org/certification/",
+  "source_url": "https://www.nursingworld.org/globalassets/medsurg-tco_10142026.pdf",
   "passing_score": 350,
-  "passing_score_scale": "Scaled score 200–500; 350 required to pass",
-  "total_questions": 175,
+  "passing_score_scale": "scaled score of 350 or higher",
+  "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 210,
-  "exam_price_usd": 520.0,
-  "exam_price_notes": "ANA member price $395. Non-member price $520. 175 questions (150 scored + 25 unscored pretest items).",
+  "exam_format": "computer-based test",
+  "duration_minutes": 180,
+  "exam_price_usd": 395,
+  "exam_price_notes": "Prices above include $140 non-refundable administrative fee. Additional fees for special services may apply.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.nursingworld.org/our-certifications/",
+  "exam_registration_url": "https://www.prometric.com/ancc",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -35,61 +35,119 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "registered nurses in the medical-surgical specialty after initial RN licensure",
+  "recommended_experience": "Have practiced the equivalent of 2 years full-time as a registered nurse",
   "prerequisites": [
     {
-      "prerequisite_type": "license",
-      "description": "Current, active RN license in the US or its territories",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "Hold a current, active RN license within a state or territory of the United States or the professional, legally recognized equivalent in another country",
+      "is_required": true,
+      "source_url": "https://www.nursingworld.org/our-certifications/medical-surgical-nurse/"
     },
     {
       "prerequisite_type": "experience",
-      "description": "2 years full-time RN practice and 2,000 hours in the specialty within 3 years",
-      "is_required": true
+      "description": "Have practiced the equivalent of 2 years full-time as a registered nurse",
+      "is_required": true,
+      "source_url": "https://www.nursingworld.org/our-certifications/medical-surgical-nurse/"
     },
     {
-      "prerequisite_type": "training",
-      "description": "30 hours of continuing education in the specialty within 3 years",
-      "is_required": true
+      "prerequisite_type": "experience",
+      "description": "Have a minimum of 2,000 hours of clinical practice in the specialty area of medical-surgical nursing within the last 3 years",
+      "is_required": true,
+      "source_url": "https://www.nursingworld.org/our-certifications/medical-surgical-nurse/"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Have completed 30 hours of continuing education in medical-surgical nursing within the last 3 years",
+      "is_required": true,
+      "source_url": "https://www.nursingworld.org/our-certifications/medical-surgical-nurse/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 60,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
     "notes": "Must wait 60 days before retaking. Full exam fee required for each retake attempt. Check ANCC website for current retake policies."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Adult Health Assessment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Assessment and Diagnosis",
+      "weight_percent": 39.0,
+      "question_count": 49,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Knowledge",
+          "sub_objectives": [
+            "1. Fluids and electrolytes (eg, imbalances, disease-related, blood products)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Skill",
+          "sub_objectives": [
+            "1. Health history collection",
+            "2. Physical assessment (eg, vital signs, disease process, review of systems, activities of daily living)",
+            "3. Psychosocial assessment (eg, developmental stages, suicide risk, abuse, substance use disorders)",
+            "4. Cognitive assessment (eg, neuro status, developmental age, impairment)",
+            "5. Diagnostic and laboratory testing (eg, patient preparation, response to abnormal values, medication considerations)",
+            "6. Nursing diagnosis identification and prioritization"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Medical-Surgical Nursing Care",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Planning, Implementation, and Evaluation",
+      "weight_percent": 40.0,
+      "question_count": 50,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Knowledge",
+          "sub_objectives": [
+            "1. Education topics (eg, self-management, acute and chronic conditions, population specific)",
+            "2. Patient safety measures (eg, screening tools, infection prevention, restraints, medical equipment)",
+            "3. Non-pharmacologic treatments (eg, complementary and alternative medicine, diversional activities)",
+            "4. Medication interactions and adverse effects (eg, pain management, polypharmacy, drug-drug, food-drug)",
+            "5. Health and wellness promotion (eg, screenings, vaccinations, healthy lifestyle modifications)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Skill",
+          "sub_objectives": [
+            "1. Nursing care planning (eg, interventions, modifications, outcomes)",
+            "2. Postoperative complication prevention and management (eg, bleeding, infection, emboli)",
+            "3. Patient teaching (eg, learning preferences, barriers, and evaluation of learning)"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Pharmacology and Drug Therapy",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Acute and Chronic Health Conditions",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Patient Education and Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Professional Role",
+      "weight_percent": 21.0,
+      "question_count": 26,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Knowledge",
+          "sub_objectives": [
+            "1. Nursing ethics (eg, advocacy)",
+            "2. Evidence-based practice (eg, education, supporting materials)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "B. Skill",
+          "sub_objectives": [
+            "1. Therapeutic communication (eg, patient- and family-centered care, cultural competence)",
+            "2. Interdisciplinary healthcare team collaboration (eg, delegation, consults)"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.nursingworld.org/globalassets/medsurg-tco_06302026-for-webposting-2.pdf",
