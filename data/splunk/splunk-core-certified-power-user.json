@@ -3,22 +3,21 @@
   "exam_name": "Splunk Core Certified Power User",
   "exam_code": null,
   "certifying_body": "Splunk",
-  "certification_name": null,
+  "certification_name": "Splunk Core Certified Power User",
   "version": null,
-  "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-core-certified-power-user.html",
+  "source_url": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-power-user.pdf",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing)",
   "total_questions": 65,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response"
+    "multiple choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "65 multiple choice questions",
   "duration_minutes": 60,
   "exam_price_usd": 130.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$130 USD per exam attempt (or $500 USD for 5 exam registrations)",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.pearsonvue.com/us/en/splunk.html",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -27,102 +26,255 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored (OnVUE): must be alone in room, no second monitors, no virtual machines or remote desktop. SPLK-1002 prereq: Core Certified User recommended. SPLK-1004 prereq: Enterprise Certified Admin recommended.",
+  "id_requirements": "Must provide valid photo ID and a second form of identification showing legal name (e.g. credit card, military ID, student ID, etc.) at the time of exam.",
+  "exam_rules": "Splunk Certification exams are not open-note. This means that any reference material (notes, course documentation, access to Splunk Docs or Splunk Answers, etc.) is strictly prohibited.",
   "certification_validity_years": 3,
   "renewal_required": true,
   "renewal_options": "Recertify by passing the current version of the exam before expiry.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English",
+    "Japanese"
+  ],
+  "target_audience": "This entry-level exam establishes a baseline for users of Splunk Enterprise and Splunk Cloud platform software.",
+  "recommended_experience": "Candidates may reference the Splunk How-To YouTube Channel, Splunk Docs, and draw from their own Splunk experience.",
   "prerequisites": [],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 7,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between failed attempts. No limit on total attempts."
+    "notes": "Retakes beyond the 6th attempt will be considered on a case-by-case basis. Splunk reserves the right to deny a retake beyond the 6th attempt."
   },
   "domains": [
     {
-      "id": "1.1",
-      "name": "Use the chart command",
+      "id": "",
+      "name": "Using Transforming Commands for Visualizations",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use the chart command",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the timechart command",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2.1",
-      "name": "The eval command",
+      "id": "",
+      "name": "Filtering and Formatting Results",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The eval command",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the search and where commands to filter results",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The fillnull command",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3.1",
-      "name": "Identify transactions",
+      "id": "",
+      "name": "Correlating Events",
       "weight_percent": 15.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify transactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Group events using fields",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Group events using fields and time",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Search with transactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Report on transactions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine when to use transactions vs. stats",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4.1",
-      "name": "Perform regex field extractions using the Field Extractor (FX)",
+      "id": "",
+      "name": "Creating and Managing Fields",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Perform regex field extractions using the Field Extractor (FX)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform delimiter field extractions using the FX",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5.1",
-      "name": "Describe, create, and use field aliases",
+      "id": "",
+      "name": "Creating Field Aliases and Calculated Fields",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe, create, and use field aliases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe, create, and use calculated fields",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6.1",
-      "name": "Create and use tags",
+      "id": "",
+      "name": "Creating Tags and Event Types",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and use tags",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe event types and their uses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create an event type",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7.1",
-      "name": "Describe macros",
+      "id": "",
+      "name": "Creating and Using Macros",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe macros",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and use a basic macro",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define arguments and variables for a macro",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add and use arguments with a macro",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "8.1",
-      "name": "Describe the function of GET, POST, and Search workflow actions",
+      "id": "",
+      "name": "Creating and Using Workflow Actions",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the function of GET, POST, and Search workflow actions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a GET workflow action",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a POST workflow action",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a Search workflow action",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "9.1",
-      "name": "Describe the relationship between data models and pivot",
+      "id": "",
+      "name": "Creating Data Models",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the relationship between data models and pivot",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify data model attributes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a data model",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "10.1",
-      "name": "Describe the Splunk CIM",
+      "id": "",
+      "name": "Using the Common Information Model (CIM) Add-On",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the Splunk CIM",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "List the knowledge objects included with the Splunk CIM Add-On",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the CIM Add-On to normalize data",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-power-user.pdf",

@@ -3,112 +3,226 @@
   "exam_name": "SAFe DevOps Practitioner (SDP)",
   "exam_code": "SDP",
   "certifying_body": "Scaled Agile",
-  "certification_name": "SAFe DevOps Practitioner (SDP)",
-  "version": null,
-  "source_url": "https://scaledagile.com/training/safe-devops/",
-  "passing_score": 77,
-  "passing_score_scale": null,
+  "certification_name": "SAFe® DevOps Practitioner (SDP)",
+  "version": "SDP (6.0)",
+  "source_url": "https://support.scaledagile.com/en/articles/9791459-exam-study-guide-sdp-6-0-safe-devops-practitioner",
+  "passing_score": 73,
+  "passing_score_scale": "73%",
   "total_questions": 45,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice, single-select"
   ],
   "exam_format": "Linear (online, included with training)",
   "duration_minutes": 90,
   "exam_price_usd": 995.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "The first two attempts are included in your course registration fee when taken within 60 days of course completion. Additional attempts are available for a fee.",
   "voucher_url": null,
   "exam_registration_url": "https://scaledagile.com/training/certifications/",
   "testing_centers": [
     {
-      "provider": "Online (Scaled Agile)",
-      "scheduling_url": "https://scaledagile.com/",
-      "notes": "Exam included with training. Taken online through Scaled Agile portal after attending training."
+      "provider": "Web-based",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name must match registration.",
-  "exam_rules": "Closed-book. Online proctored. Exam is included with SAFe training course attendance. Must complete exam within 30 days of training.",
+  "exam_rules": "Exams are closed-book and must be taken independently without assistance from another person and without written notes, published materials, testing aids, or any other material during the exam.",
   "certification_validity_years": 1,
   "renewal_required": true,
   "renewal_options": "SAFe certifications expire annually. Renew by attending training, taking a renewal exam ($50 USD), or earning required Community of Practice credits.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "ENGLISH"
   ],
-  "target_audience": "team members across the value stream involved in building, testing, releasing, or supporting software-driven products",
+  "target_audience": "team members across the value stream, whether you’re involved in building, testing, releasing, or supporting software-driven products",
   "recommended_experience": "Familiar with engineering and systems architect infrastructure.",
   "prerequisites": [
     {
-      "prerequisite_type": "training",
-      "description": "Attend a SAFe DevOps course (2-day)",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "Prerequisites: None",
+      "is_required": false,
+      "source_url": "https://scaledagile.com/wp-content/uploads/2025/06/SAI_SDP_SAFeProfessionalCertification-8.5x11.7.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": 2,
-    "notes": "First retake included free. Subsequent retakes $50 USD each. Must complete within 30 days of training."
+    "notes": "First retake (third attempt overall): Available immediately after the second failed attempt"
   },
   "domains": [
     {
-      "id": "1.0",
-      "name": "CALMR DevOps Approach",
-      "weight_percent": null,
+      "id": "",
+      "name": "Introducing DevOps",
+      "weight_min": 13.0,
+      "weight_max": 15.0,
+      "weight_percent": 14.0,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Understand culture, automation, lean flow, measurement, and recovery in practice",
-          "sub_objectives": [
-            "Apply the CALMR approach to support sustainable delivery at scale."
-          ]
+          "id": "",
+          "title": "Explain the problem to be solved",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define DevOps and its benefits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain continuous security and testing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Summarize the SAFe CALMR approach to DevOps",
+          "sub_objectives": []
         }
       ]
     },
     {
-      "id": "2.0",
+      "id": "",
       "name": "Value Stream Mapping",
-      "weight_percent": null,
+      "weight_min": 15.0,
+      "weight_max": 17.0,
+      "weight_percent": 16.0,
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Execute value stream mapping and measure flow",
-          "sub_objectives": [
-            "Identify bottlenecks in the delivery pipeline."
-          ]
+          "id": "",
+          "title": "Explain the purpose of mapping a Value Stream",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze the health of your development value stream",
+          "sub_objectives": []
         }
       ]
     },
     {
-      "id": "3.0",
-      "name": "Continuous Exploration and Integration",
-      "weight_percent": null,
+      "id": "",
+      "name": "Continuous Exploration",
+      "weight_min": 25.0,
+      "weight_max": 27.0,
+      "weight_percent": 26.0,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Integrate continuous exploration, integration, and deployment securely",
-          "sub_objectives": [
-            "Release value to end users on demand."
-          ]
+          "id": "",
+          "title": "Create Solution hypotheses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Summarize how to collaborate and research Customer needs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define how to architect the Solution for continuous delivery",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstrate how to synthesize Solution ideas into ART Backlog Features",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize WSJF to prioritize a DevOps backlog",
+          "sub_objectives": []
         }
       ]
     },
     {
-      "id": "4.0",
-      "name": "Creating a Transformation Plan",
-      "weight_percent": null,
+      "id": "",
+      "name": "Continuous Integration",
+      "weight_min": 15.0,
+      "weight_max": 17.0,
+      "weight_percent": 16.0,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Assess current state and design an actionable DevOps transformation plan",
-          "sub_objectives": [
-            "Tailor the plan to the organization."
-          ]
+          "id": "",
+          "title": "Explain how to develop the Solution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Summarize how to build continuously",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plan how to test end-to-end",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Summarize how to stage the Solution for deployment",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Continuous Deployment",
+      "weight_min": 15.0,
+      "weight_max": 17.0,
+      "weight_percent": 16.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Summarize how to deploy to production",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to verify the Solution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plan how to monitor the health of the Solution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to respond and recover",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Release on Demand",
+      "weight_min": 11.0,
+      "weight_max": 13.0,
+      "weight_percent": 12.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain how to release value to Customers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Summarize how to stabilize the Solution",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to measure the business value",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Summarize how to learn from feedback and relentlessly improve",
+          "sub_objectives": []
         }
       ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://support.scaledagile.com/en/articles/9791459-exam-study-guide-sdp-6-0-safe-devops-practitioner",
   "official_study_resources": [
     {
       "resource_type": "online_course",

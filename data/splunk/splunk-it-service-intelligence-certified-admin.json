@@ -3,20 +3,19 @@
   "exam_name": "Splunk ITSI Certified Admin",
   "exam_code": null,
   "certifying_body": "Splunk",
-  "certification_name": null,
+  "certification_name": "Splunk ITSI Certified Admin",
   "version": null,
-  "source_url": "https://www.splunk.com/en_us/training/certification-track/splunk-it-service-intelligence.html",
+  "source_url": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-itsi-admin.pdf",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing)",
-  "total_questions": 65,
+  "total_questions": 53,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response"
+    "multiple choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "53 multiple choice questions",
   "duration_minutes": 60,
   "exam_price_usd": 130.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$130 USD per exam attempt",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -34,8 +33,8 @@
   "renewal_options": "Recertify by passing the current version of the exam before expiry.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Designed for experienced Splunk platform administrators, this certification takes your admin skills to new heights as an established Splunk IT Service Intelligence professional.",
+  "recommended_experience": "all candidates are expected to have working knowledge and experience as either Splunk Cloud or Splunk Enterprise Administrators.",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 30,
@@ -48,129 +47,353 @@
       "id": "1.0",
       "name": "Introducing ITSI",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify what ITSI does",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe reasons for using ITSI",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Examine the ITSI user interface",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2.0",
       "name": "Glass Tables",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe glass tables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use glass tables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design glass tables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure glass tables",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3.0",
       "name": "Managing Notable Events",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define key notable events terms and their relationships",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe examples of multi-KPI alerts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the notable events workflow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with notable events",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Custom views",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4.0",
       "name": "Investigating Issues with Deep Dives",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe deep dive concepts and their relationships",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use default deep dives",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and customize new custom deep dives",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add and configure swim lanes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe effective workflows for troubleshooting",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5.0",
       "name": "Installing and Configuring ITSI",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "List ITSI hardware recommendations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe ITSI deployment options",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify ITSI components",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the installation procedure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify data input options for ITSI",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add custom data to an ITSI deployment",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6.0",
       "name": "Designing Services",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given customer requirements, plan an ITSI implementation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify site entities",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7.0",
       "name": "Data Audit and Base Searches",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use a data audit to identify service key performance indicators",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design base searches",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8.0",
       "name": "Implementing Services",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use a service design to implement services in ITSI",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9.0",
       "name": "Thresholds and Time Policies",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create KPIs with static and adaptive thresholds",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use time policies to define flexible thresholds",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10.0",
       "name": "Entities and Modules",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Importing entities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Using entities in KPI searches",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Using modules",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11.0",
       "name": "Templates and Dependencies",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use templates to manage services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define dependencies between services",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12.0",
       "name": "Anomaly Detection",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Enable anomaly detection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work with generated anomaly events",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "13.0",
       "name": "Correlation and Multi KPI Searches",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define new correlation searches",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define multi KPI alerts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage notable event storage",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "14.0",
       "name": "Aggregation Policies",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create new aggregation policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use smart mode",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "15.0",
       "name": "Access Control",
       "weight_percent": 5.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure user access control",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create service level teams",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "16.0",
       "name": "Troubleshooting ITSI",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Backup and restore",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintenance mode",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Creating modules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshooting",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-itsi-admin.pdf",

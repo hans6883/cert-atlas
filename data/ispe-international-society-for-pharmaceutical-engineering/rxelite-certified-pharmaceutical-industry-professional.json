@@ -3,53 +3,245 @@
   "exam_name": "CPIP (Certified Pharmaceutical Industry Professional)",
   "exam_code": "",
   "certifying_body": "ISPE (International Society for Pharmaceutical Engineering)",
+  "certification_name": "Certified Pharmaceutical Industry Professional",
   "version": null,
   "source_url": "https://ispe.org/training/certified-pharmaceutical-industry-professional-credential-cpip",
   "total_questions": 150,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "met the education and Industry experience eligibility requirements",
+      "is_required": true,
+      "source_url": "https://ispe.org/training/certified-pharmaceutical-industry-professional-credential-cpip"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "Product Development",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Formulation, Clinical Phases, and Manufacture",
+          "sub_objectives": [
+            "Knowledge of functions and pathways involved in product development",
+            "Knowledge of the purpose and conduct of clinical trials Phases I, II, and III",
+            "Knowledge of the impact of decisions (for example, dosage forms, batch size, production method, outsourcing) during drug development on product lifecycle viability and success",
+            "Knowledge of the production process and the role of interactions of ingredients/materials employed in pharmaceutical development and manufacturing",
+            "Knowledge of the impact of the processing, storage, and transport environments on ingredients/materials and semi- and finished goods",
+            "Knowledge of the impact of methods of measurement and control on product and process quality and stability",
+            "Knowledge that the physical and chemical attributes of the product have implications in production"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Technology Transfer",
+          "sub_objectives": [
+            "Knowledge of the critical activities and success factors required for an effective and efficient technology transfer",
+            "Knowledge of requirements for planning, execution, and assimilation of technology and knowledge transfer"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Production Scale-Up and Optimization",
+          "sub_objectives": [
+            "Knowledge of the options to increase and/or optimize production",
+            "Knowledge of the critical factors (for example, rate change, mechanistic properties, equipment design) of scale-up and their impact on manufacturability",
+            "Knowledge of the impact of factors that can positively or negatively affect scale-up",
+            "Knowledge of modeling techniques for optimization of product cycle time"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Facilities and Equipment",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Design and Construction/Installation",
+          "sub_objectives": [
+            "Knowledge of requirements for product protection and containment",
+            "Knowledge of requirements for personnel and environmental safety and protection",
+            "Knowledge of the importance of personnel flow and materials flow and their implications for layout",
+            "Knowledge of the materials and methods of construction of equipment and facilities, particularly from the perspective of cleanliness, functionality, and maintainability",
+            "Knowledge of critical process equipment and utility systems’ attributes (performance, functionality, construction, instrumentation) and their impact on personnel and product",
+            "Knowledge of cleaning systems including CIP/SIP",
+            "Knowledge of the fundamentals of good engineering practice"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Commissioning and Qualification as a Risk Management Strategy",
+          "sub_objectives": [
+            "Knowledge of factors that can impact the commissioning and qualification process",
+            "Knowledge of requirements for executing and documenting the commissioning and qualification",
+            "Knowledge of concepts, sequencing, and documentation of commissioning and qualification activities required by design intent",
+            "Knowledge of critical systems impact assessment and implications for the product"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Operation and Maintenance",
+          "sub_objectives": [
+            "Knowledge of equipment and facility reliability and predictability models to establish a maintenance and calibration program",
+            "Knowledge of equipment operability and maintenance (location and access, type, and frequency of maintenance)",
+            "Knowledge of linkage of product and process development to operation and maintenance of process equipment and facilities",
+            "Knowledge of continuous operations improvement"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Controls and Automation",
+          "sub_objectives": [
+            "Knowledge of building management systems",
+            "Knowledge of types of process automation and associated controls"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Information Systems",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Information Systems",
+          "sub_objectives": [
+            "Knowledge of data management systems with product and financial impact (for example, manufacturing execution systems [MES], laboratory information management systems [LIMS], electronic document management systems [EDMS], and enterprise resource planning",
+            "Knowledge of the basic computer system life cycle model and the activities and software quality assurance practices in each phase",
+            "Knowledge of data integrity and security measures, such as back-up, archiving, and retention requirements"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Supply Chain Management",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Materials Management",
+          "sub_objectives": [
+            "Knowledge of the key components of the supply chain",
+            "Knowledge of supply chain and inventory models (for example, Kanban, JIT, APICS)",
+            "Knowledge of supply chain constraints that impact material and product throughput and their mitigation strategies",
+            "Knowledge of contributors to market projections and supply chain strategy for product"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Operational Economics",
+          "sub_objectives": [
+            "Knowledge of the controls required for purchasing, receipt, storage, and dispensing of raw materials, and packaging materials and their related impacts on costs",
+            "Knowledge of industrial engineering standards and application to capital investments, facility and equipment utilization, and operational efficiencies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Warehouse and Distribution Management",
+          "sub_objectives": [
+            "Knowledge of warehouse and distribution management systems",
+            "Knowledge of transportation and logistic systems",
+            "Knowledge of environmental storage and transportation controls for hazardous and non-hazardous materials",
+            "Knowledge of distribution chain security and product disposition controls"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Production Systems",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Production Unit Operations - Drug (small molecule) and Biologics",
+          "sub_objectives": [
+            "Knowledge of manufacture of active pharmaceutical ingredients, components, and excipients",
+            "Knowledge of unit operations",
+            "Knowledge of labeling and packaging operations",
+            "Knowledge of critical process equipment and utility systems’ attributes (performance, functionality, construction, instrumentation) and their impact on personnel and product",
+            "Knowledge of the controls required for receipt, storage, and dispensing of raw materials, and packaging materials",
+            "Knowledge of industrial engineering standards, facility and equipment utilization, and operational efficiencies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Production Management",
+          "sub_objectives": [
+            "Knowledge of production management",
+            "Knowledge of storage requirements, production logistics, and RFID",
+            "Knowledge of environmental conditions, security, and status requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Production Control",
+          "sub_objectives": [
+            "Knowledge of batch records",
+            "Knowledge of contamination controls (for example, cleaning, segregation, HVAC) and changeover",
+            "Knowledge of critical factors that impact quality and how to control",
+            "Knowledge of methods and tools for data manipulation and analysis",
+            "Knowledge of critical quality attributes and process controls"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Regulatory Compliance (includes drugs, environmental, health and safety)",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Government Regulations",
+          "sub_objectives": [
+            "Knowledge of the role of regulatory bodies worldwide and their structure and operations",
+            "Knowledge of the role of legislation, regulations, guidance, and MRAs worldwide (for example, types of regulatory filings, GMPs)",
+            "Knowledge of the use of global compendia",
+            "Knowledge of the common base in requirements of regulating bodies around the world and awareness that differences exist"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Standards, Practices, and Guides",
+          "sub_objectives": [
+            "Knowledge of the role of industry-generated guidance relating to international harmonization (ICH guidance documents; ISPE Baseline® Guides, GAMP®, and Good Practice Guides; and the PDA technical reports)",
+            "Knowledge of the role of common environment, health, and safety standards",
+            "Knowledge of the role of consensus standards (ISO, ANSI, ASTM)"
+          ]
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Quality Systems",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Risk Management and Quality Management System (QMS)",
+          "sub_objectives": [
+            "Knowledge of purpose, elements and implementation of a QMS",
+            "Knowledge of risk management strategies",
+            "Knowledge of purpose, elements and implementation of change control programs",
+            "Knowledge of purpose, elements and implementation of CAPA programs",
+            "Knowledge of the elements of an internal assessment program"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Systems Validation (changed from Validated Controls)",
+          "sub_objectives": [
+            "Knowledge of purpose, elements and implementation of product, process, facility, equipment, computer system, analytical method, and contamination control programs",
+            "Knowledge of impact of emerging process development and control strategies on traditional validation practices"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://ispe.org/training/certified-pharmaceutical-industry-professional-credential-cpip",
   "aliases": [
     "CPIP (Certified Pharmaceutical Industry Professional)"
   ],
