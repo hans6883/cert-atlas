@@ -5,7 +5,7 @@
   "certifying_body": "DSST",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.prometric.com/dsst",
+  "source_url": "https://getcollegecredit.com/wp-content/uploads/2026/10/DSST_PrinciplesofStatistics.pdf",
   "passing_score": 400,
   "passing_score_scale": null,
   "total_questions": 100,
@@ -34,40 +34,154 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Descriptive Statistics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "foundations-of-statistics",
+      "name": "Foundations of Statistics",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A Data type (e.g., qualitative vs quantitative, discrete vs continuous) and levels of measurement (e.g., nominal, ordinal, etc.), sample vs. population",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sampling techniques (e.g., simple random, stratified, etc.; sample size, bias) and Research Design (e.g., Experimental vs Observational)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Descriptive Statistics (e.g., Measures of Central Tendency, Measures of Dispersion, Shape of Distribution (e.g.,Skewing) and Measures of Position ( Five-number summary, IQR, Outliers))",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Visual Representation of Data (e.g., Bar graphs, Stem and Leaf Plot, Histograms, Line graphs, Box Plots, Pie Charts",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Probability",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Distributions",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Hypothesis Testing",
-      "weight_percent": null,
-      "objectives": []
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic concepts of probability (e.g., experiment, sample space, event, relative frequency, the law of large numbers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Probability rules for dependent and independent events (e.g., addition, multiplication, conditional probability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Counting (e.g., Factorials, Combinations and permutations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Discrete distributions (expected values, binomial, poisson, geometric)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Continuous Distributions (uniform and normal)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "Regression",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Correlation and Regression",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Scatter plots (e.g., linear and non-linear distinction)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear correlation coefficient (e.g., strength and direction)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear regression (line/model of best fit, slope, y-intercept, residuals, and coefficient of determination)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prediction using the linear model",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "ANOVA",
-      "weight_percent": null,
-      "objectives": []
+      "id": "3",
+      "name": "Sampling Distributions",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Standard scores such as Z scores",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sampling distributions of a mean including standard error, normal approximation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Central limit theorem",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "inferential-statistics",
+      "name": "Inferential Statistics",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Confidence intervals",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypothesis testing (e.g., one and two-tailed, null and alternative), significance level",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Type I and Type II errors and level of significance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inference for the mean of the proportion of a population (e.g., large and small samples)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Comparing two sample means and proportions (e.g., z-test and t-tests)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Comparing the means of more than two samples (e.g., ANOVA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Non-parametric testing (e.g., Chi-square for goodness of fit and contingency tables)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://getcollegecredit.com/wp-content/uploads/2022/09/DSST_PrinciplesofStatistics.pdf",
@@ -82,26 +196,27 @@
   ],
   "practice_url": "https://quizforge.ai/tests/dsst-principles-of-statistics",
   "editorial": {
-    "meta_description": "The DSST Principles of Statistics exam evaluates your proficiency in statistical concepts, including descriptive statistics, probability, distributions.",
-    "overview": "The Principles of Statistics exam, certified by DSST, evaluates knowledge across six distinct domains: Descriptive Statistics, Probability, Distributions, Hypothesis Testing, Regression, and ANOVA. This computer-based, multiple-choice exam consists of 100 questions. It provides an opportunity for students to earn college credit by demonstrating proficiency in statistical concepts and their practical applications, rather than focusing on advanced mathematical theory or complex derivations.",
+    "meta_description": "The DSST Principles of Statistics exam evaluates proficiency in probability, sampling distributions, correlation and regression, and inferential statistics.",
+    "overview": "The Principles of Statistics exam, certified by DSST, evaluates knowledge across five distinct domains: Foundations of Statistics, Probability, Correlation and Regression, Sampling Distributions, and Inferential Statistics. This computer-based, multiple-choice exam consists of 100 questions. It provides an opportunity for students to earn college credit by demonstrating proficiency in statistical concepts and their practical applications, rather than focusing on advanced mathematical theory or complex derivations.",
     "who_should_take": "This exam is intended for students seeking college credit for an introductory statistics course. It is suitable for those majoring in fields other than mathematics or engineering who possess knowledge of intermediate algebra and wish to demonstrate their grasp of statistical application.",
     "skills_summary": [
-      "Analyzing descriptive statistics",
+      "Analyzing data and descriptive statistics",
       "Calculating probability",
-      "Interpreting data distributions",
+      "Interpreting sampling distributions",
       "Performing hypothesis testing",
-      "Applying regression models",
+      "Applying correlation and regression",
       "Executing ANOVA analysis"
     ],
-    "preparation_strategy": "Review the six domains of the exam to ensure coverage of all required topics. Utilize textbooks that focus on statistical application over abstract theory. Practice with problems involving real-world scenarios to build comfort with the material. Since the exam is computer-based, familiarize yourself with the types of questions presented. Check with DSST for additional resources and ensure you understand the scope of the 100 questions included in the assessment.",
+    "preparation_strategy": "Review the five domains of the exam to ensure coverage of all required topics. Utilize textbooks that focus on statistical application over abstract theory. Practice with problems involving real-world scenarios to build comfort with the material. Since the exam is computer-based, familiarize yourself with the types of questions presented. Check with DSST for additional resources and ensure you understand the scope of the 100 questions included in the assessment.",
     "domain_guidance": [
       {
-        "domain_id": "1",
-        "summary": "This domain covers the organization and summarization of data sets to describe their main features, including the use of various graphical and numerical methods to represent data accurately for analysis and interpretation in statistical studies.",
+        "domain_id": "foundations-of-statistics",
+        "summary": "This domain covers the foundations of statistics, including data types and levels of measurement, sampling techniques and research design, descriptive statistics such as measures of central tendency, dispersion and position, and visual representations of data. It carries 20 percent of the exam.",
         "study_focus": [
-          "Data sampling methods",
-          "Measures of central tendency",
-          "Data visualization"
+          "Data types and levels of measurement",
+          "Sampling techniques and research design",
+          "Descriptive statistics",
+          "Visual representation of data"
         ],
         "source_ids": [
           "dsst-principles-of-statistics-exam_guide"
@@ -119,56 +234,51 @@
         ]
       },
       {
-        "domain_id": "3",
-        "summary": "This domain addresses how data values are spread or clustered across a range of outcomes, focusing on the properties of the normal distribution and the application of the Central Limit Theorem in statistical inference processes.",
+        "domain_id": "5",
+        "summary": "This domain covers correlation and regression, including scatter plots and the distinction between linear and non-linear relationships, the linear correlation coefficient, linear regression models and their components, and prediction using the linear model. It carries 15 percent of the exam.",
         "study_focus": [
-          "Normal distribution",
-          "Central Limit Theorem"
+          "Scatter plots",
+          "Linear correlation coefficient",
+          "Linear regression",
+          "Prediction with the linear model"
         ],
         "source_ids": [
           "dsst-principles-of-statistics-exam_guide"
         ]
       },
       {
-        "domain_id": "4",
-        "summary": "This domain involves making inferences about populations based on sample data through statistical testing, covering the calculation of confidence intervals and the execution of one-sample and two-sample testing to draw valid conclusions from data.",
+        "domain_id": "3",
+        "summary": "This domain covers sampling distributions, including standard scores such as Z scores, sampling distributions of a mean with standard error and normal approximation, and the central limit theorem. It carries 15 percent of the exam.",
+        "study_focus": [
+          "Z scores",
+          "Sampling distributions of a mean",
+          "Standard error and normal approximation",
+          "Central limit theorem"
+        ],
+        "source_ids": [
+          "dsst-principles-of-statistics-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "inferential-statistics",
+        "summary": "This domain covers inferential statistics, including confidence intervals, hypothesis testing and significance levels, Type I and Type II errors, inference for population means and proportions, comparing two or more sample means, and non-parametric testing such as chi-square tests. It carries 30 percent of the exam.",
         "study_focus": [
           "Confidence intervals",
-          "One-sample testing",
-          "Two-sample testing"
-        ],
-        "source_ids": [
-          "dsst-principles-of-statistics-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "5",
-        "summary": "This domain covers the relationship between variables and the use of models to predict outcomes, emphasizing the application of linear regression techniques and correlation analysis to understand how different variables interact within a given data set.",
-        "study_focus": [
-          "Linear regression",
-          "Correlation analysis"
-        ],
-        "source_ids": [
-          "dsst-principles-of-statistics-exam_guide"
-        ]
-      },
-      {
-        "domain_id": "6",
-        "summary": "This domain focuses on comparing means across multiple groups to determine if observed differences are statistically significant, utilizing the F distribution and one-way ANOVA techniques to evaluate variance between different categories of data effectively.",
-        "study_focus": [
-          "F distribution",
-          "One-way ANOVA"
+          "Hypothesis testing and errors",
+          "Inference for means and proportions",
+          "Comparing samples and ANOVA",
+          "Non-parametric testing"
         ],
         "source_ids": [
           "dsst-principles-of-statistics-exam_guide"
         ]
       }
     ],
-    "exam_day_guidance": "Arrive prepared for a 120-minute session. The exam is computer-based and contains 100 multiple-choice questions. Manage your time effectively across the six domains to ensure you address all questions within the allotted duration to maximize your potential for success.",
+    "exam_day_guidance": "Arrive prepared for a 120-minute session. The exam is computer-based and contains 100 multiple-choice questions. Manage your time effectively across the five domains to ensure you address all questions within the allotted duration to maximize your potential for success.",
     "faq": [
       {
         "question_title": "How many questions are on the exam?",
-        "answer_text": "The Principles of Statistics exam consists of 100 multiple-choice questions. These questions are designed to test your understanding of statistical concepts and their practical applications across the six domains covered in the official exam guide."
+        "answer_text": "The Principles of Statistics exam consists of 100 multiple-choice questions. These questions are designed to test your understanding of statistical concepts and their practical applications across the five domains covered in the official exam guide."
       },
       {
         "question_title": "What is the passing score?",
@@ -180,7 +290,7 @@
       },
       {
         "question_title": "How much does the exam cost?",
-        "answer_text": "The exam price is $85 for civilians. It is free for eligible military personnel via DANTES. Please check with your local testing center or the official DSST website for the most current payment and registration information."
+        "answer_text": "The exam price is $100 for civilians. It is free for eligible military personnel via DANTES. Please check with your local testing center or the official DSST website for the most current payment and registration information."
       }
     ],
     "methodology": {

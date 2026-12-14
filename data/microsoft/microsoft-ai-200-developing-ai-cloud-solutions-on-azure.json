@@ -22,137 +22,119 @@
     {
       "id": "1.0",
       "name": "Develop containerized solutions on Azure",
+      "weight_min": 20.0,
+      "weight_max": 25.0,
       "weight_percent": 22.5,
-      "weight_range": [
-        20,
-        25
-      ],
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Build, store, version, and manage container images by using Azure Container Registry"
+          "id": "",
+          "title": "Implement container application hosting",
+          "sub_objectives": [
+            "Build, store, version, and manage container images by using Azure Container Registry",
+            "Build and run images by using Azure Container Registry Tasks",
+            "Deploy containers to Azure App Service, including configuring App Service to supply environment variables and secrets"
+          ]
         },
         {
-          "id": "1.2",
-          "title": "Build and run images by using Azure Container Registry Tasks"
-        },
-        {
-          "id": "1.3",
-          "title": "Deploy containers to Azure App Service, including configuring App Service to supply environment variables and secrets"
-        },
-        {
-          "id": "1.4",
-          "title": "Deploy applications to Azure Container Apps, including environment configuration and revision management"
-        },
-        {
-          "id": "1.5",
-          "title": "Implement event-driven scaling by using Kubernetes Event‑driven Autoscaling (KEDA) in Container Apps"
-        },
-        {
-          "id": "1.6",
-          "title": "Deploy and manage applications to Azure Kubernetes Service (AKS) by using manifest files"
-        },
-        {
-          "id": "1.7",
-          "title": "Monitor and troubleshoot solutions on AKS and Container Apps by inspecting logs, events, and end-to-end connectivity"
+          "id": "",
+          "title": "Implement container-orchestrated solutions",
+          "sub_objectives": [
+            "Deploy applications to Azure Container Apps, including environment configuration and revision management",
+            "Implement event-driven scaling by using Kubernetes Event‑driven Autoscaling (KEDA) in Container Apps",
+            "Deploy and manage applications to Azure Kubernetes Service (AKS) by using manifest files",
+            "Monitor and troubleshoot solutions on AKS and Container Apps by inspecting logs, events, and end-to-end connectivity"
+          ]
         }
       ]
     },
     {
       "id": "2.0",
       "name": "Develop AI solutions by using Azure data management services",
+      "weight_min": 25.0,
+      "weight_max": 30.0,
       "weight_percent": 27.5,
-      "weight_range": [
-        25,
-        30
-      ],
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Connect to Azure Cosmos DB for NoSQL by using the SDK and run queries"
+          "id": "",
+          "title": "Develop AI solutions by using Azure Cosmos DB for NoSQL",
+          "sub_objectives": [
+            "Connect to Azure Cosmos DB for NoSQL by using the SDK and run queries",
+            "Optimize query performance and Request Units (RUs) consumption by using indexing policies and consistency levels",
+            "Store and retrieve embeddings and execute vector similarity search for semantic retrieval",
+            "Implement a change feed processor to detect and handle new or updated items"
+          ]
         },
         {
-          "id": "2.2",
-          "title": "Optimize query performance and Request Units (RUs) consumption by using indexing policies and consistency levels"
+          "id": "",
+          "title": "Develop AI solutions by using Azure Database for PostgreSQL",
+          "sub_objectives": [
+            "Connect and query Azure Database for PostgreSQL by using SDKs",
+            "Model schemas and implement indexing strategies, including designing tables and choosing appropriate data types",
+            "Implement indexing strategies, including optimizing query latency and reducing pgvector compute overhead",
+            "Configure compute, memory, and storage resources to support vector workloads",
+            "Run vector similarity search, including storing embeddings, semantic retrieval, and implementing retrieval-augmented generation (RAG) patterns by using metadata filter",
+            "Implement connection optimization to improve throughput and minimize latency"
+          ]
         },
         {
-          "id": "2.3",
-          "title": "Store and retrieve embeddings and execute vector similarity search for semantic retrieval"
-        },
-        {
-          "id": "2.4",
-          "title": "Implement a change feed processor to detect and handle new or updated items"
-        },
-        {
-          "id": "2.5",
-          "title": "Connect and query Azure Database for PostgreSQL by using SDKs"
-        },
-        {
-          "id": "2.6",
-          "title": "Model schemas and implement indexing strategies, including designing tables and choosing appropriate data types"
-        },
-        {
-          "id": "2.7",
-          "title": "Implement indexing strategies, including optimizing query latency and reducing pgvector compute overhead"
-        },
-        {
-          "id": "2.8",
-          "title": "Configure compute, memory, and storage resources to support vector workloads"
-        },
-        {
-          "id": "2.9",
-          "title": "Run vector similarity search, including storing embeddings, semantic retrieval, and implementing retrieval-augmented generation (RAG) patterns by using metadata filter"
-        },
-        {
-          "id": "2.10",
-          "title": "Implement connection optimization to improve throughput and minimize latency"
-        },
-        {
-          "id": "2.11",
-          "title": "Implement Azure Managed Redis data operations, including caching, expiration, and invalidation"
-        },
-        {
-          "id": "2.12",
-          "title": "Implement vector indexing to enable similarity search"
+          "id": "",
+          "title": "Integrate Azure Managed Redis in AI solutions",
+          "sub_objectives": [
+            "Implement Azure Managed Redis data operations, including caching, expiration, and invalidation",
+            "Implement vector indexing to enable similarity search"
+          ]
         }
       ]
     },
     {
       "id": "3.0",
       "name": "Connect to and consume Azure services",
+      "weight_min": 20.0,
+      "weight_max": 25.0,
       "weight_percent": 22.5,
-      "weight_range": [
-        20,
-        25
-      ],
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Queue and process back-end operations by using Azure Service Bus, including dead-letter queue handling, messages, topics, and subscriptions"
+          "id": "",
+          "title": "Develop event- and message-based AI solutions",
+          "sub_objectives": [
+            "Queue and process back-end operations by using Azure Service Bus, including dead-letter queue handling, messages, topics, and subscriptions",
+            "Implement event-driven workflows by using Azure Event Grid, including filters, custom events, and retries"
+          ]
         },
         {
-          "id": "3.2",
-          "title": "Implement event-driven workflows by using Azure Event Grid, including filters, custom events, and retries"
-        },
-        {
-          "id": "3.3",
-          "title": "Build serverless APIs, including implementing triggers and bindings"
-        },
-        {
-          "id": "3.4",
-          "title": "Configure and deploy function apps"
+          "id": "",
+          "title": "Develop and implement Azure Functions",
+          "sub_objectives": [
+            "Build serverless APIs, including implementing triggers and bindings",
+            "Configure and deploy function apps"
+          ]
         }
       ]
     },
     {
       "id": "4.0",
-      "name": "Secure, monitor, troubleshoot Azure solutions",
+      "name": "Secure, monitor, and troubleshoot Azure solutions",
+      "weight_min": 20.0,
+      "weight_max": 25.0,
       "weight_percent": 22.5,
-      "weight_range": [
-        20,
-        25
-      ],
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Implement secure Azure solutions",
+          "sub_objectives": [
+            "Secure secrets by using Azure Key Vault, including rotation and retrieval",
+            "Store and retrieve app configuration information by using Azure App Configuration"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Monitor and troubleshoot Azure solutions",
+          "sub_objectives": [
+            "Trace distributed systems by using OpenTelemetry SDKs",
+            "Write KQL queries to analyze logs and metrics"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
@@ -231,7 +213,7 @@
     "faq": [
       {
         "question_title": "What is the passing score for the exam?",
-        "answer_text": "Candidates must achieve a minimum passing score of 700 or greater on the official scoring scale of 1-1000 in order to successfully pass this certification assessment."
+        "answer_text": "Candidates must achieve a score of 700 or greater in order to successfully pass this certification assessment. A score of 700 or greater is required to pass the exam."
       },
       {
         "question_title": "How long is the exam?",
@@ -243,7 +225,7 @@
       },
       {
         "question_title": "What languages are available for the exam?",
-        "answer_text": "The certification exam is offered in multiple languages including English, Arabic (Saudi Arabia), Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, and Spanish for global candidates."
+        "answer_text": "The certification exam is offered in English. For global candidates, some exams are localized into other languages, and those are updated approximately eight weeks after the English version is updated."
       }
     ],
     "methodology": {

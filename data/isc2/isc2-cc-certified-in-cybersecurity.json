@@ -5,7 +5,7 @@
   "certifying_body": "ISC2",
   "certification_name": "Certified in Cybersecurity",
   "version": "Effective September 1, 2026, the CC exam will be based on a new exam outline.",
-  "source_url": "https://www.isc2.org/certifications/cc",
+  "source_url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
   "passing_score": 700,
   "passing_score_scale": "700 out of 1000 points",
   "total_questions": 100,
@@ -52,42 +52,210 @@
     {
       "id": "1",
       "name": "Security Principles",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 24.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 - Understand cybersecurity concepts",
+          "sub_objectives": [
+            "Confidentiality",
+            "Integrity",
+            "Availability",
+            "Authentication, Authorization, Accounting (AAA)",
+            "Non-repudiation",
+            "Privacy"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 - Understand risk management concepts",
+          "sub_objectives": [
+            "Risk management lifecycle",
+            "Risk management processes"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 - Understand governance concepts",
+          "sub_objectives": [
+            "Regulations and laws",
+            "Frameworks and guidelines",
+            "Policies, standards (e.g., International Organization for Standardization (ISO), Center for Internet Security), procedures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.4 - Understand cybersecurity controls",
+          "sub_objectives": [
+            "Technical controls",
+            "Administrative controls",
+            "Physical controls"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.5 - Maintain professional and ethical conduct",
+          "sub_objectives": [
+            "Professional code of conduct",
+            "Due care and due diligence",
+            "ISC2 Code of Ethics"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Business Continuity (BC), Disaster Recovery (DR) & Incident Response Concepts",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "id": "security-governance",
+      "name": "Security Governance",
+      "weight_percent": 17.3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 - Plan Governance, Risk, and Compliance (GRC)",
+          "sub_objectives": [
+            "Purpose",
+            "Importance",
+            "Frameworks and tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 - Understand redundancy",
+          "sub_objectives": [
+            "Business Continuity (BC)",
+            "Disaster Recovery (DR)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 - Understand security awareness",
+          "sub_objectives": [
+            "Organizational culture (e.g., importance of security, security leadership)",
+            "Concepts (e.g., social engineering, password protection, phishing)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 - Measure cybersecurity effectiveness",
+          "sub_objectives": [
+            "Key metrics, Key Risk Indicators (KRI)",
+            "Dashboards, score cards, reports"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Access Controls Concepts",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "id": "identity-and-access-management-iam-concepts",
+      "name": "Identity And Access Management (IAM) Concepts",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 - Understand identity life cycle management",
+          "sub_objectives": [
+            "Roles definition",
+            "Provision",
+            "Review",
+            "Deprovision",
+            "Frameworks and tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 - Understand logical access controls",
+          "sub_objectives": [
+            "Principle of Least Privilege (PoLP)",
+            "Separation of Duties (SoD)",
+            "Access control models"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Network Security",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "id": "networking-and-cloud-security-concepts",
+      "name": "Networking and Cloud Security Concepts",
+      "weight_percent": 21.3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 - Understand network security",
+          "sub_objectives": [
+            "Concepts (e.g., Open Systems Interconnection (OSI) model, Transmission Control Protocol/Internet Protocol (TCP/IP) model, Internet Protocol version 4 (IPv4), Internet Protocol version 6 (IPv6), Virtual Private Network (VPN))",
+            "Firewalls (e.g., ports, applications)",
+            "Wireless (e.g., Wi-Fi, Bluetooth)",
+            "Embedded systems (e.g., Industrial Control System (ICS)), Internet Of Things (IoT)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 - Understand network security architecture",
+          "sub_objectives": [
+            "Comprehending network segmentation (e.g., Firewall zones, Virtual Local Area Network (VLAN), micro-segmentation)",
+            "Defense in Depth",
+            "Zero Trust (ZT)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.3 - Understand cloud security",
+          "sub_objectives": [
+            "Characteristics (e.g., Broad network access, rapid elasticity, measured service, on-demand self-service, resource pooling)",
+            "Service models",
+            "Deployment models",
+            "Shared security model (e.g., roles and responsibilities)"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "Security Operations",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "name": "Security Operations and Incident Response",
+      "weight_percent": 17.3,
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 - Understand data security",
+          "sub_objectives": [
+            "Data handling (e.g., classification, labeling, masking, and sanitization)",
+            "Encryption (e.g., symmetric, asymmetric, hashing, quantum resistant cryptography)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.2 - Understand security operations",
+          "sub_objectives": [
+            "Logging and monitoring security events",
+            "Security event triage (e.g., incident use cases, prioritization, correlation)",
+            "Threat actors (e.g., types, motivations)",
+            "Cyber threat intelligence",
+            "Threat frameworks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.3 - Understand Incident Response (IR)",
+          "sub_objectives": [
+            "Data handling policy implementing Incident Response Plan (IRP)",
+            "Incident Response (IR) exercises (e.g., testing, tabletop)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.4 - Understand asset protection",
+          "sub_objectives": [
+            "Asset lifecycle management (e.g., End Of Life (EOL) software and devices)",
+            "Configuration and change management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.5 - Understand security testing",
+          "sub_objectives": [
+            "Security readiness testing (e.g., blue teaming, purple teaming, red teaming)",
+            "Application testing (e.g., vulnerability scanning, static analysis, dynamic analysis, threat modeling)",
+            "Physical penetration testing (e.g., phishing, tailgating, impersonation)"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
@@ -121,14 +289,14 @@
   "practice_url": "https://quizforge.ai/tests/cc-certified-in-cybersecurity-2f6d1a0e",
   "editorial": {
     "meta_description": "Prepare for the ISC2 CC Certified in Cybersecurity exam by reviewing all domains covering security principles, network security, and operations.",
-    "overview": "The CC Certified in Cybersecurity certification is administered by ISC2 to evaluate baseline competence for all participating candidates. The comprehensive examination covers multiple vital areas including security principles, business continuity, disaster recovery, incident response, access controls concepts, network security, and security operations. Candidates must complete a total of 100 questions during the test session.",
+    "overview": "The CC Certified in Cybersecurity certification is administered by ISC2 to evaluate baseline competence for all participating candidates. The comprehensive examination covers multiple vital areas including security principles, security governance, identity and access management concepts, networking and cloud security concepts, and security operations and incident response. The CC exam uses Computerized Adaptive Testing (CAT) for all exams, with 100-125 items in multiple choice and advanced item types.",
     "who_should_take": "Students, entry-level professionals, prospective employees, and career changers seeking to start a path toward cybersecurity leadership will find this exam suitable for validating their knowledge.",
     "skills_summary": [
       "Security Principles",
-      "Business Continuity",
-      "Access Controls",
-      "Network Security",
-      "Security Operations"
+      "Security Governance",
+      "Identity and Access Management",
+      "Networking and Cloud Security",
+      "Security Operations and Incident Response"
     ],
     "preparation_strategy": "Review domain objectives systematically using official ISC2 training materials and available study resources. Take pre-course and post-course assessments, complete end-of-domain quizzes, and use adaptive learning tools to carefully focus your review on areas needing improvement before your scheduled test date to ensure complete success in passing the certification exam.",
     "domain_guidance": [
@@ -144,22 +312,23 @@
         ]
       },
       {
-        "domain_id": "2",
-        "summary": "Differentiate among the purpose, importance, and key practical components of business continuity, disaster recovery, and incident response to ensure proper operational resilience planning and execution across all enterprise environments.",
+        "domain_id": "security-governance",
+        "summary": "This domain covers security governance and represents 17.3 percent of the exam. It addresses planning Governance, Risk, and Compliance (GRC), understanding redundancy, understanding security awareness, and measuring cybersecurity effectiveness.",
         "study_focus": [
-          "Business continuity",
-          "Disaster recovery",
-          "Incident response"
+          "Governance, Risk, and Compliance (GRC) planning",
+          "Redundancy",
+          "Security awareness",
+          "Cybersecurity effectiveness measurement"
         ],
         "source_ids": [
           "isc2-cc-certified-in-cybersecurity-exam_guide"
         ]
       },
       {
-        "domain_id": "3",
-        "summary": "Differentiate between physical access controls and logical access controls to properly manage user access, authentication mechanisms, and system permissions effectively within secure organizational environments according to established security baselines and administrative rules.",
+        "domain_id": "identity-and-access-management-iam-concepts",
+        "summary": "This domain covers identity and access management concepts and represents 20.0 percent of the exam. It focuses on understanding identity life cycle management and logical access controls.",
         "study_focus": [
-          "Physical access controls",
+          "Identity life cycle management",
           "Logical access controls"
         ],
         "source_ids": [
@@ -167,12 +336,12 @@
         ]
       },
       {
-        "domain_id": "4",
-        "summary": "Summarize computer networking fundamentals and architecture completely to accurately assess network vulnerabilities, analyze traffic patterns closely, and implement effective preventative mechanisms against modern cyber threats targeting enterprise systems.",
+        "domain_id": "networking-and-cloud-security-concepts",
+        "summary": "This domain addresses networking and cloud security concepts and represents 21.3 percent of the exam. It covers understanding network security, network security architecture, and cloud security.",
         "study_focus": [
-          "Computer networking fundamentals",
-          "Network vulnerabilities",
-          "Preventative mechanisms"
+          "Network security",
+          "Network security architecture",
+          "Cloud security"
         ],
         "source_ids": [
           "isc2-cc-certified-in-cybersecurity-exam_guide"
@@ -180,22 +349,24 @@
       },
       {
         "domain_id": "5",
-        "summary": "Interpret relevant aspects of security operations including data security concepts, system hardening procedures, and security awareness training to maintain strong defenses across enterprise assets and user populations during daily tasks.",
+        "summary": "Interpret relevant aspects of security operations and incident response, including data security concepts, security operations procedures, incident response practices, asset protection, and security testing to maintain strong defenses across enterprise assets and user populations during daily tasks.",
         "study_focus": [
           "Data security concepts and policies",
-          "System hardening",
-          "Security awareness training"
+          "Security operations",
+          "Incident response",
+          "Asset protection",
+          "Security testing"
         ],
         "source_ids": [
           "isc2-cc-certified-in-cybersecurity-exam_guide"
         ]
       }
     ],
-    "exam_day_guidance": "Complete the 100 multiple choice questions within the allowed 120 minutes. Manage your pacing carefully to ensure you address all exam items before time expires.",
+    "exam_day_guidance": "Complete the 100-125 multiple choice and advanced item type questions within the allowed two hours (120 minutes). Manage your pacing carefully to ensure you address all exam items before time expires.",
     "faq": [
       {
         "question_title": "How many questions are on the exam?",
-        "answer_text": "The certification exam consists of a total of 100 multiple choice questions designed to test your knowledge across five core domains of practice during your testing appointment."
+        "answer_text": "The certification exam is administered as a variable-length Computer Adaptive Test (CAT) consisting of 100-125 multiple choice and advanced item types designed to test your knowledge across five core domains of practice during your testing appointment."
       },
       {
         "question_title": "What is the passing score?",
@@ -203,11 +374,11 @@
       },
       {
         "question_title": "How long is the exam?",
-        "answer_text": "Candidates taking the test are given a maximum duration of 120 minutes to completely finish answering all of the designated multiple choice questions presented on the screen."
+        "answer_text": "Candidates taking the test are given a maximum duration of 120 minutes to completely finish answering all of the 100-125 multiple choice and advanced item type questions presented on the screen."
       },
       {
         "question_title": "What is the price of the exam?",
-        "answer_text": "The registration price for taking this specific certification exam is set at $0.0, making it uniquely accessible for prospective candidates worldwide who wish to enter the industry."
+        "answer_text": "The exam is free only for candidates issued a CC exam code through One Million Certified in Cybersecurity whose code has not yet expired; they may schedule and sit for the exam by December 31, 2026. ISC2 has closed new enrollments in the program."
       }
     ],
     "methodology": {

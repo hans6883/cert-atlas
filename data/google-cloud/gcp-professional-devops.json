@@ -5,7 +5,7 @@
   "certifying_body": "Google Cloud",
   "certification_name": "Professional Cloud DevOps Engineer",
   "version": null,
-  "source_url": "https://services.google.com/fh/files/misc/professional_cloud_devops_engineer_exam_guide_english.pdf",
+  "source_url": "https://services.google.com/fh/files/misc/112326_professional_cloud_devops_engineer_exam_guide_english.pdf",
   "question_types": [
     "multiple choice and multiple select"
   ],
@@ -31,34 +31,236 @@
   "recommended_experience": "3+ years of industry experience including 1+ years designing and managing production systems using Google Cloud",
   "domains": [
     {
-      "id": "1",
-      "name": "Section 1: Bootstrapping and maintaining a Google Cloud organization",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "establishing-and-bootstrapping-foundational-infr",
+      "name": "Establishing and bootstrapping foundational infrastructure and organizational governance",
+      "weight_min": 18.0,
+      "weight_max": 18.0,
+      "weight_percent": 18.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Designing the overall resource hierarchy for a Google Cloud organization. Considerations include:",
+          "sub_objectives": [
+            "Organizing resources (e.g., application-centric, projects, folders)",
+            "Shared networking (e.g., Shared VPC, VPC Network Peering, Network Connectivity Center, Private Service Connect)",
+            "Multi-project monitoring and logging",
+            "Identity and Access Management (IAM) roles and organization-level policies",
+            "Creating and managing service accounts",
+            "Data residency"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing infrastructure. Considerations include:",
+          "sub_objectives": [
+            "Infrastructure-as-code tooling and managed services (e.g., Application Design Center, Infrastructure Manager, Config Connector, GitOps, Terraform, Helm)",
+            "Making infrastructure changes using Google-recommended practices and blueprints (e.g., Terraform modules and blueprints)",
+            "Automation with scripting (e.g., Python, Go)",
+            "Implementing Provisioned Throughput for agent reliability"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Designing a CI/CD architecture stack in Google Cloud, hybrid, and multicloud environments. Considerations include:",
+          "sub_objectives": [
+            "CI with Cloud Build",
+            "CD with Cloud Deploy, including Kustomize and Skaffold",
+            "Artifact Registry configuration",
+            "Widely used third-party tooling (e.g., Git, Argo CD, Flux, kpt)",
+            "Security of CI/CD tooling"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing multiple runtime environments (e.g., staging, production). Considerations include:",
+          "sub_objectives": [
+            "Managing ephemeral environments",
+            "Managing configuration and policy",
+            "Managing Google Kubernetes Engine (GKE) clusters across an enterprise (e.g., fleets)",
+            "Managing serverless environments",
+            "Safe and secure patching and upgrading practices",
+            "Isolating agent execution environments (e.g., GKE Agent Sandbox)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing multiple cloud development environments. Considerations include:",
+          "sub_objectives": [
+            "Configuring and managing cloud development environments (e.g., Cloud Workstations, Cloud Shell)",
+            "Bootstrapping environments with required tooling (e.g., custom images, IDE, Google Cloud SDK)",
+            "Leveraging AI to assist with development and operations (e.g., Antigravity, Gemini Cloud Assist)",
+            "Configuring and leveraging Model Context Protocol (MCP) servers"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "Section 2: Building and implementing CI/CD pipelines, including continuous testing, for application, infrastructure, and machine learning workloads",
-      "weight_percent": 25.0,
-      "objectives": []
+      "name": "Building, implementing, and maintaining CI/CD pipelines, including continuous testing, for application, infrastructure, and ML workloads",
+      "weight_min": 30.0,
+      "weight_max": 30.0,
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Building pipelines. Considerations include:",
+          "sub_objectives": [
+            "CI/CD of applications and infrastructure",
+            "Artifact management with Artifact Registry",
+            "Deployment to hybrid and multicloud environments (e.g., GKE)",
+            "CI/CD pipeline triggers",
+            "Configuring deployment processes (e.g., approval flows)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementing and managing pipelines. Considerations include:",
+          "sub_objectives": [
+            "Auditing and tracking deployments (e.g., Artifact Registry, Cloud Build, Cloud Deploy, Cloud Audit Logs)",
+            "Deployment strategies (e.g., canary, blue/green, rolling, traffic splitting, feature flags) and defining success metrics based on application or ML pipeline telemetry"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing pipeline configuration and secrets. Considerations include:",
+          "sub_objectives": [
+            "Key management (e.g., Cloud Key Management Service)",
+            "Configuration and secret management (e.g., Secret Manager, Certificate Manager, Parameter Manager, Workload Identity Federation)",
+            "Build versus runtime secret injection",
+            "Managing short-lived credentials"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Securing the deployment pipeline. Considerations include:",
+          "sub_objectives": [
+            "Artifact Analysis and vulnerability scanning",
+            "Software supply chain security (e.g., Binary Authorization, Supply-chain Levels for Software Artifacts [SLSA] framework)",
+            "IAM policies based on environment"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Section 3: Applying site reliability engineering practices",
+      "name": "Applying site reliability engineering practices",
+      "weight_min": 18.0,
+      "weight_max": 18.0,
       "weight_percent": 18.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Balancing change, velocity, and reliability of the service. Considerations include:",
+          "sub_objectives": [
+            "Defining SLIs (e.g., availability, latency), SLOs, and SLAs",
+            "Error budgets (e.g., Cloud Service Mesh definitions, Cloud Run, Cloud Monitoring)",
+            "Opportunity cost of risk and reliability (e.g., number of “nines”)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing service lifecycle. Considerations include:",
+          "sub_objectives": [
+            "Service management (e.g., planning, deployment, maintenance, retirement)",
+            "Capacity planning (e.g., quotas, limits, reservations, Dynamic Workload Scheduler)",
+            "Autoscaling (e.g., managed instance groups, Cloud Run, GKE)",
+            "Implementing feedback loops for continuous improvement"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Mitigating incident impact on users. Considerations include:",
+          "sub_objectives": [
+            "Draining/redirecting traffic",
+            "Adding capacity",
+            "Rollback strategies"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "Section 4: Implementing observability practices and troubleshooting issues",
-      "weight_percent": 25.0,
-      "objectives": []
+      "name": "Implementing observability practices and troubleshooting issues",
+      "weight_min": 22.0,
+      "weight_max": 22.0,
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Instrumenting and collecting telemetry. Considerations include:",
+          "sub_objectives": [
+            "Collecting and importing logs (e.g., Ops Agent, OpenTelemetry, Cloud Audit Logs, VPC Flow Logs, Cloud Service Mesh)",
+            "Optimizing logs (e.g., filtering, sampling, exclusions, cost management, source considerations)",
+            "Collecting metrics (e.g., from applications, platforms, networking, Cloud Service Mesh, Google Cloud Managed Service for Prometheus, hybrid/multicloud environments)",
+            "Creating synthetic monitors to proactively probe application endpoints and workflows",
+            "Creating custom metrics, including log-based metrics",
+            "Emitting metrics or logs from services and agents (e.g., GKE, Cloud Run, Gemini Enterprise Agent Platform, Agent Development Kit, Antigravity)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing and analyzing logs and traces. Considerations include:",
+          "sub_objectives": [
+            "Analyzing logs using the Logs Explorer (e.g., AI-assisted analysis)",
+            "Exporting and retaining logs (e.g., routing to BigQuery, Pub/Sub, Cloud Storage)",
+            "Handling sensitive data (e.g., using log processors to redact personally identifiable information [PII], protected health information [PHI])",
+            "Capturing and analyzing distributed traces (e.g., OpenTelemetry, trace waterfalls, span analysis, correlating trace IDs with structured logs, AI-assisted analysis)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Managing metrics, dashboards, and alerts. Considerations include:",
+          "sub_objectives": [
+            "Analyzing metrics using the Metrics Explorer",
+            "Managing dashboards (e.g., creating, filtering, sharing, playbooks, PromQL)",
+            "Configuring alerting and alerting policies (e.g., SLIs, SLOs, cost control)",
+            "Integrating with third-party alerting tools (e.g., webhooks, PagerDuty, Slack, Discord)",
+            "Performing AI-assisted metrics interpretation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshooting issues. Considerations include:",
+          "sub_objectives": [
+            "Infrastructure issues",
+            "CI/CD pipeline issues",
+            "Application issues",
+            "Observability issues",
+            "Performance and latency issues"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "Section 5: Optimizing performance and cost",
+      "name": "Optimizing performance and cost",
+      "weight_min": 12.0,
+      "weight_max": 12.0,
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Collecting performance and utilization information in Google Cloud. Considerations include:",
+          "sub_objectives": [
+            "Application and agent performance monitoring",
+            "Active Assist insights and recommendations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implementing FinOps practices for optimizing resource utilization and costs. Considerations include:",
+          "sub_objectives": [
+            "Observability costs",
+            "Spot VMs",
+            "Optimizing resource usage for cost and efficiency",
+            "Infrastructure cost planning (e.g., committed-use discounts, sustained-use discounts, network tiers)",
+            "Leveraging Google Cloud recommenders (e.g., cost, security, performance, manageability, reliability)",
+            "Optimizing individual workload costs (e.g., GKE, Cloud Run, Compute Engine)",
+            "Using Provisioned Throughput to control costs",
+            "Optimizing token consumption"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://services.google.com/fh/files/misc/professional_cloud_devops_engineer_exam_guide_english.pdf",
@@ -81,11 +283,14 @@
     "preparation_strategy": "To prepare effectively for the 120 minutes assessment covering exactly five distinct domains, review official Google Cloud documentation and examination guides. Practice configuring continuous integration frameworks, setting up observability tools, managing enterprise cloud resource hierarchies, and applying advanced site reliability engineering methodologies to ensure you are ready for the exam day requirements.",
     "domain_guidance": [
       {
-        "domain_id": "1",
-        "summary": "This domain focuses on bootstrapping, initializing, and maintaining a secure, scalable Google Cloud organization across multiple cloud environments and enterprise teams, representing 20.0 percent of the total exam content for all candidates.",
+        "domain_id": "establishing-and-bootstrapping-foundational-infr",
+        "summary": "This section covers establishing and bootstrapping the foundational infrastructure and organizational governance that support a Google Cloud environment. It accounts for 18.0 percent of the exam and addresses resource hierarchy design, infrastructure management, CI/CD architecture in Google Cloud, hybrid, and multicloud settings, multiple runtime environments, and cloud development environments.",
         "study_focus": [
-          "Organization setup",
-          "Resource hierarchy"
+          "Resource hierarchy design",
+          "Infrastructure management",
+          "CI/CD architecture stacks",
+          "Runtime environment management",
+          "Cloud development environments"
         ],
         "source_ids": [
           "gcp-professional-devops-exam_guide"
@@ -93,7 +298,7 @@
       },
       {
         "domain_id": "2",
-        "summary": "This domain covers building, testing, and implementing continuous integration and continuous deployment pipelines for complex applications, infrastructure components, and machine learning workloads, accounting for 25.0 percent of the total tested topics.",
+        "summary": "This domain covers building, testing, and implementing continuous integration and continuous deployment pipelines for complex applications, infrastructure components, and machine learning workloads, accounting for 30.0 percent of the total tested topics.",
         "study_focus": [
           "Pipeline construction",
           "Continuous testing"
@@ -115,7 +320,7 @@
       },
       {
         "domain_id": "4",
-        "summary": "This domain deals with implementing advanced observability practices, configuring detailed monitoring and logging systems, and troubleshooting complex operational issues efficiently across 25.0 percent of the overall evaluation framework for the professional certification.",
+        "summary": "This domain deals with implementing advanced observability practices, configuring detailed monitoring and logging systems, and troubleshooting complex operational issues efficiently across 22.0 percent of the overall evaluation framework for the professional certification.",
         "study_focus": [
           "Monitoring setup",
           "Logging configuration"

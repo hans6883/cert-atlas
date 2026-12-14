@@ -53,40 +53,155 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Installation and Configuration",
-      "weight_percent": 17.0,
-      "objectives": []
+      "id": "elasticsearch-architecture",
+      "name": "Elasticsearch Architecture",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the Elastic Stack architecture",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe shard sizing and allocation strategies",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Indexing Data",
-      "weight_percent": 17.0,
-      "objectives": []
+      "id": "data-management",
+      "name": "Data Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define an index that satisfies a given set of requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define and use a dynamic template that satisfies a given set of requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define an Index Lifecycle Management policy for a time-series index",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define an index template that creates a new data stream",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define and use index aliases",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Queries",
-      "weight_percent": 17.0,
-      "objectives": []
+      "id": "data-ingestion-and-processing",
+      "name": "Data Ingestion & Processing",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Select and configure appropriate ingest methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define a mapping that satisfies a given set of requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define and use appropriate field data types to satisfy given indexing, search, and aggregation requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the Reindex API and Update By Query API to reindex and/or update documents",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define and use an ingest pipeline that satisfies a given set of requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ingest and process data using Streams",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Aggregations",
-      "weight_percent": 17.0,
-      "objectives": []
+      "id": "searching-data",
+      "name": "Searching Data",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Write and execute a search query for terms and/or phrases in one or more fields of an index",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Write and execute a search query that is a Boolean combination of multiple queries and filters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Write and execute metric and bucket aggregations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Write and execute ES|QL queries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement semantic search",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Write and execute a query that searches across multiple clusters",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Mappings and Text Analysis",
-      "weight_percent": 16.0,
-      "objectives": []
+      "id": "cluster-management",
+      "name": "Cluster Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Monitor and maintain cluster health",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform cross-cluster operations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Cluster Administration",
-      "weight_percent": 16.0,
-      "objectives": []
+      "id": "security-and-access-control",
+      "name": "Security & Access Control",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Implement role-based access control (RBAC)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Secure a cluster for production",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.elastic.co/training/elastic-certified-engineer-exam",
@@ -110,83 +225,92 @@
   ],
   "practice_url": "https://quizforge.ai/?q=Elastic%20Certified%20Engineer%20%28ECE%29",
   "editorial": {
-    "meta_description": "The Elastic Certified Engineer exam is scheduled for retirement on 2026-09-01, so please pursue the Elastic Certified Engineer 9.3 certification instead.",
-    "overview": "The Elastic Certified Engineer exam, provided by Elastic, evaluates technical proficiency in managing Elasticsearch environments. It covers six domains, including installation, indexing, queries, aggregations, mappings, and cluster administration. This hands-on practical exam requires candidates to perform tasks within a live environment. As of 2026-09-01, this exam is retired, and candidates should transition to the Elastic Certified Engineer 9.3 certification path for their professional development and validation of skills. This certification remains valid for 3 years, requiring renewal to maintain your professional status.",
+    "meta_description": "The Elastic Certified Engineer exam validates hands-on Elasticsearch skills across six domains, including architecture, data management, and search.",
+    "overview": "The Elastic Certified Engineer exam, provided by Elastic, evaluates technical proficiency in managing Elasticsearch environments. It covers six domains, including Elasticsearch architecture, data management, data ingestion and processing, searching data, cluster management, and security and access control. This hands-on practical exam requires candidates to perform tasks within a live environment. Candidates can use this certification for their professional development and validation of skills in managing Elasticsearch environments. This certification remains valid for 2 years, requiring renewal to maintain your professional status.",
     "who_should_take": "This exam is for engineers and administrators who manage Elasticsearch clusters. Candidates need practical experience with cluster configuration, data indexing, and query optimization. It is suitable for those who work directly with the Elastic Stack in production environments and require formal validation of their technical capabilities.",
     "skills_summary": [
-      "Installing and configuring Elasticsearch",
-      "Indexing and managing data",
-      "Executing complex queries",
-      "Building data aggregations",
-      "Defining mappings and text analysis",
-      "Performing cluster administration"
+      "Elasticsearch architecture",
+      "Data management",
+      "Data ingestion and processing",
+      "Searching data",
+      "Cluster management",
+      "Security and access control"
     ],
-    "preparation_strategy": "Review the official Elastic study documentation to understand the hands-on requirements. Practice performing tasks in a live Elasticsearch environment, as the exam format is entirely practical. Focus on the six domains, ensuring you can handle indexing, query DSL, and cluster management tasks under time constraints. The exam lasts 180 minutes and costs $400, so efficient, hands-on practice is necessary to succeed in the live environment. Ensure you are comfortable with the environment before your session.",
+    "preparation_strategy": "Review the official Elastic study documentation to understand the hands-on requirements. Practice performing tasks in a live Elasticsearch environment, as the exam format is entirely practical. Focus on the six domains, ensuring you can handle data management, ingestion, search, and cluster management tasks under time constraints. The exam lasts 180 minutes and costs $500, so efficient, hands-on practice is necessary to succeed in the live environment. Ensure you are comfortable with the environment before your session.",
     "domain_guidance": [
       {
-        "domain_id": "1",
-        "summary": "This domain covers the setup and configuration of Elasticsearch nodes and clusters. It focuses on the practical application of deployment settings and architecture requirements for a functional environment, ensuring that all nodes are correctly configured for production use.",
+        "domain_id": "elasticsearch-architecture",
+        "summary": "This domain covers Elasticsearch architecture, including describing the Elastic Stack architecture and describing shard sizing and allocation strategies. Candidates must understand how the components of the stack fit together and how shards are sized and allocated.",
         "study_focus": [
-          "Node role configuration",
-          "Cluster formation"
+          "Elastic Stack architecture",
+          "Shard sizing and allocation strategies"
         ],
         "source_ids": [
-          "elastic-ece-study"
+          "elastic-ece-landing"
         ]
       },
       {
-        "domain_id": "2",
-        "summary": "This domain involves the methods for bringing data into Elasticsearch. It covers the use of document APIs, connectors, and ingest tools to prepare data for search and analysis, ensuring that all incoming data is properly indexed and searchable.",
+        "domain_id": "data-management",
+        "summary": "This domain covers data management, including defining an index that meets a given set of requirements, defining and using dynamic templates, defining an Index Lifecycle Management policy for a time-series index, defining an index template that creates a new data stream, and defining and using index aliases.",
         "study_focus": [
-          "Document indexing",
-          "Ingest pipeline usage"
+          "Index definition",
+          "Dynamic templates",
+          "Index Lifecycle Management policies",
+          "Index templates and data streams",
+          "Index aliases"
         ],
         "source_ids": [
-          "elastic-ece-study"
+          "elastic-ece-landing"
         ]
       },
       {
-        "domain_id": "3",
-        "summary": "This domain addresses the use of Query DSL to retrieve and filter data. It requires understanding query and filter contexts to perform precise searches within the cluster, enabling users to extract relevant information from their indexed datasets efficiently.",
+        "domain_id": "data-ingestion-and-processing",
+        "summary": "This domain covers data ingestion and processing, including selecting and configuring ingest methods, defining mappings and appropriate field data types, using the Reindex and Update By Query APIs, defining and using ingest pipelines, and ingesting and processing data using Streams.",
         "study_focus": [
-          "Query DSL syntax",
-          "Query vs filter context"
+          "Ingest methods",
+          "Mappings and field data types",
+          "Reindex and Update By Query APIs",
+          "Ingest pipelines",
+          "Streams"
         ],
         "source_ids": [
-          "elastic-ece-study"
+          "elastic-ece-landing"
         ]
       },
       {
-        "domain_id": "4",
-        "summary": "This domain focuses on summarizing data using metric, bucket, and pipeline aggregations. It involves building complex analytics to gain insights from indexed documents, allowing administrators to visualize trends and patterns within their stored data structures effectively.",
+        "domain_id": "searching-data",
+        "summary": "This domain covers searching data, including writing and executing queries for terms and phrases, Boolean combinations of queries and filters, metric and bucket aggregations, ES|QL queries, semantic search, and queries that search across multiple clusters.",
         "study_focus": [
-          "Metric aggregation types",
-          "Bucket aggregation logic"
+          "Term and phrase queries",
+          "Boolean queries and filters",
+          "Metric and bucket aggregations",
+          "ES|QL queries",
+          "Semantic search and cross-cluster search"
         ],
         "source_ids": [
-          "elastic-ece-study"
+          "elastic-ece-landing"
         ]
       },
       {
-        "domain_id": "5",
-        "summary": "This domain covers defining how documents and fields are stored. It includes explicit mapping, dynamic mapping, and the use of runtime fields to manage data structures, ensuring that data types are optimized for search and storage performance.",
+        "domain_id": "cluster-management",
+        "summary": "This domain covers cluster management, including monitoring and maintaining cluster health and performing cross-cluster operations. It focuses on the operational tasks needed to keep an Elasticsearch cluster healthy and connected to other clusters.",
         "study_focus": [
-          "Explicit mapping definition",
-          "Field data types"
+          "Cluster health monitoring",
+          "Cross-cluster operations"
         ],
         "source_ids": [
-          "elastic-ece-study"
+          "elastic-ece-landing"
         ]
       },
       {
-        "domain_id": "6",
-        "summary": "This domain involves managing cluster health, shard allocation, and node roles. It requires knowledge of maintaining high availability and performance in a distributed system, ensuring that the cluster remains stable and responsive under various operational conditions.",
+        "domain_id": "security-and-access-control",
+        "summary": "This domain covers security and access control, including implementing role-based access control (RBAC) and securing a cluster for production. It focuses on protecting cluster access and preparing a cluster to run securely in production.",
         "study_focus": [
-          "Shard allocation awareness",
-          "Cluster monitoring"
+          "Role-based access control (RBAC)",
+          "Securing a cluster for production"
         ],
         "source_ids": [
-          "elastic-ece-study"
+          "elastic-ece-landing"
         ]
       }
     ],
@@ -206,11 +330,11 @@
       },
       {
         "question_title": "What is the cost of the exam?",
-        "answer_text": "The exam price is $400. This fee covers the remote proctored, hands-on practical assessment of your skills in managing and querying Elasticsearch, providing a formal validation of your technical expertise in the Elastic Stack."
+        "answer_text": "The exam price is $500. This fee covers the remote proctored, hands-on practical assessment of your skills in managing and querying Elasticsearch, providing a formal validation of your technical expertise in the Elastic Stack."
       }
     ],
     "methodology": {
-      "summary": "This editorial was constructed by synthesizing official Elastic certification documentation and exam domain specifications to provide a clear overview of the retired exam and its successor, ensuring accuracy and relevance for all candidates.",
+      "summary": "This editorial was constructed by synthesizing official Elastic certification documentation and exam domain specifications to provide a clear overview of the exam and its domains, ensuring accuracy and relevance for all candidates.",
       "source_ids": [
         "elastic-ece-study",
         "elastic-ece-landing"
