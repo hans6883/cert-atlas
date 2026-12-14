@@ -5,19 +5,18 @@
   "certifying_body": "CompTIA",
   "certification_name": "CompTIA Network+",
   "version": "V9",
-  "source_url": "https://www.comptia.org/certifications/network",
+  "source_url": "https://www.comptia.org/en/certifications/network/",
   "passing_score": 720,
-  "passing_score_scale": "100-900",
+  "passing_score_scale": "on a scale of 100-900",
   "total_questions": 90,
   "question_types": [
-    "Multiple Choice (single)",
-    "Multiple Choice (multiple)",
-    "Performance-Based"
+    "multiple-choice",
+    "performance-based"
   ],
   "exam_format": "Linear",
   "duration_minutes": 90,
   "exam_price_usd": 369.0,
-  "exam_price_notes": "Buy Now",
+  "exam_price_notes": "The retail price for the CompTIA Network+ (N10-009) exam is $369. CompTIA offers several ways to reduce this cost.",
   "voucher_url": "https://store.comptia.org/",
   "exam_registration_url": "https://home.pearsonvue.com/comptia",
   "testing_centers": [
@@ -36,22 +35,25 @@
   "continuing_education_units": 30,
   "available_languages": [
     "English",
+    "German",
     "Japanese",
     "Portuguese",
-    "Simplified Chinese"
+    "Spanish"
   ],
-  "target_audience": "technical support, network operation, system administration",
+  "target_audience": "This certification prepares you for jobs in technical support, network operation, and system administration.",
   "recommended_experience": "CompTIA A+ certification, with 9 to 12 months of hands-on experience in a junior network administrator or network support technician role",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
+      "prerequisite_type": "certification",
       "description": "CompTIA A+ certification",
-      "is_required": true
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/certifications/network/"
     },
     {
       "prerequisite_type": "experience",
       "description": "9 to 12 months of hands-on experience in a junior network administrator or network support technician role",
-      "is_required": true
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/certifications/network/"
     }
   ],
   "retake_policy": {
@@ -67,7 +69,7 @@
       "weight_percent": 23.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "OSI model layers",
           "sub_objectives": [
             "physical",
@@ -80,7 +82,7 @@
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Networking appliances",
           "sub_objectives": [
             "routers",
@@ -91,11 +93,11 @@
             "proxies",
             "NAS",
             "SAN",
-            "wireless devices"
+            "and wireless devices"
           ]
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Cloud concepts",
           "sub_objectives": [
             "NFV",
@@ -107,7 +109,7 @@
           ]
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Ports and protocols",
           "sub_objectives": [
             "FTP",
@@ -126,7 +128,7 @@
           ]
         },
         {
-          "id": "1.5",
+          "id": "",
           "title": "Traffic types",
           "sub_objectives": [
             "unicast",
@@ -136,7 +138,7 @@
           ]
         },
         {
-          "id": "1.6",
+          "id": "",
           "title": "Transmission media",
           "sub_objectives": [
             "wireless (802.11, cellular, satellite)",
@@ -144,7 +146,7 @@
           ]
         },
         {
-          "id": "1.7",
+          "id": "",
           "title": "Transceivers and connectors",
           "sub_objectives": [
             "SC",
@@ -158,7 +160,7 @@
           ]
         },
         {
-          "id": "1.8",
+          "id": "",
           "title": "Network topologies",
           "sub_objectives": [
             "mesh",
@@ -167,11 +169,11 @@
             "spine and leaf",
             "point-to-point",
             "three-tier",
-            "collapsed core"
+            "and collapsed core"
           ]
         },
         {
-          "id": "1.9",
+          "id": "",
           "title": "IPv4 addressing",
           "sub_objectives": [
             "public vs. private",
@@ -179,7 +181,7 @@
             "RFC1918",
             "loopback",
             "subnetting (VLSM, CIDR)",
-            "address classes (A, B, C, D, E)"
+            "and address classes (A, B, C, D, E)"
           ]
         }
       ]
@@ -190,7 +192,7 @@
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Routing technologies",
           "sub_objectives": [
             "static and dynamic routing (BGP, EIGRP, OSPF)",
@@ -199,22 +201,22 @@
             "PAT",
             "FHRP",
             "VIP",
-            "subinterfaces"
+            "and subinterfaces"
           ]
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Switching technologies",
           "sub_objectives": [
             "VLANs",
             "interface configuration",
             "spanning tree",
             "MTU",
-            "jumbo frames"
+            "and jumbo frames"
           ]
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Wireless devices",
           "sub_objectives": [
             "channels",
@@ -225,16 +227,16 @@
             "guest networks",
             "authentication",
             "antennas",
-            "access points"
+            "and access points"
           ]
         },
         {
-          "id": "2.4",
+          "id": "",
           "title": "Physical installations",
           "sub_objectives": [
             "installation implications",
             "power considerations",
-            "environmental factors"
+            "and environmental factors"
           ]
         }
       ]
@@ -245,7 +247,7 @@
       "weight_percent": 19.0,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Documentation",
           "sub_objectives": [
             "physical vs. logical diagrams",
@@ -255,28 +257,28 @@
             "asset inventory",
             "IPAM",
             "SLA",
-            "wireless surveys"
+            "and wireless surveys"
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Life-cycle management",
           "sub_objectives": [
             "EOL",
             "EOS",
             "software management",
-            "decommissioning"
+            "and decommissioning"
           ]
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Change management",
           "sub_objectives": [
             "request process tracking"
           ]
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Configuration management",
           "sub_objectives": [
             "production",
@@ -285,7 +287,7 @@
           ]
         },
         {
-          "id": "3.5",
+          "id": "",
           "title": "Network monitoring",
           "sub_objectives": [
             "SNMP",
@@ -294,11 +296,11 @@
             "baseline metrics",
             "log aggregation",
             "API integration",
-            "port mirroring"
+            "and port mirroring"
           ]
         },
         {
-          "id": "3.6",
+          "id": "",
           "title": "Disaster recovery",
           "sub_objectives": [
             "RPO",
@@ -307,11 +309,11 @@
             "MTBF",
             "cold/warm/hot sites",
             "active-active/passive",
-            "testing"
+            "and testing"
           ]
         },
         {
-          "id": "3.7",
+          "id": "",
           "title": "Network services",
           "sub_objectives": [
             "DHCP",
@@ -319,18 +321,18 @@
             "DNS",
             "NTP",
             "PTP",
-            "NTS"
+            "and NTS"
           ]
         },
         {
-          "id": "3.8",
+          "id": "",
           "title": "Access and management",
           "sub_objectives": [
             "VPNs",
             "SSH",
             "GUI",
             "API",
-            "console"
+            "and console"
           ]
         }
       ]
@@ -341,7 +343,7 @@
       "weight_percent": 14.0,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Logical security",
           "sub_objectives": [
             "encryption (data in transit/rest)",
@@ -357,46 +359,45 @@
             "authorization",
             "least privilege",
             "role-based access control",
-            "geofencing"
+            "and geofencing"
           ]
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Physical security",
           "sub_objectives": [
             "cameras and locks"
           ]
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Deception technologies",
           "sub_objectives": [
-            "honeypot",
-            "honeynet"
+            "honeypot and honeynet"
           ]
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Security terminology",
           "sub_objectives": [
             "risk",
             "vulnerability",
             "exploit",
             "threat",
-            "CIA triad"
+            "and CIA triad"
           ]
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Audits and compliance",
           "sub_objectives": [
             "data locality",
             "PCI DSS",
-            "GDPR"
+            "and GDPR"
           ]
         },
         {
-          "id": "4.6",
+          "id": "",
           "title": "Network segmentation",
           "sub_objectives": [
             "IoT",
@@ -405,11 +406,11 @@
             "ICS",
             "OT",
             "guest",
-            "BYOD"
+            "and BYOD"
           ]
         },
         {
-          "id": "4.7",
+          "id": "",
           "title": "Types of attacks",
           "sub_objectives": [
             "DoS/DDoS",
@@ -420,11 +421,11 @@
             "rogue devices/services",
             "evil twin",
             "on-path attack",
-            "social engineering (phishing, dumpster diving, shoulder surfing, tailgating)"
+            "and social engineering (phishing, dumpster diving, shoulder surfing, tailgating)"
           ]
         },
         {
-          "id": "4.8",
+          "id": "",
           "title": "Security features and defense",
           "sub_objectives": [
             "device hardening",
@@ -433,7 +434,7 @@
             "ACL",
             "URL/content filtering",
             "trusted vs. untrusted zones",
-            "screened subnet"
+            "and screened subnet"
           ]
         }
       ]
@@ -444,55 +445,55 @@
       "weight_percent": 24.0,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Troubleshooting methodology",
           "sub_objectives": [
             "identifying the problem",
             "establishing a theory",
             "testing",
             "planning",
-            "implementing a solution",
+            "and implementing a solution",
             "verifying functionality",
-            "documenting findings"
+            "and documenting findings"
           ]
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Cabling and physical interface issues",
           "sub_objectives": [
             "cable issues (incorrect type, signal degradation, improper termination, TX/RX transposed)",
             "interface issues (increasing counters, port status)",
-            "hardware issues (PoE, transceiver mismatch, signal strength)"
+            "and hardware issues (PoE, transceiver mismatch, signal strength)"
           ]
         },
         {
-          "id": "5.3",
+          "id": "",
           "title": "Network services issues",
           "sub_objectives": [
             "switching issues (STP, VLAN assignment, ACLs)",
             "routing issues (routing table and default routes)",
             "address pool exhaustion",
-            "incorrect gateway/IP/subnet mask"
+            "and incorrect gateway/IP/subnet mask"
           ]
         },
         {
-          "id": "5.4",
+          "id": "",
           "title": "Performance issues",
           "sub_objectives": [
             "congestion",
             "latency",
             "packet loss",
-            "wireless interference"
+            "and wireless interference"
           ]
         },
         {
-          "id": "5.5",
+          "id": "",
           "title": "Tools and protocols",
           "sub_objectives": [
             "protocol analyzers",
             "command line tools",
             "cable testers",
-            "Wi-Fi analyzers"
+            "and Wi-Fi analyzers"
           ]
         }
       ]

@@ -5,14 +5,13 @@
   "certifying_body": "CompTIA",
   "certification_name": "CompTIA DataSys+",
   "version": "V1",
-  "source_url": "https://www.comptia.org/certifications/datasys",
-  "passing_score": 750,
-  "passing_score_scale": "100-900",
+  "source_url": "https://www.comptia.org/en/certifications/datasys/",
+  "passing_score": 700,
+  "passing_score_scale": "on a scale of 100–900",
   "total_questions": 90,
   "question_types": [
-    "Multiple Choice (single)",
-    "Multiple Choice (multiple)",
-    "Performance-Based"
+    "multiple-choice",
+    "performance-based"
   ],
   "exam_format": "Linear",
   "duration_minutes": 90,
@@ -32,21 +31,20 @@
   "exam_rules": "No notes, scratch paper, electronic devices, books, or study materials permitted. Personal items must be stored. No food or drink except water. Restroom breaks allowed but timer continues. Testing center staff may monitor via video/audio.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn CE credits through CompTIA CE program (training, conferences, publishing, teaching, higher certs) or retake the current exam version before expiry.",
+  "renewal_options": "Complete CompTIA CertMaster Continuing Education (CE)",
   "continuing_education_units": 30,
   "available_languages": [
     "English",
-    "Japanese",
-    "Portuguese",
-    "Simplified Chinese"
+    "Japanese"
   ],
-  "target_audience": "Professionals with 2–3 years of experience in database administration",
-  "recommended_experience": "2–3 years of experience in a database administrator role recommended",
+  "target_audience": "professionals with 2–3 years of experience in database administration",
+  "recommended_experience": "no prerequisites, with 2–3 years of experience in a database administrator role recommended",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
       "description": "2–3 years of experience in a database administrator role recommended",
-      "is_required": false
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/certifications/datasys/"
     }
   ],
   "retake_policy": {
@@ -62,31 +60,31 @@
       "weight_percent": 24.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Database structure types",
           "sub_objectives": [
-            "Comparing relational and non-relational databases like NoSQL, DynamoDB, and MongoDB"
+            "comparing relational and non-relational databases like NoSQL, DynamoDB, and MongoDB."
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "SQL code development",
           "sub_objectives": [
-            "Applying data definition language (DDL), data manipulation language (DML), transaction control language (TCL), ACID (atomicity, consistency, isolation, durability) principles, stored procedures, and views"
+            "applying data definition language (DDL), data manipulation language (DML), transaction control language (TCL), ACID (atomicity, consistency, isolation, durability) principles, stored procedures, and views."
           ]
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Scripting methods",
           "sub_objectives": [
-            "Comparing server-side vs. client-side scripting and using languages like Python, PowerShell, and command-line scripting"
+            "comparing server-side vs. client-side scripting and using languages like Python, PowerShell, and command-line scripting."
           ]
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Programming impact",
           "sub_objectives": [
-            "Using object-relational mapping (ORM) tools like Hibernate and Entity Framework, validating SQL code, and analyzing database server impact"
+            "using object-relational mapping (ORM) tools like Hibernate and Entity Framework, validating SQL code, and analyzing database server impact."
           ]
         }
       ]
@@ -97,24 +95,24 @@
       "weight_percent": 16.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Planning and design",
           "sub_objectives": [
-            "Gathering requirements, designing database architecture, and creating documentation like data dictionaries and entity relationship diagrams (ERDs)"
+            "gathering requirements, designing database architecture, and creating documentation like data dictionaries and entity relationship diagrams (ERDs)."
           ]
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Implementation and testing",
           "sub_objectives": [
-            "Validating schemas, performing stress tests, managing version control, and testing database connectivity"
+            "validating schemas, performing stress tests, managing version control, and testing database connectivity."
           ]
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Deployment phases",
           "sub_objectives": [
-            "Installing, configuring, provisioning, and validating scalability"
+            "installing, configuring, provisioning, and validating scalability."
           ]
         }
       ]
@@ -125,31 +123,31 @@
       "weight_percent": 25.0,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Monitoring and reporting",
           "sub_objectives": [
-            "Tracking system alerts, performance metrics, transaction logs, and resource utilization"
+            "tracking system alerts, performance metrics, transaction logs, and resource utilization."
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Maintenance processes",
           "sub_objectives": [
-            "Optimizing queries, managing patches, planning capacity, and tuning performance"
+            "optimizing queries, managing patches, planning capacity, and tuning performance."
           ]
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Documentation and tools",
           "sub_objectives": [
-            "Using data dictionaries, ERDs, standard operating procedures (SOPs), and compliance documentation"
+            "using data dictionaries, ERDs, standard operating procedures (SOPs), and compliance documentation."
           ]
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Data management tasks",
           "sub_objectives": [
-            "Modifying data, managing redundancy, defining relationships, and using views/materialized views"
+            "modifying data, managing redundancy, defining relationships, and using views/materialized views."
           ]
         }
       ]
@@ -160,38 +158,38 @@
       "weight_percent": 23.0,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Data security concepts",
           "sub_objectives": [
-            "Applying encryption (in transit, at rest), data masking, and destruction techniques"
+            "applying encryption (in transit, at rest), data masking, and destruction techniques."
           ]
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Governance and compliance",
           "sub_objectives": [
-            "Implementing data loss prevention, retention policies, and regulations like the General Data Protection Regulation (GDPR) and Payment Card Industry Data Security Standard (PCI DSS)"
+            "implementing data loss prevention, retention policies, and regulations like the General Data Protection Regulation (GDPR) and Payment Card Industry Data Security Standard (PCI DSS)."
           ]
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Authentication and authorization",
           "sub_objectives": [
-            "Managing access controls, password policies, and identity management"
+            "managing access controls, password policies, and identity management."
           ]
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Infrastructure security",
           "sub_objectives": [
-            "Applying physical controls like biometrics and fire suppression, and logical controls like firewalls and port security"
+            "applying physical controls like biometrics and fire suppression, and logical controls like firewalls and port security."
           ]
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Threat mitigation",
           "sub_objectives": [
-            "Addressing SQL injection, denial of service (DoS), phishing, ransomware, and brute-force attacks"
+            "addressing SQL injection, denial of service (DoS), phishing, ransomware, and brute-force attacks."
           ]
         }
       ]
@@ -202,24 +200,24 @@
       "weight_percent": 12.0,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Backup and recovery",
           "sub_objectives": [
-            "Creating disaster recovery plans, replication strategies, and failover processes"
+            "creating disaster recovery plans, replication strategies, and failover processes."
           ]
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "High availability",
           "sub_objectives": [
-            "Implementing clustering, load balancing, and system redundancy"
+            "implementing clustering, load balancing, and system redundancy."
           ]
         },
         {
-          "id": "5.3",
+          "id": "",
           "title": "Risk assessment",
           "sub_objectives": [
-            "Conducting impact analysis, risk mitigation, and continuity testing"
+            "conducting impact analysis, risk mitigation, and continuity testing."
           ]
         }
       ]

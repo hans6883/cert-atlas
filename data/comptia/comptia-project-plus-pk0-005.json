@@ -5,14 +5,13 @@
   "certifying_body": "CompTIA",
   "certification_name": "CompTIA Project+",
   "version": "V5",
-  "source_url": "https://www.comptia.org/certifications/project",
+  "source_url": "https://www.comptia.org/en/certifications/project/",
   "passing_score": 710,
-  "passing_score_scale": "100-900",
-  "total_questions": 95,
+  "passing_score_scale": "on a scale of 100-900",
+  "total_questions": 90,
   "question_types": [
-    "Multiple Choice (single)",
-    "Multiple Choice (multiple)",
-    "Performance-Based"
+    "multiple-choice",
+    "performance-based"
   ],
   "exam_format": "Linear",
   "duration_minutes": 90,
@@ -31,18 +30,24 @@
   "id_requirements": "Two forms of ID are required. Primary ID must be government-issued, include candidate's name, photo, and signature (e.g. passport, driver's license). Secondary ID must include candidate's name and signature or name and photo.",
   "exam_rules": "No notes, scratch paper, electronic devices, books, or study materials permitted. Personal items must be stored. No food or drink except water. Restroom breaks allowed but timer continues. Testing center staff may monitor via video/audio.",
   "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "Earn CE credits through CompTIA CE program (training, conferences, publishing, teaching, higher certs) or retake the current exam version before expiry.",
+  "renewal_required": false,
+  "renewal_options": "does not need to be renewed",
   "continuing_education_units": 30,
   "available_languages": [
     "English",
     "Japanese",
-    "Portuguese",
-    "Simplified Chinese"
+    "Thai"
   ],
-  "target_audience": "IT pros",
+  "target_audience": "IT professionals learning hands-on, entry-level project management skills",
   "recommended_experience": "equivalent to 6–12 months of hands-on experience managing projects in a tech environment",
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "CompTIA recommends 6-12 months of hands-on experience managing projects in an IT environment",
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/blog/how-to-study-comptia-project-plus/"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
@@ -56,77 +61,77 @@
       "weight_percent": 33.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Project characteristics and methodologies",
           "sub_objectives": [
             "Explaining project characteristics, methodologies, and frameworks."
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Agile vs. waterfall",
           "sub_objectives": [
             "Comparing criteria for selection, team composition, and communication methods."
           ]
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Change control",
           "sub_objectives": [
             "Applying project-specific change control and management processes."
           ]
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Risk management",
           "sub_objectives": [
             "Identifying risks, analyzing responses, and understanding roles and responsibilities."
           ]
         },
         {
-          "id": "1.5",
+          "id": "",
           "title": "Issue management",
           "sub_objectives": [
             "Tracking issues, resolving them, and documenting outcomes."
           ]
         },
         {
-          "id": "1.6",
+          "id": "",
           "title": "Schedule management",
           "sub_objectives": [
             "Identifying milestones, sequencing activities, estimating resources, and maintaining schedules."
           ]
         },
         {
-          "id": "1.7",
+          "id": "",
           "title": "Quality and performance management",
           "sub_objectives": [
             "Comparing retrospectives, sprint reviews, service-level agreements (SLAs), key performance indicators (KPIs), audits, and testing cycles."
           ]
         },
         {
-          "id": "1.8",
+          "id": "",
           "title": "Communication management",
           "sub_objectives": [
             "Assessing methods, developing platforms, and managing communication."
           ]
         },
         {
-          "id": "1.9",
+          "id": "",
           "title": "Meeting management",
           "sub_objectives": [
             "Setting agendas, assigning roles, timeboxing, and documenting action items."
           ]
         },
         {
-          "id": "1.10",
+          "id": "",
           "title": "Team and resource management",
           "sub_objectives": [
             "Analyzing resource gaps, managing team performance, and defining roles."
           ]
         },
         {
-          "id": "1.11",
+          "id": "",
           "title": "Procurement and vendor selection",
           "sub_objectives": [
             "Evaluating vendors, contracts, and procurement methods."
@@ -140,35 +145,35 @@
       "weight_percent": 30.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Discovery phase artifacts",
           "sub_objectives": [
             "Explaining business cases, prequalified vendors, and financial concepts."
           ]
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Project initiation",
           "sub_objectives": [
             "Developing project charters, identifying stakeholders, creating responsibility assignment matrices (RAMs), and conducting kickoff meetings."
           ]
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Project planning",
           "sub_objectives": [
             "Assigning resources, developing communication plans, defining scope, creating schedules, and performing risk assessments."
           ]
         },
         {
-          "id": "2.4",
+          "id": "",
           "title": "Project execution",
           "sub_objectives": [
             "Managing tasks, vendors, meetings, budgets, conflicts, and phase gate reviews."
           ]
         },
         {
-          "id": "2.5",
+          "id": "",
           "title": "Project closing",
           "sub_objectives": [
             "Validating deliverables, closing contracts, releasing resources, archiving documentation, and conducting closure meetings."
@@ -182,21 +187,21 @@
       "weight_percent": 19.0,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Project tools",
           "sub_objectives": [
             "Using Gantt charts, burndown charts, PERT (program evaluation review technique) charts, issue logs, change logs, risk registers, dashboards, and time-tracking tools."
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Productivity tools",
           "sub_objectives": [
             "Comparing communication, collaboration, meeting, documentation, scheduling, and ticketing tools."
           ]
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Quality and performance charts",
           "sub_objectives": [
             "Analyzing histograms, Pareto charts, scatter diagrams, fishbone diagrams, burnup/burndown charts, and decision trees."
@@ -210,35 +215,35 @@
       "weight_percent": 18.0,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Environmental, social, and governance (ESG)",
           "sub_objectives": [
             "Summarizing project impacts on the environment, regulations, company values, and brand value."
           ]
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Information security",
           "sub_objectives": [
             "Explaining physical, operational, digital, and data security concepts."
           ]
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Compliance and privacy",
           "sub_objectives": [
             "Understanding confidentiality, legal impacts, and privacy regulations."
           ]
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "IT concepts",
           "sub_objectives": [
             "Summarizing infrastructure, cloud models, and software basics."
           ]
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Change control",
           "sub_objectives": [
             "Explaining IT infrastructure change control, software change control, CI/CD (continuous integration/continuous deployment), and production vs. staging environments."

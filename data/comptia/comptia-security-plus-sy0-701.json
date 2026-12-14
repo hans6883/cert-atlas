@@ -5,20 +5,19 @@
   "certifying_body": "CompTIA",
   "certification_name": "CompTIA Security+",
   "version": "V7",
-  "source_url": "https://www.comptia.org/training/resources/exam-objectives/comptia-security-701-exam-objectives",
+  "source_url": "https://www.comptia.org/en-us/certifications/security/",
   "passing_score": 750,
-  "passing_score_scale": "100-900",
+  "passing_score_scale": "on a scale of 100-900",
   "total_questions": 90,
   "question_types": [
-    "Multiple Choice (single)",
-    "Multiple Choice (multiple)",
-    "Performance-Based"
+    "multiple-choice",
+    "performance-based"
   ],
   "exam_format": "Linear",
   "duration_minutes": 90,
   "exam_price_usd": 404.0,
-  "exam_price_notes": null,
-  "voucher_url": "https://store.comptia.org/",
+  "exam_price_notes": "The retail price for CompTIA Security+ V7 is $404 (as of January 2025). CompTIA offers numerous ways to reduce this cost.",
+  "voucher_url": "https://www.comptia.org/en/blog/how-do-i-get-my-comptia-security-certification/",
   "exam_registration_url": "https://home.pearsonvue.com/comptia",
   "testing_centers": [
     {
@@ -32,26 +31,29 @@
   "exam_rules": "No notes, scratch paper, electronic devices, books, or study materials permitted. Personal items must be stored. No food or drink except water. Restroom breaks allowed but timer continues. Testing center staff may monitor via video/audio.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn CE credits through CompTIA CE program (training, conferences, publishing, teaching, higher certs) or retake the current exam version before expiry.",
+  "renewal_options": "earning continuing education (CE) credits or earning a higher-level certification",
   "continuing_education_units": 50,
   "available_languages": [
     "English",
     "Japanese",
     "Portuguese",
-    "Simplified Chinese"
+    "Spanish",
+    "Thai"
   ],
   "target_audience": null,
   "recommended_experience": "CompTIA Network+ and two years of experience working in a security/ systems administrator job role",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
+      "prerequisite_type": "certification",
       "description": "CompTIA Network+",
-      "is_required": true
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/blog/the-new-comptia-security-your-questions-answered/"
     },
     {
       "prerequisite_type": "experience",
-      "description": "two years of experience working in a security/ systems administrator job role",
-      "is_required": true
+      "description": "two years of experience working in a security or systems administrator role",
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/blog/the-new-comptia-security-your-questions-answered/"
     }
   ],
   "retake_policy": {
@@ -67,28 +69,28 @@
       "weight_percent": 12.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Security controls",
           "sub_objectives": [
             "comparing technical, preventive, managerial, deterrent, operational, detective, physical, corrective, compensating, and directive controls."
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Fundamental concepts",
           "sub_objectives": [
             "summarizing confidentiality, integrity, and availability (CIA); non-repudiation; authentication, authorization, and accounting (AAA); zero trust; and deception/disruption technology."
           ]
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Change management",
           "sub_objectives": [
             "explaining business processes, technical implications, documentation, and version control."
           ]
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Cryptographic solutions",
           "sub_objectives": [
             "using public key infrastructure (PKI), encryption, obfuscation, hashing, digital signatures, and blockchain."
@@ -102,35 +104,35 @@
       "weight_percent": 22.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Threat actors and motivations",
           "sub_objectives": [
             "comparing nation-states, unskilled attackers, hacktivists, insider threats, organized crime, shadow IT, and motivations like data exfiltration, espionage, and financial gain."
           ]
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Threat vectors and attack surfaces",
           "sub_objectives": [
             "explaining message-based, unsecure networks, social engineering, file-based, voice call, supply chain, and vulnerable software vectors."
           ]
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Vulnerabilities",
           "sub_objectives": [
             "explaining application, hardware, mobile device, virtualization, operating system (OS)-based, cloud-specific, web-based, and supply chain vulnerabilities."
           ]
         },
         {
-          "id": "2.4",
+          "id": "",
           "title": "Malicious activity",
           "sub_objectives": [
             "analyzing malware attacks, password attacks, application attacks, physical attacks, network attacks, and cryptographic attacks."
           ]
         },
         {
-          "id": "2.5",
+          "id": "",
           "title": "Mitigation techniques",
           "sub_objectives": [
             "using segmentation, access control, configuration enforcement, hardening, isolation, and patching."
@@ -144,28 +146,28 @@
       "weight_percent": 18.0,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Architecture models",
           "sub_objectives": [
             "comparing on-premises, cloud, virtualization, Internet of Things (IoT), industrial control systems (ICS), and infrastructure as code (IaC)."
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Enterprise infrastructure",
           "sub_objectives": [
             "applying security principles to infrastructure considerations, control selection, and secure communication/access."
           ]
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Data protection",
           "sub_objectives": [
             "comparing data types, securing methods, general considerations, and classifications."
           ]
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Resilience and recovery",
           "sub_objectives": [
             "explaining high availability, site considerations, testing, power, platform diversity, backups, and continuity of operations"
@@ -179,63 +181,63 @@
       "weight_percent": 28.0,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Computing resources",
           "sub_objectives": [
             "applying secure baselines, mobile solutions, hardening, wireless security, application security, sandboxing, and monitoring."
           ]
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Asset management",
           "sub_objectives": [
             "explaining acquisition, disposal, assignment, and monitoring/tracking of hardware, software, and data assets."
           ]
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Vulnerability management",
           "sub_objectives": [
             "identifying, analyzing, remediating, validating, and reporting vulnerabilities."
           ]
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Alerting and monitoring",
           "sub_objectives": [
             "explaining monitoring tools and computing resource activities."
           ]
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Enterprise security",
           "sub_objectives": [
             "modifying firewalls, IDS/IPS, DNS filtering, DLP (data loss prevention), NAC (network access control), and EDR/XDR (endpoint/extended detection and response)."
           ]
         },
         {
-          "id": "4.6",
+          "id": "",
           "title": "Identity and access management",
           "sub_objectives": [
             "implementing provisioning, SSO (single sign-on), MFA (multifactor authentication), and privileged access tools."
           ]
         },
         {
-          "id": "4.7",
+          "id": "",
           "title": "Automation and orchestration",
           "sub_objectives": [
             "explaining automation use cases, scripting benefits, and considerations."
           ]
         },
         {
-          "id": "4.8",
+          "id": "",
           "title": "Incident response",
           "sub_objectives": [
             "implementing processes, training, testing, root cause analysis, threat hunting, and digital forensics."
           ]
         },
         {
-          "id": "4.9",
+          "id": "",
           "title": "Data sources",
           "sub_objectives": [
             "using log data and other sources to support investigations."
@@ -249,42 +251,42 @@
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Security governance",
           "sub_objectives": [
             "summarizing guidelines, policies, standards, procedures, external considerations, monitoring, governance structures, and roles/responsibilities."
           ]
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Risk management",
           "sub_objectives": [
             "explaining risk identification, assessment, analysis, register, tolerance, appetite, strategies, reporting, and business impact analysis (BIA)."
           ]
         },
         {
-          "id": "5.3",
+          "id": "",
           "title": "Third-party risk",
           "sub_objectives": [
             "managing vendor assessment, selection, agreements, monitoring, questionnaires, and rules of engagement."
           ]
         },
         {
-          "id": "5.4",
+          "id": "",
           "title": "Security compliance",
           "sub_objectives": [
             "summarizing compliance reporting, consequences of non-compliance, monitoring, and privacy."
           ]
         },
         {
-          "id": "5.5",
+          "id": "",
           "title": "Audits and assessments",
           "sub_objectives": [
             "explaining attestation, internal/external audits, and penetration testing."
           ]
         },
         {
-          "id": "5.6",
+          "id": "",
           "title": "Security awareness",
           "sub_objectives": [
             "implementing phishing training, anomalous behavior recognition, user guidance, reporting, and monitoring."

@@ -5,19 +5,19 @@
   "certifying_body": "CNCF",
   "certification_name": "Kubernetes and Cloud Native Security Associate (KCSA)",
   "version": null,
-  "source_url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate/",
+  "source_url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
   "passing_score": 75,
-  "passing_score_scale": "percentage",
+  "passing_score_scale": ">75%",
   "total_questions": 60,
   "question_types": [
-    "multiple_choice"
+    "multiple-choice"
   ],
-  "exam_format": "Performance-based (hands-on terminal)",
+  "exam_format": "online, proctored, multiple-choice exam",
   "duration_minutes": 90,
   "exam_price_usd": 250.0,
-  "exam_price_notes": "Exam only",
+  "exam_price_notes": "The cost is $250 and includes one free retake.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.cncf.io/training/certification/kcsa/",
   "testing_centers": [
     {
       "provider": "PSI Online Proctoring",
@@ -26,22 +26,23 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. ID must match the name on the exam registration. Acceptable forms include passport, driver's license, or national ID card.",
-  "exam_rules": "Performance-based exam conducted in a live Kubernetes cluster terminal environment. Open-book: official documentation may be accessed during the exam at kubernetes.io, helm.sh, and github.com/kubernetes. No personal notes, unauthorized websites, or external resources permitted. No food or drink. Exam area must be clear of papers and unauthorized materials. Proctor monitors via webcam and screen share.",
+  "id_requirements": "there are pre-checks of ID and the room in which you are taking it needs to be checked for exam criteria",
+  "exam_rules": "Please check these two links for the exam rules and PSI portal guide",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications are valid for 2 years. Renewal requires retaking and passing the exam before expiry. No CE credit option — exam retake is the only renewal path.",
+  "renewal_options": "If you have previously earned a KCSA certification and then subsequently earn or recertify a CKS certification, after Jan 1, 2026, then your KCSA certification status automatically updates to current and expiration dates will match.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": "Beginner",
-  "recommended_experience": null,
+  "target_audience": "The KCSA is a pre-professional certification designed for candidates interested in advancing to the professional level through a demonstrated understanding of foundational knowledge and skills of security technologies in the cloud native ecosystem.",
+  "recommended_experience": "Experience Level: Beginner",
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
+      "prerequisite_type": "other",
       "description": "There are no prerequisites for this exam.",
-      "is_required": false
+      "is_required": false,
+      "source_url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/"
     }
   ],
   "retake_policy": {
@@ -55,36 +56,34 @@
       "id": "1.0",
       "name": "Overview of Cloud Native Security",
       "weight_percent": 14.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "The 4Cs of Cloud Native Security",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Cloud Provider and Infrastructure Security",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Controls and Frameworks",
           "sub_objectives": []
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Isolation Techniques",
           "sub_objectives": []
         },
         {
-          "id": "1.5",
+          "id": "",
           "title": "Artifact Repository and Image Security",
           "sub_objectives": []
         },
         {
-          "id": "1.6",
+          "id": "",
           "title": "Workload and Application Code Security",
           "sub_objectives": []
         }
@@ -94,61 +93,59 @@
       "id": "2.0",
       "name": "Kubernetes Cluster Component Security",
       "weight_percent": 22.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "API Server",
           "sub_objectives": []
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Controller Manager",
           "sub_objectives": []
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Scheduler",
           "sub_objectives": []
         },
         {
-          "id": "2.4",
+          "id": "",
           "title": "Kubelet",
           "sub_objectives": []
         },
         {
-          "id": "2.5",
+          "id": "",
           "title": "Container Runtime",
           "sub_objectives": []
         },
         {
-          "id": "2.6",
+          "id": "",
           "title": "KubeProxy",
           "sub_objectives": []
         },
         {
-          "id": "2.7",
+          "id": "",
           "title": "Pod",
           "sub_objectives": []
         },
         {
-          "id": "2.8",
+          "id": "",
           "title": "Etcd",
           "sub_objectives": []
         },
         {
-          "id": "2.9",
+          "id": "",
           "title": "Container Networking",
           "sub_objectives": []
         },
         {
-          "id": "2.10",
+          "id": "",
           "title": "Client Security",
           "sub_objectives": []
         },
         {
-          "id": "2.11",
+          "id": "",
           "title": "Storage",
           "sub_objectives": []
         }
@@ -158,46 +155,44 @@
       "id": "3.0",
       "name": "Kubernetes Security Fundamentals",
       "weight_percent": 22.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Pod Security Standards",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Pod Security Admissions",
           "sub_objectives": []
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Authentication",
           "sub_objectives": []
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Authorization",
           "sub_objectives": []
         },
         {
-          "id": "3.5",
+          "id": "",
           "title": "Secrets",
           "sub_objectives": []
         },
         {
-          "id": "3.6",
+          "id": "",
           "title": "Isolation and Segmentation",
           "sub_objectives": []
         },
         {
-          "id": "3.7",
+          "id": "",
           "title": "Audit Logging",
           "sub_objectives": []
         },
         {
-          "id": "3.8",
+          "id": "",
           "title": "Network Policy",
           "sub_objectives": []
         }
@@ -207,41 +202,39 @@
       "id": "4.0",
       "name": "Kubernetes Threat Model",
       "weight_percent": 16.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Kubernetes Trust Boundaries and Data Flow",
           "sub_objectives": []
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Persistence",
           "sub_objectives": []
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Denial of Service",
           "sub_objectives": []
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Malicious Code Execution and Compromised Applications in Containers",
           "sub_objectives": []
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Attacker on the Network",
           "sub_objectives": []
         },
         {
-          "id": "4.6",
+          "id": "",
           "title": "Access to Sensitive Data",
           "sub_objectives": []
         },
         {
-          "id": "4.7",
+          "id": "",
           "title": "Privilege Escalation",
           "sub_objectives": []
         }
@@ -251,41 +244,39 @@
       "id": "5.0",
       "name": "Platform Security",
       "weight_percent": 16.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Supply Chain Security",
           "sub_objectives": []
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Image Repository",
           "sub_objectives": []
         },
         {
-          "id": "5.3",
+          "id": "",
           "title": "Observability",
           "sub_objectives": []
         },
         {
-          "id": "5.4",
+          "id": "",
           "title": "Service Mesh",
           "sub_objectives": []
         },
         {
-          "id": "5.5",
+          "id": "",
           "title": "PKI",
           "sub_objectives": []
         },
         {
-          "id": "5.6",
+          "id": "",
           "title": "Connectivity",
           "sub_objectives": []
         },
         {
-          "id": "5.7",
+          "id": "",
           "title": "Admission Control",
           "sub_objectives": []
         }
@@ -295,22 +286,25 @@
       "id": "6.0",
       "name": "Compliance and Security Frameworks",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "6.1",
+          "id": "",
           "title": "Compliance Frameworks",
           "sub_objectives": []
         },
         {
-          "id": "6.2",
+          "id": "",
           "title": "Threat Modelling Frameworks",
           "sub_objectives": []
         },
         {
-          "id": "6.3",
+          "id": "",
           "title": "Supply Chain Compliance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Automation and Tooling",
           "sub_objectives": []
         }
       ]
