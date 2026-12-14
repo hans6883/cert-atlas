@@ -4,16 +4,16 @@
   "exam_code": null,
   "certifying_body": "ACT",
   "certification_name": null,
-  "version": null,
+  "version": "enhanced ACT",
   "source_url": "https://www.act.org/content/act/en/products-and-services/the-act.html",
   "passing_score": null,
-  "passing_score_scale": "Composite score 1-36 (average of English, Math, Reading, Science). Writing scored separately 2-12.",
+  "passing_score_scale": "scale scores range from 1 (low) to 36 (high)",
   "total_questions": 215,
   "question_types": [
-    "Multiple Choice",
-    "Essay (Writing section, optional)"
+    "multiple-choice",
+    "essay"
   ],
-  "exam_format": "Paper or computer-based; multiple choice + optional writing",
+  "exam_format": "Both paper and online test are still offered.",
   "duration_minutes": 175,
   "exam_price_usd": 68.0,
   "exam_price_notes": null,
@@ -27,21 +27,30 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Photo ID required for ACT on test day. Acceptable forms: school ID, driver's license, passport, or other government-issued photo ID. Name must match registration.",
-  "exam_rules": "Closed-book. No phones or electronic devices. Approved calculators permitted on Math section only. Photo ID required. No sharing of test content.",
+  "id_requirements": "examinees must present acceptable photo identification at the time of check-in",
+  "exam_rules": "You may not fill in or alter responses to any multiple-choice questions or continue to write or alter the essay after time has been called.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Examinees should take the ACT when they have completed a substantial portion of the coursework that the tests cover.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "completed a substantial portion of the coursework that the tests cover",
+      "is_required": false,
+      "source_url": "https://www.act.org/content/dam/act/unsecured/documents/ACT-UserHandbook.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": 12,
-    "notes": "Test takers may attempt the ACT up to 12 times. Superscore (highest section scores across sittings) accepted by many colleges. No mandatory waiting period between attempts beyond standard registration windows."
+    "notes": "Many examinees take the ACT more than once."
   },
   "domains": [
     {
