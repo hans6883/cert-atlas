@@ -3,51 +3,64 @@
   "exam_name": "Computer Hacking Forensic Investigator (CHFI)",
   "exam_code": "312-49",
   "certifying_body": "EC-Council",
-  "certification_name": "Computer Hacking Forensic Investigator (CHFI)",
+  "certification_name": "Computer Hacking Forensic Investigator credential",
   "version": null,
   "source_url": "https://www.eccouncil.org/train-certify/computer-hacking-forensic-investigator-chfi/",
   "passing_score": 70,
   "passing_score_scale": "60-85%",
   "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
   "exam_format": "Linear",
   "duration_minutes": 240,
   "exam_price_usd": 500.0,
-  "exam_price_notes": "Varies by training mode (iLearn, iWeek, or training partner). Visit the official EC-Council website for pricing details.",
-  "voucher_url": null,
+  "exam_price_notes": "The certification cost varies depending on the learning method you choose, such as iLearn (Self-Study), iWeek (Live-Online), or training partner (In-Person).",
+  "voucher_url": "https://store.eccouncil.org/",
   "exam_registration_url": "https://eccexam.com/",
   "testing_centers": [
     {
-      "provider": "EC-Council ECC Exam Portal",
-      "scheduling_url": "https://eccexam.com/",
-      "notes": "Online proctored via EC-Council's own portal"
+      "provider": "VUE",
+      "scheduling_url": null,
+      "notes": null
     },
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/ec-council",
-      "notes": "In-person at Pearson VUE authorized test centers"
+      "provider": "EC-Council Test Centers",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID with full name and photo. ID must match the name used during registration.",
-  "exam_rules": "No notes, books, or electronic devices. No internet access during exam. Scratch paper may be provided. Proctor monitors via webcam.",
+  "exam_rules": "The use of disallowed or unauthorized materials such as cheat sheets, notes, books, or electronic devices such as tablets or mobile phones.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn 120 ECE (EC-Council Continuing Education) credits over 3-year cycle. ECE credits earned through courses, conferences, publications, or EC-Council activities.",
+  "renewal_options": "The credits can be earned in many ways including attending conferences, writing research papers, preparing for training classes in a related domain (for instructors), reading materials on related subject matters, taking an exam of a newer version of the certification, attending webinars, and many others.",
   "continuing_education_units": 120,
   "available_languages": [
     "English"
   ],
-  "target_audience": "IT/forensics professionals with a basic understanding of IT/cybersecurity, computer forensics, and incident response.",
-  "recommended_experience": "Basic knowledge of IT/cybersecurity, computer forensics, and incident response.",
-  "prerequisites": [],
+  "target_audience": "IT/forensics professionals",
+  "recommended_experience": "basic understanding of IT/cybersecurity, computer forensics, and incident response",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "If you have completed CHFI training (online, instructor-led, or academia learning), you are eligible to attempt the CHFI examination.",
+      "is_required": false,
+      "source_url": "https://cert.eccouncil.org/images/doc/CHFI-Handbook-v5.pdf"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "If you opt for self-study, you must have minimum two years of work experience in the Information Security domain",
+      "is_required": true,
+      "source_url": "https://cert.eccouncil.org/images/doc/CHFI-Handbook-v5.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "waiting_period_days": 14,
+    "max_attempts_per_year": 5,
     "max_attempts_total": null,
-    "notes": "No official waiting period specified between retakes. Full exam fee required for each retake."
+    "notes": "If a candidate is not able to pass the exam on the first attempt, no cooling or waiting period is required to attempt the exam for the second time (1st retake)."
   },
   "domains": [
     {

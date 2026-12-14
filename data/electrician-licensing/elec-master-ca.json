@@ -3,19 +3,21 @@
   "exam_name": "California Electrical Contractor License Exam (C-10)",
   "exam_code": "C-10",
   "certifying_body": "Electrician Licensing",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.cslb.ca.gov/",
+  "certification_name": "C-10 Electrical Contractor",
+  "version": "FOR EXAMINATIONS SCHEDULED ON OR AFTER JUNE 1, 2024",
+  "source_url": "https://www.cslb.ca.gov/Resources/StudyGuides/C10StudyGuide.pdf",
   "passing_score": 72,
   "passing_score_scale": null,
   "total_questions": 100,
-  "question_types": [],
-  "exam_format": "Computer-based at testing center; most states allow NEC codebook reference.",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "All exams are taken on a computer and consist of multiple-choice questions.",
   "duration_minutes": null,
   "exam_price_usd": 450.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "Each exam is a separate fee and can be scheduled on the same day or at different times, depending on your preference.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://test-takers.psiexams.com/cacon",
   "testing_centers": [
     {
       "provider": "PSI Exams and Pearson VUE authorized centers; some state DOL offices",
@@ -24,70 +26,196 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": "Open-book for NEC code book in most states; approved calculator permitted; government-issued photo ID required.",
+  "id_requirements": "You must provide one of the following valid, non-expired, forms of government-issued identification before you may sit for the exam:",
+  "exam_rules": "This is a closed-book examination. No reference materials may be used during the examination.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "License renewal every 2-3 years; continuing education hours required (typically 8-16 hours per renewal cycle); NEC code updates every 3 years may require re-examination.",
+  "renewal_options": "Licenses may be renewed for two years at a time if renewed on active status, or for four years if renewed on inactive status.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "the qualifying individual must have had, within the last 10 years, at least four (4) years of experience in the classification for which they are applying",
+      "is_required": true,
+      "source_url": "https://www.cslb.ca.gov/Resources/FormsAndApplications/ApplicationForOriginalContractorsLicense.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 21,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Varies by state; typically 30-day wait between attempts, maximum 3-5 attempts per year depending on state."
+    "notes": "During that time, you may take the examinations(s) as many times as needed within retesting guidelines."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "National Electrical Code (NEC) — Wiring Methods and Materials",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Planning and Estimating",
+      "weight_percent": 28.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Existing system evaluation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plan and specification interpretation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrical calculations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Code requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Material selection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy production and storage project planning (photovoltaic, wind, generators, batteries, capacitors)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "National Electrical Code — Overcurrent Protection and Grounding",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Rough Wiring",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "System layout",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clearance and accessibility requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Raceway and panel installation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wire and equipment installation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Grounding and bonding",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy production and storage rough wiring (photovoltaic, wind, generators, batteries, capacitors)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "National Electrical Code — Services, Feeders, and Branch Circuits",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Finish Wiring and Trim",
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Finish device placement and installation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Motor and equipment installation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wire and equipment labeling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Trims and sealants",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy production and storage finish wiring (photovoltaic, wind, generators, batteries, capacitors)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Electrical Theory (Ohm's Law, AC/DC circuits)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Startup, Troubleshooting, and Maintenance",
+      "weight_percent": 16.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "System energizing and testing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Common electrical problems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Location, repair, and replacement of inoperable electrical wires/components",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Selection and use of electrical testing equipment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy production and storage system performance (photovoltaic, wind, generators, batteries, capacitors)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Motor Controls and Industrial Wiring",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Residential Wiring",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Conduit Installation",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Safety and OSHA Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Safety",
+      "weight_percent": 18.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Lockout/tagout procedures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Personal protective equipment (PPE)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Tools/equipment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hazardous materials and job site environments",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.cslb.ca.gov/Resources/StudyGuides/C10StudyGuide.pdf",

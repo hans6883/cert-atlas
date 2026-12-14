@@ -6,13 +6,13 @@
   "certification_name": null,
   "version": null,
   "source_url": "https://www.mvd.newmexico.gov/driver-license/",
-  "passing_score": 80,
-  "passing_score_scale": "Percentage",
+  "passing_score": 70,
+  "passing_score_scale": "70% or better",
   "total_questions": 25,
   "question_types": [
-    "Multiple Choice"
+    "written test"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
+  "exam_format": "written test",
   "duration_minutes": null,
   "exam_price_usd": 18.0,
   "exam_price_notes": "$18 new driver's license fee; validity varies 4–8 years by license type",
@@ -26,21 +26,37 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "id_requirements": "Proof of identity, identification number and New Mexico residency",
+  "exam_rules": "Knowledge exams are available in English, Spanish, Tagalog, Italian, German, French, Vietnamese, and Chinese.",
   "certification_validity_years": 4,
   "renewal_required": true,
   "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English",
+    "Spanish",
+    "Tagalog",
+    "Italian",
+    "German",
+    "French",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "target_audience": "Persons applying for a first-time New Mexico driver license, or those with licenses expired for one year or more",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Pass a vision test",
+      "is_required": true,
+      "source_url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
+    "notes": "Non-commercial (NCL) knowledge (written) examinations can be taken twice per week and the scores are valid for five years."
   },
   "domains": [
     {
@@ -74,7 +90,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.mvd.newmexico.gov/chapter-11-road-and-written-test-requirements/",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",

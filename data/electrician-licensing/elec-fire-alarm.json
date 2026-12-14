@@ -3,91 +3,112 @@
   "exam_name": "Fire Alarm Systems Installer Exam (NICET)",
   "exam_code": null,
   "certifying_body": "Electrician Licensing",
-  "certification_name": null,
+  "certification_name": "Fire Alarm Systems Certification",
   "version": null,
-  "source_url": "https://www.nicet.org/",
+  "source_url": "https://www.nicet.org/nicetorg/assets/file/public/fas_i_content_outline.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": null,
-  "question_types": [],
-  "exam_format": "Computer-based at testing center; most states allow NEC codebook reference.",
-  "duration_minutes": null,
-  "exam_price_usd": null,
-  "exam_price_notes": null,
+  "passing_score_scale": "A sliding scale between 0 and 700, with 500 as the lowest passing score",
+  "total_questions": 85,
+  "question_types": [
+    "multiple choice",
+    "multiple select"
+  ],
+  "exam_format": "administered on a computer at a proctored test center managed by a test administration company",
+  "duration_minutes": 110,
+  "exam_price_usd": 235,
+  "exam_price_notes": "All fees listed below supersede fees listed on paper applications and are effective as of August 1, 2026.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.nicet.org/main-navigation-tree/certification-programs/fire-protection-building-systems/fire-alarm-systems/",
   "testing_centers": [
     {
-      "provider": "PSI Exams and Pearson VUE authorized centers; some state DOL offices",
-      "scheduling_url": "https://candidate.psiexams.com/",
-      "notes": "Most state electrician exams are administered at PSI Exams or Pearson VUE authorized testing centers. Some states administer exams at Department of Labor offices. Online proctoring is not available."
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": "Open-book for NEC code book in most states; approved calculator permitted; government-issued photo ID required.",
+  "online_proctoring_available": true,
+  "id_requirements": "You are required to present two forms of original (no photocopies), valid (unexpired) IDs. One must be a primary ID (with name, photo, and signature), such as a driver’s license or passport, and one must be a secondary ID (with name and signature), such as a credit card.",
+  "exam_rules": "You will be required to sign an NDA (Non-Disclosure Agreement) to begin your exam. Failure to accept will result in a failed score and fees will be forfeited.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "License renewal every 2-3 years; continuing education hours required (typically 8-16 hours per renewal cycle); NEC code updates every 3 years may require re-examination.",
-  "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "renewal_options": "At the end of the three-year certification period, you must demonstrate your professional growth by documenting 90 CPD points for each certification.",
+  "continuing_education_units": 90,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "engineering technicians working in the fire alarm industry who engage in a combination of the following fire alarm systems activities: system layout (plan preparation), system equipment selection, system installation, system acceptance testing, system troubleshooting, system servicing, and system technical sales",
+  "recommended_experience": "Trainees and entry-level technicians who perform limited job tasks under supervision. They are learning, much like apprentices. They learn about FAS components, installation methods, basic tools, worksite safety, testing and inspection.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "A minimum of 6 months* of experience with fire detection and signaling systems.",
+      "is_required": true,
+      "source_url": "https://www.nicet.org/nicetorg/assets/file/public/candidatehandbook-fas.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "Varies by state; typically 30-day wait between attempts, maximum 3-5 attempts per year depending on state."
+    "notes": "After the third attempt, candidates must wait 6 months before retesting again."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "National Electrical Code (NEC) — Wiring Methods and Materials",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Installation",
+      "weight_min": 44.0,
+      "weight_max": 54.0,
+      "weight_percent": 49.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Mount and terminate peripherals (e.g., initiating and notification devices). 1, 3",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Install cabling and associated infrastructure. 1, 2, 3",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Comply with job site safety requirements. 4, 5, 6",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "National Electrical Code — Overcurrent Protection and Grounding",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Maintenance",
+      "weight_min": 40.0,
+      "weight_max": 50.0,
+      "weight_percent": 45.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Perform periodic testing of systems and devices. 1",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Repair/replace impaired/deficient devices. 1, 7",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "National Electrical Code — Services, Feeders, and Branch Circuits",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Electrical Theory (Ohm's Law, AC/DC circuits)",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Motor Controls and Industrial Wiring",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "Residential Wiring",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Conduit Installation",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Safety and OSHA Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Submittal Preparation and System Layout",
+      "weight_min": 1.0,
+      "weight_max": 11.0,
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Knowledge of technical documents. 1, 2, 3",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/",
