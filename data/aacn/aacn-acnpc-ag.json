@@ -3,16 +3,16 @@
   "exam_name": "ACNPC-AG — Acute Care Nurse Practitioner, Adult Gerontology",
   "exam_code": "ACNPC-AG",
   "certifying_body": "AACN",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.aacn.org/certification/get-certified/acnpc-ag",
+  "certification_name": "ACNPC-AG",
+  "version": "Applies to exams taken on and after January 10, 2022",
+  "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/acnpcagexamhandbook.pdf?la=en&hash=BEA49F681190C69C2F080D1A842C8E27B17F81AA",
   "passing_score": 87,
-  "passing_score_scale": null,
-  "total_questions": 150,
+  "passing_score_scale": "pass/fail",
+  "total_questions": 175,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer linear format",
   "duration_minutes": 180,
   "exam_price_usd": 280.0,
   "exam_price_notes": "AACN member price $280. Non-member price $430.",
@@ -23,67 +23,282 @@
       "provider": "PSI",
       "scheduling_url": "https://candidate.psiexams.com/",
       "notes": "Computer-based testing at PSI test centers for most AACN exams."
-    },
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Pearson VUE test centers available for select AACN credentials."
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One government-issued photo ID with full name and signature. Name must match AACN registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. Linear computer-based exam. Unscored pretest items are distributed randomly throughout the exam.",
+  "id_requirements": "A government-issued identification (ID) is required to gain admission to the exam. The ID must be current and include your photograph and signature.",
+  "exam_rules": "No books, papers, dictionaries, other reference materials or personal items, including purses, briefcases, headwear, hooded apparel (with the exception of religious apparel), coats, etc., may be taken into the testing center and must be left in a vehicle or at home.",
   "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "Earn 100 CERPs (Continuing Education Recognition Points) every 5 years including required clinical practice hours, OR retake and pass the certification exam. Annual maintenance fee applies.",
-  "continuing_education_units": 100,
+  "renewal_options": "Option 1 - 1,000 Practice Hours and 150 CE Points Option 2 - 1,000 Practice hours, 25 Pharmacology CE and Exam Option 3 - 150 CE Points and Exam",
+  "continuing_education_units": 150,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "the nurse educated at the graduate level as an adult-gerontology acute care nurse practitioner (AGACNP)",
+  "recommended_experience": "New graduate nurse practitioners are required to pass a psychometrically sound exam that measures the advanced practice competencies needed to perform safely and effectively as a newly licensed, entry-level adult-gerontology acute care nurse practitioner (ACNP).",
   "prerequisites": [
     {
       "prerequisite_type": "education",
-      "description": "Graduate-level (MSN or higher) NP program with acute care adult-gerontology focus",
-      "is_required": true
-    },
-    {
-      "prerequisite_type": "license",
-      "description": "Current, unencumbered RN license in the United States",
-      "is_required": true
+      "description": "Completion of a graduate-level advanced practice education program that meets the following requirements",
+      "is_required": true,
+      "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/acnpcagexamhandbook.pdf?la=en&hash=BEA49F681190C69C2F080D1A842C8E27B17F81AA"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 4,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between attempts. Full exam fee required for each retake attempt."
+    "notes": "Candidates may apply for and take the same certification exam up to 4 times in a rolling 12-month period. After 12 months signing a new honor statement is required."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Assessment and Diagnosis",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "CLINICAL JUDGMENT",
+      "weight_percent": 80.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cardiovascular (15%)",
+          "sub_objectives": [
+            "Acute inflammatory disease \n(e.g., myocarditis, endocarditis, pericarditis)",
+            "Coronary artery disease\na.\t Acute coronary syndrome",
+            "Cardiac interventions\na.\t Surgical (e.g., revascularization, valve \t\nreplacement, valve repair)\nb.\t Non surgical/PCI\nc.\t Hybrid procedures (e.g., ablation, TAVR)\nd.\t Electrophysiology",
+            "Cardiac arrest (e.g., ACLS protocols, post care, \ntargeted temperature management [TTM])",
+            "Cardiac tamponade",
+            "Cardiac trauma",
+            "Cardiomyopathies (e.g., hypertrophic, dilated, \nrestrictive, idiopathic)",
+            "Dyslipidemia",
+            "Dysrhythmias",
+            "Heart failure\na.\t Acute\nb.\t Chronic",
+            "Hypertension",
+            "Hypertensive urgencies or emergencies",
+            "Congenital heart disease",
+            "Structural heart disease",
+            "Syncope",
+            "Postural orthostatic tachycardic syndrome",
+            "Vascular Conditions\na.\t Arterial (e.g., carotid stenosis, peripheral \nartery disease, acute occlusion)\nb.\t Venous (e.g., stasis, venous \ninsufficiency)\nc.\t Aortic syndromes (e.g., dissection, \naneurysm, occlusion)\nd.\t Venous thromboembolism (VTE)\ne.\t Vascular interventions (e.g., stents, bypass, \nendarterectomy)\nf.\t Trauma",
+            "Transplant and mechanical circulatory \nsupport (e.g., LVAD and ECMO)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Respiratory (11%)",
+          "sub_objectives": [
+            "Pulmonary embolus",
+            "Pulmonary edema",
+            "Acute respiratory distress syndrome (ARDS)",
+            "Respiratory failure",
+            "Air-leak syndromes (e.g., pneumothorax)",
+            "Airway obstruction (e.g., angioedema, mucus \nplug, air space-occupying lesions)",
+            "Chronic lung disease\na.\t Asthma\nb.\t COPD\nc.\t Interstitial lung disease",
+            "Sleep apnea",
+            "Pleural effusion",
+            "Pulmonary hypertension",
+            "Pulmonary infectious/inflammatory \nconditions\na.\t Community-acquired pneumonia\nb.\t Empyema\nc.\t Hospital-acquired pneumonia\nd.\t Ventilator-associated events\ne.\t Aspiration",
+            "Pulmonary trauma (e.g., lung contusions, \nfractured ribs, hemothorax)",
+            "Pulmonary interventions (e.g., surgical, stent, \npercutaneous)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Endocrine (5%)",
+          "sub_objectives": [
+            "Adrenal disorders",
+            "Diabetes mellitus",
+            "Diabetic ketoacidosis (DKA)/hyperglycemic \nhyperosmolar state (HHS)",
+            "Hyperglycemia (e.g., stress-induced, \nmedication-induced)",
+            "Hypoglycemia",
+            "Syndrome of inappropriate secretion of \nantidiuretic hormone (SIADH)",
+            "Diabetes insipidus",
+            "Thyroid disorders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hematology / Immunology / Oncology (6%)",
+          "sub_objectives": [
+            "Anemia (e.g., microcytic, macrocytic)",
+            "Autoimmune diseases",
+            "Coagulopathies\na.\t Hypercoagulable states (e.g., cancers, \nDIC, VTE)\nb.\t Hypocoagulable states \n(e.g., thrombocytopenia, iatrogenic/\nmedication induced)",
+            "Hematologic and solid tumors",
+            "Immunosuppression (e.g., post-transplant, \noncologic, medication-induced)",
+            "Myelosuppression (e.g., neutropenia, \npancytopenia, thrombocytopenia)",
+            "Oncologic emergencies (e.g., tumor lysis \nsyndrome, electrolyte imbalances, SVC \nsyndrome, neutropenic fever)",
+            "Immunotherapy and chemotherapy side \neffects (e.g., pneumonitis, colitis, myocarditis)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Gastrointestinal (3%)",
+          "sub_objectives": [
+            "Abdominal trauma",
+            "Bowel infarction/obstruction/perforation",
+            "Gallbladder disease",
+            "GI infectious disorders",
+            "GI hemorrhage",
+            "GI motility disorders (e.g., constipation, \ndiarrhea, ileus, gastroparesis)",
+            "GI surgeries",
+            "Hepatorenal syndrome",
+            "Liver disease (e.g., hepatitis, hepatic failure)",
+            "Acute liver dysfunction",
+            "Cirrhosis",
+            "Pancreatitis",
+            "Erosive/ulcerative conditions \n(e.g., GERD, peptic ulcer, IBD/IBS)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Renal / Genitourinary (5%)",
+          "sub_objectives": [
+            "Acute kidney failure",
+            "Chronic kidney disease",
+            "Contrast-associated nephropathy",
+            "Fluid and electrolyte imbalances",
+            "Infections (e.g., UTI, PID, STIs)",
+            "Urogenital/renal trauma"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Integumentary (1%)",
+          "sub_objectives": [
+            "Exfoliative skin disorders (e.g., Stevens- \nJohnson, toxic epidermal necrolysis [TEN])",
+            "Infectious skin disorders (e.g., necrotizing \nfasciitis, cellulitis)",
+            "Intravenous infiltration and extravasation",
+            "Pressure injuries",
+            "Wounds (surgical, nonsurgical, traumatic)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Musculoskeletal (3%)",
+          "sub_objectives": [
+            "Gait disturbance (e.g., spastic gait, ataxic gait)",
+            "Infections (e.g., osteomyelitis)",
+            "Rhabdomyolysis",
+            "Fractures and dislocations (e.g., traumatic, \npathologic, osteoporosis)",
+            "Amputations",
+            "Osteoporosis/osteopenia"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Neurology (8%)",
+          "sub_objectives": [
+            "Encephalopathy",
+            "Intracranial hypertension/herniation \nsyndromes",
+            "Hydrocephalus",
+            "Neurologic infectious diseases",
+            "Neuromuscular disorders",
+            "Seizure disorders",
+            "Space-occupying lesions",
+            "Spinal cord injury",
+            "Stroke (e.g., ischemic and hemorrhagic)",
+            "Traumatic brain injury"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychosocial / Behavioral / Cognitive Health (3%)",
+          "sub_objectives": [
+            "Agitation",
+            "Anxiety disorders (e.g., PTSD, OCD, fears, \nphobias)",
+            "Delirium",
+            "Dementia",
+            "Mood disorders (e.g., depression)",
+            "Post-ICU syndrome",
+            "Sleep disorders (e.g., insomnia)",
+            "Suicidal ideation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Factors Influencing Health Status \n(risk assessment, prevention, wellness) (5%)",
+          "sub_objectives": [
+            "Advance care planning (e.g., advance directive, \npower of attorney)",
+            "Prevention and screening\na.\t Primary (e.g., tobacco cessation, vaccines, \ngenetic screening, colon screening)\nb.\t Secondary (e.g., cardiac rehabilitation, \npulmonary rehabilitation)\nc.\t Co-morbid risk assessment (e.g., procedural \nrisk assessment)",
+            "Caregiver burden",
+            "Palliative care (e.g., symptom management)",
+            "Nutrition (e.g., malnutrition, enteral, parenteral \nnutrition)",
+            "Mobility (e.g., immobility, debility, falls)",
+            "Medical nonadherence",
+            "Maltreatment (e.g., abuse, neglect, self-harm)",
+            "Social determinants of health (e.g., access to \ncare, socioeconomic factors, health literacy)",
+            "Failure to thrive"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Multisystem (14%)",
+          "sub_objectives": [
+            "Acid-base disorders",
+            "Compartment syndrome",
+            "Shock\na.\t Distributive shock (e.g., anaphylaxis, \nneurogenic, septic)\nb.\t Hypovolemic shock\nc.\t Cardiogenic shock",
+            "Sepsis",
+            "Fever of unknown origin",
+            "Infectious and communicable diseases",
+            "Morbid obesity",
+            "Multisystem trauma",
+            "Pain Management\na.\t Acute pain\nb.\t Chronic pain",
+            "Substance use disorder",
+            "Substance withdrawal",
+            "Burns",
+            "MODS",
+            "Solid organ transplant",
+            "Bone marrow transplant",
+            "Stem cell transplant",
+            "Toxic ingestions/inhalations",
+            "Obstetric/gynecologic conditions",
+            "Critical illness polyneuropathy",
+            "Infiltrative disease (e.g., sarcoidosis, \namyloidosis)",
+            "End of life (e.g., transition to comfort care)",
+            "Organ and tissue donation"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Plans of Care",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Evaluation of Care",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Health Promotion",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "PROFESSIONAL CARING & ETHICAL PRACTICE",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advocacy/Moral Agency (3%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Caring Practices (3%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Response to Diversity (3%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facilitation of Learning (1%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Collaboration (3%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems Thinking(3%)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinical Inquiry (3%)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/acnpcagexamhandbook.pdf",

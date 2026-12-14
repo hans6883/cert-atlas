@@ -6,32 +6,31 @@
   "certification_name": "Salesforce Certified Platform Developer II",
   "version": "Winter '24 release",
   "source_url": "https://trailhead.salesforce.com/help?article=Salesforce-Certified-Platform-Developer-II-Exam-Guide",
-  "passing_score": 63,
-  "passing_score_scale": null,
+  "passing_score": 70,
+  "passing_score_scale": "70%",
   "total_questions": 65,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Proctored exam delivered onsite at a testing center or in an online environment",
   "duration_minutes": 120,
-  "exam_price_usd": 400.0,
-  "exam_price_notes": "Retake fee $100.",
+  "exam_price_usd": 200,
+  "exam_price_notes": "US$200, JPY¥30,000, plus applicable taxes as required per local law",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/salesforce",
   "testing_centers": [
     {
-      "provider": "Kryterion / Webassessor",
-      "scheduling_url": "https://www.webassessor.com/salesforce",
-      "notes": "In-person and online proctored via Kryterion Webassessor"
+      "provider": "testing center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID. Name must match Webassessor registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials. No access to Salesforce org. Proctor monitors via webcam.",
+  "exam_rules": "No hard-copy or online materials may be referenced during the exam.",
   "certification_validity_years": 1,
   "renewal_required": true,
-  "renewal_options": "Salesforce releases three major updates per year. For each release, certified professionals must complete a free maintenance module on Trailhead to retain their certification. No cost for maintenance.",
+  "renewal_options": "complete the Salesforce Certified Platform Developer II certification maintenance badge on Trailhead once a year",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -41,20 +40,21 @@
     "French",
     "German"
   ],
-  "target_audience": "Individuals who would like to demonstrate their skills and knowledge in advanced programmatic capabilities of the Lightning Platform and data modeling to develop complex business logic and interfaces.",
-  "recommended_experience": "2-4 years of experience as a developer, including at least 1 year of design, implementation, and deployment experience on the Lightning Platform.",
+  "target_audience": "individuals who would like to demonstrate their skills and knowledge in advanced programmatic capabilities of the Lightning Platform and data modeling to develop complex business logic and interfaces",
+  "recommended_experience": "2-4 years of experience as a developer, including at least 1 year of design, implementation, and deployment experience on the Lightning Platform",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
-      "description": "Salesforce Certified Platform Developer I required",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "Salesforce Certified Platform Developer certification is a prerequisite for this certification",
+      "is_required": true,
+      "source_url": "https://trailhead.salesforce.com/help?article=Salesforce-Certified-Platform-Developer-II-Exam-Guide"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake available after scheduling (no mandatory waiting period for first retake). Retake fee ~$100 for most exams."
+    "notes": "Retake fee: US$100, JPY¥15,000, plus applicable taxes as required per local law"
   },
   "domains": [
     {
@@ -63,17 +63,17 @@
       "weight_percent": 15.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Demonstrate knowledge of localization and multi-currency features and capabilities and how they affect coding.",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Given a scenario, justify using sharing objects and Apex managed sharing.",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Given a scenario, identify best practices for various types of custom metadata and custom settings, and how to implement required solutions.",
           "sub_objectives": []
         }
@@ -85,48 +85,48 @@
       "weight_percent": 27.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Given a scenario, identify the considerations of interactions between multiple processes, both declarative and programmatic.",
           "sub_objectives": []
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Given a scenario, propose and justify the optimal programmatic or declarative solution.",
           "sub_objectives": []
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Demonstrate knowledge of the best practices for writing Apex triggers.",
           "sub_objectives": []
         },
         {
-          "id": "2.4",
-          "title": "Describe the Apex features available for error handling and maintaining transactional integrity.",
+          "id": "",
+          "title": "Describe and use the Apex features available for error handling and maintaining transactional integrity.",
           "sub_objectives": []
         },
         {
-          "id": "2.5",
+          "id": "",
           "title": "Demonstrate how and where to use advanced keywords in a SOQL query structure.",
           "sub_objectives": []
         },
         {
-          "id": "2.6",
+          "id": "",
           "title": "Analyze a set of requirements and determine the benefits of using asynchronous Apex coding.",
           "sub_objectives": []
         },
         {
-          "id": "2.7",
+          "id": "",
           "title": "Given a scenario and requirements, identify the appropriate dynamic Apex feature to use in the solution.",
           "sub_objectives": []
         },
         {
-          "id": "2.8",
+          "id": "",
           "title": "Given a scenario, identify the appropriate publish / subscribe logic for platform events.",
           "sub_objectives": []
         },
         {
-          "id": "2.9",
-          "title": "Given a scenario, apply programmatic integration techniques and platform features for inbound and outbound communication.",
+          "id": "",
+          "title": "Given a scenario, apply the programmatic integration techniques and platform features for inbound and outbound communication.",
           "sub_objectives": []
         }
       ]
@@ -137,38 +137,38 @@
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Given requirements and code snippets for a Lightning web component or Aura component and its Apex controller class, analyze and determine necessary changes to the Apex class.",
+          "id": "",
+          "title": "Given requirements and code snippets for a LWC or Aura Component and its Apex controller class, analyze determine any changes.",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Identify the techniques for using Visualforce to perform actions, partial page refreshes, and asynchronous operations.",
           "sub_objectives": []
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Given a scenario, identify best practices for displaying errors in the user interface.",
           "sub_objectives": []
         },
         {
-          "id": "3.4",
-          "title": "Given a set of requirements, select the appropriate Lightning web component, Aura component, or Visualforce solution and describe its benefits.",
+          "id": "",
+          "title": "Given a set of requirements, select the appropriate LWC, Aura Component, or Visualforce solution and identify its benefits.",
           "sub_objectives": []
         },
         {
-          "id": "3.5",
-          "title": "Given a scenario, describe the aspects of Lightning web components or Aura components that can be used to cause elements in a component's markup to display in a responsive manner based on a device's form factor.",
+          "id": "",
+          "title": "Identify aspects of LWC or Aura Components that can cause a component's markup to display in a responsive manner based on form factor.",
           "sub_objectives": []
         },
         {
-          "id": "3.6",
-          "title": "Given a scenario, implement the correct method to communicate events through Lightning web components or Aura components.",
+          "id": "",
+          "title": "Given a scenario, implement the correct method to communicate events through Lightning Web Components or Aura Components.",
           "sub_objectives": []
         },
         {
-          "id": "3.7",
-          "title": "Describe the purpose and benefit of static resources in Visualforce, Lightning web components, and Aura components.",
+          "id": "",
+          "title": "Describe the purpose and benefit of static resources in Visualforce, Lightning Web Components, and Aura Components.",
           "sub_objectives": []
         }
       ]
@@ -179,22 +179,22 @@
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Apply advanced techniques and tools for testing Apex classes and triggers, such as mocks and stubs.",
           "sub_objectives": []
         },
         {
-          "id": "4.2",
-          "title": "Apply techniques and tools for testing and debugging Lightning web components, Aura components, and Visualforce controllers, Visualforce controller extensions, and JavaScript.",
+          "id": "",
+          "title": "Apply techniques and tools for testing and debugging LWC, Aura Components, and Visualforce controllers and extensions, and JavaScript.",
           "sub_objectives": []
         },
         {
-          "id": "4.3",
-          "title": "Given a scenario, Apex code, Apex trigger, or Apex test that is not executing as expected, apply techniques and tools to isolate and identify the root cause.",
+          "id": "",
+          "title": "Given a scenario, Apex code, Apex trigger, or Apex tests that's not executing as expected, apply techniques tools to identify the cause.",
           "sub_objectives": []
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Given a scenario, formulate the deployment process, supporting tools, and mechanisms for source-driven development.",
           "sub_objectives": []
         }
@@ -206,34 +206,34 @@
       "weight_percent": 18.0,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Identify the common performance issues for user interfaces and demonstrate knowledge of techniques and tools to mitigate them.",
           "sub_objectives": []
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Given a scenario, choose the appropriate logic and query structure to maximize application performance and handle large data volumes.",
           "sub_objectives": []
         },
         {
-          "id": "5.3",
-          "title": "Analyze a given scenario and determine performance improvements that can be achieved with an asynchronous callout.",
+          "id": "",
+          "title": "Analyze a scenario and determine performance improvements that can be achieved with an asynchronous callout.",
           "sub_objectives": []
         },
         {
-          "id": "5.4",
-          "title": "Select scenarios where code reuse is applicable and how the reuse should be implemented.",
+          "id": "",
+          "title": "Identify scenarios where code reuse is applicable and how the reuse should be implemented.",
           "sub_objectives": []
         },
         {
-          "id": "5.5",
-          "title": "Given sample code, identify inefficiencies and demonstrate the ability to resolve them.",
+          "id": "",
+          "title": "Given sample code, identify inefficiencies and demonstrate how to resolve them.",
           "sub_objectives": []
         }
       ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://trailhead.salesforce.com/help?article=Salesforce-Certified-Platform-Developer-II-Exam-Guide",
   "official_study_resources": [
     {
       "resource_type": "online_course",

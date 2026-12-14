@@ -4,19 +4,25 @@
   "exam_code": "ASTAM",
   "certifying_body": "Society of Actuaries",
   "certification_name": "Associate of the Society of Actuaries (ASA) pathway component — ASTAM",
-  "version": null,
+  "version": "OCTOBER 2026",
   "source_url": "https://www.soa.org/globalassets/assets/files/edu/2026/astam/2026-fall-exam-astam-syllabus.pdf",
   "passing_score": null,
   "passing_score_scale": null,
-  "total_questions": null,
+  "total_questions": 6,
   "question_types": [],
-  "exam_format": null,
+  "exam_format": "The exam will be taken at Prometric testing centers.",
   "duration_minutes": 180,
   "exam_price_usd": 500.0,
-  "exam_price_notes": "Official SOA ASTAM exam home (fee $500*) and October 2026 / Fall 2026 syllabus PDF (retrieval 2026-08-27). Three-hour Prometric exam, six questions worth 60 points; one question answered in Excel workbook, five in exam answer booklets. Passing score and exam languages not published on retrieved page",
+  "exam_price_notes": "$500.00",
   "voucher_url": null,
-  "exam_registration_url": "https://www.soa.org/education/exam-req/edu-exam-astam/",
-  "testing_centers": [],
+  "exam_registration_url": "https://www.soa.org/education/exam-req/registration/edu-registration",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": null,
   "id_requirements": null,
   "exam_rules": null,
@@ -26,44 +32,51 @@
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Knowledge of the FM, P, and FAM exams, and the Mathematical Statistics VEE material is assumed for the ASTAM Exam.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Knowledge of the FM, P, and FAM exams, and the Mathematical Statistics VEE material is assumed for the ASTAM Exam.",
+      "is_required": true,
+      "source_url": "https://www.soa.org/globalassets/assets/files/edu/2026/astam/2026-fall-exam-astam-syllabus.pdf"
+    }
+  ],
   "retake_policy": null,
   "domains": [
     {
       "id": "1.0",
       "name": "Severity Models",
-      "weight_percent": 13.0,
       "weight_min": 8.0,
       "weight_max": 18.0,
+      "weight_percent": 13.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Describe how changes in the parameters affect the distributions.",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Create new distributions by multiplication by a constant, raising to a power, exponentiation, mixing and splicing.",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Understand and interpret the characteristics of severity distributions.",
           "sub_objectives": []
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Compare two distributions based on various characteristics of their tails, including moments, ratios of moments, limiting tail behavior, hazard rate functions, and mean excess functions.",
           "sub_objectives": []
         },
         {
-          "id": "1.5",
+          "id": "",
           "title": "Understand the derivation and characteristics of the Generalized Extreme Value and the Generalized Pareto distributions.",
           "sub_objectives": []
         },
         {
-          "id": "1.6",
+          "id": "",
           "title": "Apply the Generalized Extreme Value and the Generalized Pareto distributions to the estimation of tail risk measures and probabilities.",
           "sub_objectives": []
         }
@@ -72,22 +85,22 @@
     {
       "id": "2.0",
       "name": "Aggregate Models",
-      "weight_percent": 17.0,
       "weight_min": 12.0,
       "weight_max": 22.0,
+      "weight_percent": 17.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Use convolution and recursive formulas to derive probability and distribution functions for aggregate claims distributions with (a,b,0) or (a,b,1) frequency, and with discrete severity distributions.",
           "sub_objectives": []
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Derive the discretized version of a continuous distribution using the method of rounding and local moment matching.",
           "sub_objectives": []
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Perform calculations for sums of compound Poisson models.",
           "sub_objectives": []
         }
@@ -96,22 +109,22 @@
     {
       "id": "3.0",
       "name": "Coverage Modifications",
-      "weight_percent": 13.0,
       "weight_min": 8.0,
       "weight_max": 18.0,
+      "weight_percent": 13.0,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Evaluate the effects of the following coverage modifications: deductibles, policy limits, maximum covered loss, coinsurance, and stop loss reinsurance.",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Calculate and interpret loss elimination ratios, increased limits factors, and deductible factors.",
           "sub_objectives": []
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Evaluate and interpret the effects of inflation on losses.",
           "sub_objectives": []
         }
@@ -120,56 +133,60 @@
     {
       "id": "4.0",
       "name": "Construction and Selection of Parametric Models",
-      "weight_percent": 19.0,
       "weight_min": 14.0,
       "weight_max": 24.0,
+      "weight_percent": 19.0,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Estimate the parameters for frequency and severity distributions by maximum likelihood.",
           "sub_objectives": []
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Estimate the variance of the estimators and construct normal and non-normal confidence intervals.",
           "sub_objectives": []
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Use the delta method to estimate the variance of the maximum likelihood estimator of a function of the parameter(s).",
           "sub_objectives": []
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Estimate the parameters for severity, frequency, and aggregate distributions using Bayesian Estimation.",
           "sub_objectives": []
         },
         {
-          "id": "4.5",
-          "title": "Perform model selection using: Graphical procedures; Hypothesis tests, including Kolmogorov-Smirnov, Chi-square goodness-of-fit, and Likelihood ratio (LRT) tests; Score-based approaches, including Schwarz Bayesian Criterion (SBC), Bayesian Information Criterion (BIC), and Akaike Information Criterio",
-          "sub_objectives": []
+          "id": "",
+          "title": "Perform model selection using:",
+          "sub_objectives": [
+            "Graphical procedures.",
+            "Hypothesis tests, including Kolmogorov-Smirnov, Chi-square goodness-of-fit, and Likelihood ratio (LRT) tests.",
+            "Score-based approaches, including Schwarz Bayesian Criterion (SBC), Bayesian Information Criterion (BIC), and Akaike Information Criterion (AIC)."
+          ]
         }
       ]
     },
     {
       "id": "5.0",
       "name": "Credibility",
-      "weight_percent": 16.0,
       "weight_min": 12.0,
       "weight_max": 20.0,
+      "weight_percent": 16.0,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Explain and apply Bayesian (greatest accuracy) credibility.",
           "sub_objectives": []
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Apply Bühlmann and Bühlmann-Straub models and understand their relationship to Bayesian models.",
           "sub_objectives": []
         },
         {
-          "id": "5.3",
+          "id": "",
           "title": "Explain and apply empirical Bayesian estimation in the nonparametric and semiparametric cases.",
           "sub_objectives": []
         }
@@ -178,32 +195,42 @@
     {
       "id": "6.0",
       "name": "Reserving and Pricing for Short-Term Insurance Coverages",
-      "weight_percent": 22.0,
       "weight_min": 15.0,
       "weight_max": 29.0,
+      "weight_percent": 22.0,
       "objectives": [
         {
-          "id": "6.1",
-          "title": "Understand, interpret, and apply techniques for estimating outstanding claims, using the following methods: Expected Loss Ratio; Chain-Ladder; Bornhuetter-Ferguson; Bayesian; Frequency and Severity.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Understand, interpret, and apply techniques for estimating outstanding claims, using the following methods:",
+          "sub_objectives": [
+            "Expected Loss Ratio",
+            "Chain-Ladder",
+            "Bornhuetter-Ferguson",
+            "Bayesian",
+            "Frequency and Severity"
+          ]
         },
         {
-          "id": "6.2",
-          "title": "Understand, interpret, and apply the following statistical models and assumptions used for outstanding claims reserves: Mack’s model; Poisson model; Overdispersed Poisson model.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Understand, interpret, and apply the following statistical models and assumptions used for outstanding claims reserves:",
+          "sub_objectives": [
+            "Mack’s model",
+            "Poisson model",
+            "Overdispersed Poisson model"
+          ]
         },
         {
-          "id": "6.3",
+          "id": "",
           "title": "Calculate projected losses using trend analysis.",
           "sub_objectives": []
         },
         {
-          "id": "6.4",
+          "id": "",
           "title": "Calculate overall average rates and rate changes using the loss cost and loss ratio methods.",
           "sub_objectives": []
         },
         {
-          "id": "6.5",
+          "id": "",
           "title": "Calculate risk classification differential changes, including balancing back.",
           "sub_objectives": []
         }
