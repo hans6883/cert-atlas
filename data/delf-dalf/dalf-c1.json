@@ -3,14 +3,18 @@
   "exam_name": "DALF C1",
   "exam_code": "DALF C1",
   "certifying_body": "DELF/DALF",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.france-education-international.fr/diplome/delf-dalf/adulte/dalf-c1",
+  "certification_name": "DIPLÔME APPROFONDI DE LANGUE FRANÇAISE",
+  "version": "Sèvres, Juillet 2026",
+  "source_url": "https://www.france-education-international.fr/document/dalf-c1sujet-demo-candidat-coll",
   "passing_score": 50,
-  "passing_score_scale": null,
+  "passing_score_scale": "50/100",
   "total_questions": null,
-  "question_types": [],
-  "exam_format": null,
+  "question_types": [
+    "questions avec plusieurs choix possibles",
+    "questions avec réponses courtes",
+    "vrai ou faux"
+  ],
+  "exam_format": "trois épreuves collectives où d’autres candidats passent en même temps l’épreuve, dans la même salle. Et une épreuve individuelle où chaque candidat est seul devant 2 examinateurs",
   "duration_minutes": 270,
   "exam_price_usd": null,
   "exam_price_notes": "~€140–€200 (~$155–$220 USD) depending on country and centre",
@@ -18,14 +22,14 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Institut Français, Alliance Française, and authorised exam centres (175 countries)",
-      "scheduling_url": "https://www.france-education-international.fr/diplome/delf-dalf/ou-passer-examen",
+      "provider": "centre d’examen agréé",
+      "scheduling_url": null,
       "notes": null
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid government-issued photo ID required (passport, national identity card, or equivalent). Name on registration must exactly match ID presented on exam day.",
-  "exam_rules": "No dictionaries, notes, or electronic devices permitted during written components. Oral components are conducted with an examiner (face-to-face or recorded). Candidates must arrive at least 30 minutes before the scheduled start time. Written and oral components may be on different days depending on the centre.",
+  "id_requirements": "présenter une pièce d’identité valide le jour de l’examen, comportant une photo et une signature. La pièce d’identité ne doit pas être au format numérique ni photocopiée",
+  "exam_rules": "ranger toutes ses affaires personnelles, d’éteindre ses appareils électroniques et de les placer à l’endroit indiqué par le surveillant",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": null,
@@ -46,32 +50,62 @@
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "No mandatory waiting period between DELF/DALF attempts. Candidates may retake any diploma level at any available session. Exam sessions vary by country — typically 2–4 per year depending on the centre."
+    "notes": "se présenter autant de fois qu’il le souhaite à un examen jusqu’à l’obtention du diplôme, à condition d’avoir obtenu ses résultats avant de procéder à une nouvelle inscription"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Compréhension de l'oral — Listening Comprehension (long documents)",
+      "id": "",
+      "name": "Compréhension de l’oral",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Réponse à des questionnaires de compréhension portant sur des documents enregistrés",
+          "sub_objectives": [
+            "un document long (entretien, cours, conférence…) (deux écoutes)",
+            "plusieurs brefs documents radiodiffusés (flashs d’information, sondages, spots publicitaires…) (une écoute)"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Compréhension des écrits — Reading Comprehension (academic texts)",
+      "id": "",
+      "name": "Compréhension des écrits",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Réponse à des questionnaires de compréhension portant sur un texte d’idées (littéraire ou journalistique), de 1 000 mots environ",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Production écrite — Written Production (synthesis + personal essay)",
+      "id": "",
+      "name": "Production écrite",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Épreuve en deux parties",
+          "sub_objectives": [
+            "synthèse à partir de plusieurs documents écrits d’une longueur totale d’environ 1 000 mots",
+            "essai argumenté à partir du contenu des documents"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Production orale — Oral Production (expose + discussion)",
+      "id": "",
+      "name": "Production orale",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Exposé à partir de plusieurs documents écrits, suivi d’une discussion avec le jury",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.france-education-international.fr/document/manuel-candidat-dalf-c1",

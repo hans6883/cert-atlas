@@ -3,12 +3,12 @@
   "exam_name": "CCFR (CrowdStrike Certified Falcon Responder)",
   "exam_code": "CCFR",
   "certifying_body": "CrowdStrike",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "CCFR certification",
+  "version": "CCFR Certification Guide, Last Updated: September 2026",
   "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/CCFR_CertificationGuidepdf",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing)",
-  "total_questions": 50,
+  "total_questions": 60,
   "question_types": [
     "Multiple Choice"
   ],
@@ -20,9 +20,9 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "PSI Online",
-      "scheduling_url": "https://www.crowdstrike.com/en-us/services/training/",
-      "notes": "Online proctored exams via PSI"
+      "provider": "Pearson",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -30,17 +30,36 @@
   "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored: must be alone in room, no second monitors, no virtual machines or remote desktop. CCFH: CCFA recommended as prerequisite but not strictly enforced.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Renew by retaking and passing the current version of the exam before expiry.",
+  "renewal_options": "Recertification requires passing the most current version of the exam upon expiration of certification.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Candidates should have at least six (6) months of experience with CrowdStrike Falcon in a production environment.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Accept the CrowdStrike Certification Exam Agreement",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/CCFR_CertificationGuidepdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/CCFR_CertificationGuidepdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Purchase a CrowdStrike exam voucher to register for the exam",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/CCFR_CertificationGuidepdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between failed attempts. No limit on total attempts."
+    "notes": "After the second attempt, a candidate will need to wait seven (7) days for the third attempt and any subsequent attempts. Wait time begins the day after the attempt."
   },
   "domains": [
     {
