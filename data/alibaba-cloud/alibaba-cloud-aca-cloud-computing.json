@@ -5,13 +5,13 @@
   "certifying_body": "Alibaba Cloud",
   "certification_name": "Alibaba Cloud Certified Cloud Computing Engineer (Associate)",
   "version": null,
-  "source_url": "https://www.alibabacloud.com/en/academy/certification_cloud_engineer_associate",
+  "source_url": "https://files.alicdn.com/tpsservice/8bc55d10a75479fc54de08b27b965f73.pdf",
   "passing_score": 80,
-  "passing_score_scale": "80 (out of 100 points)",
+  "passing_score_scale": "Score range: 0-100",
   "total_questions": 50,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response"
+    "Single-choice",
+    "Multiple-choice"
   ],
   "exam_format": "Enter exam platform to choose either the offline or online test.",
   "duration_minutes": 60,
@@ -36,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": "A Cloud Computing Engineer is responsible for understanding Alibaba Cloud services to create, configure, and manage cloud resources.",
-  "recommended_experience": null,
+  "target_audience": "practitioners and learners in the cloud computing field, including but not limited to IT operations personnel, development engineers, solution consultants, technical managers, pre-sales personnel, and students",
+  "recommended_experience": "Candidates do not need prior cloud computing work experience, but are recommended to have a preliminary understanding of common IT fundamentals such as servers, networks, databases, and operating systems.",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 14,
@@ -45,8 +45,341 @@
     "max_attempts_total": null,
     "notes": "14 days are required between the taking of any two professional exams."
   },
-  "domains": [],
-  "official_objectives_url": null,
+  "domains": [
+    {
+      "id": "",
+      "name": "Cloud Concepts and Fundamentals",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Cloud Computing Fundamentals",
+          "sub_objectives": [
+            "Typical challenges of traditional IT infrastructure (long procurement cycles, low resource utilization, heavy operations burden, difficulty in elastically responding to business fluctuations)",
+            "Basic definition and characteristics of cloud computing (on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service)",
+            "The three service models of cloud computing (IaaS, PaaS, and SaaS) and their differences in responsibility boundaries",
+            "MaaS (Model as a Service) as a new service model in the AI era",
+            "Core differences between different cloud deployment models (public cloud and private cloud)",
+            "Core value of cloud computing compared with traditional IT (elasticity, agility, cost, security, stability, and performance)",
+            "Alibaba Cloud's positioning and technological advantages in the China public cloud market",
+            "Describe the core problems encountered by traditional IT when supporting internet-based and AI businesses",
+            "Distinguish the responsibilities assumed by the user and the cloud provider in the four service models of IaaS, PaaS, SaaS, and MaaS",
+            "Select an appropriate deployment model based on business characteristics",
+            "Explain the core value proposition of cloud computing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 Global Infrastructure",
+          "sub_objectives": [
+            "Hierarchical composition of Alibaba Cloud global infrastructure (regions, availability zones, and edge nodes)",
+            "Physical isolation design of regions and availability zones (independent power, network, and cooling systems)",
+            "Basic principles of achieving high availability through multi-AZ deployment within the same region",
+            "Basic principles of achieving disaster recovery and nearby access through cross-region deployment",
+            "The role of edge nodes and Content Delivery Network (CDN) in reducing access latency",
+            "Key factors to consider when selecting a region (business user distribution, compliance and data sovereignty, product availability, and cost differences)",
+            "Distinguish the concepts and use cases of regions, availability zones, and edge nodes",
+            "Describe how multi-AZ deployment within the same region ensures business continuity during a single-AZ failure",
+            "Select an appropriate region based on business compliance requirements and user distribution",
+            "Explain how CDN improves user experience through nearby access"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Core Cloud Technology and Services",
+      "weight_percent": 40.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Cloud Compute Services",
+          "sub_objectives": [
+            "Core concepts of Elastic Compute Service (ECS) (instances, images, block storage, networks, and snapshots)",
+            "Applicable scenarios of ECS instance families (general-purpose, compute-optimized, memory-optimized, and GPU heterogeneous computing)",
+            "Basic principles of Auto Scaling in responding to business fluctuations",
+            "Positioning of Container Service for Kubernetes (ACK) and the basic concepts of Kubernetes",
+            "Core concepts of serverless computing (pay for actual usage and no O&M required)",
+            "Positioning differences between Function Compute (FC) and Serverless App Engine (SAE)",
+            "The role of GPU-accelerated cloud servers and PAI-Lingjun (Lingjun AI Computing) clusters in AI training and inference scenarios",
+            "Positioning of Model Studio (Bailian) as a large-model-service MaaS platform",
+            "Select an appropriate ECS instance family based on business characteristics (web applications, databases, AI training, and batch processing)",
+            "Distinguish the applicable scenarios of three compute forms: ECS (IaaS), ACK (containerized PaaS), and Function Compute (serverless)",
+            "Describe how Auto Scaling automatically scales out during business peaks and scales in during business troughs",
+            "Distinguish the positioning of Model Studio (Bailian) as a MaaS platform from PAI-Lingjun as underlying AI training computing power"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 Cloud Network Isolation and Connectivity",
+          "sub_objectives": [
+            "Core concepts of Virtual Private Cloud (VPC) (CIDR blocks, vSwitches, routing, and isolation)",
+            "Design approach of using separate VPCs for different businesses and different environments to achieve isolation",
+            "The scope and collaboration of network access control mechanisms within a VPC (security groups and network ACLs)",
+            "Common ways for a VPC to connect to the internet (Elastic IP Address, NAT Gateway, and Server Load Balancer)",
+            "Positioning and applicable scenarios of SLB, ALB, and NLB",
+            "Typical scenarios for VPC interconnection (cross-region within the same account, cross-account, and interconnection with on-premises data centers)",
+            "Basic functions of Cloud Enterprise Network (CEN), VPN Gateway, and Express Connect",
+            "How PrivateLink exposes services across VPCs",
+            "Design concept of DMZ (demilitarized zone) and its implementation in the cloud",
+            "Describe how VPC provides natural network isolation for cloud workloads",
+            "Distinguish the scope of security groups (instance-level) and network ACLs (subnet-level)",
+            "Select an appropriate combination of network products based on business scenarios (internet-facing web services, internal databases, and hybrid cloud interconnection)",
+            "Describe the basic architecture for centrally managing public internet access through a DMZ VPC"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Cloud Storage Services",
+          "sub_objectives": [
+            "Typical storage requirements of the three data types (structured, semi-structured, and unstructured)",
+            "Core concepts of Object Storage Service (OSS) (buckets, objects, and storage classes)",
+            "Applicable scenarios and data retrieval mechanisms of OSS storage classes (Standard, Infrequent Access, Archive, and Cold Archive)",
+            "Using OSS lifecycle rules to automatically transition objects to lower-cost storage classes and delete expired objects",
+            "Positioning and performance differences of Elastic Block Storage (EBS) (ESSD, SSD, and Ultra Disk)",
+            "Applicable scenarios of File Storage NAS and File Storage CPFS",
+            "Design principles of data durability (multi-replica redundancy) and availability (cross-AZ deployment)",
+            "Basic mechanisms of storage encryption (KMS-managed keys) and access control (bucket policies and RAM)",
+            "Select an appropriate storage product based on data type and access frequency",
+            "Distinguish the core differences and typical scenarios of OSS (object storage), EBS (block storage), and NAS (file storage)",
+            "Configure OSS lifecycle rules for cost optimization",
+            "Describe how multi-replica redundancy ensures data durability"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 Cloud Database Services",
+          "sub_objectives": [
+            "Basic differences between relational and non-relational databases",
+            "Differences between OLTP (online transaction processing) and OLAP (online analytical processing) business scenarios",
+            "Positioning and managed-service advantages of ApsaraDB RDS (MySQL, PostgreSQL, and SQL Server)",
+            "Storage-compute separation architecture and core advantages of the cloud-native relational database PolarDB",
+            "Positioning of the cloud-native data warehouse AnalyticDB for analytics-oriented scenarios",
+            "Applicability of the cloud-native multi-model database Lindorm to wide-column and time-series scenarios",
+            "Applicable scenarios of Tablestore as a NoSQL wide-column database",
+            "Typical applications of common NoSQL databases such as Tair and ApsaraDB for MongoDB",
+            "The role of vector databases in AI applications and RAG scenarios",
+            "Positioning of Data Management (DMS) as a unified database management and development platform",
+            "The role of Data Transmission Service (DTS) in database migration and synchronization scenarios",
+            "Distinguish OLTP and OLAP scenarios and select an appropriate database product",
+            "Select an appropriate database based on business characteristics (relational transactions, analytical queries, large-scale KV storage, and vector retrieval)",
+            "Distinguish the positioning of RDS (managed relational database service) from PolarDB (cloud-native database)",
+            "Describe how DTS synchronizes data during workload migration"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.5 Cloud Observability",
+          "sub_objectives": [
+            "Three core types of observability data (logs, metrics, and traces)",
+            "Core capabilities of Log Service (SLS) (log collection, query and analysis, alerting, and archiving)",
+            "Positioning of Application Real-Time Monitoring Service (ARMS) (application performance monitoring, frontend monitoring, and distributed tracing)",
+            "Positioning of CloudMonitor as infrastructure-level monitoring",
+            "Alert management and notification channels (SMS, email, DingTalk, and webhook)",
+            "Applications of observability data in troubleshooting, performance optimization, and capacity planning",
+            "Distinguish the purposes of logs, metrics, and traces",
+            "Select an appropriate observability product based on monitoring requirements (infrastructure, application performance, and business metrics)",
+            "Describe how to quickly locate business exceptions with Log Service (SLS)",
+            "Explain how distributed tracing helps locate performance bottlenecks in distributed applications"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Cloud Security, Identity, and Compliance",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Security Shared Responsibility Model",
+          "sub_objectives": [
+            "Core concept of the cloud security shared responsibility model (the cloud platform is responsible for the security \"of\" the cloud, and the user is responsible for security \"in\" the cloud)",
+            "How responsibility boundaries change across different service models (IaaS, PaaS, SaaS, and MaaS)",
+            "Scope of cloud platform responsibility (data centers, the virtualization layer, and the security of cloud products themselves)",
+            "Scope of user responsibility (data, identity and permissions, applications, and resource configuration)",
+            "Describe the basic principles of the cloud security shared responsibility model",
+            "Distinguish the security responsibilities assumed by the user and the cloud platform in IaaS, PaaS, SaaS, and MaaS scenarios",
+            "Identify the parts that the user should be responsible for in common cloud security incidents"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Cloud Security Protection Boundaries",
+          "sub_objectives": [
+            "Core concept of cloud security protection boundaries (trusted identities access explicitly authorized resources from trusted networks)",
+            "Collaboration among the three elements: identity boundary, network boundary, and resource boundary",
+            "Risks associated with the highest privileges of the main account and the role of multi-factor authentication (MFA)",
+            "Core concepts of Resource Access Management (RAM) (RAM users, RAM user groups, RAM roles, and RAM policies)",
+            "Application of the least privilege principle in authorization design",
+            "Multi-account organization structure of Resource Directory (RD) and control policies",
+            "Differences in the scope of RAM policies and control policies",
+            "Design concepts of VPC-based network isolation and DMZ",
+            "Collaboration between security groups and network ACLs in internal traffic protection",
+            "Public entry protection measures (Anti-DDoS, Web Application Firewall (WAF), and Cloud Firewall)",
+            "Representative example of resource-based policies: OSS bucket policies",
+            "The role of VPC endpoints and VPC policies in controlling access to cloud services",
+            "Priority order for policy evaluation (Control Policy → RAM Policy → VPC Policy → resource policy)",
+            "Describe how RAM authenticates and authorizes through users, roles, and policies",
+            "Distinguish the scope of RAM policies (within an account) from control policies (across accounts)",
+            "Design a secure access architecture that combines identity, network, and resource protection",
+            "Describe the protection positioning of security groups, network ACLs, WAF, and Cloud Firewall",
+            "Explain how OSS bucket policies serve as the last line of defense for data access"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.3 Workload and Data Security",
+          "sub_objectives": [
+            "Core tasks of workload security (asset identification, vulnerability scanning, and runtime protection)",
+            "The role of Security Center in asset inventory, vulnerability management, and threat detection",
+            "Typical approaches to data lifecycle security (classification and grading, encryption in transit, and encryption at rest)",
+            "Automatic discovery and classification of sensitive data by Data Security Center (DSC)",
+            "The role of Key Management Service (KMS) in encrypting data in cloud products",
+            "Applicability of Hardware Security Module (HSM) in financial-grade encryption compliance scenarios",
+            "Protection of \"data in use\" through trusted computing and confidential computing",
+            "Detection capabilities of Content Security for UGC and AIGC risks",
+            "Bidirectional filtering of the inputs and outputs of large model applications by AI Guardrails",
+            "Describe how data security should span the complete lifecycle of collection, transmission, storage, use, and destruction",
+            "Distinguish the applicable scenarios of encryption in transit (TLS/SSL), encryption at rest (KMS), and runtime encryption (confidential computing)",
+            "Describe the considerations for choosing between KMS-managed keys and bring-your-own-key (BYOK)",
+            "Explain the application of Content Security in UGC moderation and AIGC risk control"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.4 Continuous Security Risk Governance",
+          "sub_objectives": [
+            "Complete recording of cloud account operations by ActionTrail",
+            "Typical fields of ActionTrail logs (operator, time, IP address, operation type, and target resource)",
+            "Continuous compliance checks of cloud resource configuration by Cloud Config",
+            "Basic mechanisms of compliance rules and automatic remediation",
+            "The problem of multi-account audit silos and unified audit archiving (SLS Log Audit Service, OSS, and MaxCompute)",
+            "Shifting security operations from reactive fixes to proactive prevention",
+            "Distinguish the positioning of ActionTrail (who did what) from Cloud Config (whether the current state is compliant)",
+            "Describe how to trace security incidents using ActionTrail logs",
+            "Explain how Cloud Config automatically discovers non-compliant configurations and triggers alerts",
+            "Describe a basic approach to unified audit archiving in enterprise multi-account scenarios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Accelerating Business and AI Innovation with Cloud",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Accelerate Business Innovation with the Cloud",
+          "sub_objectives": [
+            "Core concepts of application modernization (from monolith to microservices, from physical servers to containers, and from virtualization to serverless)",
+            "Basic concepts of microservice architecture and service governance",
+            "Value of containerization and Kubernetes in application delivery and operations",
+            "Basic workflow of DevOps and CI/CD",
+            "Positioning of Alibaba Cloud DevOps as a one-stop development collaboration platform",
+            "Basic concepts of data-driven business decision-making",
+            "Core capabilities of a cloud data platform (data integration, governance, development, and services)",
+            "The concept of a business platform accumulating common capabilities to support rapid business innovation",
+            "Event-driven architecture (EDA) and the application of messaging services",
+            "Describe how application modernization improves business iteration efficiency and stability",
+            "Distinguish the roles of microservices, containers, and serverless in application modernization",
+            "Explain how DevOps and CI/CD shorten business iteration cycles",
+            "Describe the basic closed loop of data-driven decision-making (data collection → processing → analysis → decision-making)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 Accelerate AI Innovation with the Cloud",
+          "sub_objectives": [
+            "Evolution of AI technology (traditional machine learning → deep learning → large models and generative AI)",
+            "Basic concepts of large language models (LLMs) and multimodal large models",
+            "Core concepts of the large model service MaaS (ready to use out of the box and pay per token)",
+            "Core capabilities of Model Studio (Bailian) as a large model service platform (model invocation, application building, and knowledge bases)",
+            "Basic positioning of the Qwen model family",
+            "Positioning of Platform for AI (PAI) (a full-stack AI development platform for data scientists)",
+            "The role of the PAI-EAS model deployment service",
+            "Basic principles of embeddings and their application in semantic retrieval",
+            "Positioning of vector retrieval products (Milvus, the OpenSearch vector retrieval edition, and DashVector)",
+            "Basic workflow of RAG (retrieval-augmented generation) (knowledge ingestion → similarity retrieval → augmented generation)",
+            "How RAG mitigates the hallucination problem of large models",
+            "Basic concepts of AI agents and tool invocation",
+            "New demands of AI-native applications on cloud infrastructure (GPU, network, and storage)",
+            "Distinguish traditional AI and generative AI in terms of capability boundaries and applicable scenarios",
+            "Describe the differences between Model Studio and PAI in terms of ease of use and positioning",
+            "Explain the basic workflow of RAG and its significance in addressing the hallucination problem of large models",
+            "Select an appropriate vector retrieval product based on AI application requirements",
+            "Describe the new requirements that AI-native applications place on cloud infrastructure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Cloud Cost, Architecture, and Migration Best Practices",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Cloud Costs and Spending",
+          "sub_objectives": [
+            "Typical billing models for cloud resources (pay-as-you-go, subscription, reserved instances, and savings plans)",
+            "Applicable scenarios and cost trade-offs of different billing models",
+            "Resource utilization (CPU usage, memory usage, and disk throughput) as the foundation of cost optimization",
+            "Core FinOps concepts for cost governance (visibility, allocation, and optimization)",
+            "Basic capabilities of the Billing Management console and bill management",
+            "The role of resource groups and tags in cost allocation",
+            "Multi-account cost management through unified billing with Resource Directory",
+            "Common cost optimization measures (Auto Scaling, instance type adjustment, storage tiering, and reserved instances or savings plans)",
+            "Strategies for combining pay-as-you-go and subscription to handle stable and fluctuating workloads",
+            "Describe the core differences among the four billing models: pay-as-you-go, subscription, reserved instances, and savings plans",
+            "Select an appropriate billing method based on workload characteristics (stable, predictable, and bursty)",
+            "Describe the basic method for allocating costs across departments and projects using tags",
+            "Identify cost optimization opportunities in typical scenarios (idle resources, over-provisioning, and cold data that has not been tiered)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.2 Migration to Cloud",
+          "sub_objectives": [
+            "Typical drivers of cloud migration (data center lease expiration, business expansion, cost reduction and efficiency improvement, and technology upgrades)",
+            "Basic cloud adoption path based on the Cloud Adoption Framework (CAF): Strategy, Readiness, Migration, and Governance",
+            "Key modules of a Landing Zone (resource planning, financial management, network planning, and security and compliance)",
+            "Core differences among the three common migration strategies (Rehost, Replatform, and Refactor)",
+            "The role of Server Migration Center (SMC) in server migration",
+            "The role of Data Transmission Service (DTS) in database migration",
+            "Positioning of Data Transport (offline migration), the Online Migration Service, and similar tools in large-scale data migration",
+            "The role of hybrid cloud architecture during the migration transition period",
+            "Business continuity assurance and rollback plans during migration",
+            "Describe the complete workflow and key stages of migrating workloads to the cloud",
+            "Distinguish the typical applicable scenarios of Rehost (lift-and-shift) and Refactor in the three migration strategies",
+            "Select an appropriate migration tool for different resource types (servers, databases, and large-scale file data)",
+            "Describe how hybrid cloud ensures business continuity during the migration transition period"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.3 Cloud Well-Architected Framework",
+          "sub_objectives": [
+            "Basic concepts of the Alibaba Cloud Well-Architected Framework",
+            "Five pillars of the Well-Architected Framework: security and compliance, reliability, performance efficiency, cost optimization, and operational excellence",
+            "Core principles of the security and compliance pillar (defense in depth, least privilege, and automated response)",
+            "Core principles of the reliability pillar (eliminating single points of failure, observability, fault drills, and canary releases)",
+            "Core principles of the performance efficiency pillar (right-sized selection, elastic scaling, cache acceleration, and asynchronous decoupling)",
+            "Core principles of the cost optimization pillar (visibility, allocation, optimization, and continuous governance)",
+            "Core principles of the operational excellence pillar (infrastructure as code, automated operations, and continuous improvement)",
+            "Application of RTO (recovery time objective) and RPO (recovery point objective) in reliability design",
+            "Typical high-availability architectures such as active-active in the same region, active-active across regions, and three data centers across two regions",
+            "Describe the core concerns of each of the five pillars of the Alibaba Cloud Well-Architected Framework",
+            "Distinguish the two key disaster recovery metrics, RTO and RPO",
+            "Select an appropriate high-availability architecture (single AZ, multi-AZ within the same region, or cross-region) based on business availability requirements",
+            "Use the Well-Architected Framework to evaluate improvement directions for existing cloud solutions"
+          ]
+        }
+      ]
+    }
+  ],
+  "official_objectives_url": "https://files.alicdn.com/tpsservice/8bc55d10a75479fc54de08b27b965f73.pdf",
   "official_study_resources": [
     {
       "resource_type": "study_guide",
