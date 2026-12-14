@@ -4,28 +4,30 @@
   "exam_code": "TOPIK I",
   "certifying_body": "TOPIK",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.topik-hk.org/eng/detail.asp",
+  "version": "Question Structure & Test Time (from the year 2024)",
+  "source_url": "https://topik-hk.org/eng/detail.asp",
   "passing_score": 80,
-  "passing_score_scale": null,
+  "passing_score_scale": "points",
   "total_questions": 70,
-  "question_types": [],
-  "exam_format": null,
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "paper-based TOPIK (TOPIK PBT)",
   "duration_minutes": 100,
   "exam_price_usd": 35.0,
-  "exam_price_notes": "~₩35,000 in Korea (~$26 USD); varies abroad (~$35–55 USD depending on country); fee covers both Level 1 and Level 2 certification eligibility",
+  "exam_price_notes": "TOPIK I – HK$500; TOPIK II – HK$600",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "NIIED TOPIK Official Test Centres (Korea and worldwide)",
-      "scheduling_url": "https://www.topik.go.kr/usr/cmm/index.do",
+      "provider": "Korean International School",
+      "scheduling_url": null,
       "notes": null
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid government-issued photo ID required. In Korea: Resident registration card, passport, or alien registration card. Overseas: Passport or equivalent national ID card.",
-  "exam_rules": "No electronic devices (including mobile phones) allowed in exam rooms. TOPIK I: Listening + Reading only (multiple-choice OMR). TOPIK II: Listening + Reading (multiple-choice) + Writing (short-answer and essay tasks). Candidates must arrive at least 20 minutes before exam start. Late entry is not permitted after the exam begins.",
+  "id_requirements": "Candidates must bring along valid personal identification document and the given identification slip in order to take the test.",
+  "exam_rules": "Seated time for TOPIK I is 8:15-8:40am, TOPIK II is 11:25-11:50am. Any latecomer arrives after 8:40am for TOPIK I or 11:50am for TOPIK II is not allowed to take the test.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": null,
@@ -33,7 +35,7 @@
   "available_languages": [
     "Korean"
   ],
-  "target_audience": null,
+  "target_audience": "Overseas Koreans and foreigners for whom Korean is a second language (no age limit)",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -52,13 +54,11 @@
     {
       "id": "1",
       "name": "Listening",
-      "weight_percent": null,
       "objectives": []
     },
     {
       "id": "2",
       "name": "Reading",
-      "weight_percent": null,
       "objectives": []
     }
   ],

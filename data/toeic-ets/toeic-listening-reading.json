@@ -3,44 +3,119 @@
   "exam_name": "TOEIC Listening and Reading Test",
   "exam_code": null,
   "certifying_body": "TOEIC (ETS)",
-  "certification_name": null,
+  "certification_name": "TOEIC® Listening and Reading Official Score Certificate",
   "version": null,
-  "source_url": "https://www.ets.org/toeic/about/listening-reading.html",
+  "source_url": "https://www.ets.org/pdfs/toeic/toeic-listening-reading-score-user-guide.pdf",
   "passing_score": "No pass/fail score published",
-  "passing_score_scale": null,
+  "passing_score_scale": "not the type of test that awards a pass or fail grade",
   "total_questions": 200,
-  "question_types": [],
-  "exam_format": "Computer-based at authorized test centres; L&R is paper-based in some countries",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "multiple-choice test that consists of 200 questions divided into two separately timed sections",
   "duration_minutes": 120,
   "exam_price_usd": 80.0,
-  "exam_price_notes": "$60-$180 USD depending on country and test centre. Proctored at authorized TOEIC centres.",
+  "exam_price_notes": "TOEIC Listening and Reading prices vary worldwide. To inquire about pricing in your area, contact your local EPN member.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "You must have acceptable and valid ID with a signature and photograph to be admitted to a test center. Expired documents are not acceptable.",
+  "exam_rules": "Mark only one answer for each question. If you mark more than one answer, that question will be counted wrong — even if one of the answers you marked is correct.",
   "certification_validity_years": 2,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "Personnel who use English in real-life work settings, such as businesses, hotels, hospitals, restaurants, international meetings, conventions, and sports events",
+  "recommended_experience": "The TOEIC test is not based on the content of any particular English course, but rather on the test-taker’s proficiency—the overall ability to use English.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "The test does not require specialized knowledge or vocabulary beyond that of a person who uses English in everyday workplace activities.",
+      "is_required": false,
+      "source_url": "https://www.ets.org/pdfs/toeic/toeic-listening-reading-test-examinee-handbook.pdf"
+    }
+  ],
+  "retake_policy": {
+    "notes": "TOEIC® Listening and Reading public testing is scheduled by the local EPN member. Contact your local EPN member for more information on test dates, locations, and how to register."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Section I: Listening",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 100,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Part I: Photographs",
+          "sub_objectives": [
+            "6 questions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Part II: Question–Response",
+          "sub_objectives": [
+            "25 questions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Part III: Conversations",
+          "sub_objectives": [
+            "39 questions; 13 conversations with 3 questions each"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Part IV: Talks",
+          "sub_objectives": [
+            "30 questions; 10 talks with 3 questions each"
+          ]
+        }
+      ],
+      "weight_percent": 50.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Section II: Reading",
-      "weight_percent": null,
-      "objectives": []
+      "question_count": 100,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Part V: Incomplete Sentences",
+          "sub_objectives": [
+            "30 questions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Part VI: Text Completion",
+          "sub_objectives": [
+            "16 questions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Part VII: Single Passage",
+          "sub_objectives": [
+            "29 questions; 10 reading texts with 2-4 questions each"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Multiple Passages",
+          "sub_objectives": [
+            "25 questions; 5 sets of double or triple passages with 5 questions per set"
+          ]
+        }
+      ],
+      "weight_percent": 50.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.ets.org/content/ets-org/language-master/en/home/toeic/about/listening-reading.html",
