@@ -3,85 +3,576 @@
   "exam_name": "CHMM",
   "exam_code": "CHMM",
   "certifying_body": "IHMM",
-  "version": null,
-  "source_url": "https://ihmm.org/wp-content/uploads/2020/05/2020_CHMM_Blueprint.pdf",
-  "passing_score": "Scaled pass/fail; fixed raw passing score not published",
+  "certification_name": "Certified Hazardous Materials Manager (CHMM®)",
+  "version": "Effective October 2020 (rev. May 2021)",
+  "source_url": "https://ihmm.org/wp-content/uploads/2021/03/2020-CHMM-Blueprint-Final_rev.2.24.21.pdf",
+  "passing_score": 700,
   "total_questions": 140,
+  "question_types": [
+    "multiple choice"
+  ],
+  "exam_format": "computer-based testing",
   "duration_minutes": 180,
+  "exam_price_usd": 360,
+  "exam_price_notes": "This includes a $175 nonrefundable application fee and a $360 examination fee.",
+  "testing_centers": [
+    {
+      "provider": "Kryterion",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "Candidates are required to bring two forms of identification, at least one of which must be a form of government-issued photo ID with a signature, to the test site (for example, a driver’s license or passport). The name on the ID must match exactly.",
+  "exam_rules": "All exam materials are the property of IHMM. Removal of any material from the exam room by unauthorized persons is prohibited. Copyrights for the IHMM exam are owned by IHMM. Any attempt to reproduce or memorize all or part of the exam is prohibited.",
+  "certification_validity_years": 5,
+  "renewal_required": true,
+  "renewal_options": "Over 5 years you need to earn 200 certification maintenance points or CMPs. You receive 100 CMPs for the job you perform, and then need to earn a minimum of another 100 CMPs in a variety of ways demonstrating your commitment to continuous improvement and remaining current with the demands of your profession and our communities of practice.",
+  "continuing_education_units": 200,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "A CHMM is a professional who manages hazardous materials and waste to protect public health and safety and the environment and provides proper controls for material handling, transportation, and security through applicable scientific and engineering technologies, best management practices, resource management, and regulatory compliance.",
+  "recommended_experience": "A minimum of four years of relevant experience in the field of hazardous materials management or a related field.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "A baccalaureate degree or higher from an accredited college or university, preferably with a major in applied science or related field, chemistry, biology, Geology, hazardous materials management, environmental science, environmental management, physical or life science, or environmental technology.",
+      "is_required": true,
+      "source_url": "https://ihmm.org/wp-content/uploads/2022/07/IHMM_Candidate_Handbook-_July-2022.pdf"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Applicants must have 4 years of relevant experience in the field of hazardous materials management or a related field.",
+      "is_required": true,
+      "source_url": "https://ihmm.org/wp-content/uploads/2022/07/IHMM_Candidate_Handbook-_July-2022.pdf"
+    }
+  ],
+  "retake_policy": {
+    "notes": "A candidate who fails an IHMM examination may retake it as soon as they feel comfortable. A candidate must also retake the exam within 12 months of the most recent examination date."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Planning for Materials with Hazards",
       "weight_percent": 9.35,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Identify hazardous materials by name.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.2 Given four SDS, identify the hazardous material.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.3 Given a laboratory report (boiling point, classification, PH, etc.), identify the constituent that makes this mixture hazardous.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.4 Given a scenario about pollution prevention, identify the preferred strategy that should be used.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.5 Identify examples of effective recycling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.6 Given a scenario involving pollution, identify the pollution impacts and the related regulations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.7 Given a scenario about a Pollution Prevention Opportunity Assessment (PPOA), identify the elements and sequence of events.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.8 Given a scenario about hazardous materials and process, identify the impact to air.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.9 Given a scenario hazardous materials and process, identify the impact to water resources.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.10 Given a scenario hazardous materials and process, identify the impact to soil.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.11 Identify the characteristics of minor and major permits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.12 Identify the characteristics of the permit application and permit review.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.13 Identify the characteristics of inspection, training, and waste requirements of permitting.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.14 Determine the threshold quantity of a regulated substance in a process required to comply with EPA's risk management program regulation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.15 Identify the components of Standard Operating Procedures (SOP).",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Shipping and Transporting Hazardous Waste and Hazardous Materials",
       "weight_percent": 10.34,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Given a scenario about hazmat transportation, identify requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.2 Given a scenario about packaging, identify the appropriate container.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.3 Given a scenario about transporting hazardous waste or hazardous materials and the method of transportation, identify the required labeling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.4 Given a scenario about shipping domestically or internationally, determine how hazardous materials should marked.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.5 Given a scenario, identify what information needs to be included in the shipping documents, and the proper shipping description format, and order of information.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.6 Given a shipment scenario, identify the required placarding.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.7 Identify conditions under which shipments, or portions of shipments, can be accepted or rejected.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Store Materials with Hazard",
       "weight_percent": 9.22,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Identify storage location site requirements for property containing hazardous materials/waste.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.2 Given a scenario about controlling inventory, identify the regulations that apply to that inventory.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.3 Given a scenario about storage of hazardous waste/material, identify the facility signage requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.4 Given a scenario about storing a hazardous waste/material, identify proper container labeling requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.5 Given a scenario about controlling access to hazardous materials/waste, identify how to control access.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.6 Given a scenario, identify how storage meets requirements.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Facility Operations Involving Materials with Hazards",
       "weight_percent": 9.12,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Given a type of hazardous material/waste, identify the engineering control that should be used to treat the material/waste.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.2 Given a type of hazardous material/waste, identify the engineering control that should be used to store of the material/waste.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.3 Given a type of hazardous material/waste, identify the engineering control that should be used to dispose of the waste.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.4 Given a scenario about a process, identify regulatory training record requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.5 Given an SDS, identify the hazardous communication requirements that are needed for that material.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.6 Given a hazardous material, identify the PPE that should be used when sampling, handling, i.e., sweeping, shoveling, etc., the material.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.7 Given a scenario, identify the testing procedures needed to determine the hazard associated with the material.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.8 Given a hazardous material, determine health, safety, and security requirements.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Disposition of Materials with Hazards",
       "weight_percent": 8.46,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Identify typical components of a waste profile.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.2 Given a scenario about a waste material, identify the disposition options.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.3 Identify what a generator uses to quality/disqualify a disposal facility.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.4 Given a scenario about a material (soil, chemical product, construction waste, etc.), identify the disposition requirements for the material.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.5 Given a scenario about the final disposition of a hazardous waste under RCRA, identify how final disposition is confirmed and documented.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.6 Given a scenario where there is a release from a container, identify how the release should be managed.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.7 Given a waste disposition scenario, identify how emissions (air) should be managed.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.8 Given a waste disposition scenario, identify how discharges (water) should be managed.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Record Keeping and Reporting",
       "weight_percent": 7.49,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 Given a scenario about a spill of a hazardous material, identify the reporting requirements (timeframe, threshold reporting quantities, who receives the reports.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.2 Given a scenario, identify the record keeping requirements for the relevant regulatory program (RCRA, EPCRA, TSCA, UST, CWA, CAA, CERCLA, HMTA, and SARA.)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Training Personnel",
       "weight_percent": 8.07,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "7.1 Given a scenario, identify the training requirements for the relevant regulatory program (RCRA, EPCRA, TSCA, UST, CWA, CAA, CERCLA, HMTA, SARA, and OSHA.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.2 Given an activity involving materials with hazard, identify the competencies that would be needed for that activity (could include identifying hazards, determine if respiratory protection is needed, determine PPE needed, decontamination sequences, site worker needs a physical, etc.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.3 Given a scenario about a job, identify the types of training that are required.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.4 Given a scenario about training, identify the assessment that should be used.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.5 Given a scenario about a Hazmat event when conducting drills and exercises, identify which types of agencies should be involved.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.6 Given a regulatory requirement, determine the adequacy of the training content and duration.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Response and Recovery",
       "weight_percent": 7.95,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "8.1 Given a scenario about a spill or release, identify the chemical and physical hazards of the material, the quantity of material, and the location of the spill /release.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.2 Given a scenario about a spill or release, identify the amount of material that has been spilled or released.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.3 Identify the conditions that require the incident to be reported to the National Response Center.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.4 Given a scenario about a spill or release, identify how to mitigate the impact to receptors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.5 Identify the steps to develop a recovery or incident action plan.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.6 Given an accident situation, identify data needed to investigate the cause of the incident.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Remediation",
       "weight_percent": 6.5,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "9.1 Given a scenario about a spill or release, determine how to identify the constituents of concern, the vertical and horizontal extent of the constituents of concern, and the characteristics of the receiving media.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.2 Given a release scenario, determine the appropriate remedial objectives.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.3 Given a scenario about physical characteristics of a contaminant and a situation involving the contaminant, identify the treatment option that should be used to remediate the contaminant.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.4 Given a scenario about a remedial technology that was selected, identify the tools that should be used to ensure remedial action objectives are achieved.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.5 Identify capital and recurring costs (O&M costs) associated with a selected remedial action.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.6 Given a scenario and remediation technology, identify redevelopment considerations and pitfalls.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.7 Given soil analytical results, determine if the clean-up standard has been achieved.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Management Systems",
       "weight_percent": 6.58,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "10.1 Given a scenario, identify which regulations would apply to a multi-media program.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.2 Given a scenario, identify the requirements for the maintenance and retention of records.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.3 Given a scenario, identify how the investigator can determine if a regulation is current.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.4 Given a scenario, identify knowledge needed to participate in regulation development.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.5 Given a scenario, identify the required interested parties and the process for the interested parties to communicate.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.6 Given a scenario, what are the required public outreach mechanisms?",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.7 Identify elements of a management system audit and difference(s) from a compliance audit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.8 Identify variables in a  financial analysis.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "10.9 Given a scenario, describe operations that require a program.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
       "name": "Environmental Studies",
       "weight_percent": 6.35,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "11.1 Given a scenario about a property transfer (sales or purchase of property), describe the required environmental due diligence.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.2 Given a scenario where lead-based paint, asbestos, and other regulated materials are thought to be present, describe how a building survey should be conducted.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.3 Given a regulatory framework, describe the required process and output.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.4 Given a scenario of analytical data, identify contaminants of concern.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "11.5 Given a scenario of a source of contamination, describe likely exposure routes.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12",
       "name": "Health and Safety",
       "weight_percent": 10.57,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "12.1 Given a concentration of a contaminant of concern, identify exposure routes and susceptible populations that may be affected.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.2 Given screening thresholds, identify potential hazardous material exposure routes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.3 Given a scenario, identify tasks to complete a job, the hazards of those tasks, and the control of those hazards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.4 Determine process safety management.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.5 Identify recommended basic elements of an OSHA-compliant site safety plan.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.6 Identify recommended elements of an emergency response plan.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.7 Given the presence of hazardous materials, identify the appropriate containment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "12.8 Identify labeling requirements for products.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://ihmm.org/wp-content/uploads/2020/05/2020_CHMM_Blueprint.pdf",
   "aliases": [
     "CHMM"
   ],
@@ -304,6 +795,5 @@
     "examination": true,
     "verified_at": "2026-09-19T23:59:44Z",
     "evidence_url": "https://ihmm.org/chmm/"
-  },
-  "official_objectives_url": "https://ihmm.org/wp-content/uploads/2020/05/2020_CHMM_Blueprint.pdf"
+  }
 }
