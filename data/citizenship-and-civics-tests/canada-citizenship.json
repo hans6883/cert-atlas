@@ -3,70 +3,94 @@
   "exam_name": "Canadian Citizenship Test (Discover Canada)",
   "exam_code": null,
   "certifying_body": "Citizenship and Civics Tests",
-  "certification_name": null,
+  "certification_name": "Canadian Citizenship Certificate",
   "version": null,
-  "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-citizen/citizenship-test.html",
-  "passing_score": 75,
-  "passing_score_scale": "Percentage correct (pass/fail threshold varies by country)",
+  "source_url": "https://www.canada.ca/content/dam/ircc/migration/ircc/english/pdf/pub/discover.pdf",
+  "passing_score": 15,
+  "passing_score_scale": "15 of the 20 questions right",
   "total_questions": 20,
   "question_types": [
-    "Multiple Choice",
-    "True/False",
-    "Oral Interview"
+    "multiple choice",
+    "true or false"
   ],
   "exam_format": null,
-  "duration_minutes": 30,
+  "duration_minutes": 45,
   "exam_price_usd": 0.0,
-  "exam_price_notes": "No separate exam fee; included in the CAD $630 citizenship application fee. Available online or in-person at IRCC offices.",
+  "exam_price_notes": "The only official study guide for the citizenship test is Discover Canada: The Rights and Responsibilities of Citizenship, available from Citizenship and Immigration Canada at no cost.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [],
-  "online_proctoring_available": false,
+  "online_proctoring_available": true,
   "id_requirements": "Valid government-issued photo ID or passport required at all test centers. For USCIS: applicants present at naturalization interview with required documents. For Life in the UK: photo ID required at test center.",
-  "exam_rules": "No unauthorized materials, mobile phones, or notes permitted during testing. USCIS civics test is conducted orally by a USCIS officer; answers may be given in any order. Life in the UK: computer-based at approved test centers; results available immediately. Canadian citizenship test: conducted online or in-person; supervised by IRCC. Results and pass/fail status determine eligibility for the citizenship ceremony or further steps.",
+  "exam_rules": "You’ll have 3 chances to pass the test, and you can take it in either French or English.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "Citizenship is permanent once granted; these tests are one-time requirements as part of the application process. Test result validity period may apply: Life in the UK results valid indefinitely once passed.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English",
+    "French"
+  ],
+  "target_audience": "In most cases, if you’re between 18 and 54 years old on the day you sign your application, you have to take the citizenship test.",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Applied for Canadian citizenship (IRCC); met residency requirements (physical presence in Canada); language proficiency requirement (English or French)",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "has an adequate knowledge of Canada and the responsibilities and privileges of citizenship",
+      "is_required": true,
+      "source_url": "https://www.canada.ca/content/dam/ircc/migration/ircc/english/pdf/pub/discover.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "USCIS: applicants who fail are retested within 60–90 days on the failed components only. Life in the UK: candidates may retake immediately; each attempt costs £50. Canadian citizenship test: IRCC will schedule a retake if needed. Australian citizenship test: retakes available at departmental discretion."
+    "max_attempts_total": 3,
+    "notes": "If you do not pass the test, you will receive a notification indicating the next steps."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Canadian History and Heritage",
-      "weight_percent": null,
+      "id": "",
+      "name": "the chief characteristics of Canadian political and military history",
       "objectives": []
     },
     {
-      "id": "2",
-      "name": "Canadian Government and Democracy",
-      "weight_percent": null,
+      "id": "",
+      "name": "the chief characteristics of Canadian social and cultural history",
       "objectives": []
     },
     {
-      "id": "3",
-      "name": "Rights and Responsibilities of Citizenship",
-      "weight_percent": null,
+      "id": "",
+      "name": "the chief characteristics of Canadian physical and political geography",
       "objectives": []
     },
     {
-      "id": "4",
-      "name": "Canadian Geography, Symbols, and Institutions",
-      "weight_percent": null,
+      "id": "",
+      "name": "the chief characteristics of the Canadian system of government as a constitutional monarchy",
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "characteristics of Canada other than those referred to in paragraphs (a) to (d)",
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "participation in the Canadian democratic process",
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "participation in Canadian society, including volunteerism, respect for the environment and the protection of Canada’s natural, cultural and architectural heritage",
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "respect for the rights, freedoms and obligations set out in the laws of Canada",
+      "objectives": []
+    },
+    {
+      "id": "",
+      "name": "the responsibilities and privileges of citizenship other than those referred to in paragraphs (a) to (c)",
       "objectives": []
     }
   ],
