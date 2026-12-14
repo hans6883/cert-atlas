@@ -5,35 +5,37 @@
   "certifying_body": "GMAC",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.mba.com/exams/gmat-exam",
+  "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 64,
   "question_types": [
-    "Multiple Choice",
+    "Problem Solving",
+    "Reading Comprehension",
+    "Critical Reasoning",
     "Data Sufficiency",
     "Multi-Source Reasoning",
-    "Graphics Interpretation",
     "Table Analysis",
+    "Graphics Interpretation",
     "Two-Part Analysis"
   ],
-  "exam_format": "Computer-adaptive (question-level adaptive); available online via Pearson VUE OnVUE platform or at Pearson VUE test centers worldwide. Review and edit up to 3 answers per section allowed.",
+  "exam_format": "Delivered at test centers across the globe or online, in the comfort of your own private location, appointments are available year-round.",
   "duration_minutes": 135,
   "exam_price_usd": 275.0,
   "exam_price_notes": "$275 USD at test centers and online. Rescheduling fees apply within 60 days of appointment.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.mba.com/exams/gmat-exam",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://www.mba.com/exams/gmat-exam/register-for-the-gmat-exam",
-      "notes": "GMAT Focus and EA available at Pearson VUE test centers worldwide. GMAT Focus also available as an online proctored exam via Pearson VUE OnVUE. Schedule at mba.com or mba.com/exams/ea."
+      "provider": "test centers",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must exactly match the name used during registration. For online exams: webcam, microphone, and a private, quiet room required.",
-  "exam_rules": "No personal items, notes, scratch paper, books, or unauthorized electronic devices permitted. Scratch paper and pencils provided at test centers; online whiteboard available for online exams. GMAT Focus: candidates may choose the order of the three sections. GMAT Focus ScoreSelect: send only the scores you choose to programs. EA: sections must be taken in fixed order. No section-order choice.",
-  "certification_validity_years": null,
+  "exam_rules": "You can answer the three sections in any order, giving you a more personalized testing experience. You can also take your optional 10-minute break whenever you choose: after the first section, or after the second.",
+  "certification_validity_years": 5,
   "renewal_required": false,
   "renewal_options": "GMAT exam scores are not certifications requiring renewal. GMAT Focus scores are valid for 5 years from the test date. EA scores are valid for 5 years from the test date. Candidates may retake exams (within retake limits) to obtain higher or more recent scores.",
   "continuing_education_units": null,
@@ -49,22 +51,71 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Quantitative Reasoning (problem solving, data sufficiency)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "Quantitative Reasoning",
+      "question_count": 21,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Problem Solving",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 32.8,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Verbal Reasoning (reading comprehension, critical reasoning)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "Verbal Reasoning",
+      "question_count": 23,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Reading Comprehension",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Critical Reasoning",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 35.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Data Insights (data sufficiency, multi-source reasoning, graphics interpretation, table analysis, two-part analysis)",
-      "weight_percent": 33.0,
-      "objectives": []
+      "id": "",
+      "name": "Data Insights",
+      "question_count": 20,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Data Sufficiency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Multi-Source Reasoning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Table Analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Graphics Interpretation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Two-Part Analysis",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 31.2,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
