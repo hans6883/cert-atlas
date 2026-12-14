@@ -3,43 +3,378 @@
   "exam_name": "Praxis Audiology Examination",
   "exam_code": "5343",
   "certifying_body": "ETS",
+  "certification_name": "Certificate of Clinical Competence in Audiology",
   "version": null,
   "source_url": "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5343.pdf",
-  "passing_score": "Varies by state/agency",
+  "passing_score": 162,
+  "passing_score_scale": "100–200 score scale in 1-point increments",
   "total_questions": 120,
+  "question_types": [
+    "selected-response questions"
+  ],
+  "exam_format": "Computer delivered",
   "duration_minutes": 120,
+  "exam_price_usd": 146,
+  "exam_price_notes": "Fees are subject to change without notice.",
+  "exam_registration_url": "https://praxis.ets.org/test-taker/register-process.html",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "All test takers are responsible for bringing valid and acceptable identification each time they report to a test administration. It is your responsibility to ensure that your ID documents are up to date and available on the day of the test.",
+  "exam_rules": "Be sure to follow all testing rules. Otherwise, your test can be canceled and your fee won’t be refunded.",
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "examinees who are in or have completed a doctoral degree program that prepares individuals to enter professional practice",
+  "recommended_experience": "ASHA recommends that students take the test during their final year of study.",
+  "retake_policy": {
+    "waiting_period_days": 28
+  },
   "domains": [
     {
       "id": "1",
       "name": "Foundations of Audiology",
       "weight_percent": 20.0,
-      "objectives": []
+      "question_count": 24,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acoustics and Psychoacoustics",
+          "sub_objectives": [
+            "Physics of sound and acoustics",
+            "Sound measurement",
+            "Physiological and psychological acoustics",
+            "Speech perception and acoustics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Anatomy, physiology, and Behavior over the Life Span",
+          "sub_objectives": [
+            "Auditory system",
+            "Balance and the vestibular system",
+            "Neuroanatomy and neurophysiology",
+            "Embryology and development of hearing and vestibular mechanisms",
+            "Normal processes of auditory behavior over the life span",
+            "Development of language and speech",
+            "Age-related changes in the auditory and vestibular systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pathophysiology",
+          "sub_objectives": [
+            "Genetics and associated syndromes",
+            "Nongenetic systemic health conditions",
+            "Infectious pathologies",
+            "Pharmacology, ototoxicity, and vestibulotoxicity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychometrics and Instrumentation",
+          "sub_objectives": [
+            "Psychometrics and psychophysical methods",
+            "Calibration, function, and use of measurement equipment"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Prevention and Screening",
       "weight_percent": 10.0,
-      "objectives": []
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Education",
+          "sub_objectives": [
+            "Education about causes, effects, and prevention of auditory and balance disorders"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Prevention",
+          "sub_objectives": [
+            "Exposure assessment and analysis",
+            "Risk mitigation, including:",
+            "selecting and fitting hearing protection devices",
+            "identifying opportunities for noise controls",
+            "identifying falling risk factors",
+            "Audiometric and balance monitoring"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Screening and Risk Identification",
+          "sub_objectives": [
+            "For auditory and balance disorders",
+            "Newborn hearing screening programs",
+            "Speech language disorders",
+            "Cognitive deficits",
+            "Other conditions that may compromise communication, health, quality of life, education, and psychosocial function"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Program Performance",
+          "sub_objectives": [
+            "Monitoring the effectiveness of screening and prevention programs"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Assessment",
       "weight_percent": 35.0,
-      "objectives": []
+      "question_count": 42,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Clinical Preparation",
+          "sub_objectives": [
+            "Gather and evaluate referral and background information; select procedures based on age, developmental level, functional status, behavior, cultural and linguistic diversity, physical, sensory, and cognitive abilities",
+            "Verify proper function of equipment"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Audiological Evaluation—Behavioral",
+          "sub_objectives": [
+            "Pure-tone air and bone conduction testing",
+            "Speech audiometry",
+            "Specialized tests for organic and nonorganic hearing loss",
+            "Developmentally appropriate tests for infants and children",
+            "Modify tests based on age, functional status, behavior, cultural and linguistic background, physical, sensory, and cognitive abilities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Audiological Evaluation—Physiologic",
+          "sub_objectives": [
+            "Immittance: tympanometry, acoustic reflex testing, wideband acoustic immittance",
+            "Otoacoustic emission testing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Balance and Vestibular Assessment",
+          "sub_objectives": [
+            "Rotary chair tests",
+            "Posturography"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other Assessments and Evaluations",
+          "sub_objectives": [
+            "Patient history",
+            "Otoscopy",
+            "Self-report measures of auditory and balance problems",
+            "Assessment of functional hearing ability and auditory processing",
+            "speech in noise testing",
+            "spatial testing",
+            "temporal processing",
+            "Assessment of tinnitus",
+            "impact questionnaires",
+            "psychoacoustic testing, including pitch and loudness matching",
+            "Evaluation of sound tolerance",
+            "loudness discomfort levels",
+            "questionnaires and interviews"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Integrating Assessment Results",
+          "sub_objectives": [
+            "Integrate findings",
+            "Determine type and severity of auditory and balance impairment",
+            "Develop recommendations for further evaluation, intervention, and/or referral",
+            "Distinguish among hearing, tinnitus, and sound tolerance problems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Documentation and Communication",
+          "sub_objectives": [
+            "Document the procedures and results of evaluations",
+            "Generate recommendations based on all clinical findings and patient preferences, including appropriate referrals",
+            "Communicate results and recommendations to patients, families, and other appropriate individuals; interact effectively with interpreters and individuals involved in interprofessional practice"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Intervention",
       "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 30,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Treatment Planning",
+          "sub_objectives": [
+            "Integrate referral and background information",
+            "Select and modify treatment based on age, developmental level, functional status, behavior, cultural and linguistic diversity, physical, sensory and cognitive abilities, and patient and family preferences",
+            "Integrate results of assessments and other evaluations to support recommendations for treatment and/or referral",
+            "Establish short- and long-term goals"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Device Selection",
+          "sub_objectives": [
+            "Evaluate communication and hearing challenges, motivation, and needs and expectations for the purpose of device selection",
+            "Hearing aids",
+            "Evaluate speech recognition in noise and loudness discomfort for the purpose of hearing-aid selection",
+            "Select hearing-aid coupling; e.g., earmold modifications, dome selection, venting",
+            "Select features and processing strategies based on communication needs and preferences; e.g., noise reduction, directionality, compression, frequency",
+            "Cochlear implants, hybrids, and other implantable devices",
+            "Determine candidacy",
+            "Discuss benefits and limitations",
+            "Ensure appropriate support systems and realistic expectations",
+            "Hearing assistive technology system (HATS); e.g., personal and group amplification systems, assistive listening, and alerting devices",
+            "Determine candidacy based on needs and preferences",
+            "Determine compatibility when used in conjunction with other devices",
+            "Select features based on communication and hearing needs and preferences"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Device Verification and Validation",
+          "sub_objectives": [
+            "Fitting and programming devices",
+            "Conduct quality control measures to ensure proper functioning of devices; e.g., electroacoustic analysis, confirm function of features",
+            "Conduct real ear measures to verify audibility, comfort, and tolerance",
+            "Validate effectiveness of intervention using outcome measures",
+            "Repair and modify devices, when appropriate"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Audiological (Re)habilitation and lntervention",
+          "sub_objectives": [
+            "Monitor progress of goals for the audiological (re)habilitation plan and revise as necessary",
+            "Provide instruction on communication strategies to patients and key communication partners",
+            "Facilitate communication development and/or auditory learning",
+            "Provide services and support across the life span",
+            "Counsel regarding peer pressure, stigma, and other issues related to psychosocial adjustment, behavioral coping strategies, and self-advocacy skills",
+            "Participate in interprofessional care",
+            "Provide audiological (re)habilitation",
+            "Incorporate implications of comorbidity in treatment plan"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tinnitus Management",
+          "sub_objectives": [
+            "Implement or recommend evidence-based intervention methods",
+            "sound-based therapy, including hearing aids, combination (hearing aid and sound generator) instruments, and other sound sources",
+            "self-management education"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Decreased Sound Tolerance, i.e. Hyperacusis, Misophonia",
+          "sub_objectives": [
+            "Treatment consistent with different severity levels",
+            "Sound desensitization procedures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Vestibular Rehabilitation",
+          "sub_objectives": [
+            "Determine candidacy and appropriate treatment plan"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Counseling for Auditory and Balance Impairment",
+          "sub_objectives": [
+            "Provide informational counseling regarding hearing and balance, communication development, modes of communication and device use and safety",
+            "Address interpersonal, psychosocial, educational, and vocational implications of auditory and balance impairment for the individual, family members, and/or caregivers to enhance their well-being and quality of life"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Documentation and Communication",
+          "sub_objectives": [
+            "Document intervention processes and outcomes; generate recommendations resulting from intervention; communicate outcomes and recommendations to individuals involved in interdisciplinary practice",
+            "Communicate outcomes and recommendations to individuals involved in interprofessional practice"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Professional and Ethical Responsibilities",
       "weight_percent": 10.0,
-      "objectives": []
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Professional Practice",
+          "sub_objectives": [
+            "Service delivery models across different settings (e.g., hospital-based clinic, community-based clinic, private practice, school-based practice, industry/conservation)",
+            "Management and business practices, including",
+            "financial planning (e.g., budgeting, cost analysis)",
+            "coding, billing, and reimbursement",
+            "risk management, including activities, policies, and procedures, to reduce risk and liability from both patient safety and financial perspectives",
+            "patient management",
+            "Effective and appropriate communication; selecting a means of communication; e.g., formal reports, notes, electronic mail, telephone calls, and using appropriate verbal and written language for recipient(s)",
+            "Use of instrumentation and calibration to current standards and equipment specifications",
+            "Standard safety precautions and infection control to reduce transmission of disease(s); e.g.,",
+            "cleaning/disinfection/sterilization of equipment",
+            "discarding disposables (otoscope specula, immittance and OAE probe tips, earmold impression syringe tips, insert receivers, etc.) and infectious waste",
+            "determining necessity for gloves and/or protective apparel"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Legal and Ethical Practice and Advocacy",
+          "sub_objectives": [
+            "Standards for professional conduct, ethical principles, and decision making",
+            "Protection of patients’ rights and informing patient(s) of their privacy rights with respect to their personal health information",
+            "Legislative and regulatory mandates",
+            "Advocacy for individuals served and for the profession"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Evidence-Based Practice",
+          "sub_objectives": [
+            "Apply translational research findings from science to clinical application to maintain current (best practice) models of care",
+            "Maintain up-to-date knowledge on research principles and practices; e.g., experimental design, statistical methods, and application to clinical populations",
+            "Assessment of screening, diagnostic and treatment efficacy and/or effectiveness"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interprofessional Practice",
+          "sub_objectives": [
+            "Importance, value, and role of interprofessional communication and practice",
+            "The role, scope of practice, and responsibilities of audiologists and other related professionals"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Principles and Practice of Supervision",
+          "sub_objectives": [
+            "Supervision and mentoring of students, other professionals, and support personnel"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.ets.org/pdfs/praxis/5343.pdf",
   "aliases": [
     "Audiologist CCC-A (PRAXIS)",
     "Praxis Audiology Examination",
@@ -208,6 +543,5 @@
     "examination": true,
     "verified_at": "2026-09-18T17:10:42Z",
     "evidence_url": "https://praxis.ets.org/test/5343.html"
-  },
-  "official_objectives_url": "https://www.ets.org/pdfs/praxis/5343.pdf"
+  }
 }

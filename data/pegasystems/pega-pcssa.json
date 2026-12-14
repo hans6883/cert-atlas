@@ -3,22 +3,24 @@
   "exam_name": "Certified Pega Senior System Architect (PCSSA)",
   "exam_code": "PEGACPSSA25V1",
   "certifying_body": "Pegasystems",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://academy.pega.com/certification/certified-pega-senior-system-architect",
+  "certification_name": "Certified Pega Senior System Architect",
+  "version": "'25",
+  "source_url": "https://academy.pega.com/exam/certified-pega-senior-system-architect-6",
   "passing_score": 70,
-  "passing_score_scale": null,
+  "passing_score_scale": "70%",
   "total_questions": 60,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "Multiple Choice/Single Response",
+    "Multiple Choice/Multiple Response",
+    "Drag and Drop/Matching",
+    "Reading Passage/Scenario questions"
   ],
-  "exam_format": "Linear (online proctored or in-person)",
+  "exam_format": "proctored by Pearson VUE",
   "duration_minutes": 90,
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": "https://academy.pega.com/certifications",
+  "exam_registration_url": "https://academy.pega.com/exam/certified-pega-senior-system-architect-6",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -28,21 +30,23 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required.",
-  "exam_rules": "Closed-book. Online proctored or in-person at Pearson VUE. No notes or reference materials.",
+  "exam_rules": "all candidates are required to review and accept a Non-Disclosure Agreement (NDA) at the time of the exam. If you do not accept the NDA, you cannot take the exam.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications valid for 2 years. Recertify by retaking the exam or completing Pega continuing education.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Japanese"
   ],
-  "target_audience": null,
+  "target_audience": "for Certified Pega System Architects who wish to increase their Pega skills",
   "recommended_experience": null,
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "CPSA certification required; 1+ year Pega development experience",
-      "is_required": true
+      "description": "You must be a Certified Pega System Architect as a prerequisite to earn this certification.",
+      "is_required": true,
+      "source_url": "https://academy.pega.com/certifications"
     }
   ],
   "retake_policy": {
@@ -53,34 +57,231 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Advanced Application Architecture",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Application Development",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define the Class hierarchy structure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose of Modular architecture and Enterprise reuse",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create an application with the New Application wizard",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the rule resolution process; adjust rule availability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify how circumstancing affects application behavior",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Circumstance rules on a single variable or multiple variables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate between a queue processor and a job scheduler",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the role and elements of activities in case processing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Automate actions when a property value changes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the role and impacts of application versioning; Use of ruleset skimming",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and validate application rulesets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Migrate an application; use of product rules",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Advanced Integration Patterns",
+      "id": "",
+      "name": "Case Management",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Differentiate between work groups, work queues, and organizational structures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure parallel processing for cases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage concurrent case access; locking strategies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure flow action pre- and post-processing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Extend service-level agreement configurations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Performance and Scalability",
+      "id": "",
+      "name": "Data and Integration",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Validate data against a pattern",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify use cases for keyed data pages",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Exchange data with other applications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Address integration errors in connectors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure a field value Rule",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Advanced Decisioning and AI",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "User Experience",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure custom Portals to satisfy different customer requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Pega Web Embed technology to integrate Pega applications within existing client websites",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how Constellation SDKs use Constellation DX components to incorporate Constellation in alternative design systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Group fields in views",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Initiate request/response calls between a Constellation application and Constellation DX API REST endpoints.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Enterprise Deployment and Security",
+      "id": "",
+      "name": "System Administration",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Measure System Performance; use of performance-related tools",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Debug system performance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Review log files: Distinguish system events and performance events",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the need to configure Application Settings for integrating external systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the Application Settings configuration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Add resource settings for an integration",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Security",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Distinguish between role-based, attribute-based, and client-based access control",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Organize and manage case attachments",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Secure data with data encryption",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Track and audit changes to data",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://academy.pega.com/exam/certified-pega-senior-system-architect-6",

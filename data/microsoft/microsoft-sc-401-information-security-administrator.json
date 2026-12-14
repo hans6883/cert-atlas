@@ -3,8 +3,8 @@
   "exam_name": "Administering Information Security in Microsoft 365",
   "exam_code": "SC-401",
   "certifying_body": "Microsoft",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Microsoft Certified: Information Security Administrator Associate",
+  "version": "Skills measured as of October 28, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -41,7 +41,7 @@
   "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn.",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -75,11 +75,13 @@
   "domains": [
     {
       "id": "1.0",
-      "name": "Implement information protection (30–35%)",
+      "name": "Implement information protection",
+      "weight_min": 30.0,
+      "weight_max": 35.0,
       "weight_percent": 32.5,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Implement and manage data classification",
           "sub_objectives": [
             "Identify sensitive information requirements for an organization's data",
@@ -93,7 +95,7 @@
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Implement and manage sensitivity labels in Microsoft Purview",
           "sub_objectives": [
             "Implement roles and permissions for administering sensitivity labels",
@@ -101,7 +103,7 @@
             "Configure protection settings and content marking for sensitivity labels",
             "Configure and manage publishing policies for sensitivity labels",
             "Configure and manage auto-labeling policies for sensitivity labels",
-            "Apply a sensitivity label to containers, such as Microsoft Teams, Microsoft 365 Groups, Microsoft Power BI, and Microsoft SharePoint",
+            "Apply sensitivity labels to containers, such as Microsoft Teams, Microsoft 365 Groups, and Microsoft SharePoint sites, and to Power BI items",
             "Apply sensitivity labels by using Microsoft Defender for Cloud Apps",
             "Implement information protection for Windows, file shares, and Exchange",
             "Plan and implement the Microsoft Purview Information Protection client",
@@ -115,28 +117,15 @@
     },
     {
       "id": "2.0",
-      "name": "Implement data loss prevention and retention (30–35%)",
+      "name": "Implement data loss prevention and retention",
+      "weight_min": 30.0,
+      "weight_max": 35.0,
       "weight_percent": 32.5,
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Implement and manage retention",
+          "id": "",
+          "title": "Create and configure data loss prevention policies",
           "sub_objectives": [
-            "Plan for information retention and disposition by using retention labels",
-            "Create, configure, and manage adaptive policy scopes",
-            "Create retention labels for data lifecycle management",
-            "Configure a retention label policy to publish labels",
-            "Configure a retention label policy to auto-apply labels",
-            "Interpret the results of policy precedence, including using Policy lookup",
-            "Create and configure retention policies",
-            "Recover retained content in Microsoft 365"
-          ]
-        },
-        {
-          "id": "2.2",
-          "title": "Implement data loss prevention policies",
-          "sub_objectives": [
-            "Create and configure data loss prevention policies",
             "Design data loss prevention policies based on an organization’s requirements",
             "Implement roles and permissions for data loss prevention",
             "Create and manage data loss prevention policies",
@@ -150,16 +139,32 @@
             "Configure just-in-time protection",
             "Monitor endpoint activities"
           ]
+        },
+        {
+          "id": "",
+          "title": "Implement and manage retention",
+          "sub_objectives": [
+            "Plan for information retention and disposition by using retention labels",
+            "Create, configure, and manage adaptive policu scopes",
+            "Create retention labels for data lifecycle management",
+            "Configure a retention label policy to publish labels",
+            "Configure a retention label policy to auto-apply labels",
+            "Interpret the results of policy precedence, including using Policy lookup",
+            "Create and configure retention policies",
+            "Recover retained content in Microsoft 365"
+          ]
         }
       ]
     },
     {
       "id": "3.0",
-      "name": "Manage risks, alerts, and activities (30–35%)",
+      "name": "Manage risks, alerts, and activities",
+      "weight_min": 30.0,
+      "weight_max": 35.0,
       "weight_percent": 32.5,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Implement and manage Microsoft Purview Insider Risk Management",
           "sub_objectives": [
             "Implement roles and permissions for Insider Risk Management",
@@ -176,7 +181,7 @@
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Manage information security alerts and activities",
           "sub_objectives": [
             "Assign Microsoft Purview Audit (Premium) user licenses",
@@ -187,7 +192,7 @@
             "Investigate insider risk activities by using the Microsoft Purview portal",
             "Respond to Purview alerts in Microsoft Defender XDR",
             "Respond to Defender for Cloud Apps file policy alerts",
-            "Perform searches by using Content search",
+            "Perform searches by using eDiscovery",
             "Protect data used by AI services",
             "Implement controls in Microsoft Purview to protect content in an environment that uses AI services",
             "Implement controls in Microsoft 365 productivity workloads to protect content in an environment that uses AI services",

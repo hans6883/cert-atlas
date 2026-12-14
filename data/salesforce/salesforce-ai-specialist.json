@@ -6,17 +6,16 @@
   "certification_name": "Salesforce Certified Agentforce Specialist",
   "version": "Spring ’26",
   "source_url": "https://trailhead.salesforce.com/help?article=Salesforce-Certified-Agentforce-Specialist-Exam-Guide",
-  "passing_score": 65,
-  "passing_score_scale": null,
+  "passing_score": 72,
+  "passing_score_scale": "72%",
   "total_questions": 60,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Proctored exam delivered onsite at a testing center or in an online proctored environment",
   "duration_minutes": 105,
   "exam_price_usd": 200.0,
-  "exam_price_notes": "Retake fee $100.",
+  "exam_price_notes": "Registration fee: USD 200, JPY 30,000, plus applicable taxes as required per local law",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/salesforce",
   "testing_centers": [
@@ -28,27 +27,24 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID. Name must match Webassessor registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials. No access to Salesforce org. Proctor monitors via webcam.",
+  "exam_rules": "No hard-copy or online materials may be referenced during the exam.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Salesforce releases three major updates per year. For each release, certified professionals must complete a free maintenance module on Trailhead to retain their certification. No cost for maintenance.",
+  "renewal_options": "You'll be required to complete the Salesforce Certified Agentforce Specialist certification maintenance module on Trailhead once a year.",
   "continuing_education_units": null,
   "available_languages": [
     "English",
-    "Japanese",
-    "Brazilian Portuguese",
-    "Spanish",
     "French",
-    "German"
+    "Japanese"
   ],
   "target_audience": "Administrators, Developers, and Architects who configure Prompt Builder for grounding, leverage Data 360 for retrieval, and manage the Development Lifecycle of agents from testing to production.",
-  "recommended_experience": "1 year of experience with Salesforce platform configuration and standard objects, including Data 360. Hands-on experience building agents in Agentforce Agent Builder and creating prompt templates in Prompt Builder.",
+  "recommended_experience": "1 year of experience with Salesforce platform configuration and standard objects, including Data 360. This includes hands-on experience building agents in Agentforce Agent Builder and creating prompt templates in Prompt Builder.",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 1,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake available after scheduling (no mandatory waiting period for first retake). Retake fee ~$100 for most exams."
+    "notes": "Retake fee: USD 100, JPY 15,000, plus applicable taxes as required per local law"
   },
   "domains": [
     {
@@ -57,42 +53,42 @@
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Given business requirements, identify when it's appropriate to use Prompt Builder.",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Identify access controls governing prompt templates.",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Identify the considerations for using a prompt template type such as field generation and flex types.",
           "sub_objectives": []
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Given a scenario, identify the appropriate grounding technique.",
           "sub_objectives": []
         },
         {
-          "id": "1.5",
+          "id": "",
           "title": "Explain the process for creating, activating, and executing prompt templates.",
           "sub_objectives": []
         },
         {
-          "id": "1.6",
+          "id": "",
           "title": "Explain how to implement best practices for writing effective prompts.",
           "sub_objectives": []
         },
         {
-          "id": "1.7",
+          "id": "",
           "title": "Identify the security and privacy features of the Trust Layer.",
           "sub_objectives": []
         },
         {
-          "id": "1.8",
+          "id": "",
           "title": "Explain how to manage and prevent specific models from being accessed.",
           "sub_objectives": []
         }
@@ -104,12 +100,12 @@
       "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Explain the considerations of Agentforce Data Library and its concepts.",
           "sub_objectives": []
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Explain foundational concepts of Data 360 such as chunking, indexing, and retrievers.",
           "sub_objectives": []
         }
@@ -121,42 +117,42 @@
       "weight_percent": 35.0,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Explain how an agent works and its basic building blocks of agent script.",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Explain the components and benefits of hybrid reasoning, including how Agent Script functions in Canvas and Script View.",
           "sub_objectives": []
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Given a use case, manage deterministic behavior for the agent using mechanisms like filters, variables, and template expressions.",
           "sub_objectives": []
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Given a scenario, select and configure standard topics, custom topics, standard Agent actions, and custom Agent actions.",
           "sub_objectives": []
         },
         {
-          "id": "3.5",
+          "id": "",
           "title": "Explain the process for connecting agents to various channels such as digital experience, email, voice, and Slack.",
           "sub_objectives": []
         },
         {
-          "id": "3.6",
+          "id": "",
           "title": "Explain the security context in which the agent is actually running, and how it impacts agent action execution.",
           "sub_objectives": []
         },
         {
-          "id": "3.7",
+          "id": "",
           "title": "Given a scenario, identify when to use an Employee or Service agent.",
           "sub_objectives": []
         },
         {
-          "id": "3.8",
+          "id": "",
           "title": "Given a scenario, identify when it's appropriate to use Agent API.",
           "sub_objectives": []
         }
@@ -164,26 +160,26 @@
     },
     {
       "id": "4.0",
-      "name": "Testing, Deployment, & Maintenance",
+      "name": "Testing, Deployment, and Maintenance",
       "weight_percent": 10.0,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Given a scenario, test an agent using Testing Center.",
           "sub_objectives": []
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Explain how Testing Center evaluations work.",
           "sub_objectives": []
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Identify the considerations for deploying an agent from sandbox to production.",
           "sub_objectives": []
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Identify the considerations for deploying a template from sandbox to production.",
           "sub_objectives": []
         }
@@ -191,17 +187,17 @@
     },
     {
       "id": "5.0",
-      "name": "Governance & Observability",
+      "name": "Governance and Observability",
       "weight_percent": 10.0,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Explain the process for managing and monitoring agents.",
           "sub_objectives": []
         },
         {
-          "id": "5.2",
-          "title": "Explain agent analytics and agent optimization",
+          "id": "",
+          "title": "Explain agent analytics and agent optimization.",
           "sub_objectives": []
         }
       ]
@@ -212,12 +208,12 @@
       "weight_percent": 5.0,
       "objectives": [
         {
-          "id": "6.1",
-          "title": "Given a scenario, determine whether a Single-Agent (SOMA) architecture is appropriate for scalability and control.",
+          "id": "",
+          "title": "Given a scenario, determine whether a Multi Agent architecture is appropriate for scalability and control.",
           "sub_objectives": []
         },
         {
-          "id": "6.2",
+          "id": "",
           "title": "Explain the purpose of existing open standard multi-agent protocols such as MCP and A2A.",
           "sub_objectives": []
         }

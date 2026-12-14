@@ -3,22 +3,22 @@
   "exam_name": "Certified Pega Lead System Architect (PCLSA)",
   "exam_code": "PEGACPLSA25V1",
   "certifying_body": "Pegasystems",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://academy.pega.com/certification/certified-pega-lead-system-architect",
-  "passing_score": 70,
-  "passing_score_scale": null,
+  "certification_name": "Certified Pega Lead System Architect (CPLSA)",
+  "version": "Pega Platform '25",
+  "source_url": "https://academy.pega.com/exam/pega-lead-system-architecture-exam-5",
+  "passing_score": 65,
+  "passing_score_scale": "Passing Score: 65%",
   "total_questions": 60,
   "question_types": [
     "Multiple Choice",
     "Multiple Select"
   ],
-  "exam_format": "Linear (online proctored or in-person)",
+  "exam_format": "proctored by Pearson VUE",
   "duration_minutes": 90,
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": "https://academy.pega.com/certifications",
+  "exam_registration_url": "https://academy.pega.com/exam/pega-lead-system-architecture-exam-5",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -34,53 +34,458 @@
   "renewal_options": "Certifications valid for 2 years. Recertify by retaking the exam or completing Pega continuing education.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Japanese"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Certified Pega Senior System Architects with at least 36 months of field experience",
+  "recommended_experience": "at least 36 months of field experience",
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "PCSSA required; senior Pega architecture experience required",
-      "is_required": true
+      "description": "Certified Pega Senior System Architect",
+      "is_required": true,
+      "source_url": "https://academy.pega.com/exam/pega-lead-system-architecture-exam-5"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period after failed attempt. Full exam fee required for retake."
+    "notes": "The LSA Architecture exam (taken through Pearson VUE) follows Pega’s standard exam retake policy: Up to 3 attempts within a 12-month period, with a 3-day waiting period between the 1st and 2nd attempts, and 14-day waiting period between the 2nd and 3rd attempts."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Enterprise Architecture Leadership",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Infrastructure and Architecture",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand enterprise architecture principles and how to design Pega solutions for large, complex organizations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply centered enterprise architecture alignment to ensure scalability, resilience, and business agility.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize architectural considerations when positioning Pega within an enterprise IT landscape.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand Pega deployment architecture as a clustered, distributed system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify roles and responsibilities of Pega nodes, tiers, and node types in an enterprise deployment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain high availability, resiliency, and failover concepts within Pega Platform deployments.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Align application architecture with enterprise standards, constraints, and governance models.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate architectural trade‑offs to ensure performance, scalability, and maintainability.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Position applications correctly within an enterprise ecosystem.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand Pega GenAI™ architecture as a governed, provider‑agnostic control plane.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize how generative AI integrates securely into enterprise workflows.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply architectural considerations for responsible AI adoption in Pega solutions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify when and how to externalize services to support modular, scalable enterprise architectures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize patterns for decoupling Pega applications using services and APIs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand architectural benefits of service externalization in enterprise environments.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand event‑driven architecture concepts using Kafka with Pega.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize design considerations for asynchronous case creation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply best practices for integrating Pega with streaming and messaging platforms.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand enterprise security concepts applicable to Pega Platform.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize security audits, policies, and architectural security controls.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify architectural responsibilities related to secure deployments and governance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand system administration fundamentals in an enterprise context.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize tools for monitoring, performance analysis, and system resilience.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify operational considerations impacting infrastructure architecture decisions.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Center of Excellence (COE) Management",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Planning and Design",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand planning and design principles required to build Pega applications that deliver business value quickly and are built for change.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand application stack design and its impact on scalability and governance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize best practices for organizing applications, rulesets, and layer responsibilities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply application structuring principles to support enterprise reuse and parallel development.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand case hierarchy design principles, including parent–child and subcase relationships.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize when to introduce subcases versus independent case types.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply hierarchy design decisions to support work distribution, scalability, and reporting.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand specialization strategies used to support evolving business requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize design options for case, process, and rule specialization.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply situational layering and specialization approaches to minimize rule duplication and rework.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand data modeling principles used in enterprise Pega applications.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize design considerations for data persistence, reference data, and reporting needs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply data-instance‑first design patterns where appropriate to support extensibility and reporting.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand API design principles for exposing and consuming services in Pega.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize when to use REST‑based integrations versus alternative integration approaches.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply integration design considerations to support decoupling, scalability, and external system interaction.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand authentication and authorization design considerations in application planning.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize the role of OpenID Connect (OIDC) and identity providers in enterprise designs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply security design decisions that align with enterprise access control and governance requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand application monitoring requirements in an enterprise environment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize the role of Pega Predictive Diagnostic Cloud (PDC) in operational planning.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify design considerations that support operational visibility, stability, and supportability.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Multi-Application Architecture",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Implementation and Deployment",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand implementation and deployment considerations required to deliver Pega solutions that are production‑ready and built for change.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand background processing design principles used to meet service‑level and operational requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize use cases for asynchronous and background execution in Pega.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply best practices for reliable, scalable background processing using standard platform capabilities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the role of the standard queue processor in enterprise implementations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize when to reuse out‑of‑the‑box asynchronous processing patterns.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply queue‑based processing approaches to ensure resilience, throughput, and decoupling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand work assignment models and their role in case execution.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize routing considerations for users, teams, and work queues.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply assignment strategies to support operational efficiency and role‑based work management.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand implementation considerations for web embed interfaces in enterprise applications.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize when to use landing pages to support user productivity and visibility.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply UI implementation decisions that align with omnichannel and role‑based user experience needs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand deployment design principles that support stability, scalability, and compliance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize the role of release management and deployment responsibilities in LSA‑led projects.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply deployment strategies that support multi‑team development, controlled releases, and rollback readiness.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the purpose of a CI/CD release pipeline in Pega implementations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize key stages and controls required to move changes safely from development to production.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply DevOps considerations to ensure predictable, repeatable, and low‑risk deployments.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand secure‑by‑design principles applied during implementation and deployment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize governance responsibilities related to production readiness and compliance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify LSA responsibilities for ensuring secure, auditable, and supportable deployments.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand operational considerations that affect post‑deployment stability and supportability.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize indicators of production readiness beyond functional correctness.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify implementation decisions that minimize operational risk and post‑go‑live issues.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Governance and Best Practices",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Innovation and Roadmap Planning",
-      "weight_percent": 15.0,
-      "objectives": []
+      "id": "",
+      "name": "Constellation Adoption",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the Constellation architecture and its role as Pega’s modern UI and design system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the core principles of Constellation, including separation of workflow and presentation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the relationship between the Case Type Data Model, Field Types, and Constellation UI.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize best practices for authoring UI through Views instead of sections and flow actions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand principles for composing Views in Constellation applications.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize when to design simple, partial, and complex Views.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the role of Primary Fields, Case tabs, and related metadata.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize available approaches and tools for troubleshooting Constellation UI behavior.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand coexistence models for Traditional UI and Constellation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify architectural and design considerations when transitioning to or incrementally adopting Constellation.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://academy.pega.com/exam/pega-lead-system-architecture-exam-5",
