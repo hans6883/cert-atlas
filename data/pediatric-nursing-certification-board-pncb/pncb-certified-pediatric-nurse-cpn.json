@@ -5,35 +5,218 @@
   "certifying_body": "Pediatric Nursing Certification Board (PNCB)",
   "version": null,
   "source_url": "https://www.pncb.org/sites/default/files/resources/2022_CPN_Exam_Content_Outline_FINAL.pdf",
-  "passing_score": "400 scaled score",
+  "passing_score": 400,
+  "passing_score_scale": "scaled scores that range from 200 (0 items correct) to 800 (all items correct)",
   "total_questions": 175,
+  "exam_format": "computer-based exam",
   "duration_minutes": 180,
+  "exam_price_usd": 309,
+  "exam_price_notes": "$309 initial exam fee ($103 non-refundable registration fee)",
+  "exam_registration_url": "https://login.pncb.org",
+  "testing_centers": [
+    {
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "To be admitted to your exam, you must present one form of identification. This must be a valid, government-issued, photo-bearing identification that matches the first and last name included on your exam application. The identification cannot be expired.",
+  "target_audience": "This exam is for the nurse who has extensive experience in pediatric practice and who demonstrates knowledge and abilities related to pediatric nursing beyond basic RN licensure.",
+  "recommended_experience": "A minimum of 1800 hours of pediatric clinical experience completed within the past 24 months as an RN, or A minimum of 5 years as an RN in pediatric nursing and 3,000 hours in pediatric nursing within the last 5 years with a minimum of 1000 hours within the past 24 months (use only if unable to meet the above option)",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "You will need a current, valid, unrestricted, and unencumbered Registered Nurse (RN) license in the U.S., Canada, American Samoa, Guam, Northern Mariana Islands or the U.S. Virgin Islands at the time of application",
+      "is_required": true,
+      "source_url": "https://www.pncb.org/cpn-certification-steps"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "A minimum of 1800 hours of pediatric clinical experience completed within the past 24 months as an RN, or A minimum of 5 years as an RN in pediatric nursing and 3,000 hours in pediatric nursing within the last 5 years with a minimum of 1000 hours within the past 24 months (use only if unable to meet the above option)",
+      "is_required": true,
+      "source_url": "https://www.pncb.org/cpn-certification-steps"
+    }
+  ],
+  "retake_policy": {
+    "notes": "Unsuccessful Certified Pediatric Nurse exam candidates may apply to retest after receiving official test results. Current eligibility requirements must be met each time a candidate applies to test. Candidates will be assigned a different form of the exam and a new 90-day testing window."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Health Promotion",
       "weight_percent": 23.0,
-      "objectives": []
+      "question_count": 34,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tailor health promotion activities based on factors that influence the health of the child, family, and/or community (e.g., genetic predisposition, prematurity, environment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Provide anticipatory guidance and education across the pediatric age continuum for the child, family, and/or community related to:",
+          "sub_objectives": [
+            "Growth and development (e.g., infant bonding, milestones, puberty)",
+            "Injury prevention (e.g., safe sleep practices, vehicle safety, environmental safety, bicycle safety, gun safety)",
+            "Nutrition (e.g., breast or formula feeding, introduction of solids, healthy diet)",
+            "Preventive care (e.g., oral health, immunizations, physical activity/exercise)",
+            "Psychosocial stressors (e.g., bullying, social media use, mental health concerns)",
+            "Risk reduction (e.g., substance use, gang activity, relationship/partner violence)",
+            "Sexual health (e.g., pregnancy and transmitted infection prevention, sexual development)",
+            "Building resilience and healthy coping"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Refer child and family to community resources (e.g., behavioral/mental health providers, early intervention services, social services)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Assessment",
       "weight_percent": 35.0,
-      "objectives": []
+      "question_count": 53,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Physical",
+          "sub_objectives": [
+            "Obtain health history (e.g., medical conditions, medications, family medical risk factors)",
+            "Assess growth parameters and developmental milestones",
+            "Perform physical assessment using a developmental approach",
+            "Assess pain using developmentally/cognitively appropriate tools",
+            "Assess nutritional status",
+            "Assess functional status (e.g., self-care, ambulation, vision, hearing)",
+            "Recognize and anticipate trends and variables that may lead to improvement or deterioration of physiologic status",
+            "Recognize and screen for signs and symptoms of addiction and withdrawal (e.g., prenatal exposure, medically induced dependency, substance use)",
+            "Assess for risks to safety",
+            "Assess for physical signs of maltreatment or neglect"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychosocial",
+          "sub_objectives": [
+            "Assess the child’s environments (e.g., home, school, health care setting) for developmental, cognitive, and physical needs",
+            "Identify cultural and spiritual influences that impact child and family health care practices",
+            "Assess impacts of adverse childhood experiences (ACEs) (e.g., death of caregiver, divorce, abuse) and social determinants of health (e.g., socio-economic status, displacement, racial inequalities)",
+            "Assess family dynamics",
+            "Assess general state of mental and emotional health (e.g., depression, anxiety, self-harm, suicide risk)",
+            "Assess for risk-taking behaviors (e.g., substance use, sexual activity, dangerous driving)",
+            "Assess for risk factors (e.g., family stress, substance abuse, human trafficking) and psychosocial indicators (e.g., withdrawal, inconsistencies in history) of maltreatment or neglect",
+            "Recognize acute stressors impacting the child and family, and assess responses and coping skills",
+            "Identify child’s and family’s adjustment to acute and chronic conditions",
+            "Assess coping mechanisms of child, siblings, and caregivers",
+            "Determine child’s and family’s understanding of health/disease process",
+            "Assess barriers to adherence with the therapeutic regimen (e.g., motivation, access, interventions, resources)",
+            "Identify educational needs of child and family (e.g., plan of care, priorities, discharge planning)"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Planning and Management",
       "weight_percent": 33.0,
-      "objectives": []
+      "question_count": 50,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acute and Chronic Care for Physical and Behavioral Health Needs",
+          "sub_objectives": [
+            "Collaborate with members of the child’s health care team to contribute to an accurate medical diagnosis",
+            "Develop and implement the nursing plan of care based on physical and behavioral assessment findings as well as lab/diagnostic results",
+            "Manage child’s pain using pharmacologic and non-pharmacologic approaches",
+            "Respond when a child needs immediate nursing intervention",
+            "Communicate significant findings to appropriate health care professionals",
+            "Prioritize care based on child’s individual needs",
+            "Utilize equipment and technology appropriate for the needs of the child",
+            "Incorporate complementary and integrative health approaches in the plan of care",
+            "Modify plan of care based on child's response",
+            "Integrate complex care needs into the plan of care (e.g., sensory, cognitive, and motor deficits; technology dependence)",
+            "Facilitate optimal nutrition throughout illness and recovery (e.g., oral, parenteral, enteral)",
+            "Perform nursing procedures and interventions as appropriate for the plan of care",
+            "Maintain a safe care environment",
+            "Develop and implement the transfer of care/discharge plan (e.g., inter/intra-departmental handoff, transition to home, transition to adult care)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Psychosocial and Child/Family-centered Care",
+          "sub_objectives": [
+            "Incorporate child and family’s cultural and spiritual needs into the plan of care",
+            "Integrate gender identity and sexual health into plan of care (e.g., use child’s preferred name/pronouns)",
+            "Implement strategies to address barriers to care",
+            "Implement communication strategies appropriate to child’s and family’s developmental/learning needs and preferences",
+            "Provide developmentally appropriate preparation and support for procedures (e.g., distraction, imagery)",
+            "Encourage developmentally appropriate play",
+            "Collaborate with the child and family in creating and adapting the nursing plan of care, incorporating the family’s needs, values, priorities",
+            "Evaluate child and family’s readiness for discharge",
+            "Provide education to the child and family",
+            "Integrate trauma-informed care principles (e.g., safety, trustworthiness and transparency, choice) into care planning and management",
+            "Provide support for the child and family dealing with grief and loss"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Palliative and End of Life Care",
+          "sub_objectives": [
+            "Provide guidance for anticipated progression of condition and treatment options",
+            "Promote quality of life for the child and family (e.g., massage therapy for chronic condition, play therapy)",
+            "Support end of life decision making (e.g., DNR status, family presence, hospice)",
+            "Manage care and needs throughout the dying process (e.g., symptom management, interdisciplinary resources, support for family)"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Professional Responsibilities",
       "weight_percent": 9.0,
-      "objectives": []
+      "question_count": 13,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advocate for the child and family in managing care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Advocate at the system and governmental levels for policies that support children and families (e.g., patient ratios, access to care, resources)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and address ethical and legal concerns related to pediatric practice (e.g., mandatory reporting, privacy and confidentiality, refusal of care)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Maintain professional boundaries in therapeutic relationships (e.g., appropriate use of social media, gifting)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize need for support for self and colleagues in response to stressful events (e.g., avoid burnout, foster resiliency)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prioritize care across patient assignment within the health care setting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engage in interdisciplinary collaboration to provide comprehensive care",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.pncb.org/sites/default/files/resources/2022_CPN_Exam_Content_Outline_FINAL.pdf",
   "aliases": [
     "PNCB Certified Pediatric Nurse (CPN)"
   ],
@@ -183,6 +366,5 @@
     "examination": true,
     "verified_at": "2026-09-20T01:42:24Z",
     "evidence_url": "https://www.pncb.org/cpn-exam-resources"
-  },
-  "official_objectives_url": "https://www.pncb.org/sites/default/files/resources/2022_CPN_Exam_Content_Outline_FINAL.pdf"
+  }
 }

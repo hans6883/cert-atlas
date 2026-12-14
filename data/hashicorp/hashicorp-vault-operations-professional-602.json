@@ -5,7 +5,7 @@
   "certifying_body": "HashiCorp",
   "certification_name": null,
   "version": null,
-  "source_url": "https://developer.hashicorp.com/certifications/security-automation",
+  "source_url": "https://developer.hashicorp.com/certifications/vault-advanced",
   "passing_score": 70,
   "passing_score_scale": null,
   "total_questions": 50,
@@ -14,17 +14,17 @@
     "Multiple Select",
     "Fill-in-the-Blank"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 90,
-  "exam_price_usd": 120.0,
-  "exam_price_notes": null,
+  "exam_format": "Lab-based scenarios and multiple choice",
+  "duration_minutes": 240,
+  "exam_price_usd": 295,
+  "exam_price_notes": "$295 USD, plus locally applicable taxes and fees. Free retake included",
   "voucher_url": null,
-  "exam_registration_url": "https://www.hashicorp.com/certification",
+  "exam_registration_url": "https://developer.hashicorp.com/certifications/vault-advanced",
   "testing_centers": [
     {
-      "provider": "PSI",
-      "scheduling_url": "https://www.psionline.com/hashicorp",
-      "notes": "Online proctored via PSI. In-person testing also available at PSI test centers."
+      "provider": "Online Proctored",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -32,13 +32,13 @@
   "exam_rules": "Closed-book. No notes or documentation. No access to HashiCorp products during exam. Proctor monitors via webcam.",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renew by retaking the current version of the exam.",
+  "renewal_options": "Retake the exam starting 6 months before your expiration date",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Cloud Engineer with production-level Vault operations expertise",
+  "recommended_experience": "Vault Associate certification (strongly recommend, or equivalent experience required)",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -50,44 +50,201 @@
     "waiting_period_days": 7,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Wait 7 days before retaking. Full exam fee required for retake."
+    "notes": "Free retake included"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Authentication methods and policies",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Create a working Vault server configuration given a scenario",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Enable and configure secret engines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Practice production hardening",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Auto unseal Vault",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement integrated storage for Community and Enterprise Vault",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Enable and configure authentication methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Practice secure Vault initialization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Regenerate a root token",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rekey Vault and rotate encryption keys",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Vault architecture and HA deployment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Monitor a Vault environment",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Monitor and understand Vault telemetry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Monitor and understand Vault audit logs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Monitor and understand Vault operational logs",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Secrets engines and dynamic secrets",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Employ the Vault security model",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe secure introduction of Vault clients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the security implications of running Vault in Kubernetes",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Encryption as a service",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Build fault-tolerant Vault environments",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure a highly available (HA) cluster",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Enable and configure disaster recovery (DR) replication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Promote a secondary cluster",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Vault operations and monitoring",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Understand the hardware security module (HSM) integration",
+      "objectives": [
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Describe the benefits of auto unsealing with HSM",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Describe the benefits and use cases of seal wrap (PKCS#11)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Disaster recovery and replication",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Scale Vault for performance",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use batch tokens",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Describe the use cases of performance standby nodes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Enable and configure performance replication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Create a paths filter",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Configure access control",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Interpret Vault identity entities and groups",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Write, deploy, and troubleshoot ACL policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Understand Sentinel policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Define control groups and describe their basic workflow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "[Vault Enterprise] Describe and interpret multi-tenancy with namespaces",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Configure Vault Agent",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Securely configure auto-auth and token sink",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure templating",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://developer.hashicorp.com/certifications/security-automation",
