@@ -3,8 +3,8 @@
   "exam_name": "Microsoft Azure AI Fundamentals",
   "exam_code": "AI-901",
   "certifying_body": "Microsoft",
-  "certification_name": "Microsoft Azure AI Fundamentals",
-  "version": 1,
+  "certification_name": "Microsoft Certified: Azure AI Fundamentals",
+  "version": "Skills measured as of April 15, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -26,199 +26,95 @@
     "Russian",
     "Spanish"
   ],
-  "target_audience": "As a candidate for this Microsoft Certification, you’re at the beginning of your career in AI solution development. For this exam, you should have conceptual knowledge of AI solutions in Azure and the foundational technical skills to work with them. You also need knowledge of Python coding syntax an",
+  "target_audience": "As a candidate for this Microsoft Certification, you’re at the beginning of your career in AI solution development.",
+  "recommended_experience": "For this exam, you should have conceptual knowledge of AI solutions in Azure and the foundational technical skills to work with them. You also need knowledge of Python coding syntax and programming techniques, and you should be familiar with Azure resources.",
   "domains": [
     {
       "id": "1.0",
       "name": "Identify AI concepts and capabilities",
+      "weight_min": 40.0,
+      "weight_max": 45.0,
       "weight_percent": 42.5,
-      "weight_range": [
-        40,
-        45
-      ],
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Describe considerations for fairness in an AI solution"
+          "id": "",
+          "title": "Describe principles of responsible AI",
+          "sub_objectives": [
+            "Describe considerations for fairness in an AI solution",
+            "Describe considerations for reliability and safety in an AI solution",
+            "Describe considerations for privacy and security in an AI solution",
+            "Describe considerations for inclusiveness in an AI solution",
+            "Describe considerations for transparency in an AI solution",
+            "Describe considerations for accountability in an AI solution"
+          ]
         },
         {
-          "id": "1.2",
-          "title": "Describe considerations for reliability and safety in an AI solution"
+          "id": "",
+          "title": "Identify AI model components and configurations",
+          "sub_objectives": [
+            "Describe how generative AI models work",
+            "Identify an appropriate AI model, based on capabilities",
+            "Identify appropriate model deployment options and configuration parameters"
+          ]
         },
         {
-          "id": "1.3",
-          "title": "Describe considerations for privacy and security in an AI solution"
-        },
-        {
-          "id": "1.4",
-          "title": "Describe considerations for inclusiveness in an AI solution"
-        },
-        {
-          "id": "1.5",
-          "title": "Describe considerations for transparency in an AI solution"
-        },
-        {
-          "id": "1.6",
-          "title": "Describe considerations for accountability in an AI solution"
-        },
-        {
-          "id": "1.7",
-          "title": "Describe how generative AI models work"
-        },
-        {
-          "id": "1.8",
-          "title": "Identify an appropriate AI model, based on capabilities"
-        },
-        {
-          "id": "1.9",
-          "title": "Identify appropriate model deployment options and configuration parameters"
-        },
-        {
-          "id": "1.10",
-          "title": "Identify scenarios for common AI workloads, including generative and agentic AI, text analysis, speech, computer vision, and information extraction"
-        },
-        {
-          "id": "1.11",
-          "title": "Describe common text analysis techniques, including keyword extraction, entity detection, sentiment analysis, and summarization"
-        },
-        {
-          "id": "1.12",
-          "title": "Identify features and capabilities of speech recognition and speech synthesis"
-        },
-        {
-          "id": "1.13",
-          "title": "Identify features and capabilities of computer vision and image-generation models"
-        },
-        {
-          "id": "1.14",
-          "title": "Identify techniques to extract information from text, images, audio, and videos"
+          "id": "",
+          "title": "Identify AI workloads",
+          "sub_objectives": [
+            "Identify scenarios for common AI workloads, including generative and agentic AI, text analysis, speech, computer vision, and information extraction",
+            "Describe common text analysis techniques, including keyword extraction, entity detection, sentiment analysis, and summarization",
+            "Identify features and capabilities of speech recognition and speech synthesis",
+            "Identify features and capabilities of computer vision and image-generation models",
+            "Identify techniques to extract information from text, images, audio, and videos"
+          ]
         }
       ]
     },
     {
       "id": "2.0",
       "name": "Implement AI solutions by using Microsoft Foundry",
+      "weight_min": 55.0,
+      "weight_max": 60.0,
       "weight_percent": 57.5,
-      "weight_range": [
-        55,
-        60
-      ],
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Create effective system and user prompts for generative AI models"
+          "id": "",
+          "title": "Implement generative AI apps and agents by using Foundry",
+          "sub_objectives": [
+            "Create effective system and user prompts for generative AI models",
+            "Deploy a model and interact with it in the Foundry portal",
+            "Create a lightweight chat client application by using the Foundry SDK",
+            "Create and test a single-agent solution in the Foundry portal",
+            "Create a lightweight client application for an agent"
+          ]
         },
         {
-          "id": "2.2",
-          "title": "Deploy a model and interact with it in the Foundry portal"
+          "id": "",
+          "title": "Implement AI solutions for text and speech by using Foundry",
+          "sub_objectives": [
+            "Build a lightweight application that includes text analysis",
+            "Respond to spoken prompts by using a deployed multimodal model",
+            "Build a lightweight application by using Azure Speech in Foundry Tools"
+          ]
         },
         {
-          "id": "2.3",
-          "title": "Create a lightweight chat client application by using the Foundry SDK"
+          "id": "",
+          "title": "Implement AI solutions with computer vision and image-generation capabilities by using Foundry",
+          "sub_objectives": [
+            "Interpret visual input in prompts by using a deployed multimodal model",
+            "Create new visual outputs by using generative models",
+            "Build a lightweight application that includes vision capabilities"
+          ]
         },
         {
-          "id": "2.4",
-          "title": "Create and test a single-agent solution in the Foundry portal"
-        },
-        {
-          "id": "2.5",
-          "title": "Create a lightweight client application for an agent"
-        },
-        {
-          "id": "2.6",
-          "title": "Build a lightweight application that includes text analysis"
-        },
-        {
-          "id": "2.7",
-          "title": "Respond to spoken prompts by using a deployed multimodal model"
-        },
-        {
-          "id": "2.8",
-          "title": "Build a lightweight application by using Azure Speech in Foundry Tools"
-        },
-        {
-          "id": "2.9",
-          "title": "Interpret visual input in prompts by using a deployed multimodal model"
-        },
-        {
-          "id": "2.10",
-          "title": "Create new visual outputs by using generative models"
-        },
-        {
-          "id": "2.11",
-          "title": "Build a lightweight application that includes vision capabilities"
-        },
-        {
-          "id": "2.12",
-          "title": "Extract information from documents and forms by using Azure Content Understanding in Foundry Tools"
-        },
-        {
-          "id": "2.13",
-          "title": "Extract information from images by using Content Understanding"
-        },
-        {
-          "id": "2.14",
-          "title": "Extract information from audio and video by using Content Understanding"
-        },
-        {
-          "id": "2.15",
-          "title": "Build a lightweight application with information extraction capabilities by using Content Understanding"
-        },
-        {
-          "id": "2.16",
-          "title": "Last updated on 07/13/2026"
-        },
-        {
-          "id": "2.17",
-          "title": "Purpose of this document"
-        },
-        {
-          "id": "2.18",
-          "title": "Updates to the exam"
-        },
-        {
-          "id": "2.19",
-          "title": "Skills measured as of April 15, 2026"
-        },
-        {
-          "id": "2.20",
-          "title": "Study resources"
-        },
-        {
-          "id": "2.21",
-          "title": "High contrast"
-        },
-        {
-          "id": "2.22",
-          "title": "AI Disclaimer"
-        },
-        {
-          "id": "2.23",
-          "title": "Previous Versions"
-        },
-        {
-          "id": "2.24",
-          "title": "Contribute"
-        },
-        {
-          "id": "2.25",
-          "title": "Privacy"
-        },
-        {
-          "id": "2.26",
-          "title": "Consumer Health Privacy"
-        },
-        {
-          "id": "2.27",
-          "title": "Terms of Use"
-        },
-        {
-          "id": "2.28",
-          "title": "Trademarks"
-        },
-        {
-          "id": "2.29",
-          "title": "© Microsoft 2026"
+          "id": "",
+          "title": "Implement AI solutions for information extraction by using Foundry",
+          "sub_objectives": [
+            "Extract information from documents and forms by using Azure Content Understanding in Foundry Tools",
+            "Extract information from images by using Content Understanding",
+            "Extract information from audio and video by using Content Understanding",
+            "Build a lightweight application with information extraction capabilities by using Content Understanding"
+          ]
         }
       ]
     }

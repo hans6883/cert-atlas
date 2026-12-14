@@ -4,7 +4,7 @@
   "exam_code": "AZ-800",
   "certifying_body": "Microsoft",
   "certification_name": null,
-  "version": null,
+  "version": "Skills measured as of January 21, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-800",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -41,7 +41,7 @@
   "exam_rules": "No notes, books, or study materials. No phones or smartwatches. Whiteboard or scratch paper may be provided by testing center. Online: no dual monitors, no virtual machines, no headphones, must be alone in a closed room.",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "Microsoft certifications (Associate/Expert/Specialty) are renewed annually for free via a short renewal assessment on Microsoft Learn. Renewal assessment available 6 months before expiry. Fundamentals certifications do not expire.",
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -70,635 +70,256 @@
     {
       "id": "1.0",
       "name": "Deploy and manage Active Directory Domain Services (AD DS) in on-premises and cloud environments",
+      "weight_min": 30.0,
+      "weight_max": 35.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Deploy and manage domain controllers on-premises",
-          "sub_objectives": []
+          "id": "",
+          "title": "Deploy and manage AD DS domain controllers",
+          "sub_objectives": [
+            "Deploy and manage domain controllers on-premises",
+            "Deploy and manage domain controllers in Azure",
+            "Deploy read-only domain controllers (RODCs)",
+            "Manage and troubleshoot flexible single master operation (FSMO) roles",
+            "Configure and manage multi-site, multi-domain, and multi-forest environments",
+            "Configure and manage forest and domain trusts",
+            "Configure and manage AD DS sites",
+            "Configure and manage AD DS replication"
+          ]
         },
         {
-          "id": "1.2",
-          "title": "Deploy and manage domain controllers in Azure",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.3",
-          "title": "Deploy read-only domain controllers (RODCs)",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.4",
-          "title": "Manage and troubleshoot flexible single master operation (FSMO) roles",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.5",
-          "title": "Configure and manage multi-site, multi-domain, and multi-forest environments",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.6",
-          "title": "Configure and manage forest and domain trusts",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.7",
-          "title": "Configure and manage AD DS sites",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.8",
-          "title": "Configure and manage AD DS replication",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.9",
+          "id": "",
           "title": "Create and manage AD DS security principals",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Create and manage AD DS users and groups",
+            "Manage users and groups in multi-domain and multi-forest scenarios",
+            "Choose a service account type",
+            "Implement service accounts"
+          ]
         },
         {
-          "id": "1.10",
-          "title": "Create and manage AD DS users and groups",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.11",
-          "title": "Manage users and groups in multi-domain and multi-forest scenarios",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.12",
-          "title": "Choose a service account type",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.13",
-          "title": "Implement service accounts",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.14",
+          "id": "",
           "title": "Join Windows Servers to AD DS, Microsoft Entra Domain Services, and Microsoft Entra",
           "sub_objectives": []
         },
         {
-          "id": "1.15",
+          "id": "",
           "title": "Implement and manage hybrid identities",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Integrate Microsoft Entra ID, AD DS and Microsoft Entra Domain Services",
+            "Implement and manage Microsoft Entra Connect Sync",
+            "Implement and manage Microsoft Entra Cloud Sync",
+            "Implement and manage Microsoft Entra Domain Services",
+            "Implement and manage Microsoft Entra Connect Health",
+            "Manage authentication in on-premises and hybrid environments",
+            "Enable staged rollout features"
+          ]
         },
         {
-          "id": "1.16",
-          "title": "Integrate Microsoft Entra ID, AD DS and Microsoft Entra Domain Services",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.17",
-          "title": "Implement and manage Microsoft Entra Connect Sync",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.18",
-          "title": "Implement and manage Microsoft Entra Cloud Sync",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.19",
-          "title": "Implement and manage Microsoft Entra Domain Services",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.20",
-          "title": "Implement and manage Microsoft Entra Connect Health",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.21",
-          "title": "Manage authentication in on-premises and hybrid environments",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.22",
-          "title": "Enable staged rollout features",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.23",
+          "id": "",
           "title": "Manage Windows Server by using domain-based Group Policies",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.24",
-          "title": "Implement Group Policy in AD DS",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.25",
-          "title": "Implement Group Policy Preferences in AD DS",
-          "sub_objectives": []
-        },
-        {
-          "id": "1.26",
-          "title": "Implement Group Policy in Microsoft Entra Domain Services",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Implement Group Policy in AD DS",
+            "Implement Group Policy Preferences in AD DS",
+            "Implement Group Policy in Microsoft Entra Domain Services"
+          ]
         }
       ],
-      "weight_min": 30.0,
-      "weight_max": 35.0,
       "weight_min_percent": 30,
       "weight_max_percent": 35
     },
     {
       "id": "2.0",
       "name": "Manage Windows Servers and workloads in a hybrid environment",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Configure remote management for Windows Servers in a hybrid environment",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Implement Windows Admin Center on premises and in Azure",
+            "Configure PowerShell remoting, including second hop",
+            "Configure Just Enough Administration (JEA) for PowerShell remoting",
+            "Configure and manage remote SSH access",
+            "Configure and manage Remote Desktop Protocol (RDP) access"
+          ]
         },
         {
-          "id": "2.2",
-          "title": "Implement Windows Admin Center on premises and in Azure",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.3",
-          "title": "Configure PowerShell remoting, including second hop",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.4",
-          "title": "Configure Just Enough Administration (JEA) for PowerShell remoting",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.5",
-          "title": "Configure and manage remote SSH access",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.6",
-          "title": "Configure and manage Remote Desktop Protocol (RDP) access",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.7",
+          "id": "",
           "title": "Manage Windows Servers and workloads by using Azure services",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.8",
-          "title": "Install the Azure Connected Machine Agent to support Azure Arc",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.9",
-          "title": "Implement Azure Machine Configuration",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.10",
-          "title": "Deploy Azure services using VM extensions on Azure Arc-enabled servers",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.11",
-          "title": "Manage updates by using Azure Update Manager",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.12",
-          "title": "Implement Azure Automation for hybrid workloads",
-          "sub_objectives": []
-        },
-        {
-          "id": "2.13",
-          "title": "Create Azure Automation runbooks",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Install the Azure Connected Machine Agent to support Azure Arc",
+            "Implement Azure Machine Configuration",
+            "Deploy Azure services using VM extensions on Azure Arc-enabled servers",
+            "Manage updates by using Azure Update Manager",
+            "Implement Azure Automation for hybrid workloads",
+            "Create Azure Automation runbooks"
+          ]
         }
       ],
-      "weight_min": 10.0,
-      "weight_max": 15.0,
       "weight_min_percent": 10,
       "weight_max_percent": 15
     },
     {
       "id": "3.0",
       "name": "Manage virtual machines and containers",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Manage Hyper-V and guest virtual machines",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Enable Enhanced session mode",
+            "Manage VMs using PowerShell remoting, PowerShell Direct and Secure Shell (SSH) Direct for Linux VMs",
+            "Enable nested virtualization",
+            "Configure VM memory",
+            "Configure integration services",
+            "Configure Discrete Device Assignment",
+            "Configure GPU partitioning",
+            "Configure VM resource groups, CPU groups, and hypervisor scheduling types",
+            "Manage VM checkpoints",
+            "Implement high availability for Hyper-V virtual machines",
+            "Manage Hyper-V virtual hard disks",
+            "Configure Hyper-V Network Adapter",
+            "Configure network interface card (NIC) Teaming on the Hyper-V host and virtual machine",
+            "Configure Hyper-V Switch",
+            "Configure a guarded fabric and shielded VMs",
+            "Move secure virtual machines between Hyper-V hosts"
+          ]
         },
         {
-          "id": "3.2",
-          "title": "Enable Enhanced session mode",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.3",
-          "title": "Manage VMs using PowerShell remoting, PowerShell Direct and Secure Shell (SSH) Direct for Linux VMs",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.4",
-          "title": "Enable nested virtualization",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.5",
-          "title": "Configure VM memory",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.6",
-          "title": "Configure integration services",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.7",
-          "title": "Configure Discrete Device Assignment",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.8",
-          "title": "Configure GPU partitioning",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.9",
-          "title": "Configure VM resource groups, CPU groups, and hypervisor scheduling types",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.10",
-          "title": "Manage VM checkpoints",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.11",
-          "title": "Implement high availability for Hyper-V virtual machines",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.12",
-          "title": "Manage Hyper-V virtual hard disks",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.13",
-          "title": "Configure Hyper-V Network Adapter",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.14",
-          "title": "Configure network interface card (NIC) Teaming on the Hyper-V host and virtual machine",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.15",
-          "title": "Configure Hyper-V Switch",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.16",
-          "title": "Configure a guarded fabric and shielded VMs",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.17",
-          "title": "Move secure virtual machines between Hyper-V hosts",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.18",
+          "id": "",
           "title": "Create and manage containers",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Prepare Windows Server as a container host",
+            "Configure Windows subsystem for Linux to support containers for running Linux",
+            "Create Windows Server container images",
+            "Manage Windows Server container images",
+            "Configure container networking",
+            "Manage container instances",
+            "Configure Azure Kubernetes Service (AKS) on Windows Server"
+          ]
         },
         {
-          "id": "3.19",
-          "title": "Prepare Windows Server as a container host",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.20",
-          "title": "Configure Windows subsystem for Linux to support containers for running Linux",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.21",
-          "title": "Create Windows Server container images",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.22",
-          "title": "Manage Windows Server container images",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.23",
-          "title": "Configure container networking",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.24",
-          "title": "Manage container instances",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.25",
-          "title": "Configure Azure Kubernetes Service (AKS) on Windows Server",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.26",
+          "id": "",
           "title": "Manage Windows Server virtual machines on Azure",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.27",
-          "title": "Manage storage for Windows Server virtual machines on Azure",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.28",
-          "title": "Manage capacity, including resizing and VM scale sets",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.29",
-          "title": "Manage availability sets and availability zones",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.30",
-          "title": "Configure and manage Just in Time (JIT) VM access and Azure Bastion",
-          "sub_objectives": []
-        },
-        {
-          "id": "3.31",
-          "title": "Manage Azure VM network configuration",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Manage storage for Windows Server virtual machines on Azure",
+            "Manage capacity, including resizing and VM scale sets",
+            "Manage availability sets and availability zones",
+            "Configure and manage Just in Time (JIT) VM access and Azure Bastion",
+            "Manage Azure VM network configuration"
+          ]
         }
       ],
-      "weight_min": 15.0,
-      "weight_max": 20.0,
       "weight_min_percent": 15,
       "weight_max_percent": 20
     },
     {
       "id": "4.0",
       "name": "Implement and manage an on-premises and hybrid networking infrastructure",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Implement on-premises and hybrid name resolution",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Integrate DNS with AD DS",
+            "Create and manage DNS zones and records",
+            "Configure DNS forwarding and conditional forwarding",
+            "Integrate Windows Server DNS with Azure Public DNS, Azure Private DNS, and Azure DNS Private Resolver",
+            "Implement Windows Server DNS policies",
+            "Implement Domain Name System Security Extensions (DNSSEC)"
+          ]
         },
         {
-          "id": "4.2",
-          "title": "Integrate DNS with AD DS",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.3",
-          "title": "Create and manage DNS zones and records",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.4",
-          "title": "Configure DNS forwarding and conditional forwarding",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.5",
-          "title": "Integrate Windows Server DNS with Azure Public DNS, Azure Private DNS, and Azure DNS Private Resolver",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.6",
-          "title": "Implement Windows Server DNS policies",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.7",
-          "title": "Implement Domain Name System Security Extensions (DNSSEC)",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.8",
+          "id": "",
           "title": "Manage IP addressing in on-premises and hybrid scenarios",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Implement and manage IP Address Management (IPAM)",
+            "Implement and configure the Dynamic Host Configuration protocol (DHCP) server role",
+            "Resolve IP address issues in hybrid environments",
+            "Create and manage DHCP scopes",
+            "Create and manage IP reservations",
+            "Implement DHCP high availability"
+          ]
         },
         {
-          "id": "4.9",
-          "title": "Implement and manage IP Address Management (IPAM)",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.10",
-          "title": "Implement and configure the Dynamic Host Configuration protocol (DHCP) server role",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.11",
-          "title": "Resolve IP address issues in hybrid environments",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.12",
-          "title": "Create and manage DHCP scopes",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.13",
-          "title": "Create and manage IP reservations",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.14",
-          "title": "Implement DHCP high availability",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.15",
+          "id": "",
           "title": "Implement on-premises and hybrid network connectivity",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.16",
-          "title": "Implement and manage the Remote Access role",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.17",
-          "title": "Implement and manage Azure Network Adapter",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.18",
-          "title": "Implement and manage Azure extended network",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.19",
-          "title": "Implement and manage the Network Policy and Access Services role",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.20",
-          "title": "Implement Web Application Proxy",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.21",
-          "title": "Implement site-to-site VPN",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.22",
-          "title": "Implement Azure Relay",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.23",
-          "title": "Implement Microsoft Entra Private Access",
-          "sub_objectives": []
-        },
-        {
-          "id": "4.24",
-          "title": "Implement Microsoft Entra Application Proxy",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Implement and manage the Remote Access role",
+            "Implement and manage Azure Network Adapter",
+            "Implement and manage Azure extended network",
+            "Implement and manage the Network Policy and Access Services role",
+            "Implement Web Application Proxy",
+            "Implement site-to-site VPN",
+            "Implement Azure Relay",
+            "Implement Microsoft Entra Private Access",
+            "Implement Microsoft Entra Application Proxy"
+          ]
         }
       ],
-      "weight_min": 15.0,
-      "weight_max": 20.0,
       "weight_min_percent": 15,
       "weight_max_percent": 20
     },
     {
       "id": "5.0",
       "name": "Manage storage and file services",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
       "weight_percent": null,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Configure and manage Azure Files",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Create and manage Azure File Shares",
+            "Manage permissions for Azure File Shares"
+          ]
         },
         {
-          "id": "5.2",
-          "title": "Create and manage Azure File Shares",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.3",
-          "title": "Manage permissions for Azure File Shares",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.4",
+          "id": "",
           "title": "Configure and manage Azure File Sync",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Monitor File Sync",
+            "Migrate Distributed File System (DFS) to Azure File Sync"
+          ]
         },
         {
-          "id": "5.5",
-          "title": "Monitor File Sync",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.6",
-          "title": "Migrate Distributed File System (DFS) to Azure File Sync",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.7",
+          "id": "",
           "title": "Configure and manage Windows Server file shares",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Configure Windows Server file share access",
+            "Configure file server resource manager (FSRM)",
+            "Configure BranchCache",
+            "Implement and configure Distributed File System (DFS)",
+            "Configure and manage Server Message Block (SMB) over QUIC",
+            "Configure and manage Server Message Block (SMB) options"
+          ]
         },
         {
-          "id": "5.8",
-          "title": "Configure Windows Server file share access",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.9",
-          "title": "Configure file server resource manager (FSRM)",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.10",
-          "title": "Configure BranchCache",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.11",
-          "title": "Implement and configure Distributed File System (DFS)",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.12",
-          "title": "Configure and manage Server Message Block (SMB) over QUIC",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.13",
-          "title": "Configure and manage Server Message Block (SMB) options",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.14",
+          "id": "",
           "title": "Configure Windows Server storage",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.15",
-          "title": "Configure disks and volumes",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.16",
-          "title": "Configure and manage Storage Spaces",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.17",
-          "title": "Configure and manage Storage Replica",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.18",
-          "title": "Configure Data Deduplication",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.19",
-          "title": "Configure Server Message Block (SMB) direct",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.20",
-          "title": "Configure Storage QoS",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.21",
-          "title": "Configure file systems",
-          "sub_objectives": []
-        },
-        {
-          "id": "5.22",
-          "title": "Configure and manage iSCSI",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Configure disks and volumes",
+            "Configure and manage Storage Spaces",
+            "Configure and manage Storage Replica",
+            "Configure Data Deduplication",
+            "Configure Server Message Block (SMB) direct",
+            "Configure Storage QoS",
+            "Configure file systems",
+            "Configure and manage iSCSI"
+          ]
         }
       ],
-      "weight_min": 15.0,
-      "weight_max": 20.0,
       "weight_min_percent": 15,
       "weight_max_percent": 20
     }

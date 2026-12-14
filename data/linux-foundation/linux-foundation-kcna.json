@@ -5,19 +5,19 @@
   "certifying_body": "Linux Foundation",
   "certification_name": "Kubernetes and Cloud Native Associate (KCNA)",
   "version": null,
-  "source_url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
+  "source_url": "https://training.linuxfoundation.org/kcna-program-changes/",
   "passing_score": 75,
   "passing_score_scale": null,
   "total_questions": 60,
   "question_types": [
     "Performance-Based (hands-on tasks in live Kubernetes/Linux environment)"
   ],
-  "exam_format": "Performance-Based / Practical",
+  "exam_format": "online, proctored, multiple-choice exam",
   "duration_minutes": 90,
   "exam_price_usd": 250.0,
-  "exam_price_notes": "Includes 12-month exam eligibility and one retake",
+  "exam_price_notes": "Certification exam only – $250",
   "voucher_url": null,
-  "exam_registration_url": "https://training.linuxfoundation.org/certification/",
+  "exam_registration_url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
   "testing_centers": [
     {
       "provider": "PSI",
@@ -28,53 +28,56 @@
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID. Name must match registration. Must show ID to proctor via webcam.",
   "exam_rules": "Performance-based: open terminal environment. One additional browser tab allowed (for kubernetes.io docs, GitHub kubernetes docs, helm.sh only for CKA/CKAD/CKS). No other external resources. Must be alone in quiet room. No notes. Proctor monitors via webcam and screen share.",
-  "certification_validity_years": 3,
+  "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Retake the exam before the certification expires.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "Japanese"
   ],
   "target_audience": "Beginner",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no prerequisites for this exam.",
+      "is_required": false,
+      "source_url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
     "max_attempts_total": 2,
-    "notes": "One free retake included with exam registration. No waiting period between attempts. After 2 attempts, full repurchase required."
+    "notes": "Two exam attempts"
   },
   "domains": [
     {
-      "id": "Kubernetes Fundamentals",
+      "id": "",
       "name": "Kubernetes Fundamentals",
       "weight_percent": 44.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Kubernetes Core Concepts",
+          "id": "",
           "title": "Kubernetes Core Concepts",
           "sub_objectives": [
             "Administration",
             "Scheduling",
-            "Containerization",
-            "Container Orchestration"
+            "Containerization"
           ]
         }
       ]
     },
     {
-      "id": "Networking",
-      "name": "Networking",
+      "id": "",
+      "name": "Container Orchestration",
       "weight_percent": 28.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Security",
-          "title": "Security",
+          "id": "",
+          "title": "Networking",
           "sub_objectives": [
+            "Security",
             "Troubleshooting",
             "Storage"
           ]
@@ -82,33 +85,29 @@
       ]
     },
     {
-      "id": "Cloud Native Application Delivery",
+      "id": "",
       "name": "Cloud Native Application Delivery",
       "weight_percent": 16.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Application Delivery",
+          "id": "",
           "title": "Application Delivery",
           "sub_objectives": [
-            "Debugging",
-            "Cloud Native Architecture"
+            "Debugging"
           ]
         }
       ]
     },
     {
-      "id": "Observability",
-      "name": "Observability",
+      "id": "",
+      "name": "Cloud Native Architecture",
       "weight_percent": 12.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Cloud Native Ecosystem and Principles",
-          "title": "Cloud Native Ecosystem and Principles",
+          "id": "",
+          "title": "Observability",
           "sub_objectives": [
+            "Cloud Native Ecosystem and Principles",
             "Cloud Native Community and Collaboration"
           ]
         }

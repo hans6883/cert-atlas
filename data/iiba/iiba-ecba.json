@@ -3,110 +3,315 @@
   "exam_name": "Entry Certificate in Business Analysis (ECBA)",
   "exam_code": "ECBA",
   "certifying_body": "IIBA",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.iiba.org/certification/entry-certificate-in-business-analysis/",
-  "passing_score": 65,
-  "passing_score_scale": "Percentage; 65% required to pass",
+  "certification_name": "Entry Certificate in Business Analysis",
+  "version": "ECBA Exam Blueprint V1.1",
+  "source_url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+  "passing_score": null,
+  "passing_score_scale": "performance indicators rather than traditional scores or scoring percentages",
   "total_questions": 50,
   "question_types": [
-    "Multiple Choice"
+    "situation-based and standard multiple-choice questions"
   ],
-  "exam_format": "Linear",
-  "duration_minutes": 60,
-  "exam_price_usd": 100.0,
-  "exam_price_notes": "$100 for IIBA members. IIBA membership required to sit the ECBA exam.",
+  "exam_format": "Online remote proctored",
+  "duration_minutes": 75,
+  "exam_price_usd": 395,
+  "exam_price_notes": "The amount eligible for the ECBA exam refund is $145 USD.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.iiba.org/certification/",
+  "exam_registration_url": "https://www.iiba.org/business-analysis-certifications/ECBA",
   "testing_centers": [
     {
+      "notes": "Online remote proctored",
       "provider": "PSI",
-      "scheduling_url": "https://candidate.psiexams.com/",
-      "notes": "PSI test centers and online proctored delivery"
+      "scheduling_url": "https://www.iiba.org/knowledgehub/certification/ecba-certification/about-ecba-certification/roadmap-to-ecba-certification/purchase-your-exam/"
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match IIBA registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. BABOK Guide v3 is the primary reference for exam content. 30-day waiting period required before retaking.",
-  "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "Earn 60 CDUs (Continuing Development Units) every 3 years. CDUs earned through professional development, education, volunteering, and BA activities. Submit CDUs via the IIBA certification portal.",
-  "continuing_education_units": 60,
+  "id_requirements": "The ID must be valid (not expired) and original (not a photocopy). Temporary ID is not accepted. It must be written in Western characters, showing your picture and signature.",
+  "exam_rules": "Do not use the company office or company laptop/computer to take your exam, as work environments and company computers often have firewalls and restrictions.",
+  "certification_validity_years": null,
+  "renewal_required": false,
+  "renewal_options": "The ECBA certificate has no expiration.",
+  "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "The ECBA is tailored for people just starting their business analysis journey—whether you’re a recent graduate, a career switcher, a junior professional aiming to build solid skills and confidence, or simply interested in beginning to apply business analysis in your work, at any career stage.",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "membership",
-      "description": "Active IIBA membership required",
-      "is_required": true
+      "description": "Agree to IIBA’s applicable exam policies and terms.",
+      "is_required": true,
+      "source_url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-handbook.pdf",
+      "type": "other"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 30,
-    "max_attempts_per_year": null,
-    "max_attempts_total": null,
-    "notes": "Must wait 30 days before retaking. Full exam fee required for each retake attempt."
+    "notes": "IIBA charges a fee for each attempt. Rewrite fees are separate from the initial exam fee."
   },
   "domains": [
     {
       "id": "1",
-      "name": "Business Analysis Planning and Monitoring",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Understanding Business Analysis",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Define business analysis, describe its role in enabling change, and outline key activities across contexts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.2 Describe the six BACCM concepts, explain how they relate, and use them to support structured thinking.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.3 Explain how business analysis supports value creation and benefits organizations in various industries.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.4 Define value in business analysis and explain how outcomes are assessed to support value realization.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "Elicitation and Collaboration",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Mindset for Effective Business Analysis",
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Explain how mindset influences your effectiveness and identify ways to adopt an empowering mindset.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.2 Recognize the shared values that drive work and explain how those values support the work to be done.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.3 Identify core business analysis principles and apply them to guide your work and improve outcomes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.4 Recognize foundational competencies and assess when to apply them in your work.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Requirements Life Cycle Management",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Implementing Business Analysis",
+      "weight_percent": 6.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Identify roles that perform business analysis and describe how responsibilities vary across contexts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.2 Compare business analysis approaches and explain how to choose an approach based on the situation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.3 Identify organizational considerations that influence your work and explain their potential impact.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.4 Describe the difference between requirements and designs and explain how they evolve throughout the initiative.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "Strategy Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Change",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Recognize how key organizational, environmental, and stakeholder factors can influence your work.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.2 Describe processes and systems to identify areas impacted by changes, and evaluate the impacts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.3 Track progress toward goals and support teams in adapting to changes, under direction.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "4.4 Suggest and help implement simple improvements, working within clear guidelines.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "Requirements Analysis and Design Definition",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Need",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Use basic elicitation methods and build positive rapport with stakeholders to elicit information.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.2 Document requirements clearly and collaborate with stakeholders to validate needs, under guidance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.3 Compare stakeholder needs with outcomes to check alignment and flag conflicts for review.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "5.4 Support stakeholders in prioritizing needs, considering business value and urgency.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
-      "name": "Solution Evaluation",
-      "weight_percent": null,
-      "objectives": []
-    }
-  ],
-  "official_objectives_url": null,
-  "official_study_resources": [
-    {
-      "resource_type": "official_study_guide",
-      "title": "BABOK Guide v3 (Business Analysis Body of Knowledge)",
-      "url": "https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/",
-      "provider": "IIBA",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Primary reference for all IIBA certification exams"
+      "name": "Solution",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 Explain basic solution validation concepts and record findings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.2 Assist in evaluating solution options, considering feasibility and risks, and contribute to preparing recommendations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.3 Support defining scope and collaborate on planning and monitoring implementation activities.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "6.4 Support preparation and updating of design artifacts to maintain clarity.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
+      "id": "7",
+      "name": "Stakeholder",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "7.1 Communicate with stakeholders using tailored messages to maintain engagement.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.2 Identify stakeholder roles and interests, and support analysis of their impact.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.3 Facilitate stakeholder collaboration and feedback throughout the initiative.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.4 Identify key stakeholder motivations, drivers, and concerns to understand their decisions.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Value",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "8.1 Confirm understanding of desired outcomes aligned with business objectives.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.2 Support identification of value opportunities and help address barriers to delivery.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.3 Describe how solutions meet business goals and relay information effectively for stakeholders.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "8.4 Support defining key performance indicators (KPIs) aligned with value to measure success.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Context",
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "9.1 Assist in validating information quality and alignment to your situation, and document those validation outcomes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.2 Support recognizing constraints and adapt plans to maintain alignment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.3 Assist in analyzing technology trends and support technology integration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "9.4 Apply relevant industry standards and frameworks to guide the work to be done.",
+          "sub_objectives": []
+        }
+      ]
+    }
+  ],
+  "official_objectives_url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+  "official_study_resources": [
+    {
+      "is_official": true,
+      "notes": "Primary reference for all IIBA certification exams",
+      "price_usd": null,
+      "provider": "IIBA",
+      "resource_type": "official_study_guide",
+      "title": "BABOK Guide v3 (Business Analysis Body of Knowledge)",
+      "url": "https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/"
+    },
+    {
+      "is_official": true,
+      "notes": "Official practice questions and study resources",
+      "price_usd": null,
+      "provider": "IIBA",
       "resource_type": "practice_exam",
       "title": "IIBA Exam Prep Resources",
-      "url": "https://www.iiba.org/career-resources/iiba-exam-prep/",
-      "provider": "IIBA",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official practice questions and study resources"
+      "url": "https://www.iiba.org/career-resources/iiba-exam-prep/"
     }
   ],
   "aliases": [

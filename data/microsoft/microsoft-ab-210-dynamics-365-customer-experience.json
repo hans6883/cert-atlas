@@ -10,27 +10,54 @@
   "passing_score_scale": "1-1000",
   "total_questions": null,
   "question_types": [],
-  "exam_format": null,
-  "duration_minutes": null,
+  "exam_format": "This exam will be proctored. You may have interactive components to complete as part of this exam.",
+  "duration_minutes": 120,
   "exam_price_usd": null,
-  "exam_price_notes": "Price based on the country or region in which the exam is proctored (Microsoft does not publish a USD list price).",
+  "exam_price_notes": "Price based on the country or region in which the exam is proctored.",
   "voucher_url": null,
-  "exam_registration_url": "https://home.pearsonvue.com/microsoft",
-  "testing_centers": [],
+  "exam_registration_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/",
+  "testing_centers": [
+    {
+      "provider": "Pearson Vue",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": true,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "This exam will be proctored. You may have interactive components to complete as part of this exam.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Chinese (Simplified)",
+    "French",
+    "German",
+    "Japanese",
+    "Portuguese (Brazil)",
+    "Spanish"
   ],
-  "target_audience": "As a candidate for this Microsoft Certification, you design and configure AI-enhanced sales solutions by using Dynamics 365 Sales, Copilot in Dynamics 365 Sales, and agent capabilities to help sellers work more efficiently throughout the lead-to-cash process. You translate business requirements into",
-  "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": null,
+  "target_audience": "As a candidate for this Microsoft Certification, you design and configure AI-enhanced sales solutions by using Dynamics 365 Sales, Copilot in Dynamics 365 Sales, and agent capabilities to help sellers work more efficiently throughout the lead-to-cash process.",
+  "recommended_experience": "It is highly recommended that candidates complete training in intermediate-level Microsoft Power Platform configuration before taking this certification exam.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "It is highly recommended that candidates complete training in intermediate-level Microsoft Power Platform configuration before taking this certification exam.",
+      "is_required": false,
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Additionally, you must have functional knowledge of:\nInterpreting an organization’s sales processes and seller experience.\nBuilding and extending model-driven apps.\nBuilding Power Automate cloud flows.",
+      "is_required": true,
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210"
+    }
+  ],
+  "retake_policy": {
+    "notes": "For subsequent retakes, the amount of time varies."
+  },
   "domains": [
     {
       "id": "1.0",

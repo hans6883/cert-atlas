@@ -1,147 +1,748 @@
 {
   "exam_id": "isc2-cissp",
-  "exam_name": "CISSP",
+  "exam_name": "Certified Information Systems Security Professional (CISSP)",
   "exam_code": "CISSP",
   "certifying_body": "ISC2",
-  "certification_name": "CISSP",
-  "version": null,
-  "source_url": "https://www.isc2.org/certifications/cissp",
+  "certification_name": "Certified Information Systems Security Professional (CISSP)",
+  "version": "CISSP Exam Outline effective April 15, 2024",
+  "source_url": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
   "passing_score": 700,
-  "passing_score_scale": "0-1000",
-  "total_questions": 150,
+  "passing_score_scale": "700 out of 1000 points",
   "question_types": [
-    "Multiple Choice"
+    "Multiple choice and advanced item types"
   ],
-  "exam_format": "Computer Adaptive Testing (CAT)",
-  "duration_minutes": 240,
-  "exam_price_usd": 749.0,
-  "exam_price_notes": null,
-  "voucher_url": null,
-  "exam_registration_url": "https://home.pearsonvue.com/isc2",
+  "exam_format": "Computerized Adaptive Testing (CAT)",
+  "duration_minutes": 180,
   "testing_centers": [
     {
       "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/isc2",
-      "notes": "In-person and online proctored (OnVUE). CISSP is Computer Adaptive Testing (CAT)."
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": true,
-  "id_requirements": "One valid, government-issued photo ID with full name, photo, and signature. Name must match exactly as registered. Foreign nationals: passport required.",
-  "exam_rules": "No personal items in testing room. Scratch paper provided. No food, drinks (except clear water in clear container), or breaks for shorter exams. CISSP: optional scheduled break at question 100.",
-  "certification_validity_years": 3,
-  "renewal_required": true,
-  "renewal_options": "Earn CPE (Continuing Professional Education) credits and pay Annual Maintenance Fee (AMF). AMF is $125/year. CPE credits through education, contributions to the field, or unique work experience.",
-  "continuing_education_units": 120,
+  "online_proctoring_available": false,
+  "id_requirements": "When registering for your exam, you must enter your information exactly as it appears on the identification (ID) you will present at the test center. If it is not an exact match, you will not be able to take your test and you will not be reimbursed for any fees paid.",
+  "exam_rules": "Personal items and/or notes, books etc. are not permitted inside the test center. You will be instructed by the test administrator to empty your pockets and place all items in a locker.",
   "available_languages": [
-    "English",
     "Chinese",
+    "English",
     "German",
     "Japanese",
-    "Korean",
     "Spanish"
   ],
-  "target_audience": "experienced security practitioners, managers and executives interested in proving their knowledge across a wide array of security practices and principles, including those in the following positions: Chief Information Security Officer, Chief Information Officer, Director of Security, IT Director/Manager, Security Systems Engineer, Security Analyst, Security Manager, Security Auditor, Security Architect, Security Consultant, Network Architect",
-  "recommended_experience": "5 Years Required Work Experience",
+  "target_audience": "The CISSP is ideal for experienced security practitioners, managers and executives interested in proving their knowledge across a wide array of security practices and principles",
+  "recommended_experience": "Candidates must have a minimum of five years cumulative, full-time experience in two or more of the eight domains of the current CISSP Exam Outline.",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
-      "description": "5 years of cumulative paid work experience in 2 or more of the 8 CISSP CBK domains",
-      "is_required": true
+      "description": "Candidates must have a minimum of five years cumulative, full-time experience in two or more of the eight domains of the current CISSP Exam Outline.",
+      "is_required": true,
+      "source_url": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Earning a post-secondary degree (bachelors or masters) in computer science, Information Technology (IT) or related fields may satisfy up to one year of the required experience",
+      "is_required": false,
+      "source_url": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": 3,
-    "max_attempts_total": null,
-    "notes": "30-day waiting period after first failed attempt. 90-day waiting period after second failed attempt. Maximum 3 attempts in a 12-month period. Full exam fee required for each retake."
+    "max_attempts_per_year": 4,
+    "notes": "After your second exam attempt: You may retest after 60 test-free days from your most recent exam attempt. After your third exam attempt and for all subsequent retakes: You may retest after 90 test-free days from your most recent exam attempt."
   },
   "domains": [
     {
-      "id": "1.0",
+      "id": "1",
       "name": "Security and Risk Management",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 16.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 - Understand, adhere to, and promote professional ethics",
+          "sub_objectives": [
+            "ISC2 Code of Professional Ethics",
+            "Organizational code of ethics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 - Understand and apply security concepts",
+          "sub_objectives": [
+            "Confidentiality, integrity, and availability, authenticity, and nonrepudiation (5 Pillars of Information Security)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 - Evaluate and apply security governance principles",
+          "sub_objectives": [
+            "Alignment of the security function to business strategy, goals, mission, and objectives",
+            "Organizational processes (e.g., acquisitions, divestitures, governance committees)",
+            "Organizational roles and responsibilities",
+            "Security control frameworks (e.g., International Organization for Standardization (ISO), National Institute of Standards and Technology (NIST), Control Objectives for Information and Related Technology (COBIT), Sherwood Applied Business Security Architecture (SABSA), Payment Card Industry (PCI), Federal Risk and Authorization Management Program (FedRAMP))",
+            "Due care/due diligence"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.4 - Understand legal, regulatory, and compliance issues that pertain to information security in a holistic context",
+          "sub_objectives": [
+            "Cybercrimes and data breaches",
+            "Licensing and Intellectual Property requirements",
+            "Import/export controls",
+            "Transborder data flow",
+            "Issues related to privacy (e.g., General Data Protection Regulation (GDPR), California Consumer Privacy Act, Personal Information Protection Law, Protection of Personal Information Act)",
+            "Contractual, legal, industry standards, and regulatory requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.5 - Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.6 - Develop, document, and implement security policy, standards, procedures, and guidelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.7 - Identify, analyze, assess, prioritize, and implement Business Continuity (BC) requirements",
+          "sub_objectives": [
+            "Business impact analysis (BIA)",
+            "External dependencies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.8 - Contribute to and enforce personnel security policies and procedures",
+          "sub_objectives": [
+            "Candidate screening and hiring",
+            "Employment agreements and policy driven requirements",
+            "Onboarding, transfers, and termination processes",
+            "Vendor, consultant, and contractor agreements and controls"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.9 - Understand and apply risk management concepts",
+          "sub_objectives": [
+            "Threat and vulnerability identification",
+            "Risk analysis, assessment, and scope",
+            "Risk response and treatment (e.g., cybersecurity insurance)",
+            "Applicable types of controls (e.g., preventive, detection, corrective)",
+            "Control assessments (e.g., security and privacy)",
+            "Continuous monitoring and measurement",
+            "Reporting (e.g., internal, external)",
+            "Continuous improvement (e.g., risk maturity modeling)",
+            "Risk frameworks (e.g., International Organization for Standardization (ISO), National Institute of Standards and Technology (NIST), Control Objectives for Information and Related Technology (COBIT), Sherwood Applied Business Security Architecture (SABSA), Payment Card Industry (PCI))"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.10 - Understand and apply threat modeling concepts and methodologies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "1.11 - Apply Supply Chain Risk Management (SCRM) concepts",
+          "sub_objectives": [
+            "Risks associated with the acquisition of products and services from suppliers and providers (e.g., product tampering, counterfeits, implants)",
+            "Risk mitigations (e.g., third-party assessment and monitoring, minimum security requirements, service level requirements, silicon root of trust, physically unclonable function, software bill of materials)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.12 - Establish and maintain a security awareness, education, and training program",
+          "sub_objectives": [
+            "Methods and techniques to increase awareness and training (e.g., social engineering, phishing, security champions, gamification)",
+            "Periodic content reviews to include emerging technologies and trends (e.g., cryptocurrency, artificial intelligence (AI), blockchain)",
+            "Program effectiveness evaluation"
+          ]
+        }
+      ]
     },
     {
-      "id": "2.0",
+      "id": "2",
       "name": "Asset Security",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 - Identify and classify information and assets",
+          "sub_objectives": [
+            "Data classification",
+            "Asset Classification"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 - Establish information and asset handling requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.3 - Provision information and assets securely",
+          "sub_objectives": [
+            "Information and asset ownership",
+            "Asset inventory (e.g., tangible, intangible)",
+            "Asset management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 - Manage data lifecycle",
+          "sub_objectives": [
+            "Data roles (i.e., owners, controllers, custodians, processors, users/subjects)",
+            "Data collection",
+            "Data location",
+            "Data maintenance",
+            "Data retention",
+            "Data remanence",
+            "Data destruction"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.5 - Ensure appropriate asset retention (e.g., End of Life (EOL), End of Support)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "2.6 - Determine data security controls and compliance requirements",
+          "sub_objectives": [
+            "Data states (e.g., in use, in transit, at rest)",
+            "Scoping and tailoring",
+            "Standards selection",
+            "Data protection methods (e.g., Digital Rights Management (DRM), Data Loss Prevention (DLP), Cloud Access Security Broker (CASB))"
+          ]
+        }
+      ]
     },
     {
-      "id": "3.0",
+      "id": "3",
       "name": "Security Architecture and Engineering",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 - Research, implement and manage engineering processes using secure design principles",
+          "sub_objectives": [
+            "Threat modeling",
+            "Least privilege",
+            "Defense in depth",
+            "Secure defaults",
+            "Fail securely",
+            "Segregation of Duties (SoD)",
+            "Keep it simple and small",
+            "Zero trust or trust but verify",
+            "Privacy by design",
+            "Shared responsibility",
+            "Secure access service edge"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 - Understand the fundamental concepts of security models (e.g., Biba, Star Model, Bell-LaPadula)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.3 - Select controls based upon systems security requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.4 - Understand security capabilities of Information Systems (IS) (e.g., memory protection, Trusted Platform Module (TPM), encryption/decryption)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.5 - Assess and mitigate the vulnerabilities of security architectures, designs, and solution elements",
+          "sub_objectives": [
+            "Client-based systems",
+            "Server-based systems",
+            "Database systems",
+            "Cryptographic systems",
+            "Industrial Control Systems (ICS)",
+            "Cloud-based systems (e.g., Software as a Service (SaaS), Infrastructure as a Service (IaaS), Platform as a Service (PaaS))",
+            "Distributed systems",
+            "Internet of Things (IoT)",
+            "Microservices (e.g., application programming interface (API))",
+            "Containerization",
+            "Serverless",
+            "Embedded systems",
+            "High-Performance Computing systems",
+            "Edge computing systems",
+            "Virtualized systems"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.6 - Select and determine cryptographic solutions",
+          "sub_objectives": [
+            "Cryptographic life cycle (e.g., keys, algorithm selection)",
+            "Cryptographic methods (e.g., symmetric, asymmetric, elliptic curves, quantum)",
+            "Public key infrastructure (PKI) (e.g., quantum key distribution)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.7 - Understand methods of cryptanalytic attacks",
+          "sub_objectives": [
+            "Brute force",
+            "Ciphertext only",
+            "Known plaintext",
+            "Frequency analysis",
+            "Chosen ciphertext",
+            "Implementation attacks",
+            "Side-channel",
+            "Fault injection",
+            "Timing",
+            "Man-in-the-Middle (MITM)",
+            "Pass the hash",
+            "Kerberos exploitation",
+            "Ransomware"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.8 - Apply security principles to site and facility design",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "3.9 - Design site and facility security controls",
+          "sub_objectives": [
+            "Wiring closets/intermediate distribution facilities",
+            "Server rooms/data centers",
+            "Media storage facilities",
+            "Evidence storage",
+            "Restricted and work area security",
+            "Utilities and Heating, Ventilation, and Air Conditioning (HVAC)",
+            "Environmental issues (e.g., natural disasters, man-made)",
+            "Fire prevention, detection, and suppression",
+            "Power (e.g., redundant, backup)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.10 - Manage the information system lifecycle",
+          "sub_objectives": [
+            "Stakeholders needs and requirements",
+            "Requirements analysis",
+            "Architectural design",
+            "Development /implementation",
+            "Integration",
+            "Verification and validation",
+            "Transition/deployment",
+            "Operations and maintenance/sustainment",
+            "Retirement/disposal"
+          ]
+        }
+      ]
     },
     {
-      "id": "4.0",
+      "id": "4",
       "name": "Communication and Network Security",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 - Apply secure design principles in network architectures",
+          "sub_objectives": [
+            "Open System Interconnection (OSI) and Transmission Control Protocol/Internet Protocol (TCP/IP) models",
+            "Internet Protocol (IP) version 4 and 6 (IPv6) (e.g., unicast, broadcast, multicast, anycast)",
+            "Secure protocols (e.g., Internet Protocol Security (IPSec), Secure Shell (SSH), Secure Sockets Layer (SSL)/ Transport Layer Security (TLS))",
+            "Implications of multilayer protocols",
+            "Converged protocols (e.g., Internet Small Computer Systems Interface (iSCSI), Voice over Internet Protocol (VoIP), InfiniBand over Ethernet, Compute Express Link)",
+            "Transport architecture (e.g., topology, data/control/management plane, cut-through/store-and-forward)",
+            "Performance metrics (e.g., bandwidth, latency, jitter, throughput, signal-to-noise ratio)",
+            "Traffic flows (e.g., north-south, east-west)",
+            "Physical segmentation (e.g., in-band, out-of-band, air-gapped)",
+            "Logical segmentation (e.g., virtual local area networks (VLANs), virtual private networks (VPNs), virtual routing and forwarding, virtual domain)",
+            "Micro-segmentation (e.g., network overlays/encapsulation; distributed firewalls, routers, intrusion detection system (IDS)/intrusion prevention system (IPS), zero trust)",
+            "Edge networks (e.g., ingress/egress, peering)",
+            "Wireless networks (e.g., Bluetooth, Wi-Fi, Zigbee, satellite)",
+            "Cellular/mobile networks (e.g., 4G, 5G)",
+            "Content distribution networks (CDN)",
+            "Software defined networks (SDN), (e.g., application programming interface (API), Software-Defined Wide- Area Network, network functions virtualization)",
+            "Virtual Private Cloud (VPC)",
+            "Monitoring and management (e.g., network observability, traffic flow/shaping, capacity management, fault detection and handling)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 - Secure network components",
+          "sub_objectives": [
+            "Operation of infrastructure (e.g., redundant power, warranty, support)",
+            "Transmission media (e.g., physical security of media, signal propagation quality)",
+            "Network Access Control (NAC) systems (e.g., physical, and virtual solutions)",
+            "Endpoint security (e.g., host-based)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.3 - Implement secure communication channels according to design",
+          "sub_objectives": [
+            "Voice, video, and collaboration (e.g., conferencing, Zoom rooms)",
+            "Remote access (e.g., network administrative functions)",
+            "Data communications (e.g., backhaul networks, satellite)",
+            "Third-party connectivity (e.g., telecom providers, hardware support)"
+          ]
+        }
+      ]
     },
     {
-      "id": "5.0",
+      "id": "5",
       "name": "Identity and Access Management (IAM)",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 - Control physical and logical access to assets",
+          "sub_objectives": [
+            "Information",
+            "Systems",
+            "Devices",
+            "Facilities",
+            "Applications",
+            "Services"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.2 - Design identification and authentication strategy (e.g., people, devices, and services)",
+          "sub_objectives": [
+            "Groups and Roles",
+            "Authentication, Authorization and Accounting (AAA) (e.g., multi-factor authentication (MFA), password-less authentication)",
+            "Session management",
+            "Registration, proofing, and establishment of identity",
+            "Federated Identity Management (FIM)",
+            "Credential management systems (e.g., Password vault)",
+            "Single sign-on (SSO)",
+            "Just-In-Time"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.3 - Federated identity with a third-party service",
+          "sub_objectives": [
+            "On-premise",
+            "Cloud",
+            "Hybrid"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.4 - Implement and manage authorization mechanisms",
+          "sub_objectives": [
+            "Role-based access control (RBAC)",
+            "Rule based access control",
+            "Mandatory access control (MAC)",
+            "Discretionary access control (DAC)",
+            "Attribute-based access control (ABAC)",
+            "Risk based access control",
+            "Access policy enforcement (e.g., policy decision point, policy enforcement point)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.5 - Manage the identity and access provisioning lifecycle",
+          "sub_objectives": [
+            "Account access review (e.g., user, system, service)",
+            "Provisioning and deprovisioning (e.g., on /off boarding and transfers)",
+            "Role definition and transition (e.g., people assigned to new roles)",
+            "Privilege escalation (e.g., use of sudo, auditing its use)",
+            "Service accounts management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.6 - Implement authentication systems",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6.0",
+      "id": "6",
       "name": "Security Assessment and Testing",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 12.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "6.1 - Design and validate assessment, test, and audit strategies",
+          "sub_objectives": [
+            "Internal (e.g., within organization control)",
+            "External (e.g., outside organization control)",
+            "Third-party (e.g., outside of enterprise control)",
+            "Location (e.g., on-premises, cloud, hybrid)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.2 - Conduct security control testing",
+          "sub_objectives": [
+            "Vulnerability assessment",
+            "Penetration testing (e.g., red, blue, and/or purple team exercises)",
+            "Log reviews",
+            "Synthetic transactions/benchmarks",
+            "Code review and testing",
+            "Misuse case testing",
+            "Coverage analysis",
+            "Interface testing (e.g., user interface, network interface, application programming interface (API))",
+            "Breach attack simulations",
+            "Compliance checks"
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.3 - Collect security process data (e.g., technical and administrative)",
+          "sub_objectives": [
+            "Account management",
+            "Management review and approval",
+            "Key performance and risk indicators",
+            "Backup verification data",
+            "Training and awareness",
+            "Disaster Recovery (DR) and Business Continuity (BC)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.4 - Analyze test output and generate report",
+          "sub_objectives": [
+            "Remediation",
+            "Exception handling",
+            "Ethical disclosure"
+          ]
+        },
+        {
+          "id": "",
+          "title": "6.5 - Conduct or facilitate security audits",
+          "sub_objectives": [
+            "Internal (e.g., within organization control)",
+            "External (e.g., outside organization control)",
+            "Third-party (e.g., outside of enterprise control)",
+            "Location (e.g., on-premises, cloud, hybrid)"
+          ]
+        }
+      ]
     },
     {
-      "id": "7.0",
+      "id": "7",
       "name": "Security Operations",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "7.1 - Understand and comply with investigations",
+          "sub_objectives": [
+            "Evidence collection and handling",
+            "Reporting and documentation",
+            "Investigative techniques",
+            "Digital forensics tools, tactics, and procedures",
+            "Artifacts (e.g., data, computer, network, mobile device)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.2 - Conduct logging and monitoring activities",
+          "sub_objectives": [
+            "Intrusion detection and prevention (IDPS)",
+            "Security Information and Event Management (SIEM)",
+            "Continuous monitoring and tuning",
+            "Egress monitoring",
+            "Log management",
+            "Threat intelligence (e.g., threat feeds, threat hunting)",
+            "User and Entity Behavior Analytics (UEBA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.3 - Perform Configuration Management (CM) (e.g., provisioning, baselining, automation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.4 - Apply foundational security operations concepts",
+          "sub_objectives": [
+            "Need-to-know/least privilege",
+            "Separation of Duties (SoD) and responsibilities",
+            "Privileged account management",
+            "Job rotation",
+            "Service-level agreements (SLA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.5 - Apply resource protection",
+          "sub_objectives": [
+            "Media management",
+            "Media protection techniques",
+            "Data at rest/data in transit"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.6 - Conduct incident management",
+          "sub_objectives": [
+            "Detection",
+            "Response",
+            "Mitigation",
+            "Reporting",
+            "Recovery",
+            "Remediation",
+            "Lessons learned"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.7 - Operate and maintain detection and preventative measures",
+          "sub_objectives": [
+            "Firewalls (e.g., next generation, web application, network)",
+            "Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS)",
+            "Whitelisting/blacklisting",
+            "Third-party provided security services",
+            "Sandboxing",
+            "Honeypots/honeynets",
+            "Anti-malware",
+            "Machine learning and Artificial Intelligence (AI) based tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.8 - Implement and support patch and vulnerability management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.9 - Understand and participate in change management processes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.10 - Implement recovery strategies",
+          "sub_objectives": [
+            "Backup storage strategies (e.g., cloud storage, onsite, offsite)",
+            "Recovery site strategies (e.g., cold vs. hot, resource capacity agreements)",
+            "Multiple processing sites",
+            "System resilience, high availability (HA), Quality of Service (QoS), and fault tolerance"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.11 - Implement Disaster Recovery (DR) processes",
+          "sub_objectives": [
+            "Response",
+            "Personnel",
+            "Communications (e.g., methods)",
+            "Assessment",
+            "Restoration",
+            "Training and awareness",
+            "Lessons learned"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.12 - Test Disaster Recovery Plans (DRP)",
+          "sub_objectives": [
+            "Read-through/tabletop",
+            "Walkthrough",
+            "Simulation",
+            "Parallel",
+            "Full interruption",
+            "Communications (e.g., stakeholders, test status, regulators)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.13 - Participate in Business Continuity (BC) planning and exercises",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "7.14 - Implement and manage physical security",
+          "sub_objectives": [
+            "Perimeter security controls",
+            "Internal security controls"
+          ]
+        },
+        {
+          "id": "",
+          "title": "7.15 - Address personnel safety and security concerns",
+          "sub_objectives": [
+            "Travel",
+            "Security training and awareness (e.g., insider threat, social media impacts, two-factor authentication (2FA) fatigue)",
+            "Emergency management",
+            "Duress"
+          ]
+        }
+      ]
     },
     {
-      "id": "8.0",
+      "id": "8",
       "name": "Software Development Security",
-      "weight_percent": null,
-      "weight_min": null,
-      "weight_max": null,
-      "objectives": []
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "8.1 - Understand and integrate security in the Software Development Life Cycle (SDLC)",
+          "sub_objectives": [
+            "Development methodologies (e.g., Agile, Waterfall, DevOps, DevSecOps, Scaled Agile Framework)",
+            "Maturity models (e.g., Capability Maturity Model (CMM), Software Assurance Maturity Model (SAMM))",
+            "Operation and maintenance",
+            "Change management",
+            "Integrated Product Team"
+          ]
+        },
+        {
+          "id": "",
+          "title": "8.2 - Identify and apply security controls in software development ecosystems",
+          "sub_objectives": [
+            "Programming languages",
+            "Libraries",
+            "Tool sets",
+            "Integrated Development Environment",
+            "Runtime",
+            "Continuous Integration and Continuous Delivery (CI/CD)",
+            "Software configuration management (CM)",
+            "Code repositories",
+            "Application security testing (e.g., static application security testing (SAST), dynamic application security testing (DAST), software composition analysis, Interactive Application Security Test (IAST))"
+          ]
+        },
+        {
+          "id": "",
+          "title": "8.3 - Assess the effectiveness of software security",
+          "sub_objectives": [
+            "Auditing and logging of changes",
+            "Risk analysis and mitigation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "8.4 - Assess security impact of acquired software",
+          "sub_objectives": [
+            "Commercial-off-the-shelf (COTS)",
+            "Open source",
+            "Third-party",
+            "Managed services (e.g., enterprise applications)",
+            "Cloud services (e.g., Software as a Service (SaaS), Infrastructure as a Service (IaaS), Platform as a Service (PaaS))"
+          ]
+        },
+        {
+          "id": "",
+          "title": "8.5 - Define and apply secure coding guidelines and standards",
+          "sub_objectives": [
+            "Security weaknesses and vulnerabilities at the source-code level",
+            "Security of application programming interfaces (API)",
+            "Secure coding practices",
+            "Software-defined security"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
-  "official_study_resources": [
-    {
-      "resource_type": "official_study_guide",
-      "title": "ISC2 Official Study Guide",
-      "url": "https://www.isc2.org/training",
-      "provider": "ISC2",
-      "is_official": true,
-      "price_usd": null,
-      "notes": "Official CBK training, self-paced and instructor-led options"
-    },
-    {
-      "resource_type": "practice_exam",
-      "title": "ISC2 Official Practice Tests",
-      "url": "https://www.isc2.org/training",
-      "provider": "ISC2",
-      "is_official": true,
-      "price_usd": null,
-      "notes": null
-    }
-  ],
   "aliases": [
     "certified-information-systems-security-professional-cissp",
     "cissp",

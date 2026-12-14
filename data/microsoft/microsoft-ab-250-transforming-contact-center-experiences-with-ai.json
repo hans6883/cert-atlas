@@ -3,590 +3,685 @@
   "exam_name": "Transforming Contact Center Experiences with AI in Dynamics 365",
   "exam_code": "AB-250",
   "certifying_body": "Microsoft",
-  "certification_name": "Transforming Contact Center Experiences with AI in Dynamics 365",
-  "version": 1,
+  "certification_name": "Microsoft Certified: Dynamics 365 Contact Center AI Engineer Associate",
+  "version": "Last updated on 05/15/2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250",
   "passing_score": 700,
-  "passing_score_scale": "1-1000",
-  "exam_price_notes": "Price based on the country or region in which the exam is proctored (Microsoft does not publish a USD list price).",
+  "passing_score_scale": "A score of 700 or greater",
+  "question_types": [
+    "interactive components"
+  ],
+  "exam_format": "This exam will be proctored.",
+  "duration_minutes": 120,
+  "exam_price_notes": "Price based on the country or region in which the exam is proctored.",
   "exam_registration_url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-250/",
+  "testing_centers": [
+    {
+      "provider": "Pearson Vue",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": true,
+  "exam_rules": "This exam will be proctored.",
   "available_languages": [
     "English"
   ],
-  "target_audience": "As a candidate for this Microsoft Certification, you are a contact center engineer or solutions pro who designs, implements, and supports AI-powered contact center solutions by using Microsoft Dynamics 365 Contact Center and service-oriented autonomous agents. For this exam you should have CCaaS imp",
+  "target_audience": "As a candidate for this Microsoft Certification, you’re a contact center engineer or solutions pro who designs, implements, and supports AI-powered contact center solutions by using Microsoft Dynamics 365 Contact Center and service-oriented autonomous agents.",
+  "recommended_experience": "Experience implementing or planning to implement contact center as a service (CCaaS) solutions.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "Experience implementing or planning to implement contact center as a service (CCaaS) solutions.",
+      "is_required": false,
+      "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250"
+    }
+  ],
+  "retake_policy": {
+    "notes": "For subsequent retakes, the amount of time varies."
+  },
   "domains": [
     {
       "id": "1.0",
       "name": "Deploy Dynamics 365 Contact Center",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
       "weight_percent": 17.5,
-      "weight_range": [
-        15,
-        20
-      ],
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Configure the Copilot Service workspace"
+          "id": "",
+          "title": "Configure the Copilot Service workspace",
+          "sub_objectives": []
         },
         {
-          "id": "1.2",
-          "title": "Configure and extend connectors for Dynamics 365 Contact Center"
+          "id": "",
+          "title": "Configure and extend connectors for Dynamics 365 Contact Center",
+          "sub_objectives": []
         },
         {
-          "id": "1.3",
-          "title": "Configure embedded Dynamics 365 Contact Center mode"
+          "id": "",
+          "title": "Configure embedded Dynamics 365 Contact Center mode",
+          "sub_objectives": []
         },
         {
-          "id": "1.4",
-          "title": "Configure Copilot for third-party CCaaS solutions"
+          "id": "",
+          "title": "Configure Copilot for third-party CCaaS solutions",
+          "sub_objectives": []
         },
         {
-          "id": "1.5",
-          "title": "Enable agent simulation to evaluate journeys"
+          "id": "",
+          "title": "Enable agent simulation to evaluate journeys",
+          "sub_objectives": []
         },
         {
-          "id": "1.6",
-          "title": "Enable the Health Agent to proactively investigate issues"
+          "id": "",
+          "title": "Enable the Health Agent to proactively investigate issues",
+          "sub_objectives": []
         },
         {
-          "id": "1.7",
-          "title": "Enable agents to perform transformation, environment migration, and configuration"
+          "id": "",
+          "title": "Enable agents to perform transformation, environment migration, and configuration",
+          "sub_objectives": []
         },
         {
-          "id": "1.8",
-          "title": "Manage and roll out agents by using the Agent hub"
+          "id": "",
+          "title": "Manage and roll out agents by using the Agent hub",
+          "sub_objectives": []
         },
         {
-          "id": "1.9",
-          "title": "Create solutions for Dynamics 365 Contact Center deployments"
+          "id": "",
+          "title": "Create solutions for Dynamics 365 Contact Center deployments",
+          "sub_objectives": []
         },
         {
-          "id": "1.10",
-          "title": "Configure application lifecycle management (ALM) for Dynamics 365 Contact Center deployments"
+          "id": "",
+          "title": "Configure application lifecycle management (ALM) for Dynamics 365 Contact Center deployments",
+          "sub_objectives": []
         },
         {
-          "id": "1.11",
-          "title": "Manage an omnichannel environment"
+          "id": "",
+          "title": "Manage an omnichannel environment",
+          "sub_objectives": []
         },
         {
-          "id": "1.12",
-          "title": "Configure user settings"
+          "id": "",
+          "title": "Configure user settings",
+          "sub_objectives": []
         },
         {
-          "id": "1.13",
-          "title": "Create user accounts"
+          "id": "",
+          "title": "Create user accounts",
+          "sub_objectives": []
         },
         {
-          "id": "1.14",
-          "title": "Manage security roles, including custom security roles and personas"
+          "id": "",
+          "title": "Manage security roles, including custom security roles and personas",
+          "sub_objectives": []
         },
         {
-          "id": "1.15",
-          "title": "Manage capacity profiles"
+          "id": "",
+          "title": "Manage capacity profiles",
+          "sub_objectives": []
         }
       ]
     },
     {
       "id": "2.0",
       "name": "Implement channels",
+      "weight_min": 30.0,
+      "weight_max": 35.0,
       "weight_percent": 32.5,
-      "weight_range": [
-        30,
-        35
-      ],
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Configure the chat channel"
+          "id": "",
+          "title": "Configure the chat channel",
+          "sub_objectives": []
         },
         {
-          "id": "2.2",
-          "title": "Configure the record-based channel"
+          "id": "",
+          "title": "Configure the record-based channel",
+          "sub_objectives": []
         },
         {
-          "id": "2.3",
-          "title": "Configure digital channels"
+          "id": "",
+          "title": "Configure digital channels",
+          "sub_objectives": []
         },
         {
-          "id": "2.4",
-          "title": "Configure and embed a chat widget"
+          "id": "",
+          "title": "Configure and embed a chat widget",
+          "sub_objectives": []
         },
         {
-          "id": "2.5",
-          "title": "Configure proactive chat"
+          "id": "",
+          "title": "Configure proactive chat",
+          "sub_objectives": []
         },
         {
-          "id": "2.6",
-          "title": "Configure pre-chat surveys"
+          "id": "",
+          "title": "Configure pre-chat surveys",
+          "sub_objectives": []
         },
         {
-          "id": "2.7",
-          "title": "Manage quick replies"
+          "id": "",
+          "title": "Manage quick replies",
+          "sub_objectives": []
         },
         {
-          "id": "2.8",
-          "title": "Extend the chat experience using the live chat SDK"
+          "id": "",
+          "title": "Extend the chat experience using the live chat SDK",
+          "sub_objectives": []
         },
         {
-          "id": "2.9",
-          "title": "Configure authentication settings for chat"
+          "id": "",
+          "title": "Configure authentication settings for chat",
+          "sub_objectives": []
         },
         {
-          "id": "2.10",
-          "title": "Manage chat in native mobile apps by using the Messaging SDK for Dynamics 365 Contact Center"
+          "id": "",
+          "title": "Manage chat in native mobile apps by using the Messaging SDK for Dynamics 365 Contact Center",
+          "sub_objectives": []
         },
         {
-          "id": "2.11",
-          "title": "Configure a custom messaging channel by using messaging APIs"
+          "id": "",
+          "title": "Configure a custom messaging channel by using messaging APIs",
+          "sub_objectives": []
         },
         {
-          "id": "2.12",
-          "title": "Enable real-time translation of conversations"
+          "id": "",
+          "title": "Enable real-time translation of conversations",
+          "sub_objectives": []
         },
         {
-          "id": "2.13",
-          "title": "Configure customer settings, including location and self-service settings"
+          "id": "",
+          "title": "Configure customer settings, including location and self-service settings",
+          "sub_objectives": []
         },
         {
-          "id": "2.14",
-          "title": "Configure the voice channel"
+          "id": "",
+          "title": "Configure the voice channel",
+          "sub_objectives": []
         },
         {
-          "id": "2.15",
-          "title": "Integrate a non-Microsoft interactive voice response (IVR) system with voice channel"
+          "id": "",
+          "title": "Integrate a non-Microsoft interactive voice response (IVR) system with voice channel",
+          "sub_objectives": []
         },
         {
-          "id": "2.16",
-          "title": "Manage phone numbers"
+          "id": "",
+          "title": "Manage phone numbers",
+          "sub_objectives": []
         },
         {
-          "id": "2.17",
-          "title": "Configure inbound and outbound calling profiles"
+          "id": "",
+          "title": "Configure inbound and outbound calling profiles",
+          "sub_objectives": []
         },
         {
-          "id": "2.18",
-          "title": "Configure call recording, transcription, and real-time translation"
+          "id": "",
+          "title": "Configure call recording, transcription, and real-time translation",
+          "sub_objectives": []
         },
         {
-          "id": "2.19",
-          "title": "Configure agent feedback"
+          "id": "",
+          "title": "Configure agent feedback",
+          "sub_objectives": []
         },
         {
-          "id": "2.20",
-          "title": "Manage voice calls via the CCaaS SDK API"
+          "id": "",
+          "title": "Manage voice calls via the CCaaS SDK API",
+          "sub_objectives": []
         },
         {
-          "id": "2.21",
-          "title": "Manage context variables"
+          "id": "",
+          "title": "Manage context variables",
+          "sub_objectives": []
         },
         {
-          "id": "2.22",
-          "title": "Configure automatic customer identification"
+          "id": "",
+          "title": "Configure automatic customer identification",
+          "sub_objectives": []
         },
         {
-          "id": "2.23",
-          "title": "Close conversations automatically"
+          "id": "",
+          "title": "Close conversations automatically",
+          "sub_objectives": []
         },
         {
-          "id": "2.24",
-          "title": "Enable consult with representatives and transfer of conversations"
+          "id": "",
+          "title": "Enable consult with representatives and transfer of conversations",
+          "sub_objectives": []
         },
         {
-          "id": "2.25",
-          "title": "Configure sensitive data masking"
+          "id": "",
+          "title": "Configure sensitive data masking",
+          "sub_objectives": []
         },
         {
-          "id": "2.26",
-          "title": "Configure custom presences"
+          "id": "",
+          "title": "Configure custom presences",
+          "sub_objectives": []
         },
         {
-          "id": "2.27",
-          "title": "Configure messages, including templates, formatting, automated messages, and outbound messages"
+          "id": "",
+          "title": "Configure messages, including templates, formatting, automated messages, and outbound messages",
+          "sub_objectives": []
         },
         {
-          "id": "2.28",
-          "title": "Manage active conversation settings"
+          "id": "",
+          "title": "Manage active conversation settings",
+          "sub_objectives": []
         },
         {
-          "id": "2.29",
-          "title": "Configure the timeline"
+          "id": "",
+          "title": "Configure the timeline",
+          "sub_objectives": []
         },
         {
-          "id": "2.30",
-          "title": "Use custom connectors with the timeline control"
+          "id": "",
+          "title": "Use custom connectors with the timeline control",
+          "sub_objectives": []
         },
         {
-          "id": "2.31",
-          "title": "Configure the channel integration framework"
+          "id": "",
+          "title": "Configure the channel integration framework",
+          "sub_objectives": []
         },
         {
-          "id": "2.32",
-          "title": "Manage conversations"
+          "id": "",
+          "title": "Manage conversations",
+          "sub_objectives": []
         },
         {
-          "id": "2.33",
-          "title": "Configure feedback by using Copilot Studio"
+          "id": "",
+          "title": "Configure feedback by using Copilot Studio",
+          "sub_objectives": []
         },
         {
-          "id": "2.34",
-          "title": "Manage file attachments"
+          "id": "",
+          "title": "Manage file attachments",
+          "sub_objectives": []
         },
         {
-          "id": "2.35",
-          "title": "Manage proactive outbound engagement"
+          "id": "",
+          "title": "Manage proactive outbound engagement",
+          "sub_objectives": []
         },
         {
-          "id": "2.36",
-          "title": "Configure proactive outbound campaigns, including workstreams and triggers"
+          "id": "",
+          "title": "Configure proactive outbound campaigns, including workstreams and triggers",
+          "sub_objectives": []
         },
         {
-          "id": "2.37",
-          "title": "Configure dialing methods for proactive outbound campaigns"
+          "id": "",
+          "title": "Configure dialing methods for proactive outbound campaigns",
+          "sub_objectives": []
         },
         {
-          "id": "2.38",
-          "title": "Set up the proactive outbound dashboard"
+          "id": "",
+          "title": "Set up the proactive outbound dashboard",
+          "sub_objectives": []
         },
         {
-          "id": "2.39",
-          "title": "Configure Workforce management (WFM)"
+          "id": "",
+          "title": "Configure Workforce management (WFM)",
+          "sub_objectives": []
         },
         {
-          "id": "2.40",
-          "title": "Configure shift management and scheduling"
+          "id": "",
+          "title": "Configure shift management and scheduling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure forecasting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Integrate third-party WFM solutions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use best practices when setting up voice",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use best practices for developing AI capabilities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate the total cost of ownership for a Dynamics 365 Contact Center implementation",
+          "sub_objectives": []
         }
       ]
     },
     {
       "id": "3.0",
       "name": "Configure agents and AI capabilities",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
       "weight_percent": 12.5,
-      "weight_range": [
-        10,
-        15
-      ],
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Configure Copilot summaries"
+          "id": "",
+          "title": "Configure Copilot summaries",
+          "sub_objectives": []
         },
         {
-          "id": "3.2",
-          "title": "Configure the Ask a question feature"
+          "id": "",
+          "title": "Configure the Ask a question feature",
+          "sub_objectives": []
         },
         {
-          "id": "3.3",
-          "title": "Configure knowledge sources for Copilot in Dynamics 365 Customer Service"
+          "id": "",
+          "title": "Configure knowledge sources for Copilot in Dynamics 365 Customer Service",
+          "sub_objectives": []
         },
         {
-          "id": "3.4",
-          "title": "Extend Copilot capabilities with prompt plugins and tools"
+          "id": "",
+          "title": "Extend Copilot capabilities with prompt plugins and tools",
+          "sub_objectives": []
         },
         {
-          "id": "3.5",
-          "title": "Interpret the Copilot analytics report"
+          "id": "",
+          "title": "Interpret the Copilot analytics report",
+          "sub_objectives": []
         },
         {
-          "id": "3.6",
-          "title": "Create a smart assist bot"
+          "id": "",
+          "title": "Create a smart assist bot",
+          "sub_objectives": []
         },
         {
-          "id": "3.7",
-          "title": "Configure IVR with voice agents by using generative AI or classic orchestration"
+          "id": "",
+          "title": "Configure IVR with voice agents by using generative AI or classic orchestration",
+          "sub_objectives": []
         },
         {
-          "id": "3.8",
-          "title": "Manage variables in Copilot Studio"
+          "id": "",
+          "title": "Manage variables in Copilot Studio",
+          "sub_objectives": []
         },
         {
-          "id": "3.9",
-          "title": "Secure the Dynamics 365 Contact Center voice channel"
+          "id": "",
+          "title": "Secure the Dynamics 365 Contact Center voice channel",
+          "sub_objectives": []
         },
         {
-          "id": "3.10",
-          "title": "Configure compliant call recording in Copilot Studio"
+          "id": "",
+          "title": "Configure compliant call recording in Copilot Studio",
+          "sub_objectives": []
         },
         {
-          "id": "3.11",
-          "title": "Configure SIP header transfers"
+          "id": "",
+          "title": "Configure SIP header transfers",
+          "sub_objectives": []
         },
         {
-          "id": "3.12",
-          "title": "Configure the Real-time Speech agent"
+          "id": "",
+          "title": "Configure the Real-time Speech agent",
+          "sub_objectives": []
         },
         {
-          "id": "3.13",
-          "title": "Configure dual-tone multi-frequency (DTMF), natural language understanding (NLU), and speech-based IVR"
+          "id": "",
+          "title": "Configure dual-tone multi-frequency (DTMF), natural language understanding (NLU), and speech-based IVR",
+          "sub_objectives": []
         },
         {
-          "id": "3.14",
-          "title": "Configure Copilot Studio voice triggers"
+          "id": "",
+          "title": "Configure Copilot Studio voice triggers",
+          "sub_objectives": []
         },
         {
-          "id": "3.15",
-          "title": "Implement best practices for configuring voice agents"
+          "id": "",
+          "title": "Implement best practices for configuring voice agents",
+          "sub_objectives": []
         },
         {
-          "id": "3.16",
-          "title": "Configure multilingual voice agents"
+          "id": "",
+          "title": "Configure multilingual voice agents",
+          "sub_objectives": []
         }
       ]
     },
     {
       "id": "4.0",
       "name": "Configure work distribution",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
       "weight_percent": 12.5,
-      "weight_range": [
-        10,
-        15
-      ],
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Create and manage queues"
+          "id": "",
+          "title": "Create and manage queues",
+          "sub_objectives": []
         },
         {
-          "id": "4.2",
-          "title": "Configure queue prioritization"
+          "id": "",
+          "title": "Configure queue prioritization",
+          "sub_objectives": []
         },
         {
-          "id": "4.3",
-          "title": "Configure overflow and fallback"
+          "id": "",
+          "title": "Configure overflow and fallback",
+          "sub_objectives": []
         },
         {
-          "id": "4.4",
-          "title": "Configure work assignment methods"
+          "id": "",
+          "title": "Configure work assignment methods",
+          "sub_objectives": []
         },
         {
-          "id": "4.5",
-          "title": "Set up operating hours"
+          "id": "",
+          "title": "Set up operating hours",
+          "sub_objectives": []
         },
         {
-          "id": "4.6",
-          "title": "Configure workstreams, including configuring context variables and associating agents in Copilot Studio"
+          "id": "",
+          "title": "Configure workstreams, including configuring context variables and associating agents in Copilot Studio",
+          "sub_objectives": []
         },
         {
-          "id": "4.7",
-          "title": "Configure work classification rules"
+          "id": "",
+          "title": "Configure work classification rules",
+          "sub_objectives": []
         },
         {
-          "id": "4.8",
-          "title": "Configure the engagement agent"
+          "id": "",
+          "title": "Configure the engagement agent",
+          "sub_objectives": []
         },
         {
-          "id": "4.9",
-          "title": "Configure skills-based routing"
+          "id": "",
+          "title": "Configure skills-based routing",
+          "sub_objectives": []
         },
         {
-          "id": "4.10",
-          "title": "Configure AI-enabled skills-based routing"
+          "id": "",
+          "title": "Configure AI-enabled skills-based routing",
+          "sub_objectives": []
         },
         {
-          "id": "4.11",
-          "title": "Configure intent-based routing"
+          "id": "",
+          "title": "Configure intent-based routing",
+          "sub_objectives": []
         },
         {
-          "id": "4.12",
-          "title": "Configure preferred representative routing"
+          "id": "",
+          "title": "Configure preferred representative routing",
+          "sub_objectives": []
         },
         {
-          "id": "4.13",
-          "title": "Configure routing for records"
+          "id": "",
+          "title": "Configure routing for records",
+          "sub_objectives": []
         },
         {
-          "id": "4.14",
-          "title": "Configure basic routing rule sets"
+          "id": "",
+          "title": "Configure basic routing rule sets",
+          "sub_objectives": []
         },
         {
-          "id": "4.15",
-          "title": "Diagnose unified routing by using conversation diagnostics"
+          "id": "",
+          "title": "Diagnose unified routing by using conversation diagnostics",
+          "sub_objectives": []
         }
       ]
     },
     {
       "id": "5.0",
       "name": "Configure the Dynamics 365 Contact Center representative experience",
+      "weight_min": 15.0,
+      "weight_max": 20.0,
       "weight_percent": 17.5,
-      "weight_range": [
-        15,
-        20
-      ],
       "objectives": [
         {
-          "id": "5.1",
-          "title": "Create experience profiles"
+          "id": "",
+          "title": "Create experience profiles",
+          "sub_objectives": []
         },
         {
-          "id": "5.2",
-          "title": "Configure application tab templates"
+          "id": "",
+          "title": "Configure application tab templates",
+          "sub_objectives": []
         },
         {
-          "id": "5.3",
-          "title": "Configure the agent inbox, including creating custom views"
+          "id": "",
+          "title": "Configure the agent inbox, including creating custom views",
+          "sub_objectives": []
         },
         {
-          "id": "5.4",
-          "title": "Configure session templates"
+          "id": "",
+          "title": "Configure session templates",
+          "sub_objectives": []
         },
         {
-          "id": "5.5",
-          "title": "Configure notification template"
+          "id": "",
+          "title": "Configure notification template",
+          "sub_objectives": []
         },
         {
-          "id": "5.6",
-          "title": "Enable custom productivity panels"
+          "id": "",
+          "title": "Enable custom productivity panels",
+          "sub_objectives": []
         },
         {
-          "id": "5.7",
-          "title": "Configure scripts, including slugs"
+          "id": "",
+          "title": "Configure scripts, including slugs",
+          "sub_objectives": []
         },
         {
-          "id": "5.8",
-          "title": "Create macros"
+          "id": "",
+          "title": "Create macros",
+          "sub_objectives": []
         },
         {
-          "id": "5.9",
-          "title": "Enable Teams collaboration"
+          "id": "",
+          "title": "Enable Teams collaboration",
+          "sub_objectives": []
         },
         {
-          "id": "5.10",
-          "title": "Extend the productivity panel by using the app profile manager JavaScript API reference"
+          "id": "",
+          "title": "Extend the productivity panel by using the app profile manager JavaScript API reference",
+          "sub_objectives": []
         },
         {
-          "id": "5.11",
-          "title": "Extend the customer service representative experience by using the Omnichannel JavaScript API"
+          "id": "",
+          "title": "Extend the customer service representative experience by using the Omnichannel JavaScript API",
+          "sub_objectives": []
         },
         {
-          "id": "5.12",
-          "title": "Configure internal knowledge search capabilities"
+          "id": "",
+          "title": "Configure internal knowledge search capabilities",
+          "sub_objectives": []
         },
         {
-          "id": "5.13",
-          "title": "Integrate and search external knowledge sources"
+          "id": "",
+          "title": "Integrate and search external knowledge sources",
+          "sub_objectives": []
         },
         {
-          "id": "5.14",
-          "title": "Configure tables for knowledge management"
+          "id": "",
+          "title": "Configure tables for knowledge management",
+          "sub_objectives": []
         },
         {
-          "id": "5.15",
-          "title": "Configure the Customer Knowledge Management agent"
+          "id": "",
+          "title": "Configure the Customer Knowledge Management agent",
+          "sub_objectives": []
         },
         {
-          "id": "5.16",
-          "title": "Integrate knowledge into portals"
+          "id": "",
+          "title": "Integrate knowledge into portals",
+          "sub_objectives": []
         }
       ]
     },
     {
       "id": "6.0",
       "name": "Manage analytics for the Dynamics 365 Contact Center",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
       "weight_percent": 12.5,
-      "weight_range": [
-        10,
-        15
-      ],
       "objectives": [
         {
-          "id": "6.1",
-          "title": "Configure supervisor settings"
+          "id": "",
+          "title": "Configure supervisor settings",
+          "sub_objectives": []
         },
         {
-          "id": "6.2",
-          "title": "Configure the Quality Evaluation agent"
+          "id": "",
+          "title": "Configure the Quality Evaluation agent",
+          "sub_objectives": []
         },
         {
-          "id": "6.3",
-          "title": "Configure access to analytics and dashboards"
+          "id": "",
+          "title": "Configure access to analytics and dashboards",
+          "sub_objectives": []
         },
         {
-          "id": "6.4",
-          "title": "Perform supervisor actions for conversations"
+          "id": "",
+          "title": "Perform supervisor actions for conversations",
+          "sub_objectives": []
         },
         {
-          "id": "6.5",
-          "title": "Configure the supervisor app"
+          "id": "",
+          "title": "Configure the supervisor app",
+          "sub_objectives": []
         },
         {
-          "id": "6.6",
-          "title": "Customize the key performance indicators (KPIs) in the analytics reports by using the embedded Power BI editor"
+          "id": "",
+          "title": "Customize the key performance indicators (KPIs) in the analytics reports by using the embedded Power BI editor",
+          "sub_objectives": []
         },
         {
-          "id": "6.7",
-          "title": "Embed out-of-the-box reports in the Copilot Service workspace app"
+          "id": "",
+          "title": "Embed out-of-the-box reports in the Copilot Service workspace app",
+          "sub_objectives": []
         },
         {
-          "id": "6.8",
-          "title": "Customize historical and real-time analytics reports by using Power BI"
+          "id": "",
+          "title": "Customize historical and real-time analytics reports by using Power BI",
+          "sub_objectives": []
         },
         {
-          "id": "6.9",
-          "title": "Extend historical and real-time analytics reports by using Power BI Desktop"
+          "id": "",
+          "title": "Extend historical and real-time analytics reports by using Power BI Desktop",
+          "sub_objectives": []
         },
         {
-          "id": "6.10",
-          "title": "Configure conversation diagnostics in Application Insights"
+          "id": "",
+          "title": "Configure conversation diagnostics in Application Insights",
+          "sub_objectives": []
         },
         {
-          "id": "6.11",
-          "title": "Configure and embed telemetry and analytics from Application Insights"
-        },
-        {
-          "id": "6.12",
-          "title": "Last updated on 05/15/2026"
-        },
-        {
-          "id": "6.13",
-          "title": "Purpose of this document"
-        },
-        {
-          "id": "6.14",
-          "title": "About the exam"
-        },
-        {
-          "id": "6.15",
-          "title": "Skills measured"
-        },
-        {
-          "id": "6.16",
-          "title": "Study resources"
-        },
-        {
-          "id": "6.17",
-          "title": "High contrast"
-        },
-        {
-          "id": "6.18",
-          "title": "AI Disclaimer"
-        },
-        {
-          "id": "6.19",
-          "title": "Previous Versions"
-        },
-        {
-          "id": "6.20",
-          "title": "Contribute"
-        },
-        {
-          "id": "6.21",
-          "title": "Privacy"
-        },
-        {
-          "id": "6.22",
-          "title": "Consumer Health Privacy"
-        },
-        {
-          "id": "6.23",
-          "title": "Terms of Use"
-        },
-        {
-          "id": "6.24",
-          "title": "Trademarks"
-        },
-        {
-          "id": "6.25",
-          "title": "© Microsoft 2026"
+          "id": "",
+          "title": "Configure and embed telemetry and analytics from Application Insights",
+          "sub_objectives": []
         }
       ]
     }

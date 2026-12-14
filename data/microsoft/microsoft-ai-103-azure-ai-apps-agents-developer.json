@@ -4,7 +4,7 @@
   "exam_code": "AI-103",
   "certifying_body": "Microsoft",
   "certification_name": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
-  "version": "as of April 16, 2026",
+  "version": "Skills measured as of April 16, 2026",
   "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
   "passing_score": 700,
   "passing_score_scale": "1-1000",
@@ -21,8 +21,8 @@
   "id_requirements": null,
   "exam_rules": null,
   "certification_validity_years": null,
-  "renewal_required": null,
-  "renewal_options": null,
+  "renewal_required": true,
+  "renewal_options": "You can renew by passing a free online assessment on Microsoft Learn",
   "continuing_education_units": null,
   "available_languages": [
     "English",
@@ -36,20 +36,20 @@
     "Portuguese (Brazil)",
     "Spanish"
   ],
-  "target_audience": "As a candidate for this Microsoft Certification, you’re an Azure AI engineer who builds, manages, and deploys agents and AI solutions that take advantage of Microsoft Foundry. For this exam, you should have experience developing apps by using Python, and you need to be familiar with the capabilities",
-  "recommended_experience": null,
+  "target_audience": "you’re an Azure AI engineer who builds, manages, and deploys agents and AI solutions that take advantage of Microsoft Foundry",
+  "recommended_experience": "you should have experience developing apps by using Python, and you need to be familiar with the capabilities of general AI, generative AI, and Azure services",
   "prerequisites": [],
   "retake_policy": null,
   "domains": [
     {
       "id": "1.0",
       "name": "Plan and manage an Azure AI solution",
-      "weight_percent": 27.5,
       "weight_min": 25.0,
       "weight_max": 30.0,
+      "weight_percent": 27.5,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Choose the appropriate Foundry services for generative AI and agents",
           "sub_objectives": [
             "Choose an appropriate model for each task, including large language models (LLMs), small language models, multimodal models, and Foundry Tools",
@@ -59,7 +59,7 @@
           ]
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Set up AI solutions in Foundry",
           "sub_objectives": [
             "Design Azure infrastructure for AI apps and agent-based solutions",
@@ -69,7 +69,7 @@
           ]
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Manage, monitor, and secure AI systems",
           "sub_objectives": [
             "Manage quotas, scaling, rate limits, and cost footprints for model and agent workloads",
@@ -79,7 +79,7 @@
           ]
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Implement responsible AI across generative AI and agentic systems",
           "sub_objectives": [
             "Configure safety filters, guardrails, risk detection, and content moderation",
@@ -93,12 +93,12 @@
     {
       "id": "2.0",
       "name": "Implement generative AI and agentic solutions",
-      "weight_percent": 32.5,
       "weight_min": 30.0,
       "weight_max": 35.0,
+      "weight_percent": 32.5,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Build generative applications by using Foundry",
           "sub_objectives": [
             "Deploy and consume LLMs, small models, code models, and multimodal models",
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Build agents by using Foundry",
           "sub_objectives": [
             "Define agent roles, goals, conversation-tracking approach, and tool schemas",
@@ -122,7 +122,7 @@
           ]
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Optimize and operationalize generative AI systems",
           "sub_objectives": [
             "Tune generation behavior, such as prompt engineering and adjusting model parameters",
@@ -136,37 +136,37 @@
     {
       "id": "3.0",
       "name": "Implement computer vision solutions",
-      "weight_percent": 12.5,
       "weight_min": 10.0,
       "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Design and implement image- and video-generation solutions",
           "sub_objectives": [
             "Implement a solution that generates images from text prompts and reference media",
             "Implement a solution that generates videos from text prompts and reference media",
-            "Configure image-editing workflows, including inpainting, mask-based edits, and prompt-driven modifications",
+            "Configure image-editing workflows, including inpainting, mask‑based edits, and prompt‑driven modifications",
             "Implement workflows to edit generated videos",
             "Select and apply appropriate generation and editing controls provided by the platform"
           ]
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Design and implement multimodal understanding workflows",
           "sub_objectives": [
             "Build a solution that analyzes visual context by using multimodal models",
             "Configure apps to produce concise or detailed captions for single or multiple images",
-            "Implement a solution that enables question-answering grounded in visual evidence",
-            "Configure generation of alt-text and extended image descriptions aligned to accessibility guidelines",
+            "Implement a solution that enables question‑answering grounded in visual evidence",
+            "Configure generation of alt‑text and extended image descriptions aligned to accessibility guidelines",
             "Implement visual understanding by configuring Azure Content Understanding in Foundry Tools to extract visual characteristics",
             "Implement video analysis workflows to process and interpret video segments",
-            "Configure single-task and pro-mode Content Understanding pipelines",
+            "Configure single‑task and pro‑mode Content Understanding pipelines",
             "Implement solutions that identify objects, components, or regions within images or video"
           ]
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Implement responsible AI for multimodal content",
           "sub_objectives": [
             "Implement filters to classify unsafe or disallowed visual content",
@@ -179,22 +179,22 @@
     {
       "id": "4.0",
       "name": "Implement text analysis solutions",
-      "weight_percent": 12.5,
       "weight_min": 10.0,
       "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "4.1",
+          "id": "",
           "title": "Apply language model text analysis",
           "sub_objectives": [
             "Implement solutions to extract entities, topics, summaries, and structured JSON outputs by using generative prompting and Foundry Tools",
             "Configure detection of sentiment, tone, safety issues, and sensitive content",
-            "Build solutions that translate text by using Azure Translator in Foundry Tools or LLM-powered translation flows",
+            "Build solutions that translate text by using Azure Translator in Foundry Tools or LLM‑powered translation flows",
             "Customize language model outputs for domain tasks, such as compliance summarization and domain extraction"
           ]
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Implement speech solutions",
           "sub_objectives": [
             "Implement workflows to convert speech to text and text to speech for agentic interactions",
@@ -208,12 +208,12 @@
     {
       "id": "5.0",
       "name": "Implement information extraction solutions",
-      "weight_percent": 12.5,
       "weight_min": 10.0,
       "weight_max": 15.0,
+      "weight_percent": 12.5,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Build retrieval and grounding pipelines",
           "sub_objectives": [
             "Ingest and index content, such as documents, images, audio, and video",
@@ -224,7 +224,7 @@
           ]
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Extract content from documents",
           "sub_objectives": [
             "Extract information by using multimodal pipelines that combine OCR, layout analysis, and field extraction",
