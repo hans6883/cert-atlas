@@ -3,9 +3,9 @@
   "exam_name": "ServSafe Food Handler Certificate",
   "exam_code": "ServSafe FH",
   "certifying_body": "ServSafe",
-  "certification_name": null,
+  "certification_name": "food handler credential",
   "version": null,
-  "source_url": "https://www.servsafe.com/ServSafe-Food-Handler",
+  "source_url": "https://www.servsafe.com/ServSafe/media/ServSafe/Documents/ServSafe-Food-Handler-ILOs.pdf",
   "passing_score": 75,
   "passing_score_scale": "Percentage (75% passing for all exams)",
   "total_questions": 40,
@@ -27,7 +27,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Photo ID required for proctored exams (Manager certification). No ID required for online non-proctored exams (Food Handler, Alcohol, Allergens).",
-  "exam_rules": "Proctored Manager exam: closed-book, no personal items or notes permitted. Online non-proctored exams: open at any time on servsafe.com; no proctor or scheduling required. Manager exam requires a proctor (instructor, third-party, or online proctor).",
+  "exam_rules": "For the classroom/print version food handler assessment an instructor must administer the assessment.",
   "certification_validity_years": 3,
   "renewal_required": true,
   "renewal_options": "Food Protection Manager Certification: valid 5 years; must retake exam to renew. Food Handler Certificate: valid 3 years; must retake online course and exam. Alcohol and Allergens certificates: valid 3 years; must retake online exam. Renewal is at servsafe.com.",
@@ -40,9 +40,16 @@
     "Japanese",
     "French Canadian"
   ],
-  "target_audience": null,
+  "target_audience": "any individual seeking knowledge of basic safe food handling procedures",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "The ServSafe Food Handler Course and Assessment do not have an official prerequisite.",
+      "is_required": false,
+      "source_url": "https://www.servsafe.com/ServSafe-Food-Handler"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
@@ -51,37 +58,162 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Food Safety Fundamentals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Basic Food Safety",
+      "objectives": [
+        {
+          "id": "",
+          "title": "The definition of foodborne illness and common foodborne illness symptoms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Biological, chemical and physical hazards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Routes of contamination such as, people, animals, cross-contamination, air, water, soil, food-contact surfaces and food.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Personal Hygiene",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "How, when, and where to wash their hands.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to use gloves correctly and when to change them.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to care for your hands and fingernails before handling food.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "What should and should not be worn when handling food.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Illness symptoms that must be reported to your manager.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Where you should and should not eat, drink, smoke, or chew gum or tobacco in the operation.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Cross-Contamination Prevention",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Time & Temperature",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Food that needs time and temperature control to keep it safe.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Temperature Danger Zone.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to use a thermometer correctly.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Requirements for receiving food and non-food items.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to control the time and temperature of food during storage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to thaw, cook, hold, cool, and reheat food correctly.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Time and Temperature Control",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Cross-Contamination and Allergens",
+      "objectives": [
+        {
+          "id": "",
+          "title": "How to prevent cross-contamination when storing, prepping and serving food.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Signs that indicate food has been contaminated prior to receiving it.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to handle and store chemicals to prevent cross-contamination.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "The Big Eight food allergens and how to prevent them from causing an allergic reaction.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Cleaning and Sanitizing",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Cleaning & Sanitation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "The difference between cleaning and sanitizing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How and when to clean and sanitize surfaces.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to set up and use a three-compartment sink correctly.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to use and maintain dishwashers correctly.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "How to handle garbage correctly.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Signs of pests in the operation.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.servsafe.com/ServSafe/media/ServSafe/Documents/ServSafe-Food-Handler-ILOs.pdf",
   "official_study_resources": [
     {
       "resource_type": "textbook",
