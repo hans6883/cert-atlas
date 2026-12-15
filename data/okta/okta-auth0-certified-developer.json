@@ -3,9 +3,9 @@
   "exam_name": "Auth0 Certified Developer",
   "exam_code": "Auth0-Dev",
   "certifying_body": "Okta",
-  "certification_name": null,
+  "certification_name": "Auth0 Certified Developer Certification",
   "version": null,
-  "source_url": "https://certification.okta.com/okta-developer-auth0-certification-exam",
+  "source_url": "https://certification.okta.com/page/developer-auth0-exam-study-guide",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing for most exams)",
   "total_questions": null,
@@ -14,69 +14,168 @@
     "Multiple Response",
     "Board Defense (OCTA)"
   ],
-  "exam_format": "Linear (online proctored via Examity)",
-  "duration_minutes": null,
+  "exam_format": "This exam is proctored and closed-book.",
+  "duration_minutes": 180,
   "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 250 (USD 100 for each subsequent retake)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Examity",
-      "scheduling_url": "https://certification.okta.com/",
-      "notes": "Online proctored exams via Examity. Schedule at certification.okta.com. Requires a one-time Examity profile setup."
+      "provider": "ProctorU",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored via Examity: must be alone in room, no second monitors, no virtual machines or remote desktop. All candidates must accept the Okta Certification Program Agreement before taking any exam. OCTA is a board defense exam format, not a multiple-choice exam.",
+  "id_requirements": "You will be required to present formal identification as part of the exam authentication process on the day of your test",
+  "exam_rules": "The test surface must be clutter free and contain only one computer monitor or screen, one keyboard, and one mouse. Dual monitors or screens are not permitted",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications are valid for 2 years. Maintenance exams cost $100 USD (first attempt), $0 (second), alternating. Individuals who earn OCTA receive a 1-year extension on all their lower-level certs. Renew at certification.okta.com.",
+  "renewal_options": "individuals who hold Okta certifications must renew their certifications every 24 months or attain a new higher level Okta certification every 24 months",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "Auth0 Certified Developers are proficient in building secure, user-friendly authentication and authorization flows using Auth0’s platform, APIs, and SDKs.",
+  "recommended_experience": "we strongly recommend completing the Auth0 Developer Series: Build and Configure and Auth0 Developer Series: Secure and Extend in preparation for this exam",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between failed attempts. Retake price is $100 USD per attempt (vs. $250 for first attempt). OCTA retake is $2,500 USD. Missing or canceling appointments can forfeit attempts."
+    "notes": "A candidate for certification can retake a failed exam 24 hours after his or her first failed attempt"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Auth0 Fundamentals and Architecture",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Planning and Designing an Auth0 Implementation",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Scope business needs for user authentication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design user registration flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Scope type of application needed",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and implement topology",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and understand token usage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and user migration strategies",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Authentication Flows and Protocols",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Authentication",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Set up single logout functionality",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure cross-origin authentication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement JWT token validation using JWKS",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "User Management and Authorization",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Managing Users",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Implement session management APIs",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Security Best Practices",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Customization",
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Customize email handling, and setup email providers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure custom domain for authentication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and implement user group management",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Integration and Deployment",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Security",
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Set up anomaly detection actions",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Monitoring Auth0",
+      "weight_percent": 25.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configuring and interpreting logs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate rate limit policy, rate limit burst capability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy changes through CLI, Terraform, and management API",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://certification.okta.com/page/developer-auth0-exam-study-guide",
   "official_study_resources": [
     {
       "resource_type": "study_guide",
