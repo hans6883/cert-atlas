@@ -3,10 +3,49 @@
   "exam_name": "NCLEX-RN (National Council Licensure Examination for Registered Nurses)",
   "exam_code": "NCLEX-RN",
   "certifying_body": "NCSBN",
-  "version": null,
+  "version": "2026 NCLEX-RN® Test Plan",
   "source_url": "https://www.nclex.com/files/2026_RN_Test%20Plan_English-F.pdf",
   "passing_score": "At or above the passing standard",
+  "passing_score_scale": "at or above the passing standard",
+  "total_questions": 150,
+  "question_types": [
+    "stand-alone items and case studies as well as items written in multiple formats"
+  ],
+  "exam_format": "computerized adaptive testing (CAT)",
   "duration_minutes": 300,
+  "exam_price_usd": 200,
+  "exam_registration_url": "https://www.nclex.com/register.page",
+  "testing_centers": [
+    {
+      "provider": "Pearson Professional Assessments",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "id_requirements": "When you arrive at the test center, you will be required to present one form of acceptable identification. Your identification must match exactly the first and last names you provided when registering.",
+  "available_languages": [
+    "English",
+    "French"
+  ],
+  "target_audience": "candidates for licensure to meet set requirements that include passing an examination that measures the competencies needed to perform safely and effectively as a newly licensed, entry-level registered nurse (RN)",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Submit an application for licensure/registration to the nursing regulatory body (NRB) where you wish to be licensed/registered.",
+      "is_required": true,
+      "source_url": "https://www.nclex.com/files/2026_NCLEX_Candidate_Bulletin_English.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Meet all of the NRB’s eligibility requirements to take the NCLEX.",
+      "is_required": true,
+      "source_url": "https://www.nclex.com/files/2026_NCLEX_Candidate_Bulletin_English.pdf"
+    }
+  ],
+  "retake_policy": {
+    "waiting_period_days": 45,
+    "max_attempts_per_year": 8
+  },
   "domains": [
     {
       "id": "1",
@@ -57,6 +96,7 @@
       "objectives": []
     }
   ],
+  "official_objectives_url": "https://www.nclex.com/files/2026_RN_Test%20Plan_English-F.pdf",
   "aliases": [
     "NCLEX-RN (National Council Licensure Examination for Registered Nurses)"
   ],
@@ -213,6 +253,5 @@
     "examination": true,
     "verified_at": "2026-09-25T07:12:45Z",
     "evidence_url": "https://www.nclex.com/files/2026_RN_Test%20Plan_English-F.pdf"
-  },
-  "official_objectives_url": "https://www.nclex.com/files/2026_RN_Test%20Plan_English-F.pdf"
+  }
 }
