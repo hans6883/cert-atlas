@@ -3,21 +3,21 @@
   "exam_name": "Okta Certified Administrator",
   "exam_code": "OCA",
   "certifying_body": "Okta",
-  "certification_name": null,
+  "certification_name": "Okta Certified Administrator",
   "version": null,
   "source_url": "https://certification.okta.com/okta-certified-administrator-hands-on-configuration-exam",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for most exams)",
+  "passing_score_scale": "Pass or Fail",
   "total_questions": 65,
   "question_types": [
     "Multiple Choice",
     "Multiple Response",
     "Board Defense (OCTA)"
   ],
-  "exam_format": "Linear (online proctored via Examity)",
+  "exam_format": "two parts",
   "duration_minutes": 105,
   "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 250 (USD 100 for each subsequent retake)",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -29,20 +29,33 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored via Examity: must be alone in room, no second monitors, no virtual machines or remote desktop. All candidates must accept the Okta Certification Program Agreement before taking any exam. OCTA is a board defense exam format, not a multiple-choice exam.",
+  "exam_rules": "There is no scheduled break during this exam. You may request a brief break from your proctor, but the exam timer will not be stopped while you are away.",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 2 years. Maintenance exams cost $100 USD (first attempt), $0 (second), alternating. Individuals who earn OCTA receive a 1-year extension on all their lower-level certs. Renew at certification.okta.com.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "Candidates for this certification may be Okta Administrators, implementation consultants, identity leaders, system administrators, technical project managers, or technical project owners.",
+  "recommended_experience": "Two years of experience in a technical role, working in security and/or identity management\nOne year of on-the-job experience working with the Okta service",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "An active, unexpired Okta Professional Certification",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/administrator-performance-exam-study-guide"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Successful completion of the recommended training or self-study using the preparation resources listed in the Administrator Exam subject areas table at the end of this page",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/administrator-performance-exam-study-guide"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between failed attempts. Retake price is $100 USD per attempt (vs. $250 for first attempt). OCTA retake is $2,500 USD. Missing or canceling appointments can forfeit attempts."
+    "notes": "USD 250 (USD 100 for each subsequent retake)"
   },
   "domains": [
     {
@@ -76,7 +89,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://certification.okta.com/page/administrator-performance-exam-study-guide",
   "official_study_resources": [
     {
       "resource_type": "study_guide",

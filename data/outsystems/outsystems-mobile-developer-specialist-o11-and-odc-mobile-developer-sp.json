@@ -13,13 +13,19 @@
   "exam_format": null,
   "duration_minutes": 60,
   "exam_price_usd": 100.0,
-  "exam_price_notes": "Public catalog: 60 minutes, $100 US, English / Español / 日本語 / Português (BR). Question count and passing score not published on the ungated catalog page. Prometric/ProProctor delivery. Numbered domain weights unpublished without login; objectives listed from the first-party Mobile for OutSystems De",
+  "exam_price_notes": "$100 US",
   "voucher_url": null,
-  "exam_registration_url": "https://www.outsystems.com/certifications/academy-certifications/mobile-developer",
-  "testing_centers": [],
-  "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "exam_registration_url": "https://www.outsystems.com/certifications/",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "On the day of your exam, you must present a\nphysical, government-issued ID\ncontaining your name and a recognizable photo. Please note that\ndigital documents are not accepted\n.",
+  "exam_rules": "No. Installing the ProProctor App is a mandatory requirement for taking the exam. Without it, you will be unable to launch your session.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -30,7 +36,7 @@
     "日本語",
     "Português (BR)"
   ],
-  "target_audience": null,
+  "target_audience": "Targeted for OutSystems developers that go beyond the fundamentals and develop native mobile apps with offline scenarios.",
   "recommended_experience": null,
   "prerequisites": [],
   "retake_policy": null,

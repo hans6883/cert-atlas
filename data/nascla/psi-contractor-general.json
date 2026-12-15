@@ -15,7 +15,7 @@
   "exam_format": "Computer-based at PSI testing centers",
   "duration_minutes": 180,
   "exam_price_usd": 55.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "The application fee is $65.00 per application.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -35,12 +35,19 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no requirements to submit an application, anyone is eligible to apply/sit for the exam.",
+      "is_required": false,
+      "source_url": "https://www.nascla.org/nascla-accredited-examinations-faq"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "Retake policies vary by state licensing board and PSI exam rules. Check your state contractor licensing board and PSI candidate handbook for applicable waiting periods, attempt limits, and retake fees."
+    "notes": "If the candidate uses all 3 attempts or the 1 year expires, they must apply again as a “Re-Applicant” at ned.nascla.org using the same NASCLA Candidate ID number (NASCC****). Re-Applicants cannot be approved until after the 1 year of eligibility has expired."
   },
   "domains": [
     {

@@ -1,88 +1,246 @@
 {
   "exam_id": "okta-certified-technical-architect",
   "exam_name": "Okta Certified Technical Architect",
-  "exam_code": "OCTA",
+  "exam_code": "OCTA1",
   "certifying_body": "Okta",
-  "certification_name": null,
+  "certification_name": "Okta Certified Technical Architect",
   "version": null,
-  "source_url": "https://certification.okta.com/okta-technical-architect-certification-overview",
+  "source_url": "https://certification.okta.com/page/octa-study-guide",
   "passing_score": null,
-  "passing_score_scale": "Percentage (70% passing for most exams)",
+  "passing_score_scale": "Pass or Fail",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Response",
-    "Board Defense (OCTA)"
+    "Case study review, diagram creation, and solution design",
+    "Presentation of diagrams and overview of solution",
+    "Questions from panel of experts"
   ],
-  "exam_format": "Linear (online proctored via Examity)",
+  "exam_format": "panel defense exam with three parts",
   "duration_minutes": null,
   "exam_price_usd": 5000.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 5,000 (USD 2,500 for each subsequent retake)",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://certification.okta.com",
   "testing_centers": [
     {
-      "provider": "Examity",
-      "scheduling_url": "https://certification.okta.com/",
-      "notes": "Online proctored exams via Examity. Schedule at certification.okta.com. Requires a one-time Examity profile setup."
+      "provider": "ProctorU",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored via Examity: must be alone in room, no second monitors, no virtual machines or remote desktop. All candidates must accept the Okta Certification Program Agreement before taking any exam. OCTA is a board defense exam format, not a multiple-choice exam.",
+  "id_requirements": "you should have a government-issued ID bearing a photo nearby as you will be required to present it at the start of the session",
+  "exam_rules": "You will NOT launch this exam through Examity. For each part of the exam, refer to the calendar invitation which contains Zoom information for your session. You will launch Zoom and a proctor will guide you through the check-in process and begin your exam.",
   "certification_validity_years": 3,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 2 years. Maintenance exams cost $100 USD (first attempt), $0 (second), alternating. Individuals who earn OCTA receive a 1-year extension on all their lower-level certs. Renew at certification.okta.com.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "candidates for the Okta Certified Technical Architect certification are typically individuals who work in one of these roles: IAM architect IAM services architect Identity architect Security architect Cloud security architect Integration architect Enterprise architect",
+  "recommended_experience": "More than four years of industry experience as a services/solution architect delivering solutions to customers More than seven years of hands-on technical consulting experience on customer projects More than three years of experience in Workforce Identity Cloud, designing and implementing security and identity management solutions to support mission-critical business systems in a hands-on deployment role",
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "OCP, OCA, OCC, OCD recommended; Okta experience required",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "Okta Certified Consultant",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/octa-study-guide"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Okta Certified Developer - Workforce Identity Cloud",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/octa-study-guide"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Minimum four years of industry experience as a services or solution architect delivering solutions in a hands-on deployment role",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/octa-study-guide"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Minimum three years of experience in Workforce Identity Cloud, designing and implementing security and identity management solutions to support mission-critical business systems in a hands-on deployment role",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/octa-study-guide"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Minimum three years of experience in Customer Identity Solutions, designing and implementing security and identity management solutions to support mission-critical business systems in a hands-on deployment role",
+      "is_required": true,
+      "source_url": "https://certification.okta.com/page/octa-study-guide"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period between failed attempts. Retake price is $100 USD per attempt (vs. $250 for first attempt). OCTA retake is $2,500 USD. Missing or canceling appointments can forfeit attempts."
+    "notes": "A candidate for certification can retake a failed exam 24 hours after his or her first failed attempt A candidate must wait 14 days after each subsequent failed attempt prior to retaking a failed exam"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Enterprise Architecture Design",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Gathering information about a company’s environment and future needs",
+      "weight_percent": 19.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Assess authentication options for existing applications, infrastructure, or APIs (Federation (IdP, SP), SAML, OIDC, OAG, OIN, RADIUS)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess provisioning options for existing applications, infrastructure, or APIs (Provisioning OPP, SCIM, Okta Workflows)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess geographical distribution of users and identify the authenticators they prefer to use",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess the existing user experience for authentication and authorization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify user types and user data sources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gather and assess existing performance metrics to determine sizing requirements",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Identity Platform Strategy",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Synthesizing information about a company's current environment and future needs",
+      "weight_percent": 27.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Gather and synthesize a company's future plans for Universal Directory and on-premise applications and directories",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the operational and governance models (who will be admin of what; delegated admin, access control, configuration management, segregation of duties)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Advanced Security Architecture",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Designing an identity and access management solution to meet a company's needs",
+      "weight_percent": 32.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine high level user data flow, data targets, and data formats",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine which applications can be integrated with Okta",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine authentication patterns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine authorization patterns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine user migration/integration strategy (bulk import, JIT, Hybrid Live, password import, etc)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine approach for user identity reconciliation and consolidating identity stores",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine identity profile requirements (e.g., need for custom attributes, unique username, identity attribute sources)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine branding requirements for Okta",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine inline hook and/or event handling approaches",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design self-service flows",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design Okta to function behind enterprise web application firewall services (e.g., Akamai/F5)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine whether Okta's Okta Access Gateway or Advanced Server Access are appropriate in addition to Core Okta",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Multi-Tenant and Federation Design",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Performance and Scalability",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Presenting and explaining an identity and access management solution",
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain Okta capabilities for securing both types of application, infrastructure, and API",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain self-service components in an architecture (e.g., application request process, self-service registration flows)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain directory import and scheduling options",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain options for HRaaS (including using Universal Directory attribute level sourcing, i.e., using HR for the source for username and Active Directory as the source for email address)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how MFA enrollment works",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recommend and explain attribute level sourcing, i.e., using HR for the source for User name and AD as the source for email address",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recommend and explain how to customize advanced Lifecycle Management integrations by using Okta Workflows",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://certification.okta.com/page/octa-study-guide",
   "official_study_resources": [
     {
       "resource_type": "study_guide",

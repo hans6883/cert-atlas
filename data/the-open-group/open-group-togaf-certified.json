@@ -3,28 +3,22 @@
   "exam_name": "TOGAF® Certified (Level 2)",
   "exam_code": "OG0-092",
   "certifying_body": "The Open Group",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.opengroup.org/certifications/togaf-individual-certification",
+  "certification_name": "TOGAF 9 Certified",
+  "version": "TOGAF Standard, Version 9.2",
+  "source_url": "https://www.opengroup.org/togaf9/cert/docs/TOGAF9_Conformance_Requirements.pdf",
   "passing_score": 60,
-  "passing_score_scale": "Percentage; 60% required to pass",
+  "passing_score_scale": "60% (24 or more points out of a maximum of 40)",
   "total_questions": 8,
   "question_types": [
-    "Multiple Choice",
-    "Scenario-based Essay"
+    "Scenario Based, Complex Multiple Choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Complex multiple-choice scenario-based examination",
   "duration_minutes": 90,
   "exam_price_usd": 495.0,
-  "exam_price_notes": "$495 via PeopleCert or Pearson VUE. Open-book exam (TOGAF Standard v10 permitted).",
+  "exam_price_notes": "Certification exams are priced according to currency values in specific countries and regions",
   "voucher_url": null,
   "exam_registration_url": "https://www.opengroup.org/certifications/togaf-individual-certification",
   "testing_centers": [
-    {
-      "provider": "PeopleCert",
-      "scheduling_url": "https://www.peoplecert.org",
-      "notes": "Online proctored and test center delivery for TOGAF and ArchiMate exams"
-    },
     {
       "provider": "Pearson VUE",
       "scheduling_url": "https://home.pearsonvue.com/opengroup",
@@ -33,53 +27,844 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID with full name. Name must match registration exactly.",
-  "exam_rules": "TOGAF Level 1 (Foundation) is closed-book. TOGAF Level 2 (Certified) and Combined Part 2 are open-book: the TOGAF Standard v10 document is permitted. No expiry on Open Group certifications. CBP (Certified Business Professional) pathway available for TOGAF.",
+  "exam_rules": "Open Book: Yes, an electronic copy of the TOGAF 9 Standard is built into the exam. Please note this is in English.  No hardcopy books may be used at test centers.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "Open Group certifications do not expire and do not require renewal.",
   "continuing_education_units": null,
   "available_languages": [
-    "English"
+    "English",
+    "Brazilian Portuguese",
+    "Simplified Chinese",
+    "French",
+    "Latin American Spanish"
   ],
-  "target_audience": null,
+  "target_audience": "Individuals who require a deeper understanding of the TOGAF 9 standard",
   "recommended_experience": null,
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "TOGAF Foundation (Level 1) certification required",
-      "is_required": true
+      "description": "TOGAF 9 Foundation or a pass of the TOGAF 9 Part 1 Exam on the same day at the same test center",
+      "is_required": true,
+      "source_url": "https://certification.opengroup.org/docs/datasheets/togaf-exams.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake policies are set by the delivery partner (PeopleCert or Pearson VUE). Check with the relevant provider."
+    "notes": "Candidates who fail an examination are not allowed to retake ANY TOGAF examination again for a period of one (1) month. A result received before one month will be VOID."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Applying the Architecture Development Method",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Preliminary Phase",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 6.3-1), and be able to explain the following key elements:",
+          "sub_objectives": [
+            "Architecture Frameworks",
+            "Business principles, business goals, and business drivers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the influence of pre-existing architectural inputs on the phase (KLP 6.3-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 6.4-1, 6.4.3), and be able to:",
+          "sub_objectives": [
+            "Describe how to establish an enterprise architecture team and organization",
+            "Identify and establish a set of Architecture Principles for a given scenario (KLP 6.4.4-1, 23.4-1, 23.5-1)",
+            "Discuss the appropriate considerations for tailoring the framework (KLP 6.4.5-1)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 6.5-1), and be able to explain the following key elements (KLP 36.2-2):",
+          "sub_objectives": [
+            "Architecture Principles",
+            "Architecture Governance Framework",
+            "Request for Architecture Work"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain how Security Architecture influences this phase (KLP 21-3)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Architecture Governance and Compliance",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Architecture Governance (Level 2)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain how Architecture Governance fits within the ADM cycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Discuss the key success factors for putting Architecture Governance into practice (KLP 50.3-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Discuss the factors that should be considered when setting up an Architecture Board (KLP 47.3-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to operate an Architecture Board (KLP 47.4-1)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Architecture Content and Deliverables",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Business Scenarios Technique",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the properties of a good Business Scenario (KLP 26.3-1, KLP 26.7-1, KLP 26.9-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to develop and validate a Business Scenario (KLP 26.3-1, KLP 26.7-1, KLP 26.9-1)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Stakeholder Management and Communication",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Phase A: Architecture Vision",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 7.3-1), and be able to:",
+          "sub_objectives": [
+            "Describe the typical contents of the Architecture Repository at this point"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 7.4-1), and be able to:",
+          "sub_objectives": [
+            "Describe how to identify stakeholders, their concerns, and business requirements",
+            "Explain the purpose of a Business Transformation Readiness Assessment",
+            "Describe the risk assessment approach taken in this phase"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 7.5-1), and be able to explain the following key elements including their purpose (KLP 36.2-2):",
+          "sub_objectives": [
+            "Statement of Architecture Work",
+            "Capability Assessment",
+            "Architecture Vision",
+            "Communications Plan"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-4)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Architecture Content Framework",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the purpose of the Architecture Content Framework (KLP 33.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the main components of the Content Metamodel (KLP 33.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the relationship between the Architecture Content Framework and the TOGAF ADM (KLP 33.3-1)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Stakeholder Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the steps in developing a Stakeholder Map (KLP 24-1, 24-2, 24-3, 24-4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the benefits of creating views (KLP 35.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "For three example views provided by TOGAF in Chapter 35 (Sections 35.7 ….) (KLP 35.1-3):",
+          "sub_objectives": [
+            "Describe the stakeholders and their concerns",
+            "Use the example Stakeholder Map (in Section 24.4) provided by TOGAF as a guideline to identify stakeholders"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "TOGAF Content Metamodel",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the core metamodel concepts (KLP 34.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the purpose of dividing the metamodel into core and extensions (KLP 34.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the key concepts related to the core metamodel entities (KLP 34.2-3)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Architecture Implementation Support Techniques",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain how to reconcile Interoperability Requirements with potential solutions (KLP 29.6-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the factors that influence Business Transformation Readiness (KLP 30.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to determine requirements for risk assessments (KLP 31.4-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how Capability-Based Planning is applied in an enterprise architecture context (KLP 32.4-2)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase B: Business Architecture",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 8.3-1), and explain the following key elements:",
+          "sub_objectives": [
+            "Business principles, business goals, and business drivers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 8.4-1), and be able to:",
+          "sub_objectives": [
+            "Describe three techniques for business modeling",
+            "Explain the considerations for selecting reference models, viewpoints, and tools (KLP 8.4.1-1)",
+            "Explain the technique of Gap Analysis (KLP 27.1, 27.2)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain how building blocks are used in the development of the Business Architecture (KLP 8.4-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 8.5-1), and be able to explain the following key elements:",
+          "sub_objectives": [
+            "Business Architecture components of the Architecture Definition Document",
+            "Business Architecture components of the Architecture Requirements Specification"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-5)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase C: Information Systems Architectures – Data Architecture",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the considerations for the implementation order of the Data and Application Architectures (KLP 9.2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 10.3-1), and explain the following key elements:",
+          "sub_objectives": [
+            "Data Principles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 10.4-1), and be able to:",
+          "sub_objectives": [
+            "Explain the considerations for selecting reference models, viewpoints, and tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 10.5-1), and be able to explain the following key elements:",
+          "sub_objectives": [
+            "Data Architecture components of the Architecture Definition Document",
+            "Data Architecture components of the Architecture Requirements Specification"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-6)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase C: Information Systems Architectures – Application Architecture",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 11.3-1), and explain the following key elements:",
+          "sub_objectives": [
+            "Application Principles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 11.4), and be able to:",
+          "sub_objectives": [
+            "Explain the considerations for selecting reference models, viewpoints, and tools"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 11.5-1), and be able to explain the following key elements:",
+          "sub_objectives": [
+            "Application Architecture components of the Architecture Definition Document",
+            "Application Architecture components of the Architecture Requirements Specification"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-6)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "TOGAF Foundation Architecture: Technical Reference Model (Level 2)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the TRM graphic, including the following key elements (KLP 43.3-2, 43.3-3, 43.3-4, 43.3-5):",
+          "sub_objectives": [
+            "Application Software Categories",
+            "Application Platform Interface",
+            "Application Platform",
+            "Communications Infrastructure Interface",
+            "Qualities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Briefly describe the structure of the TRM (KLP 43.1-3, 43.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Briefly explain the main architecture objectives of using the TRM (KLP 43.2-2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain what the Platform Services Taxonomy is (KLP 43.4-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain what the Service Quality Taxonomy is (KLP 43.4-2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to customize the TRM to meet an organization’s specific needs (KLP 43.5-2)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Integrated Information Infrastructure Reference Model (Level 2)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the business and technical drivers for Boundaryless Information Flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how the III-RM fulfills the solution space for Boundaryless Information Flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Briefly describe the high-level structure of the III-RM (KLP 44.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the III-RM graphic, including the following components (KLP 44.1-3, 44.1-4, 44.2-1, 44.3-1):",
+          "sub_objectives": [
+            "Business Applications",
+            "Infrastructure Applications",
+            "Application Platform",
+            "Interfaces",
+            "Qualities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase D: Technology Architecture",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 12.3), and explain the following key elements:",
+          "sub_objectives": [
+            "Technology Principles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 12.4), and be able to:",
+          "sub_objectives": [
+            "Explain how the TRM can be used when developing a Technology Architecture",
+            "Explain the role of ABBs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 12.5), and be able to explain the following key elements:",
+          "sub_objectives": [
+            "Technology Architecture components of the Architecture Definition Document",
+            "Technology Architecture components of the Architecture Requirements Specification"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-7)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Migration Planning Techniques",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe how the Implementation Factor Assessment and Deduction Matrix can be used to document factors impacting the Architecture Implementation and Migration Plan (KLP 28-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the purpose of the Consolidated Gaps, Solutions, and Dependencies Matrix (KLP 28-2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose of an Architecture Definition Increments Table (KLP 28-3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how the Transition Architecture State Evolution Table can be used in conjunction with the TRM (KLP 28-4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how the Business Value Assessment Technique can be used in architecture development (KLP 28-5)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase E: Opportunities and Solutions",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the key stakeholders involved in this phase (KLP 13.3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how migration planning techniques are used in this phase to review and consolidate the Gap Analysis results from earlier phases (KLP 13.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the steps to create the Implementation and Migration Strategy (KLP 13.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe three basic approaches to implementation (KLP 13.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to identify and group work packages (KLP 13.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how Transition Architectures are created and documented (KLP 13.5)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-8)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase F: Migration Planning",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the management frameworks that have to be coordinated within this phase (KLP 14.3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how business value is assigned to each work package (KLP 14.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the steps to prioritize the migration projects (KLP 14.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the steps to confirm the Architecture Roadmap (KLP 14.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain key outputs of this phase (KLP 14.5), specifically:",
+          "sub_objectives": [
+            "Implementation and Migration Plan",
+            "Architecture Definition Document, including Transition Architectures (if any)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-9)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase G: Implementation Governance",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 15.3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 15.4), and be able to describe the following:",
+          "sub_objectives": [
+            "Explain how to tailor and conduct an Architecture Compliance Review (KLP 48.6-1)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 15.5), and be able to explain the following key elements:",
+          "sub_objectives": [
+            "The contents of Architecture Contracts (KLP 49.2-1)",
+            "Their relationship to Architecture Governance (KLP 49.3-1)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-10)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstrate the role that risk monitoring plays in this phase (KLP 31.7-1)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Phase H: Architecture Change Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 16.3), and be able to explain the following:",
+          "sub_objectives": [
+            "Change Requests"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the steps (KLP 16.4), and be able to describe the following:",
+          "sub_objectives": [
+            "Architecture Board meetings"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Understand the outputs (KLP 16.5), and be able to explain when the following might occur:",
+          "sub_objectives": [
+            "Updated Architecture Contracts",
+            "A new Request for Architecture Work"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on this phase (KLP 21-11)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "ADM Architecture Requirements Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the inputs to the phase (KLP 17.3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the steps and their correspondence to phases (KLP 17.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how the Requirements Management steps correspond to ADM phases (KLP 17.4)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the purpose of the outputs of Requirements Management (KLP 17.5)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the Security Architecture influences on the requirements captured (KLP 21-2)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Architecture Partitioning",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the purpose of Architecture Partitioning (KLP 40.1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the classification criteria for solutions and architectures when considering partitioning (KLP 40.2-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe how Architecture Partitioning can be employed in the Preliminary Phase of the ADM (KLP 40.2-3)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Architecture Repository",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the relationship between the Architecture Repository and the Enterprise Repository",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose of the repository areas that hold output of projects, specifically:",
+          "sub_objectives": [
+            "Architecture Landscape (KLP 41.2-1)",
+            "Reference Library (KLP 41.3-1)",
+            "Standards Information Base (KLP 41.4-2)",
+            "Governance Log (KLP 41.5-1)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Guidelines for Adapting the ADM: Iteration and Levels",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concept of iteration and how it applies to TOGAF (KLP 19-2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the factors influencing the use of iteration (KLP 19-3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe some suggested iteration cycles (KLP 19-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe how the ADM supports different types of engagements within the organization (KLP 19-2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how to apply iteration cycles to the ADM phases (KLP 19-1, KLP 19-2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how the concepts of levels and the Enterprise Continuum are used to organize the Architecture Landscape (KLP 20-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the different levels of architecture that exist in an organization (KLP 20-1)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Guidelines for Adapting the ADM: Security",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the responsibility that Enterprise Architects have towards Security Architecture (KLP 21-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the recommended Security adaptations to the ADM",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Guidelines for Adapting the ADM: SOA",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe SOA as an architectural style (KLP 22-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain how enterprise architecture supports SOA (KLP 22-2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the recommended SOA adaptations to the ADM (KLP 22-3)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Architecture Maturity Models",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the role of a Capability Maturity Model (KLP 51.1-1)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the CMMI process improvement approach development by CMU (KLP 51.2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the structure and levels of the ACMM developed by CMU for the US DoC (KLP 51.3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the role of Maturity Assessments in the ADM (KLP 51.3-2, 51.4-1)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Architecture Skills Framework",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the purpose of the Architecture Skills Framework and why it is needed (KLP 52.2)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the benefits of using the Architecture Skills Framework (KLP 52.3)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the structure of the Architecture Skills Framework, including roles, skills, and proficiency levels (KLP 52.4)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": null,
