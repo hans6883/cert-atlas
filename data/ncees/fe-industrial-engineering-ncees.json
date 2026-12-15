@@ -3,92 +3,380 @@
   "exam_name": "FE: Industrial Engineering Exam",
   "exam_code": null,
   "certifying_body": "NCEES",
-  "version": null,
+  "version": "Effective Beginning with the July 2020 Examinations",
   "source_url": "https://ncees.org/wp-content/uploads/FE-Industrial-and-Systems-CBT-specs.pdf",
   "total_questions": 110,
-  "exam_format": "computer based",
+  "exam_format": "computer-based test (CBT)",
   "duration_minutes": 360,
-  "exam_rules": "You won't be allowed to bring your personal copy of the handbook into the exam room. Instead, the computer-based exam will include a PDF version of the handbook for your use. No printed copies of the handbook will be allowed in the exam room.",
+  "exam_rules": "The FE exam is a computer-based test (CBT). It is closed book with an electronic reference.",
   "domains": [
     {
       "id": "1",
       "name": "Mathematics",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 6,
+      "question_count_max": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Analytic geometry (e.g., areas, volumes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculus (e.g., derivatives, integrals, progressions, series)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear algebra (e.g., matrix operations, vector analysis)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Engineering Sciences",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Thermodynamics and fluid mechanics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Statics, dynamics, and materials",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electricity and electrical circuits",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 4.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Ethics and Professional Practice",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Codes of ethics and licensure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Agreements and contracts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Professional, ethical, and legal responsibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Public protection and regulatory issues",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 4.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Engineering Economics",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Discounted cash flows (e.g., nonannual compounding, time value of money)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluation of alternatives (e.g., PW, EAC, FW, IRR, benefit-cost)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost analyses (e.g., fixed/variable, break-even, estimating, overhead, inflation, incremental, sunk, replacement)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Depreciation and taxes (e.g., MACRS, straight line, after-tax cash flow, recapture)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Probability and Statistics",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 10,
+      "question_count_max": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Probabilities (e.g., permutations and combinations, sets, laws of probability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Probability distributions and functions (e.g., types, statistics, central limit theorem, expected value, linear combinations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Estimation, confidence intervals, and hypothesis testing (e.g., normal, t, chi-square, types of error, sample size)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear regression (e.g., parameter estimation, residual analysis, correlation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design of experiments (e.g., ANOVA, factorial designs)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Modeling and Quantitative Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Data, logic development, and analytics (e.g., databases, flowcharts, algorithms, data science techniques)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear programming and optimization (e.g., formulation, solution, interpretation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stochastic models and simulation (e.g., queuing, Markov processes, inverse probability functions)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "Engineering Management",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Principles and tools (e.g., planning, organizing, motivational theory, organizational structure)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project management (e.g., WBS, scheduling, PERT, CPM, earned value, agile)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performance measurement (e.g., KPIs, productivity, wage scales, balance scorecard, customer satisfaction)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Decision making and risk (e.g., uncertainty, utility, decision trees, financial risk)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "8",
       "name": "Manufacturing, Service, and Other Production Systems",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manufacturing processes (e.g., machining, casting, welding, forming, dimensioning, new technologies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manufacturing and service systems (e.g., throughput, measurement, automation, line balancing, energy management)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Forecasting (e.g., moving average, exponential smoothing, tracking signals)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Planning and scheduling (e.g., inventory, aggregate planning, MRP, theory of constraints, sequencing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Process improvements (e.g., lean systems, sustainability, value engineering)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "9",
       "name": "Facilities and Supply Chain",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Flow, layout, and location analysis (e.g., from/to charts, layout types, distance metrics)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Capacity analysis (e.g., number of machines and people, trade-offs, material handling)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Supply chain management and design (e.g., pooling, transportation, network design, single-level/multilevel distribution models)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "10",
       "name": "Human Factors, Ergonomics, and Safety",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Human factors (e.g., displays, controls, usability, cognitive engineering)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safety and industrial hygiene (e.g., workplace hazards, safety programs, regulations, environmental hazards)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ergonomics (e.g., biomechanics, cumulative trauma disorders, anthropometry, workplace design, macroergonomics)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "11",
       "name": "Work Design",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Methods analysis (e.g., charting, workstation design, motion economy)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Work measurement (e.g., time study, predetermined time systems, work sampling, standards)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Learning curves",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "12",
       "name": "Quality",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Quality management, planning, assurance, and systems (e.g., Six Sigma, QFD, TQM, house of quality, fishbone, Taguchi loss function)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Quality control (e.g., control charts, process capability, sampling plans, OC curves, DOE)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "13",
       "name": "Systems Engineering, Analysis, and Design",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Requirements analysis and system design",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Functional analysis and configuration management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Risk management (e.g., FMEA, fault trees, uncertainty)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Life-cycle engineering",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reliability engineering (e.g., MTTF, MTBR, availability, parallel and series failure)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.9,
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://ncees.org/wp-content/uploads/FE-Industrial-and-Systems-CBT-specs.pdf",
   "aliases": [
     "FE: Industrial Engineering Exam"
   ],
@@ -353,6 +641,5 @@
     "examination": true,
     "verified_at": "2026-09-18T17:38:30Z",
     "evidence_url": "https://ncees.org/wp-content/uploads/FE-Industrial-and-Systems-CBT-specs.pdf"
-  },
-  "official_objectives_url": "https://ncees.org/wp-content/uploads/FE-Industrial-and-Systems-CBT-specs.pdf"
+  }
 }

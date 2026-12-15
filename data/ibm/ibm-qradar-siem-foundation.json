@@ -3,97 +3,387 @@
   "exam_name": "IBM QRadar SIEM Foundation",
   "exam_code": "C1000-175",
   "certifying_body": "IBM",
+  "certification_name": "IBM Certified Associate - Security QRadar SIEM V7.5",
   "version": null,
   "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175",
-  "passing_score": "66%",
+  "passing_score": 66,
   "total_questions": 62,
   "duration_minutes": 90,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "An IBM Certified Associate – Security QRadar SIEM V7.5 is an individual with entry level knowledge and experience with QRadar SIEM V7.5.",
+  "recommended_experience": "This individual understands foundational concepts of QRadar SIEM V7.5 through hands-on experience and formal and informal education.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Regular Expressions",
+      "is_required": false,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Basic Linux knowledge",
+      "is_required": false,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Basic Windows knowledge",
+      "is_required": false,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Basic SQL database knowledge",
+      "is_required": false,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Network infrastructures and devices",
+      "is_required": false,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Basic system architecture",
+      "is_required": false,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Security technologies such as firewalls, encryption using keys, SSL, HTTPS, EDR, IPS, WAF, etc.",
+      "is_required": false,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-175"
+    }
+  ],
   "domains": [
     {
       "id": "1",
       "name": "SIEM Concepts",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Log Management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Event Correlation and Analytics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Incident Monitoring and Security Alerts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compliance Management and Reporting",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "QRadar Architecture",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the logical components of QRadar",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand QRadar appliances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand how QRadar can be deployed in different environments",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "User Interface",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe main portions of the QRadar SIEM GUI",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Extensions",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Illustrate the use of the IBM Security App Exchange",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the QRadar Assistant App",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the installed apps",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Flows",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe flows versus events",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage flow sources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the basic use case for QNI versus QIF",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand that there are three inspection levels in QNI",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Rules and Building Blocks",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and configure rules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the use of rule types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand rules tests",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand rule responses",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create and manage building blocks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe Local versus Global correlation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Working with Offenses",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the basic offense lifecycle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage offenses",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Search, Filtering, and AQL",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Utilize different search types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conduct search management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Filters",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Assets",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain how the asset database gets populated",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the value of the vulnerability information in the asset database",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstrate use of the asset database",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Reporting and Dashboards",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Generate, modify and interpret reports using QRadar templates",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret QRadar dashboards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage reports",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the Report Wizard",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
       "name": "Events",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the processes of data ingestion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Log source management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Event parsing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Custom properties",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the basic uses of the DSM editor",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12",
       "name": "Configuration and Tuning",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand network hierarchy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Explain the licensing model",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "13",
       "name": "QRadar System Errors",
       "weight_percent": 6.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Monitor QRadar Notifications and error messages",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Investigate common errors",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "14",
       "name": "User and Role Management",
       "weight_percent": 5.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand user roles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand user authentication and authorization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand security profiles",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.ibm.com/training/certification/ibm-certified-associate-security-qradar-siem-v75-C9006200",
   "aliases": [
     "IBM QRadar SIEM Foundation"
   ],
@@ -356,6 +646,5 @@
     "examination": true,
     "verified_at": "2026-09-20T02:14:38Z",
     "evidence_url": "https://www.ibm.com/training/certification/ibm-certified-associate-security-qradar-siem-v75-C9006200"
-  },
-  "official_objectives_url": "https://www.ibm.com/training/certification/ibm-certified-associate-security-qradar-siem-v75-C9006200"
+  }
 }

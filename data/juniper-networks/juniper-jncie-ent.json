@@ -3,15 +3,15 @@
   "exam_name": "JNCIE-ENT",
   "exam_code": "JPR-946",
   "certifying_body": "Juniper Networks",
-  "certification_name": null,
+  "certification_name": "Juniper Networks Certified Expert, Enterprise Routing and Switching (JNCIE-ENT)",
   "version": null,
   "source_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncie-ent.html",
   "passing_score": null,
   "passing_score_scale": "percentage",
   "total_questions": null,
   "question_types": [],
-  "exam_format": "Multiple Choice",
-  "duration_minutes": 480,
+  "exam_format": "Hands-on lab exam",
+  "duration_minutes": 360,
   "exam_price_usd": 1600.0,
   "exam_price_notes": null,
   "voucher_url": null,
@@ -30,14 +30,17 @@
   "renewal_required": true,
   "renewal_options": "Associate and Specialist certifications do not expire. Professional certifications do not expire. JNCIE (Expert) certifications are valid for 2 years and require retaking the lab exam for renewal.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "JNCIP-ENT required",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "JNCIP-ENT",
+      "is_required": true,
+      "source_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncie-ent.html"
     }
   ],
   "retake_policy": {
@@ -48,52 +51,134 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Automation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "System Management and Monitoring",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure, modify, and troubleshoot basic Junos system features including user accounts, authentication methods, configuration archival, and system logging.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create, modify, and validate stateless control plane protection based on specific restrictions while ensuring that additional traffic is handled appropriately.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy, modify, and troubleshoot OP, event, and commit scripts to achieve precise behaviors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement and modify configurations required to secure streaming telemetry data based on specific requirements and expected behaviors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create, modify, and validate SNMP configurations to ensure communication and traps are sent based on specific events and activity.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and validate aggregated Ethernet interfaces.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Class of Service",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Layer 2 Switching and Features",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure, modify, and validate Ethernet Layer 2 interfaces to ensure proper handling of tagged and untagged traffic.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy, modify, and troubleshoot Layer 2 loop prevention using a spanning tree protocol given a set of behavioral requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy and validate Layer 2 security features including BPDU protection, DHCP security, MAC limiting, as well as 802.1x authentication methods and behaviors.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "EVPN",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Layer 3 Switching and Features",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create, modify, and troubleshoot various OSPF configurations and adjacencies.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create, modify, and troubleshoot various BGP configurations and adjacencies.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create, modify, and troubleshoot numerous routing policies to ensure that the proper routes are received, selected, and advertised between peers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement and modify configurations required to enable Internet access using NAT using an SRX Series device.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy and optimize multicast communication in various scenarios including EVPN environments.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement and optimize multicast traffic delivery based on various PIM deployment scenarios including RP strategies and IGMP Snooping.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "IGP",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "EVPN and Services",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure, verify, and troubleshoot EVPN and VXLAN to establish communication between buildings given specific requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure, verify and troubleshoot a VLAN-aware or VLAN-based EVPN using the MAC-VRF instance type to provide Layer 2 connectivity between multiple buildings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy, modify, and troubleshoot CRB or ERB EVPN-VXLAN topologies based on network requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement and validate ECMP load balancing and multihoming.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "BGP",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "6",
-      "name": "System Setup",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "Layer 2 Switching and Security",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Protocol Independent Routing",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Class of Service (CoS)",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Classify, prioritize, and modify traffic based on specific requirements to ensure consistent handling throughout the network.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=14357",
