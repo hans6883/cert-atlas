@@ -7,7 +7,7 @@
   "version": null,
   "source_url": "https://www.faa.gov/mechanics/become/",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for all knowledge tests)",
+  "passing_score_scale": "70 percent",
   "total_questions": 100,
   "question_types": [
     "Multiple Choice"
@@ -17,7 +17,7 @@
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://faa.psiexams.com/faa/login",
   "testing_centers": [
     {
       "provider": "PSI Exams (CATS — Computer Assisted Testing Service)",
@@ -26,21 +26,42 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Appropriate aircraft maintenance manuals and Advisory Circulars (ACs) may be available as FAA-approved test supplements at the testing center. Approved calculators permitted. No personal electronic devices or personal reference materials.",
+  "id_requirements": "An acceptable identification document includes a recent photograph, date of birth, signature, and actual residential address, if different from the mailing address. This information may be presented in more than one form of identification. Acceptable forms of identification include, but are not limited to, driver’s licenses, government identification cards, passports, alien residency (green) cards, and military identification cards.",
+  "exam_rules": "Except as authorized by the Administrator under 14 CFR part 65, section 65.18, no person may use any material or aid during the period that the test is being given.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "FAA AMT/A&P certificates do not expire. Mechanics must stay current with aircraft they maintain; training and currency requirements apply per 14 CFR Part 65 and employer requirements.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "applicants for an FAA Aviation Mechanic Certificate",
+  "recommended_experience": "18 months of practical experience with the procedures, practices, materials, tools, machines, and equipment generally used in constructing, maintaining, or altering an airframe or powerplant, appropriate to the rating sought",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "18 months of practical experience with the procedures, practices, materials, tools, machines, and equipment generally used in constructing, maintaining, or altering an airframe or powerplant, appropriate to the rating sought",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/mechanics/become"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/training_testing/testing/acs/amt_acs_companion_guide.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be able to read, write, speak, and understand the English language",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/training_testing/testing/acs/amt_acs_companion_guide.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 14,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period required after a failed attempt. No limit on total number of attempts."
+    "notes": "Retests do not require a 30-day waiting period if the applicant presents a signed statement from an airman holding the certificate and rating(s) sought by the applicant certifying that the airman has given the applicant additional instruction in each of the subjects failed and that the airman considers the applicant ready for retesting."
   },
   "domains": [
     {

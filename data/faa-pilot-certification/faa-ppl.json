@@ -3,21 +3,21 @@
   "exam_name": "FAA Private Pilot Knowledge Test (PAR)",
   "exam_code": "PAR",
   "certifying_body": "FAA Pilot Certification",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.faa.gov/training_testing/testing/test_questions/",
+  "certification_name": "Private Pilot Certificate",
+  "version": "FAA-S-ACS-6C",
+  "source_url": "https://www.faa.gov/training_testing/testing/acs/private_airplane_acs_6.pdf",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for all knowledge tests)",
+  "passing_score_scale": "PASSING SCORE",
   "total_questions": 60,
   "question_types": [
     "Multiple Choice"
   ],
   "exam_format": "Linear (computer-based at PSI/CATS testing centers)",
-  "duration_minutes": 150,
+  "duration_minutes": 120,
   "exam_price_usd": 175.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "Organizations (“ODA holders”) authorized to administer the knowledge test establish the knowledge test prices, which are subject to change. For current prices, contact your local airman knowledge testing center.",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.faa.gov/training_testing/testing/",
   "testing_centers": [
     {
       "provider": "PSI Exams (CATS — Computer Assisted Testing Service)",
@@ -27,14 +27,16 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "Government-issued photo ID required. Student pilot certificate or instructor endorsement required for some tests. Name on ID must match registration exactly.",
-  "exam_rules": "FAA-approved test supplements provided at testing center. Approved calculators and flight computers permitted. E6B flight computer (mechanical or electronic) allowed. No personal electronic devices. No personal notes or reference materials.",
+  "exam_rules": "No. It is strictly prohibited to copy or remove test questions from the test facility. Furthermore, you are not allowed to take and/or leave with any materials necessary for creating a list of the knowledge test questions.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "FAA Airman certificates do not expire, but proficiency requirements apply. Airman Knowledge Test result valid for 24 months for scheduling the practical test (checkride). Pilots must complete a Biennial Flight Review (BFR) every 24 months to act as PIC. Currency requirements (landings, instrument approaches) are separate from certificate renewal.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "For an initial Private Pilot Certificate, applicants must pass the knowledge test listed in the table below as a prerequisite for the practical test.",
+  "recommended_experience": "The FAA recommends that the student pilot complete a solo cross-country flight prior to taking the knowledge test.",
   "prerequisites": [
     {
       "prerequisite_type": "recommended",
@@ -46,56 +48,681 @@
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period required after a failed attempt. No limit on total number of attempts. Instructor endorsement or authorized sign-off required before retaking."
+    "notes": "An applicant retesting AFTER FAILURE is required to submit the applicable AKTR indicating failure. The applicant must also present an endorsement from an authorized instructor who gave the applicant additional training and who has determined the applicant proficient to pass the test."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Federal Aviation Regulations (FARs)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Preflight Preparation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pilot Qualifications",
+          "sub_objectives": [
+            "Certification requirements, recent flight experience, and recordkeeping.",
+            "Privileges and limitations.",
+            "Medical certificates: class, expiration, privileges, temporary disqualifications.",
+            "Documents required to exercise private pilot privileges.",
+            "Part 68 BasicMed privileges and limitations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Airworthiness Requirements",
+          "sub_objectives": [
+            "General airworthiness requirements and compliance for airplanes, including:",
+            "Pilot-performed preventive maintenance.",
+            "Equipment requirements for day and night VFR flight, including:",
+            "Standard and special airworthiness certificates and their associated operational limitations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Weather Information",
+          "sub_objectives": [
+            "Sources of weather data (e.g., National Weather Service, Flight Service) for flight planning purposes.",
+            "Acceptable weather products and resources required for preflight planning, current and forecast weather for departure, en route, and arrival phases of flight such as:",
+            "Meteorology applicable to the departure, en route, alternate, and destination under visual flight rules (VFR) in Visual Meteorological Conditions (VMC), including expected climate and hazardous conditions such as:",
+            "Flight deck instrument displays of digital weather and aeronautical information."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Cross-Country Flight Planning",
+          "sub_objectives": [
+            "Route planning, including consideration of different classes and special use airspace (SUA) and selection of appropriate and available navigation/communication systems and facilities.",
+            "Altitude selection accounting for terrain and obstacles, glide distance of airplane, VFR cruising altitudes, and effect of wind.",
+            "Calculating:",
+            "Elements of a VFR flight plan.",
+            "Procedures for filing, activating, and closing a VFR flight plan.",
+            "Inflight intercept procedures."
+          ]
+        },
+        {
+          "id": "",
+          "title": "National Airspace System",
+          "sub_objectives": [
+            "Airspace classes and associated requirements and limitations.",
+            "Chart symbols.",
+            "Special use airspace (SUA), special flight rules areas (SFRA), temporary flight restrictions (TFR), and other airspace areas.",
+            "Special visual flight rules (VFR) requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Performance and Limitations",
+          "sub_objectives": [
+            "Elements related to performance and limitations by explaining the use of charts, tables, and data to determine performance.",
+            "Factors affecting performance, including:",
+            "Aerodynamics."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Operation of Systems",
+          "sub_objectives": [
+            "Airplane systems, including:",
+            "Indications of and procedures for managing system abnormalities or failures."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Human Factors",
+          "sub_objectives": [
+            "Symptoms, recognition, causes, effects, and corrective actions associated with aeromedical and physiological issues, including:",
+            "Regulations regarding use of alcohol and drugs.",
+            "Effects of alcohol, drugs, and over-the-counter medications.",
+            "Aeronautical Decision-Making (ADM) to include using Crew Resource Management (CRM) or Single-Pilot Resource Management (SRM), as appropriate."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",
+          "sub_objectives": [
+            "The characteristics of a water surface as affected by features, such as:",
+            "Float and hull construction, and its effect on seaplane performance.",
+            "Causes of porpoising and skipping, and the pilot action needed to prevent or correct these occurrences.",
+            "How to locate and identify seaplane bases on charts or in directories.",
+            "Operating restrictions at various bases.",
+            "Right-of-way, steering, and sailing rules pertinent to seaplane operation.",
+            "Marine navigation aids, such as buoys, beacons, lights, sound signals, and range markers.",
+            "Naval vessel protection zones.",
+            "No wake zones."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "National Airspace System (NAS)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Preflight Procedures",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Preflight Assessment",
+          "sub_objectives": [
+            "Pilot self-assessment.",
+            "Determining that the airplane to be used is appropriate and airworthy.",
+            "Airplane preflight inspection, including:",
+            "Environmental factors, including weather, terrain, route selection, and obstructions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Flight Deck Management",
+          "sub_objectives": [
+            "Passenger briefing requirements, including operation and required use of safety restraint systems.",
+            "Use of appropriate checklists.",
+            "Requirements for current and appropriate navigation data.",
+            "Securing items and cargo."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Engine Starting",
+          "sub_objectives": [
+            "Starting under various conditions.",
+            "Starting the engine(s) by use of external power.",
+            "Limitations associated with starting.",
+            "Conditions leading to and procedures for an aborted start."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Taxiing (ASEL, AMEL)",
+          "sub_objectives": [
+            "Current airport aeronautical references and information resources such as the Chart Supplement, airport diagram, and Notices to Air Missions (NOTAMs).",
+            "Taxi instructions/clearances.",
+            "Airport markings, signs, and lights.",
+            "Visual indicators for wind.",
+            "Aircraft lighting, as appropriate.",
+            "Procedures for:"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Taxiing and Sailing (ASES, AMES)",
+          "sub_objectives": [
+            "Airport information resources, including Chart Supplements, airport diagram, and appropriate references.",
+            "Taxi instructions/clearances.",
+            "Airport/seaplane base markings, signs, and lights.",
+            "Visual indicators for wind.",
+            "Airplane lighting.",
+            "Procedures for:"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Before Takeoff Check",
+          "sub_objectives": [
+            "Purpose of before takeoff checklist items, including:"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Aircraft Systems and Performance",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Airport and Seaplane Base Operations",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Communications, Light Signals, and Runway Lighting Systems",
+          "sub_objectives": [
+            "How to obtain appropriate radio frequencies.",
+            "Proper radio communication procedures and air traffic control (ATC) phraseology.",
+            "ATC light signal recognition.",
+            "Appropriate use of transponder(s).",
+            "Lost communication procedures.",
+            "Equipment issues that could cause loss of communication.",
+            "Radar assistance.",
+            "National Transportation Safety Board (NTSB) accident/incident reporting.",
+            "Runway Status Lighting Systems."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Traffic Patterns",
+          "sub_objectives": [
+            "Towered and nontowered airport operations.",
+            "Traffic pattern selection for the current conditions.",
+            "Right-of-way rules.",
+            "Use of automated weather and airport information."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Aerodynamics and Principles of Flight",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Takeoffs, Landings, and Go-Arounds",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Normal Takeoff and Climb",
+          "sub_objectives": [
+            "Effects of atmospheric conditions, including wind, on takeoff and climb performance.",
+            "Best angle of climb speed (VX) and best rate of climb speed (VY).",
+            "Appropriate airplane configuration."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Normal Approach and Landing",
+          "sub_objectives": [
+            "A stabilized approach, including energy management concepts.",
+            "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+            "Wind correction techniques on approach and landing."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Soft-Field Takeoff and Climb (ASEL)",
+          "sub_objectives": [
+            "Effects of atmospheric conditions, including wind, on takeoff and climb performance.",
+            "Best angle of climb speed (VX) and best rate of climb speed (VY).",
+            "Appropriate airplane configuration.",
+            "Ground effect.",
+            "Importance of weight transfer from wheels to wings.",
+            "Left turning tendencies."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Soft-Field Approach and Landing (ASEL)",
+          "sub_objectives": [
+            "A stabilized approach, including energy management concepts.",
+            "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+            "Wind correction techniques on approach and landing."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",
+          "sub_objectives": [
+            "Effects of atmospheric conditions, including wind, on takeoff and climb performance.",
+            "Best angle of climb speed (VX) and best rate of climb speed (VY).",
+            "Appropriate airplane configuration."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Short-Field Approach and Landing (ASEL, AMEL)",
+          "sub_objectives": [
+            "A stabilized approach, including energy management concepts.",
+            "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+            "Wind correction techniques on approach and landing."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",
+          "sub_objectives": [
+            "Effects of atmospheric conditions, including wind, on takeoff and climb performance.",
+            "Best angle of climb speed (VX) and best rate of climb speed (VY).",
+            "Appropriate airplane configuration.",
+            "Effects of water surface."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Confined Area Approach and Landing (ASES, AMES)",
+          "sub_objectives": [
+            "A stabilized approach, including energy management concepts.",
+            "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+            "Wind correction techniques on approach and landing."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Glassy Water Takeoff and Climb (ASES, AMES)",
+          "sub_objectives": [
+            "Effects of atmospheric conditions, including wind, on takeoff and climb performance.",
+            "Best angle of climb speed (VX) and best rate of climb speed (VY).",
+            "Appropriate airplane configuration.",
+            "Appropriate use of glassy water takeoff and climb technique."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Glassy Water Approach and Landing (ASES, AMES)",
+          "sub_objectives": [
+            "A stabilized approach, including energy management concepts.",
+            "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+            "When and why glassy water techniques are used.",
+            "How a glassy water approach and landing is executed."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rough Water Takeoff and Climb (ASES, AMES)",
+          "sub_objectives": [
+            "Effects of atmospheric conditions, including wind, on takeoff and climb performance.",
+            "Best angle of climb speed (VX) and best rate of climb speed (VY).",
+            "Appropriate airplane configuration.",
+            "Appropriate use of rough water takeoff and climb technique."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rough Water Approach and Landing (ASES, AMES)",
+          "sub_objectives": [
+            "A stabilized approach, including energy management concepts.",
+            "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+            "Wind correction techniques on approach and landing.",
+            "When and why rough water techniques are used.",
+            "How to perform a proper rough water approach and landing."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Forward Slip to a Landing (ASEL, ASES)",
+          "sub_objectives": [
+            "Concepts of energy management during a forward slip approach.",
+            "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+            "Wind correction techniques during forward slip.",
+            "When and why a forward slip approach is used during an approach."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Go-Around/Rejected Landing",
+          "sub_objectives": [
+            "A stabilized approach, including energy management concepts.",
+            "Effects of atmospheric conditions, including wind and density altitude, on a go-around or rejected landing.",
+            "Wind correction techniques on takeoff/departure and approach/landing."
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Weather and Meteorology",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Performance Maneuvers and Ground Reference Maneuvers",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Steep Turns",
+          "sub_objectives": [
+            "How to conduct a proper steep turn.",
+            "Aerodynamics associated with steep turns, including:"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Ground Reference Maneuvers",
+          "sub_objectives": [
+            "Purpose of ground reference maneuvers.",
+            "Effects of wind on ground track and relation to a ground reference.",
+            "Effects of bank angle and groundspeed on rate and radius of turn.",
+            "Relationship of rectangular course to airport traffic pattern."
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Navigation and Sectional Charts",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Navigation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pilotage and Dead Reckoning",
+          "sub_objectives": [
+            "Pilotage and dead reckoning.",
+            "Magnetic compass errors.",
+            "Topography.",
+            "Selection of appropriate:",
+            "Plotting a course, including:",
+            "Power setting selection.",
+            "Planned calculations versus actual results and required corrections."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Navigation Systems and Radar Services",
+          "sub_objectives": [
+            "Ground-based navigation (identification, orientation, course determination, equipment, tests, regulations, interference, appropriate use of navigation data, and signal integrity).",
+            "Satellite-based navigation (e.g., equipment, regulations, authorized use of databases, and Receiver Autonomous Integrity Monitoring (RAIM)).",
+            "Radar assistance to visual flight rules (VFR) aircraft (e.g., operations, equipment, available services, traffic advisories).",
+            "Transponder (Mode(s) A, C, and S) and Automatic Dependent Surveillance-Broadcast (ADS-B)."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Diversion",
+          "sub_objectives": [
+            "Selecting an alternate destination.",
+            "Situations that require deviations from flight plan or air traffic control (ATC) instructions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Lost Procedures",
+          "sub_objectives": [
+            "Methods to determine position.",
+            "Assistance available if lost (e.g., radar services, communication procedures)."
+          ]
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Radio Communications and ATC Procedures",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Slow Flight and Stalls",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Maneuvering During Slow Flight",
+          "sub_objectives": [
+            "Aerodynamics associated with slow flight in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Power-Off Stalls",
+          "sub_objectives": [
+            "Aerodynamics associated with stalls in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",
+            "Stall characteristics as they relate to airplane design, and recognition impending stall and full stall indications using sight, sound, or feel.",
+            "Factors and situations that can lead to a power-off stall and actions that can be taken to prevent it.",
+            "Fundamentals of stall recovery."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Power-On Stalls",
+          "sub_objectives": [
+            "Aerodynamics associated with stalls in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",
+            "Stall characteristics as they relate to airplane design, and recognition impending stall and full stall indications using sight, sound, or feel.",
+            "Factors and situations that can lead to a power-on stall and actions that can be taken to prevent it.",
+            "Fundamentals of stall recovery."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Spin Awareness",
+          "sub_objectives": [
+            "Aerodynamics associated with spins in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",
+            "What causes a spin and how to identify the entry, incipient, and developed phases of a spin.",
+            "Spin recovery procedure."
+          ]
+        }
+      ]
     },
     {
-      "id": "8",
-      "name": "Physiology and Aeronautical Decision Making",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Basic Instrument Maneuvers",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Straight-and-Level Flight",
+          "sub_objectives": [
+            "Flight instruments as they relate to:"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constant Airspeed Climbs",
+          "sub_objectives": [
+            "Flight instruments as they relate to:"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constant Airspeed Descents",
+          "sub_objectives": [
+            "Flight instruments as they relate to:"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Turns to Headings",
+          "sub_objectives": [
+            "Flight instruments as they relate to:"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Recovery from Unusual Flight Attitudes",
+          "sub_objectives": [
+            "Prevention of unusual attitudes, including flight causal, physiological, and environmental factors, and system and equipment failures.",
+            "Procedures for recovery from unusual attitudes in flight.",
+            "Procedures available to safely regain visual meteorological conditions (VMC) after flight into inadvertent instrument meteorological conditions or unintended instrument meteorological conditions (IIMC)/(UIMC).",
+            "Appropriate use of automation, if applicable."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Radio Communications, Navigation Systems/Facilities, and Radar Services",
+          "sub_objectives": [
+            "Operating communications equipment, including identifying and selecting radio frequencies, requesting and following air traffic control (ATC) instructions.",
+            "Operating navigation equipment, including functions and displays, and following bearings, radials, or courses.",
+            "Air traffic control facilities and services."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Emergency Operations",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Emergency Descent",
+          "sub_objectives": [
+            "Situations that would require an emergency descent (e.g., depressurization, smoke, or engine fire).",
+            "Immediate action items and emergency procedures.",
+            "Airspeed, including airspeed limitations.",
+            "Aircraft performance and limitations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Emergency Approach and Landing (Simulated) (ASEL, ASES)",
+          "sub_objectives": [
+            "Immediate action items and emergency procedures.",
+            "Airspeed, including:",
+            "Effects of atmospheric conditions on emergency approach and landing.",
+            "A stabilized approach, including energy management concepts.",
+            "Emergency Locator Transmitters (ELTs) and other emergency locating devices.",
+            "Air traffic control (ATC) services to aircraft in distress."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Systems and Equipment Malfunctions",
+          "sub_objectives": [
+            "Causes of partial or complete power loss related to the specific type of powerplant(s).",
+            "System and equipment malfunctions specific to the aircraft, including:",
+            "Causes and remedies for smoke or fire onboard the aircraft.",
+            "Any other system specific to the aircraft (e.g., supplemental oxygen, deicing).",
+            "Inadvertent door or window opening."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Emergency Equipment and Survival Gear",
+          "sub_objectives": [
+            "Emergency Locator Transmitter (ELT) operations, limitations, and testing requirements.",
+            "Fire extinguisher operations and limitations.",
+            "Emergency equipment and survival gear needed for:",
+            "When to deploy a ballistic parachute and associated passenger briefings, if equipped.",
+            "When to activate an emergency auto-land system and brief passengers, if equipped."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",
+          "sub_objectives": [
+            "Factors affecting minimum control airspeed with an inoperative engine (VMC).",
+            "VMC (red line) and best single-engine rate of climb airspeed (VYSE) (blue line).",
+            "Accelerate/stop distance."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Engine Failure After Liftoff (Simulated) (AMEL, AMES)",
+          "sub_objectives": [
+            "Factors affecting minimum controllable speed (VMC).",
+            "VMC (red line), VYSE (blue line), and safe single-engine speed (VSSE).",
+            "Accelerate/stop and accelerate/go distances.",
+            "How to identify, verify, feather, and secure an inoperative engine.",
+            "Importance of drag reduction, including propeller feathering, gear and flap retraction, the manufacturer’s recommended control input and its relation to zero sideslip.",
+            "Simulated propeller feathering and the evaluator’s zero-thrust procedures and responsibilities."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",
+          "sub_objectives": [
+            "Factors affecting minimum controllable speed (VMC).",
+            "VMC (red line) and best single-engine rate of climb airspeed (VYSE) (blue line).",
+            "How to identify, verify, feather, and secure an inoperative engine.",
+            "Importance of drag reduction, including propeller feathering, gear and flap retraction, the manufacturer’s recommended control input and its relation to zero sideslip.",
+            "Applicant responsibilities during simulated feathering."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Multiengine Operations",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Maneuvering with One Engine Inoperative (AMEL, AMES)",
+          "sub_objectives": [
+            "Factors affecting minimum controllable speed (VMC).",
+            "VMC (red line) and best single-engine rate of climb airspeed (VYSE) (blue line).",
+            "How to identify, verify, feather, and secure an inoperative engine.",
+            "Importance of drag reduction, including propeller feathering, gear and flap retraction, the manufacturer's recommended control input and its relation to zero sideslip.",
+            "Feathering, securing, unfeathering, and restarting."
+          ]
+        },
+        {
+          "id": "",
+          "title": "VMC Demonstration (AMEL, AMES)",
+          "sub_objectives": [
+            "Factors affecting VMC and how VMC differs from stall speed (VS).",
+            "VMC (red line), VYSE (blue line), and safe single-engine speed (VSSE).",
+            "Cause of loss of directional control at airspeeds below VMC.",
+            "Proper procedures for maneuver entry and safe recovery."
+          ]
+        },
+        {
+          "id": "",
+          "title": "One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and-Level Flight and Turns (AMEL, AMES)",
+          "sub_objectives": [
+            "Procedures used if engine failure occurs during straight-and-level flight and turns while on instruments."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",
+          "sub_objectives": [
+            "Instrument approach procedures with one engine inoperative."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Night Operations",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Night Operations",
+          "sub_objectives": [
+            "Physiological aspects of vision related to night flying.",
+            "Lighting systems identifying airports, runways, taxiways and obstructions, as well as pilot controlled lighting.",
+            "Airplane equipment and lighting requirements for night operations.",
+            "Personal equipment essential for night flight.",
+            "Night orientation, navigation, chart reading techniques and methods for maintaining night vision effectiveness.",
+            "Night taxi operations.",
+            "Interpretation of traffic position and direction based solely on position lights.",
+            "Visual illusions at night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Postflight Procedures",
+      "objectives": [
+        {
+          "id": "",
+          "title": "After Landing, Parking, and Securing (ASEL, AMEL)",
+          "sub_objectives": [
+            "Airplane shutdown, securing, and postflight inspection.",
+            "Documenting in-flight/postflight discrepancies."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Seaplane Post-Landing Procedures (ASES, AMES)",
+          "sub_objectives": [
+            "Mooring.",
+            "Docking.",
+            "Anchoring.",
+            "Beaching/ramping.",
+            "Postflight inspection, recording of in-flight/postflight discrepancies."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.faa.gov/sites/faa.gov/files/testing_matrix.pdf",

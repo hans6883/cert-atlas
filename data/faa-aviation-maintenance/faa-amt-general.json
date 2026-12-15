@@ -3,21 +3,21 @@
   "exam_name": "FAA Aviation Maintenance Technician General Knowledge Test",
   "exam_code": "AMG",
   "certifying_body": "FAA Aviation Maintenance",
-  "certification_name": null,
+  "certification_name": "Aviation Mechanic certificate",
   "version": null,
-  "source_url": "https://www.faa.gov/mechanics/become/",
+  "source_url": "https://www.faa.gov/training_testing/testing/acs/amt_acs_companion_guide.pdf",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for all knowledge tests)",
+  "passing_score_scale": "70 percent",
   "total_questions": 60,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based at PSI/CATS testing centers)",
+  "exam_format": "objective multiple-choice questions",
   "duration_minutes": 150,
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://faa.psiexams.com/faa/login",
   "testing_centers": [
     {
       "provider": "PSI Exams (CATS — Computer Assisted Testing Service)",
@@ -26,82 +26,1943 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Appropriate aircraft maintenance manuals and Advisory Circulars (ACs) may be available as FAA-approved test supplements at the testing center. Approved calculators permitted. No personal electronic devices or personal reference materials.",
+  "id_requirements": "An acceptable identification document includes a recent photograph, date of birth, signature, and actual residential address, if different from the mailing address. This information may be presented in more than one form of identification. Acceptable forms of identification include, but are not limited to, driver’s licenses, government identification cards, passports, alien residency (green) cards, and military identification cards.",
+  "exam_rules": "Except as authorized by the Administrator under 14 CFR part 65, section 65.18, no person may use any material or aid during the period that the test is being given.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "FAA AMT/A&P certificates do not expire. Mechanics must stay current with aircraft they maintain; training and currency requirements apply per 14 CFR Part 65 and employer requirements.",
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "AMT applicants meeting the experience requirements of 14 CFR part 65 should refer to 14 CFR part 65, section 65.77; they may be eligible to take the airman knowledge test for the general, airframe, and powerplant knowledge tests without any additional formal training (i.e., graduation from an ATMS).",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "Meet the applicable experience requirements of 14 CFR part 65, section 65.77 (i.e., the applicant must present to the FAA either an authenticated document from a certificated aviation maintenance technician school in accordance with14 CFR part 147, section 147.21, or documentary evidence, satisfactory to the Administrator, of the prescribed amount of practical experience)",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/amt_acs_companion_guide.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 14,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period required after a failed attempt. No limit on total number of attempts."
+    "notes": "Retests do not require a 30-day waiting period if the applicant presents a signed statement from an airman holding the certificate and rating(s) sought by the applicant certifying that the airman has given the applicant additional instruction in each of the subjects failed and that the airman considers the applicant ready for retesting."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Arithmetic and Algebra",
-      "weight_percent": 7.5,
-      "objectives": [],
+      "id": "",
+      "name": "Fundamentals of Electricity and Electronics",
       "weight_min": 5.0,
-      "weight_max": 10.0
-    },
-    {
-      "id": "2",
-      "name": "Physics",
-      "weight_percent": 7.5,
-      "objectives": [],
-      "weight_min": 5.0,
-      "weight_max": 10.0
-    },
-    {
-      "id": "3",
-      "name": "Electricity and Electronics",
+      "weight_max": 15.0,
       "weight_percent": 10.0,
-      "objectives": [],
-      "weight_min": 5.0,
-      "weight_max": 15.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.A.K1 Electron theory (conventional flow vs. electron flow).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K2 Magnetism.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K3 Capacitance in a circuit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K4 Inductance in a circuit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K5 Alternating current (AC) electrical circuits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K6 Direct current (DC) electrical circuits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K7 Electrical laws and theory.",
+          "sub_objectives": [
+            "a. Ohm's Law",
+            "b. Kirchhoff's Laws",
+            "c. Watt's Law",
+            "d. Faraday's Law",
+            "e. Lenz's Law",
+            "f. Right-hand motor rule"
+          ]
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K8 Electrical measurement tools, principles, and procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K9 Voltage.",
+          "sub_objectives": [
+            "a. Regulation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K10 Current.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K11 Resistance.",
+          "sub_objectives": [
+            "a. Impedance",
+            "b. Resistance in series",
+            "c. Resistance in parallel",
+            "d. Total resistance"
+          ]
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K12 Power.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K13 Series circuits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K14 Parallel circuits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K15 Aircraft batteries.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K16 Transformers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K17 Circuit continuity.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K18 Controlling devices, including switches and relays.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K19 Protective devices, including fuses, circuit breakers, and current limiters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K20 Resistor types and color coding.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K21 Semiconductors, including diodes, transistors, and integrated circuits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K22 Digital logic, including RAM, ROM, NVRAM, logic gates, inverter, rectifier, and flip flop.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K23 Binary numbers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K24 Electrostatic discharge.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K25 Electrical circuit drawings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K26 Complex/combined circuits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.K27 AC and DC motors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.R1 Taking voltage, current, resistance, and capacitance measurements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.R2 Handling, storage, and inspection of different types of batteries (i.e., lead acid, NiCad, lithium ion, gel cell).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.R3 High-voltage circuits (e.g., strobe lighting).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.R4 Working around batteries.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S1 Perform circuit continuity test.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S2 Measure voltage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S3 Measure current.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S4 Measure resistance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S5 Test a switch or relay.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S6 Test a fuse or circuit breaker.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S7 Read and interpret aircraft electrical circuit diagrams, and symbols, including solid state devices and logic functions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S8 Troubleshoot a circuit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S9 Identify symbols used in electrical and electronic schematic diagrams (e.g., grounds, shields, resistors, capacitors, fuses, circuit breakers, batteries, diodes, transistors, and integrated circuits).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S10 Demonstrate how to test for short-circuit and open-circuit conditions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S11 Measure voltage drop across a resistor.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S12 Determine or measure for open electrical circuits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S13 Inspect an aircraft battery.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.A.S14 Service an aircraft battery.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Materials and Processes",
+      "id": "",
+      "name": "Aircraft Drawings",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
       "weight_percent": 7.5,
-      "objectives": [],
-      "weight_min": 5.0,
-      "weight_max": 10.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.B.K1 Drawings, blueprints, sketches, charts, graphs, and system schematics, including commonly used lines, symbols, and terminology.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.K2 Repair or alteration of an aircraft system or component(s) using drawings, blueprints, or system schematics to determine whether it conforms to its type design.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.K3 Inspection of an aircraft system or component(s) using drawings, blueprints, or system schematics.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.K4 Terms used in conjunction with aircraft drawings, blueprints, or system schematics.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.R1 Interpretation of plus or minus tolerances as depicted on aircraft drawings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.R2 Specifications for design of alterations and repairs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.R3 Applicability of the drawing or schematic to the particular aircraft by model and serial number.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.R4 Identification of the current version and applicability of drawing being used.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.S1 Draw a sketch of a repair or alteration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.S2 Identify the meaning of lines and symbols used in an aircraft drawing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.S3 Interpret dimensions used in an aircraft drawing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.S4 Identify changes on an aircraft drawing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.S5 Determine material requirements from an aircraft drawing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.B.S6 Interpret graphs and charts.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Ground Handling and Servicing",
-      "weight_percent": 10.0,
-      "objectives": [],
-      "weight_min": 5.0,
-      "weight_max": 15.0
-    },
-    {
-      "id": "6",
-      "name": "Aviation Maintenance Publications",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "7",
-      "name": "FAA Regulations (Part 65, 43, 91)",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
+      "id": "",
       "name": "Weight and Balance",
-      "weight_percent": 7.5,
-      "objectives": [],
       "weight_min": 5.0,
-      "weight_max": 10.0
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.C.K1 Weight and balance terminology.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K2 Purpose for weighing an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K3 Weighing procedures, including the general preparations for weighing, with emphasis on aircraft weighing area considerations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K4 Procedures for calculation of the following: arm, positive or negative moment, center of gravity (CG), or moment index.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K5 Purpose and application of weight and CG limits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K6 Purpose of determining CG.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K7 Adverse loading considerations and how to calculate if adverse loading causes an out-of-limit condition.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K8 Determine proper empty weight configuration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K9 Proper ballast placement.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.K10 Jacking an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.R1 Situations and conditions when jacking an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.R2 Aircraft weighing procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.R3 Use of scales.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.R4 Aerodynamic effect of CG that is forward or aft of CG limits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.R5 Aerodynamic and performance effects of weight in excess of limits.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S1 Research and explain the procedures for weighing an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S2 Perform weight and balance calculations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S3 Calculate ballast weight shift and required weight location.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S4 Check aircraft weighing scales for calibration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S5 Calculate weight and balance for an aircraft after an equipment change.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S6 Compute forward and aft loaded CG limit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S7 Create a maintenance record for a weight and balance change.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S8 Compute the empty weight and empty weight CG of an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S9 Calculate the moment of an item of equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S10 Identify tare items.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S11 Locate weight and balance information.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S12 Locate datum.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S13 Locate weight and balance placarding and limitation requirements for an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S14 Revise an aircraft equipment list after equipment change.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S15 Calculate the change needed to correct an out of balance condition.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S16 Determine an aircraft’s CG range using aircraft specifications, Type Certificate Data Sheets (TCDSs), and aircraft listings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.C.S17 Calculate a weight change and complete required records.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Fluid Lines and Fittings",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.D.K1 Tubing and hose materials, applications, sizes, and fittings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.K2 Rigid line or flexible hose material identification.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.K3 Rigid line fabrication, installation, and inspection techniques/practices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.K4 Flexible hose fabrication, installation, and inspection techniques/practices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.K5 Importance of using a torque wrench when securing fluid hose and line fittings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.K6 Use of torque seal or similar witness techniques after installing critical fluid hose and line fittings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.R1 System configuration prior to and during maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.R2 Use of required safety equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.R3 Hazardous fluids.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.R4 High-pressure fluid systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.R5 A twisted hose.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.R6 A loosened fitting or a hose that has moved out of position.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.R7 Use of tools while applying torque to a fluid line.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S1 Fabricate a rigid line with a flare and a bend.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S2 Install an aircraft rigid line.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S3 Install an aircraft flexible hose.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S4 Perform a rigid line or flexible hose inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S5 Identify installation and security requirements for rigid lines and flexible hoses.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S6 Identify fluid lines, pneumatic lines, and fittings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S7 Fabricate a flexible hose.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.D.S8 Fabricate a flareless-fitting-tube connection.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Aircraft Materials, Hardware, and Processes",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.E.K1 Materials commonly used in aircraft and their general application.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K2 Heat treatment and metal working processes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K3 Forces placed on aircraft materials (e.g., tension, compression, torsion, bending, strain, and shear).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K4 Hardware commonly used in aircraft (e.g., bolts, nuts, screws, pins, washers, turnlock fasteners, cables, cable fittings, and rigid line couplings).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K5 Safety wire and safety clip requirements and techniques.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K6 Precision measurement tools, principles, and procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K7 Soldering preparation, types of solder, and flux usage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K8 Torquing tools, principles, and procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K9 Suitability and compatibility of materials and hardware used for maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K10 Relationship between torque and fastener preload.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K11 Identification markings on materials and hardware.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K12 Characteristics of acceptable welds.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K13 Characteristics of unacceptable welds.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.K14 Procedures for weld repairs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.R1 Use of personal protective equipment (PPE).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.R2 Improper torque.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.R3 Used hardware or suspected unapproved parts (SUPS).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.R4 Torquing techniques on critical, highly-stressed fasteners.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S1 Install safety wire on nuts, bolts, and turnbuckles.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S2 Determine and properly torque aircraft hardware.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S3 Inspect and check welds.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S4 Identify aircraft materials and hardware based on manufacturer’s markings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S5 Select and install aircraft bolts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S6 Make precision measurements with an instrument that has a Vernier scale.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S7 Check the concentricity of a shaft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S8 Identify aircraft control cable components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S9 Fabricate a cable assembly using a swaged-end fitting.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S10 Select the correct aluminum alloy for a structural repair.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S11 Identify rivets by physical characteristics.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S12 Determine suitability of materials for aircraft repairs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S13 Distinguish between heat-treated and non-heat-treated aluminum alloys.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.E.S14 Check for proper calibration of a micrometer.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Ground Operations and Servicing",
+      "weight_min": 5.0,
+      "weight_max": 15.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.F.K1 Aircraft towing procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K2 Aircraft securing procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K3 Aviation fueling/defueling procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K4 Airport operation area procedures and ATC communications, including runway incursion prevention.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K5 Engine starting, ground operation, and aircraft taxiing procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K6 Types/classes of fire extinguishers and procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K7 Aircraft oil, hydraulic and pneumatic, and deicing servicing procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K8 Oxygen system servicing procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K9 Characteristics of aviation gasoline and turbine fuels, including basic types and means of identification.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K10 Fuel additives commonly used in the field.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K11 Use of approved grades/types of fuel in aircraft engines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K12 Tool and hardware use and accountability.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K13 Material handling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K14 Parts protections.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K15 Hazardous materials, Safety Data Sheets (SDS), and PPE.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.K16 Foreign object damage effects.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R1 Preparing to tow an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R2 Connecting external power equipment to an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R3 Fueling/defueling ungrounded aircraft or using improper equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R4 Misfueling and using incorrect or contaminated fuel.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R5 Oxygen system servicing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R6 Engine start/run-up without using a checklist.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R7 Engine starting and ground operations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R8 Engine starting and operation while troubleshooting or adjusting engine controls.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R9 Ground operation of an aircraft engine with cowling removed contrary to manufacturer instructions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.R10 Ground operation of aircraft in the vicinity of other aircraft or ground support equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S1 Perform a foreign object damage control procedure.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S2 Connect external power to an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S3 Prepare an aircraft for towing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S4 Use appropriate hand signals for the movement of aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S5 Inspect an aircraft fuel system for water and foreign object debris (FOD) contamination.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S6 Identify different grades of aviation fuel.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S7 Select an approved fuel for an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S8 Prepare an aircraft for fueling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S9 Follow a checklist to start up or shut down an aircraft reciprocating or turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S10 Identify procedures for extinguishing fires in an engine induction system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S11 Secure an aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.F.S12 Locate and explain procedures for securing a turbine-powered aircraft after engine shutdown.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Cleaning and Corrosion Control",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.G.K1 Aircraft cleaning procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K2 Corrosion theory and causation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K3 Types and effects of corrosion.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K4 Corrosion-prone areas in aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K5 Corrosion preventive maintenance procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K6 Corrosion identification and inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K7 Corrosion removal and treatment procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K8 Corrosion preventive compounds (CPC) (e.g., waxy sealants, thin-film dielectrics).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K9 Selection of optimal CPC and frequency of treatment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K10 Use of high-pressure application equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K11 Improper use of cleaners on aluminum or composite materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K12 Dissimilar metals causing accelerated corrosion and role of protective barriers to mitigate this risk.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K13 Conversion coatings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K14 Materials used for protection of airframe structures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K15 Primer materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K16 Topcoat materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K17 Surface preparation for a desired finishing material.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K18 Effects of ambient conditions on finishing materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K19 Effects of improper surface preparation on finishing materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K20 Regulatory requirements for replacing identification, registration markings, and placards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K21 Inspection of aircraft finishes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K22 Safety practices/precautions when using finishing materials (e.g., PPE, fire prevention).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K23 Finishing materials application techniques and practices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.K24 Control surface balance considerations after refinishing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R1 Health concerns when using paints, solvents, finishing materials, and processes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R2 Ventilation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R3 Identification of materials and processes to be used for cleaning or corrosion treatment on a given part or structure to prevent further damage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R4 SDS PPE instructions for products during removal and treatment of corrosion.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R5 Working with flammable chemicals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R6 Disposal of chemicals and waste materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R7 Use of PPE when working with paints and solvents.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.R8 Application of finishing materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S1 Perform a portion of an aircraft corrosion inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S2 Identify, select, and use aircraft corrosion prevention/cleaning materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S3 Apply corrosion prevention/coating materials.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S4 Inspect finishes and identify defects.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S5 Inspect an aircraft compartment for corrosion.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S6 Identify procedures to clean and protect plastics.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S7 Determine location and size requirements for aircraft registration numbers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S8 Prepare composite surface for painting.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S9 Identify finishing materials and appropriate thinners.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S10 Layout and mask a surface in preparation for painting.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S11 Prepare metal surface for painting.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S12 Determine what paint system can be used on a given aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S13 Apply etch solution and conversion coating.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.G.S14 Identify types of protective finishes.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Mathematics",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.H.K1 Areas of various geometrical shapes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K2 Volumes of various geometrical shapes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K3 Definitions, descriptions and use of geometrical terms, including but not limited to any of the following: polygon, pi, diameter, radius, and hypotenuse.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K4 Ratio problems, including examples of where or how they may be used in relation to aircraft maintenance or system(s) operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K5 Proportion and percentage problems, including examples of where or how they may be used in relation to aircraft maintenance or system(s) operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K6 Algebraic operations, including examples of where or how they may be used in relation to aircraft maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K7 Conditions or areas in which metric conversion may be necessary.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K8 Scientific (exponential) notation, decimal notation, fractional notation, binary notation, and conversion between these various forms of numeric notation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K9 Rounding numbers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K10 Powers and special powers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K11 Measurement systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K12 Use of positive and negative integers in mathematical operations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.K13 Basic mathematic functions (addition, subtraction, multiplication, division).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.R1 Precedence of operations when solving an algebraic equation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.R2 Use of both positive and negative integers in mathematical operations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.R3 Rounding off calculations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S1 Determine the square root of given numbers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S2 Compute the volume of a cylinder.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S3 Compute the area of a wing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S4 Calculate the volume of a shape, such as a baggage compartment or fuel tank.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S5 Convert between fractional and decimal numbers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S6 Compare two numerical values using ratios.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S7 Compute compression ratio.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.H.S8 Compute the torque value when converting from inch-pounds to foot-pounds or from foot-pounds to inch-pounds.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Regulations, Maintenance Forms, Records, and Publications",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.I.K1 Privileges and limitations of a mechanic certificate.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K2 Recent experience requirements and how to re-establish once lost.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K3 Maintenance record entry for approval for return to service after maintenance and alterations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K4 Maintenance record entry for approval for return to service after inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K5 The purpose and use of FAA forms (e.g., FAA Forms 337, 8010-4, 8100-2, 8130-3).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K6 Maintenance terminology as defined in 14 CFR part 1 (e.g., time in service, maintenance, preventive maintenance, major alteration, major repair, minor alteration, minor repair).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K7 Criteria and responsibility for determining whether a repair or alteration is major or minor.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K8 The regulatory framework, including general subject matter of the parts of 14 CFR relevant to aircraft maintenance and mechanics.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K9 Agency publications and guidance materials, including aircraft specifications, TCDSs, advisory circulars (AC), and airworthiness directives (AD).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K10 Alternative Method of Compliance (AMOC) for an AD.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K11 Manufacturer publications, including maintenance manuals, service bulletins, maintenance alerts, and master minimum equipment lists.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K12 FAA databases and resources available, including TCDSs and supplemental type certificates.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K13 Compliance requirements for manufacturer-specified methods, techniques, and practices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K14 Compliance requirements for manufacturer-specified maintenance and inspection intervals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K15 FAA-approved maintenance data, including maintenance manuals and other methods, techniques, and practices acceptable by the administrator.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K16 Difference between approved data and acceptable data, and when each is required.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K17 FAA-approved airworthiness limitations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K18 Alert, caution, and warning indications; and the basic definition of warnings, cautions, and notes that are used in maintenance and operating manuals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K19 Inoperative equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K20 Discrepancy records or placards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K21 Usable on (effectivity) codes in parts manuals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K22 Methods used to establish the serial number effectivity of an item.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.K23 Mechanic address change notification procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.R1 Completeness or accuracy of documentation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.R2 Use of SDS.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.R3 Complacency during documentation phase of maintenance procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.R4 Adherence to warnings, cautions, or notes in maintenance and operational manuals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.R5 Determination of component applicability to a given aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S1 Complete an FAA Form 337 for a major repair or alteration.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S2 Examine an FAA Form 337 for accuracy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S3 Determine an aircraft's inspection status by reviewing the aircraft's maintenance records.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S4 Complete an aircraft maintenance record entry for the compliance of a reoccurring AD for a specific airframe, aircraft engine, appliance, or propeller.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S5 Compare an equipment list for an aircraft to equipment installed.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S6 Locate applicable FAA aircraft specifications and FAA TCDS for an aircraft or component.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S7 Complete an aircraft maintenance record entry for return to service.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S8 Determine applicability of an AD.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S9 Check a Technical Standard Order (TSO) or part manufacturing authorization for the proper markings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S10 Use a manufacturer’s illustrated parts catalog to locate a specific part number and applicability.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S11 Locate supplemental type certificates applicable to a specific aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S12 Determine the conformity of aircraft instrument range markings and placarding.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S13 Determine approved replacement parts for installation on a given aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S14 Determine maximum allowable weight of a specific aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S15 Determine whether a given repair or alteration is major or minor.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S16 Determine applicability of approved data for a major repair.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S17 Explain the difference between “approved data” (required for major repair/alteration) and “acceptable data” (required for minor repair/alteration).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.I.S18 Complete a 100-hour inspection aircraft maintenance record entry.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Physics for Aviation",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.J.K1 Matter and energy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K2 Work, power, force, and motion.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K3 Simple machines and mechanics.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K4 Heat and pressure.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K5 Bernoulli’s Principle.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K6 Newton’s Law of Motion.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K7 Gas law and fluid mechanics.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K8 Theory of flight (aerodynamics).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K9 Standard atmosphere and factors affecting atmospheric conditions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K10 Primary and secondary aircraft flight controls.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K11 Additional aerodynamic devices, including vortex generators, wing fences, and stall strips.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K12 Relationship between temperature, density, weight, and volume.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.K13 Force, area, or pressure in a specific application.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.R1 Changes in aircraft and engine performance due to density altitude.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.R2 Effect a repair can have on a flight surface.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.R3 Use of performance/testing data.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.R4 Use of related units of measure (e.g., Celsius vs. Fahrenheit).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S1 Convert temperature units (e.g., from Celsius to Fahrenheit).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S2 Determine density altitude.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S3 Determine pressure altitude.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S4 Calculate force, area, or pressure in a specific application.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S5 Demonstrate the mechanical advantage of various types of levers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S6 Design an inclined plane on paper, indicating the mechanical advantage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S7 Identify changes in pressure and velocity as a fluid passes through a venturi.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.J.S8 Calculate horsepower.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Inspection Concepts and Techniques",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.K.K1 Measuring tools, including calipers, micrometers, and gauges.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.K2 Calibration and tool accuracy requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.K3 Nondestructive Testing (NDT) procedures and methods.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.K4 Aircraft inspection programs (e.g., progressive, 100-hour, annual, and other FAA-approved inspections).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.K5 Aircraft inspection methods and tools for materials, hardware, and processes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.R1 Demagnetizing a component following a magnetic particle inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.R2 Using precision measuring instruments.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.R3 Calibration of precision measuring equipment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.R4 Selection of inspection techniques.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.R5 Damage prevention to aircraft components and test equipment when using an ohmmeter.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S1 Use Vernier calipers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S2 Use micrometers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S3 Use measurement gauges.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S4 Perform a visual inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S5 Perform a dye penetrant inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S6 Inspect aircraft for compliance with an AD.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S7 Identify NDT methods for composite, surface metal, and subsurface metal defects.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.K.S8 Perform a tap test on a composite component.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Human Factors",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.I.L.K1 Safety culture and organizational factors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K2 Human error principles.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K3 Event investigation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K4 Human performance and limitations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K5 Physical and social environment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K6 Communication/reporting of hazards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K7 Teamwork and leadership.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K8 Professionalism and integrity.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K9 Shift and task turnover.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K10 Conditions/preconditions for unsafe acts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.K11 Types of human errors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.R1 Selective reporting of hazards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.R2 Fatigue management and fitness for duty.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.R3 Non-invasive, condition-monitoring technologies.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.S1 File a Malfunction or Defect Report.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.S2 Brief a shift turnover for continuity of work.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.I.L.S3 Locate information regarding human factors errors.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/amt_acs_companion_guide.pdf",

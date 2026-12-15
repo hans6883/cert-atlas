@@ -5,19 +5,19 @@
   "certifying_body": "FAA Aviation Maintenance",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.faa.gov/mechanics/become/",
+  "source_url": "https://www.faa.gov/training_testing/testing/acs/amt_acs_companion_guide.pdf",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for all knowledge tests)",
+  "passing_score_scale": "70 percent",
   "total_questions": 100,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear (computer-based at PSI/CATS testing centers)",
+  "exam_format": "The written test consists of objective multiple-choice questions",
   "duration_minutes": 180,
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://faa.psiexams.com/faa/login",
   "testing_centers": [
     {
       "provider": "PSI Exams (CATS — Computer Assisted Testing Service)",
@@ -26,72 +26,1930 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Appropriate aircraft maintenance manuals and Advisory Circulars (ACs) may be available as FAA-approved test supplements at the testing center. Approved calculators permitted. No personal electronic devices or personal reference materials.",
+  "id_requirements": "An acceptable identification document includes a recent photograph, date of birth, signature, and actual residential address, if different from the mailing address. This information may be presented in more than one form of identification. Acceptable forms of identification include, but are not limited to, driver’s licenses, government identification cards, passports, alien residency (green) cards, and military identification cards.",
+  "exam_rules": "Except as authorized by the Administrator under 14 CFR part 65, section 65.18, no person may use any material or aid during the period that the test is being given.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "FAA AMT/A&P certificates do not expire. Mechanics must stay current with aircraft they maintain; training and currency requirements apply per 14 CFR Part 65 and employer requirements.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "applicants for an FAA Aviation Mechanic Certificate",
+  "recommended_experience": "18 months of practical experience with the procedures, practices, materials, tools, machines, and equipment generally used in constructing, maintaining, or altering an airframe or powerplant, appropriate to the rating sought",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "18 months of practical experience with the procedures, practices, materials, tools, machines, and equipment generally used in constructing, maintaining, or altering an airframe or powerplant, appropriate to the rating sought",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/mechanics/become"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/amt_acs_companion_guide.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be able to read, write, speak, and understand the English language",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/amt_acs_companion_guide.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 14,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period required after a failed attempt. No limit on total number of attempts."
+    "notes": "Retests do not require a 30-day waiting period if the applicant presents a signed statement from an airman holding the certificate and rating(s) sought by the applicant. This statement must certify that the airman has given the applicant additional instruction in each of the subjects failed, and that the airman considers the applicant ready for retesting."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Reciprocating Engines",
-      "weight_percent": 10.0,
-      "objectives": [],
       "weight_min": 5.0,
-      "weight_max": 15.0
+      "weight_max": 15.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.A.K1 Types of reciprocating engines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K2 Reciprocating engine operating principles/theory of operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K3 Internal combustion engine operating principles/theory of operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K4 Horizontally-opposed engine construction and internal components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K5 Radial engine construction and internal components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K6 Storage and preservation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K7 Reciprocating engine performance (e.g., PLANK, SFC).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K8 Reciprocating engine maintenance and inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K9 Reciprocating engine ground operations.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.K10 Diesel engine operating principles/theory of operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.R1 Maintenance that requires moving the propeller.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.R2 Preparation for and ground operation of a reciprocating engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.R3 Actions in the event of a reciprocating engine fire.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.R4 Use of other than manufacturer's procedures during maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S1 Perform a cylinder assembly inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S2 Operate and troubleshoot a reciprocating engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S3 Install piston and knuckle/wrist pin(s).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S4 Identify the parts of a cylinder.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S5 Identify the parts of a crankshaft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S6 Identify and inspect various types of bearings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S7 Inspect and rig cable and push-pull engine controls.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S8 Locate top dead-center position of number one cylinder.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.A.S9 Install a cylinder on a horizontally-opposed engine.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
+      "id": "",
       "name": "Turbine Engines",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.B.K1 Turbine engine operating principles/theory of operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K2 Types of turbine engines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K3 Turbine engine construction and internal components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K4 Turbine engine performance and monitoring.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K5 Turbine engine troubleshooting, maintenance, and inspection procedures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K6 Procedures required after the installation of a turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K7 Causes for turbine engine performance loss.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K8 Bleed air systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K9 Storage and preservation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K10 Auxiliary power unit(s).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.K11 Turbine engine adjustment and testing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.R1 Operation of a turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.R2 Performing maintenance on a turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.R3 Actions in the event of a turbine engine fire.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.R4 Foreign object damage.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S1 Identify different turbine compressors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S2 Identify different types of turbine engine blades.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S3 Identify components of turbine engines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S4 Map airflow direction and pressure changes in turbine engines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S5 Remove and install a fuel nozzle in a turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S6 Inspect a combustion liner.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S7 Locate the procedures for the adjustment of a fuel control unit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S8 Perform turbine engine inlet guide vane and compressor blade inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S9 Locate the installation or removal procedures for a turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S10 Locate and explain the procedure for trimming a turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S11 Identify damaged turbine engine blades.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S12 Identify causes for turbine engine performance loss.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.B.S13 Inspect the first two stages of a turbine fan or compressor for foreign object damage.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Engine Inspection and Repair",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Engine Inspection",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.C.K1 Inspection requirements under 14 CFR part 43 and 14 CFR part 91.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.K2 Identification of life-limited parts and their replacement interval.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.K3 Special inspections.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.K4 Use of FAA-approved data.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.K5 Compliance with service letters, service bulletins, instructions for continued airworthiness, ADs, or TCDSs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.K6 Maintenance recordkeeping requirements under 14 CFR part 43.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.K7 Engine component inspection, checking, and servicing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.K8 Engine mounts, mounting hardware, and the inspection and checking of each.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.R1 A compression test on a reciprocating engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.R2 Maintenance on an operating reciprocating engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.R3 Maintenance on an operating turbine engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S1 Perform a compression check on a cylinder.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S2 Evaluate powerplant for compliance with FAA-approved or manufacturer data.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S3 Perform a powerplant records inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S4 Inspect for compliance with applicable ADs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S5 Determine engine installation eligibility.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S6 Determine compliance with engine specifications, TCDS, or engine listings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S7 Perform a portion of a required inspection on an engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S8 Check engine controls for proper operation and adjustment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S9 Inspect an engine for leaks after performing maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S10 Inspect an aircraft engine accessory for serviceability.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S11 Inspect engine records for time or cycles on life-limited parts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S12 Perform an engine start and inspect engine operational parameters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S13 Perform a portion of a 100-hour inspection on an engine in accordance with part 43.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.C.S14 Inspect an engine mount to determine serviceability.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Lubrication Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Engine Instrument Systems",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.D.K1 Fuel flow.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K2 Temperature (e.g., exhaust gas, oil, oil cylinder head, turbine inlet).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K3 Engine speed indicating systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K4 Pressure (e.g., air, fuel, manifold, oil).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K5 Annunciator indicating systems (e.g., warning, caution, and advisory lights).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K6 Torquemeters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K7 Engine pressure ratio (EPR).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K8 Engine indicating and crew alerting system (EICAS).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K9 Digital engine control module (e.g., full authority digital engine controls (FADEC)).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K10 Electronic centralized aircraft monitor (ECAM).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.K11 Engine instrument range markings and instrument conditions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.R1 Maintenance damage to the instrument or indicating system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.R2 Engine instrument calibration or instrument error.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S1 Troubleshoot an engine oil temperature/pressure instrument system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S2 Troubleshoot a low fuel pressure indicating system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S3 Remove, inspect, and install a fuel-flow transmitter.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S4 Remove, inspect, and install fuel-flow gauge.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S5 Identify components of an electric tachometer system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S6 Check fuel-flow transmitter power supply.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S7 Inspect tachometer markings for accuracy.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S8 Perform resistance measurements of thermocouple indication system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S9 Remove, inspect, and install turbine engine exhaust gas temperature (EGT) component.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S10 Locate procedures for troubleshooting a turbine EPR system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S11 Troubleshoot a tachometer system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S12 Replace a cylinder head temperature thermocouple.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S13 Inspect EGT probes.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S14 Locate and inspect engine low fuel pressure warning system components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S15 Check aircraft engine manifold pressure gauge for proper operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S16 Inspect a manifold pressure system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S17 Repair a low oil pressure warning system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S18 Troubleshoot an EGT indicating system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.D.S19 Inspect an oil temperature probe.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
+      "id": "",
+      "name": "Engine Fire Protection Systems",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.E.K1 Types of fires and engine fire zones.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.K2 Fire detection warning system operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.K3 Fire detection system maintenance and inspection requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.K4 Fire extinguishing agents, types of systems, and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.K5 Fire extinguishing system maintenance and inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.R1 Container discharge cartridges.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.R2 Extinguishing agents.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.R3 Maintenance on circuits associated with electrically-activated container discharge cartridges (squibs).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S1 Troubleshoot and repair an engine fire detection system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S2 Identify fire detection sensing units.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S3 Inspect fire detection continuous loop system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S4 Inspect fire detection thermal switch or thermocouple system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S5 Locate troubleshooting procedures for a fire detection system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S6 Inspect engine fire extinguisher system blowout plugs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S7 Inspect a turbine engine fire extinguisher container.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S8 Inspect fire extinguisher discharge circuit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S9 Troubleshoot and repair a fire extinguishing system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S10 Inspect a fire extinguisher container discharge cartridge (squib).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S11 Inspect fire extinguisher container and determine hydrostatic test requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S12 Inspect flame detectors for operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S13 Check operation of fire warning press-to-test and troubleshoot faults.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.E.S14 Identify continuous-loop fire detection system components.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Engine Electrical Systems",
+      "weight_min": 5.0,
+      "weight_max": 15.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.F.K1 Generators.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K2 Alternators.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K3 Starter generators.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K4 Voltage regulators and overvoltage and overcurrent protection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K5 DC generation systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K6 AC generation systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K7 The procedure for locating the correct electrical cable/wire size needed to fabricate a cable/wire.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K8 The purpose and procedure for paralleling a dual-generator electrical system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K9 CSD and IDG systems and components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.K10 Engine electrical wiring, switches, and protective devices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.R1 Polarity when performing electrical system maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.R2 Actions in response to a warning or caution annunciator light.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.R3 Maintenance on energized aircraft circuits/systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.R4 Routing and security of wiring near flammable fluid lines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S1 Inspect engine electrical wiring, switches, and protective devices.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S2 Determine suitability of a replacement component by part number.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S3 Replace an engine-driven generator or alternator.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S4 Inspect an engine-driven generator or alternator in accordance with manufacturer’s instructions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S5 Troubleshoot an aircraft electrical generating system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S6 Remove and install an engine direct-drive electric starter.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S7 Troubleshoot a direct-drive electric starter system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S8 Inspect an electrical system cable.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S9 Determine wire size for engine electrical system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S10 Repair a broken engine electrical system wire.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S11 Replace a wire bundle lacing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S12 Troubleshoot an electrical system using a schematic or wiring diagram.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S13 Fabricate a bonding jumper.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S14 Inspect a turbine engine starter generator.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.F.S15 Inspect engine electrical connectors.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Engine Lubrication Systems",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.G.K1 Types, grades, and uses of engine oil.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.K2 Lubrication system operation and components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.K3 Wet-sump system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.K4 Dry-sump system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.K5 Chip detectors.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.K6 Lubrication system maintenance, inspection, servicing, and analysis.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.K7 Excessive aircraft engine oil consumption.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.R1 Use or mixing of engine oils.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.R2 Following other than manufacturer's recommendations regarding the use of engine lubricants.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.R3 Handling, storage, and disposal of used lubricating oil.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S1 Inspect an oil cooler or oil lines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S2 Determine the correct type of oil for a specific engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S3 Identify turbine engine oil filter bypass indicator.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S4 Determine approved oils for different climatic temperatures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S5 Locate procedures for obtaining oil samples.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S6 Inspect an oil filter or screen.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S7 Perform oil pressure adjustment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S8 Identify oil system components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S9 Replace an oil system component.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S10 Identify oil system flow.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S11 Troubleshoot an engine oil pressure malfunction.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S12 Troubleshoot an engine oil temperature system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S13 Identify types of metal found in an oil filter.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.G.S14 Remove and inspect an engine chip detector.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Ignition and Starting Systems",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.H.K1 Ignition system theory.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K2 Spark plug theory.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K3 Shower of sparks and impulse coupling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K4 Three electrical circuits of a magneto system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K5 Solid-state ignition systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K6 Digital engine control module (e.g., FADEC).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K7 Engine starters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K8 Magneto system components and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.K9 Turbine engine ignition systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.R1 Advanced and retarded ignition timing (piston engine).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.R2 Maintenance on engines with capacitor discharge ignition systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.R3 Working around reciprocating engines with an ungrounded magneto.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S1 Set magneto internal timing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S2 Time magneto to engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S3 Remove, clean, and install spark plug.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S4 Troubleshoot and repair an ignition system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S5 Inspect an electrical starting system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S6 Inspect magneto breaker points.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S7 Inspect an ignition harness.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S8 Inspect a magneto impulse coupling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S9 Troubleshoot an electrical starting system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S10 Troubleshoot ignition switch circuit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S11 Inspect and check gap of spark plugs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S12 Identify the correct spark plugs used for replacement installation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S13 Troubleshoot a turbine or reciprocating engine ignition system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S14 Identify the correct igniter plug and replace turbine engine igniter plugs.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S15 Troubleshoot turbine engine igniters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S16 Inspect turbine engine ignition system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.H.S17 Inspect igniters.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Fuel Metering Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Engine Fuel and Fuel Metering Systems",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.I.K1 Fuel/air ratio and fuel metering, and carburetor theory and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K2 Float carburetor theory, components, operation, and adjustment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K3 Pressure carburetor theory, operation, and adjustment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K4 Continuous-flow fuel injection theory, components, operation, troubleshooting and adjustment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K5 Digital engine control module (e.g., FADEC).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K6 Hydromechanical fuel control system design and components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K7 Fuel nozzles and manifolds design, operation, and maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K8 Components, theory, and operation of turbine engine fuel metering system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K9 Inspection requirements for an engine fuel system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K10 Fuel system operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K11 Fuel heaters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K12 Fuel lines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K13 Fuel pumps.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K14 Fuel valves.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K15 Fuel filters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.K16 Engine fuel drains.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.R1 Adjusting a turbine engine fuel control.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.R2 Adjusting reciprocating engine fuel control systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.R3 Handling of fuel metering system components that may contain fuel.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.R4 Considerations during fuel system maintenance.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.R5 Handling of engine fuel control units that may contain fuel.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S1 Inspect, troubleshoot, and repair a continuous-flow fuel injection system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S2 Remove, inspect, and install a turbine engine fuel nozzle.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S3 Identify carburetor components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S4 Identify fuel and air flow through a float-type carburetor.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S5 Remove and install a carburetor main metering jet.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S6 Inspect a carburetor fuel inlet screen.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S7 Adjust a continuous-flow fuel injection system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S8 Inspect the needle, seat, and float level on a float-type carburetor.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S9 Remove and install a float-type carburetor.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S10 Adjust carburetor idle speed and mixture.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S11 Locate procedures for a turbine engine revolutions per minute (rpm) overspeed inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S12 Inspect fuel metering cockpit controls for proper adjustment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S13 Locate procedures for adjusting a hydromechanical fuel control unit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S14 Locate and explain procedures for removing and installing a turbine engine fuel control unit.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S15 Identify components of an engine fuel system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S16 Remove and install an engine-driven fuel pump.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S17 Inspect a remotely-operated fuel valve for proper operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S18 Locate and identify fuel selector placards.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S19 Inspect a main fuel filter assembly for leaks.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S20 Inspect fuel boost pump.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S21 Locate and identify a turbine engine fuel heater.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S22 Inspect fuel pressure warning light function.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S23 Adjust fuel pump fuel pressure.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S24 Inspect engine fuel system fluid lines and components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S25 Troubleshoot abnormal fuel pressure.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S26 Locate the procedures for troubleshooting a turbine engine fuel heater system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S27 Remove, clean, and reinstall an engine fuel filter.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S28 Troubleshoot engine fuel pressure fluctuation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S29 Inspect fuel selector valve.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.I.S30 Determine correct fuel nozzle spray pattern.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
+      "id": "",
+      "name": "Reciprocating Engine Induction and Cooling Systems",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.J.K1 Reciprocating engine induction and cooling system theory, components, and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K2 Causes and effects of induction system icing.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K3 Superchargers and controls.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K4 Turbochargers, intercoolers, and controls.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K5 Augmenter cooling system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K6 Induction system filtering.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K7 Carburetor heaters.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K8 Pressure cowling air flow and control.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K9 Reciprocating engine baffle and seal installation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.K10 Liquid cooling system theory, components, and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.R1 Maintenance on turbochargers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.R2 Ground operation of aircraft engines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.R3 Maintenance-related FOD.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.R4 Chemicals used in liquid cooling systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S1 Inspect a carburetor heat system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S2 Inspect an alternate air valve for proper operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S3 Inspect an induction system drain for proper operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S4 Inspect engine exhaust augmenter cooling system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S5 Service an induction air filter.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S6 Inspect a turbocharger for leaks and security.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S7 Inspect and service a turbocharger waste gate.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S8 Inspect an induction system for obstruction.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S9 Inspect an air intake manifold for leaks.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S10 Locate the proper specifications for coolant used in a liquid-cooled engine.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S11 Inspect reciprocating engine cooling ducting (rigid or flexible) or baffle seals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S12 Identify components of a turbocharger induction system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S13 Identify exhaust augmenter-cooled engine components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S14 Inspect an air inlet duct for security.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S15 Perform an induction and cooling system inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S16 Repair a cylinder baffle.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S17 Inspect cylinder baffling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S18 Inspect cowl flap system for normal operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.J.S19 Inspect cylinder cooling fins.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Turbine Engine Air Systems",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.K.K1 Air cooling system theory, components, and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.K2 Turbine engine cowling air flow.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.K3 Turbine engine internal cooling.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.K4 Turbine engine baffle and seal installation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.K5 Turbine engine insulation blankets and shrouds.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.K6 Turbine engine induction system theory, components, and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.K7 Turbine engine bleed air system theory, components, and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.K8 Turbine engine anti-ice system",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.R1 Maintenance on compressor bleed air systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.R2 Ground operation of aircraft engines following other than manufacturer's instructions.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S1 Perform an induction and cooling system inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S2 Identify location of turbine engine insulation blankets.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S3 Identify turbine engine cooling air flow.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S4 Inspect turbine engine cooling ducting (rigid or flexible) or baffle seals.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S5 Inspect a turbine engine air intake anti-ice system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S6 Identify turbine engine ice and rain protection system components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S7 Inspect a particle separator.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.K.S8 Inspect/check a bleed air system.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Engine Exhaust and Reverser Systems",
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.L.K1 Reciprocating engine exhaust system theory, components, operation, and inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.K2 Turbine engine exhaust system theory, components, operation, and inspection.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.K3 Noise suppression theory, components, and operation (e.g., mufflers, hush kits, augmenter tubes).",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.K4 Thrust reverser theory, components, and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.R1 Maintenance and inspection of exhaust system components.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.R2 Operation of turbine engine reversing systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.R3 Operation of reciprocating engines with exhaust systems leaks.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.R4 Exhaust system failures.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.R5 Ground operation of aircraft engines.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.S1 Identify the type of exhaust system on a particular aircraft.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.S2 Inspect a turbine engine exhaust system component.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.S3 Inspect a reciprocating engine exhaust system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.S4 Inspect exhaust system internal baffles or diffusers.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.S5 Inspect exhaust heat exchanger.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.S6 Locate procedures for testing and troubleshooting a turbine thrust reverser system.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.L.S7 Perform a pressure leak check of a reciprocating engine exhaust system.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Propellers",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "8",
-      "name": "Exhaust and Cooling",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "AM.III.M.K1 Propeller theory and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K2 Types of propellers and blade design.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K3 Pitch control and adjustment.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K4 Constant speed propeller and governor theory and operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K5 Turbine engine propeller reverse/beta range operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K6 Propeller servicing, maintenance, and inspection requirements.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K7 Procedures for removal and installation of a propeller.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K8 Propeller TCDS.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K9 Propeller synchronization systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.K10 Propeller ice control systems.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.R1 Ground operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.R2 Propeller maintenance and inspections.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S1 Remove and install a propeller.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S2 Check blade static tracking.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S3 Inspect a propeller for condition and airworthiness.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S4 Measure propeller blade angle.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S5 Perform a minor repair to a metal propeller blade.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S6 Perform propeller lubrication.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S7 Locate and explain the procedures for balancing a fixed-pitch propeller.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S8 Adjust a propeller governor.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S9 Identify propeller range of operation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S10 Perform a 100-hour inspection of a propeller and determine airworthiness.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S11 Determine what minor propeller alterations are acceptable using the propeller specifications, TCDS, and listings.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "AM.III.M.S12 Inspect and repair a propeller anti-icing or de-icing system.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/amt_acs_companion_guide.pdf",

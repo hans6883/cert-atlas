@@ -1,14 +1,14 @@
 {
   "exam_id": "faa-cfi",
   "exam_name": "FAA Flight Instructor Knowledge Test (FOI + FIA)",
-  "exam_code": "FOI/FIA",
+  "exam_code": "FIA",
   "certifying_body": "FAA Pilot Certification",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Flight Instructor Certificate in the airplane category",
+  "version": "FAA-S-ACS-25",
   "source_url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing for all knowledge tests)",
-  "total_questions": 50,
+  "passing_score_scale": "Passing Score",
+  "total_questions": 100,
   "question_types": [
     "Multiple Choice"
   ],
@@ -35,7 +35,14 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "the applicant must pass the airman knowledge test before taking the practical test, if applicable to the certificate or rating sought.",
+      "is_required": true,
+      "source_url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
@@ -46,89 +53,514 @@
     {
       "id": "1",
       "name": "Fundamentals of Instructing",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Effects of Human Behavior and Communication on the Learning Process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Learning Process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Course Development, Lesson Plans, and Classroom Training Techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Student Evaluation, Assessment, and Testing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Elements of Effective Teaching in a Professional Environment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Elements of Effective Teaching that Include Risk Management and Accident Prevention",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Technical Subject Areas",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Human Factors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Visual Scanning and Collision Avoidance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Runway Incursion Avoidance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Principles of Flight",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Aircraft Flight Controls and Operation of Systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performance and Limitations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "National Airspace System",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Navigation Systems and Radar Services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Navigation and Cross-Country Flight Planning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "14 CFR and Publications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Endorsements and Logbook Entries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Night Operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "High Altitude Operations - Supplemental Oxygen",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "High Altitude Operations - Pressurization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "One Engine Inoperative (OEI) Performance (AMEL, AMES)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Preflight Preparation",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pilot Qualifications",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Airworthiness Requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Weather Information",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Preflight Lesson on a Maneuver to be Performed in Flight",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Maneuver Lesson",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Preflight Procedures",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Preflight Assessment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Flight Deck Management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engine Starting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Taxiing, Airport Signs, and Lighting (ASEL, AMEL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Taxiing and Sailing (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Before Takeoff Check",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Airport and Seaplane Base Operations",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Communications, Light Signals, and Runway Lighting Systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic Patterns",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Takeoffs, Landings, and Go-Arounds",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Normal Takeoff and Climb",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Normal Approach and Landing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soft-Field Takeoff and Climb (ASEL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soft-Field Approach and Landing (ASEL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Short-Field Approach and Landing (ASEL, AMEL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Confined Area Approach and Landing (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Glassy Water Takeoff and Climb (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Glassy Water Approach and Landing (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rough Water Takeoff and Climb (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rough Water Approach and Landing (ASES, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Slip to a Landing (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Go-Around/Rejected Landing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Fundamentals of Flight",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Straight-and-Level Flight",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Level Turns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Straight Climbs and Climbing Turns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Straight Descents and Descending Turns",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "Performance and Ground Reference Maneuvers",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Steep Turns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Steep Spiral (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chandelles (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lazy Eights (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ground Reference Maneuvers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Eights on Pylons (ASEL, ASES)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Slow flight, Stalls, and Spins",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Maneuvering During Slow Flight",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstration of Flight Characteristics at Various Configurations and Airspeeds (ASEL and ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Power-Off Stalls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Power-On Stalls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Accelerated Stalls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cross-Controlled Stall Demonstration (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Elevator Trim Stall Demonstration (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Secondary Stall Demonstration (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Spin Awareness and Spins",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "11",
       "name": "Basic Instrument Maneuvers",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Straight-and-Level Flight",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Constant Airspeed Climbs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Constant Airspeed Descents",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Turns to Headings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recovery from Unusual Flight Attitudes",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "12",
       "name": "Emergency Operations",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Emergency Descent",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency Approach and Landing (Simulated) (ASEL, ASES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems and Equipment Malfunctions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency Equipment and Survival Gear",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engine Failure After Liftoff (Simulated) (AMEL, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "13",
       "name": "Multiengine Operations",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Maneuvering with One Engine Inoperative (AMEL, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "VMC Demonstration (AMEL, AMES)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Demonstration of Effects of Various Airspeeds and Configurations during Engine Inoperative Performance (AMEL and AMES)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "14",
       "name": "Postflight Procedures",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "After Landing, Parking, and Securing (ASEL, AMEL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Seaplane Post-Landing Procedures (ASES, AMES)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf",
   "official_study_resources": [
     {
       "resource_type": "study_guide",
