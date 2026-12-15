@@ -3,45 +3,40 @@
   "exam_name": "CCRN — Pediatric Critical Care Registered Nurse",
   "exam_code": "CCRN-Pediatric",
   "certifying_body": "AACN",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "CCRN",
+  "version": "Pediatric CCRN Test Plan",
   "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf",
   "passing_score": 87,
   "passing_score_scale": null,
   "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based testing",
   "duration_minutes": 180,
   "exam_price_usd": 280.0,
   "exam_price_notes": "AACN member price $280. Non-member price $430.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.aacn.org/certification",
+  "exam_registration_url": "https://www.aacn.org/certification/get-certified/ccrn-peds",
   "testing_centers": [
     {
       "provider": "PSI",
       "scheduling_url": "https://candidate.psiexams.com/",
       "notes": "Computer-based testing at PSI test centers for most AACN exams."
-    },
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Pearson VUE test centers available for select AACN credentials."
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One government-issued photo ID with full name and signature. Name must match AACN registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. Linear computer-based exam. Unscored pretest items are distributed randomly throughout the exam.",
-  "certification_validity_years": 5,
+  "id_requirements": "Use your legal name on the application. \nThis name must match photo identification used for exam entry \nand will be the name printed on your certificate.",
+  "exam_rules": "NONDISCLOSURE OF EXAM CONTENT: Submission of this application indicates my agreement to keep the contents of \tthe \nexam confidential and not disclose or discuss specific exam content with anyone except AACN Certification Corporation.",
+  "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn 100 CERPs (Continuing Education Recognition Points) every 5 years including required clinical practice hours, OR retake and pass the certification exam. Annual maintenance fee applies.",
+  "renewal_options": "You may seek CCRN certification renewal via Renewal \nby Synergy CERPs or Renewal by Exam, or you may \nchoose Inactive, Retired or Alumnus status.",
   "continuing_education_units": 100,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "the nurse providing care to or influencing the care of acutely/critically ill adult, pediatric or neonatal patients",
+  "recommended_experience": "AACN Certification Corporation recommends that you be ready to test before applying for the CCRN exam.",
   "prerequisites": [
     {
       "prerequisite_type": "license",
@@ -56,49 +51,136 @@
   ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 4,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between attempts. Full exam fee required for each retake attempt."
+    "notes": "I understand that I may apply for and take the same certification exam up to four times in a rolling 12-month period, and that after 12 months signing a new honor statement is required."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Cardiovascular",
-      "weight_percent": 11.0,
-      "objectives": []
+      "id": "",
+      "name": "CLINICAL JUDGMENT",
+      "weight_percent": 80.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cardiovascular (11%)",
+          "sub_objectives": [
+            "Cardiac infection and inflammatory diseases",
+            "Cardiac malformations",
+            "Cardiac surgery",
+            "Cardiac transplant",
+            "Cardiac/vascular catheterization",
+            "Cardiogenic shock",
+            "Cardiomyopathies",
+            "Dysrhythmias",
+            "Heart failure",
+            "Hepertensive crisis",
+            "Myocardial conduction system defects (e.g., prolonged QT interval, Wolff-Parkinson-White)",
+            "Vascular occlusions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Respiratory (13%)",
+          "sub_objectives": [
+            "Acute pulmonary embolus",
+            "Acute respiratory distress syndrome (ARDS)",
+            "Acute respiratory failure",
+            "Acute respiratory infection",
+            "Chronic respiratory failure",
+            "Chrnoic pulmonary conditions",
+            "Airway malformations",
+            "Pulmonary hypertension",
+            "Status asthmaticus",
+            "Thoracic and airway trauma (e.g., fractured rib, lung contusion, tracheal perforation)",
+            "Thoracic surgery"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Endocrine, Hematology/Immunology, GI, Renal/ GU, Integumentary (25%)",
+          "sub_objectives": [
+            "Endocrine",
+            "Hematology and Immunology",
+            "Gastrointestinal",
+            "Renal and Genitourinary",
+            "Integumentary"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Musculoskeletal, Neurological, Behavioral/ Psychosocial (15%)",
+          "sub_objectives": [
+            "Musculoskeletal",
+            "Neurological",
+            "Behavioral and Psychosocial"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Multisystem (17%)",
+          "sub_objectives": [
+            "Acid-base imbalance",
+            "Burns, thermal injury/exposure",
+            "End-of-life",
+            "Palliative care",
+            "Healthcare-acquired conditions (HAC)",
+            "Multi-organ dysfunction syndrome (MODS)",
+            "Tissue and organ donation",
+            "Pain: acute and chronic",
+            "Systemic inflammatory response syndrome (SIRS)",
+            "Sepsis",
+            "Shock states (e.g., distributive, hypovolemic, obstructive)",
+            "Submersion injuries (near-drowning)",
+            "Toxic ingestion/inhalation/exposure"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Respiratory",
-      "weight_percent": 9.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
-      "weight_percent": 25.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Musculoskeletal, Neurological, Behavioral/Psychosocial",
-      "weight_percent": 15.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Multisystem",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "6",
+      "id": "",
       "name": "PROFESSIONAL CARING & ETHICAL PRACTICE",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advocacy/Moral Agency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Caring Practices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinical Inquiry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Collaboration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facilitation of Learning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Response to Diversity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems Thinking",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",
