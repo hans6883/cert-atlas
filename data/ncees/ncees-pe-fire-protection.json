@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 1.6",
-  "source_url": "https://ncees.org/exams/pe-exam/fire-protection/",
+  "version": "FIRE PROTECTION Exam Specifications Effective Beginning April 2027",
+  "source_url": "https://ncees.org/wp-content/uploads/2026/04/PE-FPE-2027-Specs.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": 80,
+  "passing_score_scale": "pass or fail",
+  "total_questions": 85,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
-  "exam_format": "computer based",
-  "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_format": "computer-based",
+  "duration_minutes": 570,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "You will not be allowed to bring your personal copy of the _PE Fire Protection Reference Handbook_ into the exam room. Instead, the computer-based exam will include a PDF version of the handbook for your use. No printed copies of the handbook will be allowed in the exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The PE Fire Protection exam is computer-based. It is closed book with an electronic reference. Codes and standards applicable to the exam are listed on the last page.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,68 +36,234 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "It is designed for engineers with a minimum of four years of post-college work experience in their chosen engineering discipline.",
+  "recommended_experience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
-      "description": "Must have passed FE exam and hold EIT/EI certification",
-      "is_required": true
-    },
-    {
-      "prerequisite_type": "experience",
-      "description": "4 years of progressive engineering experience",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "Eligibility to sit for an NCEES exam varies and is determined by each licensing board. It is your responsibility to review your licensing board’s requirements before registering for an exam.",
+      "is_required": true,
+      "source_url": "https://ncees.org/wp-content/uploads/2026/05/NCEESExamGuide_May-2026-1.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Math and Science",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fire Protection Analysis",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Performance-based design and fire risk assessment (e.g., process, tools, hazard analysis, failure mode analysis, fire scenarios)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fire models (e.g., assumptions, limitations, input data)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy storage systems (e.g., prevention and protection, characteristics, test reports)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Codes and Standards",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fire Science",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Heat transfer (e.g., conduction, convection, radiation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fire chemistry (e.g., combustion reactions, thermophysical properties)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fire dynamics (e.g., fire growth, development, size, fuel load, enclosure fires)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Fire Behavior and Building Construction",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Smoke Control Systems",
+      "weight_min": 6.0,
+      "weight_max": 9.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basis of design (e.g., system types, components, design criteria)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculations (e.g., plumes, venting, pressure, exhaust)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Inspection, testing, and commissioning",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Suppression Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fire Alarm and Signaling Systems",
+      "weight_min": 8.0,
+      "weight_max": 12.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "System selection (e.g., addressable, emergency communication systems, releasing, mass notification systems, emergency responder communication systems)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design criteria (e.g., location of devices, system interfaces, sequence of operations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Selection of principal components",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculations (e.g., voltage drop, battery, notification, detector response)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Detection and Alarm Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Water-Based Fire Protection Systems",
+      "weight_min": 12.0,
+      "weight_max": 18.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "System Selection (e.g., wet pipe, dry pipe, preaction, deluge, water mist, standpipes, water spray)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design criteria (e.g., water supply, densities, pressure requirements, design areas, hose stream)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Selection of principal components (e.g., sprinklers, fire pumps, water storage, valves)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculations (e.g., hydraulics, equipment sizing, supports)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Egress and Life Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Special Hazard Systems",
+      "weight_min": 7.0,
+      "weight_max": 11.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "System selection (e.g., CO2, inert gas, clean agent, wet and dry chemical, foam, oxygen reduction, ignitable liquid drainage floor assemblies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design criteria (e.g., system controls, enclosure integrity, agent storage, system parameters, testing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Selection of principal components (e.g., valves, discharge devices, support)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculations (e.g., LFL, concentrations, flow rates)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Hazardous Materials",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Passive and Structural Fire Protection",
+      "weight_min": 8.0,
+      "weight_max": 12.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Building materials (e.g., fire resistance rating, testing, material assessment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Building geometry and compartmentalization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Structural fire protection (e.g., fire resistance equivalency, alternate protection approaches, structural fire analysis, char)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Protection of openings and penetrations (e.g., dampers, doors, firestopping)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Human Behavior and Evacuation",
+      "weight_min": 9.0,
+      "weight_max": 14.0,
+      "weight_percent": 11.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Prescriptive egress and life safety design concepts (e.g., occupant load calculations, arrangement and sizing, components, egress lighting and illumination, exit signage and pathway marking)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performance-based egress and life safety design concepts (e.g., evacuation time, egress scenario, occupant density)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Psychological and physiological response to fire (e.g., tenability, decision making)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2023/04/PE-Fire-Oct-2023-with-standards.pdf",

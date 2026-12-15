@@ -4,18 +4,18 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.1",
-  "source_url": "https://ncees.org/exams/pe-exam/mechanical/",
+  "version": "Effective beginning October 2025",
+  "source_url": "https://ncees.org/wp-content/uploads/2025/10/TF_Oct-2025_CBT83.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 80,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions as well as alternative item types (AITs)"
   ],
   "exam_format": "computer based",
   "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +26,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "the _PE Mechanical Reference Handbook_ is the only resource material you may use during the exam. Reviewing it before exam day will help you become familiar with the charts, formulas, tables, and other reference information provided. You will not be allowed to bring your personal copy of the _PE Mechanical Reference Handbook_ into the exam room. Instead, the computer-based exam will include a PDF version of the handbook for your use. No printed copies of the handbook will be allowed in the exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The exam is computer based. It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +35,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -51,40 +51,155 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Thermodynamics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Thermal/Fluid Principles",
+      "question_count_min": 19,
+      "question_count_max": 29,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Heat Transfer Principles (e.g., convection, conduction, radiation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thermodynamic Principles (e.g., graphical processes, steam tables, \n\nMollier diagrams, psychrometric charts, First and Second Laws)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fluid Principles (e.g., conservation of energy, conservation of mass, \n\nmixing, statics, Moody diagram, Mach number, shock properties,  \nBernoulli's principle)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 27.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Heat Transfer",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fluid Equipment and Distribution Systems",
+      "question_count_min": 17,
+      "question_count_max": 26,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Piping Components and Connections (e.g., valves, fittings, joints,  \n\npressure vessels)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fluid Distribution Systems (e.g., pipe flow, ductwork, friction factor,  \n\neffective length, pressure drop, controls)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pumps and Fans (e.g., cavitation, curves, hydraulic power, series,  \n\nparallel, efficiency, NPSH, potential energy storage)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compressors, Nozzles, and Diffusers (e.g., efficiency, bleed air, isentropic flow)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 24.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Fluid Mechanics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Power Systems and Components",
+      "question_count_min": 17,
+      "question_count_max": 26,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Turbines (e.g., steam turbine, gas turbine, hydraulic turbine, wind turbine,  \n\nefficiency, power output)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Boilers, Steam Generators, and Waste Heat Recovery (e.g., heat rate,  \n\nefficiency, performance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Condensers (e.g., surface area, materials, duty, performance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Power Cycles (e.g., Rankine, Brayton, combined cycle, combined heat and  \n\npower, combustion, internal combustion engines, performance, efficiency)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 24.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Fluid Machinery",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Cooling/Heating Systems and Components",
+      "question_count_min": 12,
+      "question_count_max": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Heat Exchangers (e.g., shell and tube, feed water heaters)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cooling Towers (e.g., approach, drift, blowdown, makeup-water)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Refrigeration Cycles and Heat Pumps (e.g., vapor compression, absorption,  \n\nefficiency, cycle components, thermal storage)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 16.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
+      "id": "",
       "name": "Supportive Knowledge (Thermal and Fluid Systems)",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Economic Analysis (e.g., time value of money, return on investment,  \n\nbreak-even point, environmental impact)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project Planning and Scheduling (e.g., Gantt chart, critical path, resources)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrical Concepts (e.g., consumption, motors, current, resistance, voltage)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Material and Stress Analysis (e.g., safety factors, elastic analysis,  \n\nfailure analysis, materials choice, pressure vessels)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpretation and Application of Codes and Standards",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.3,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2025/10/TF_Oct-2025_CBT83.pdf",

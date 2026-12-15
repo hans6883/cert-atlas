@@ -4,30 +4,31 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.1",
-  "source_url": "https://ncees.org/exams/pe-exam/mechanical/",
+  "version": "Effective beginning October 2025",
+  "source_url": "https://ncees.org/wp-content/uploads/2025/10/MDM_Oct-2025_CBT32.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 80,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
   "exam_format": "computer based",
   "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/ncees",
-      "notes": "Computer-based testing at Pearson VUE test centers. FE and PE exams taken year-round."
+      "provider": "Pearson test center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "the _PE Mechanical Reference Handbook_ is the only resource material you may use during the exam",
+  "exam_rules": "The exam is computer based. It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -59,38 +60,232 @@
     {
       "id": "1",
       "name": "Basic Engineering Practice",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 11,
+      "question_count_max": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Engineering Terms, Symbols, and Drawings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project Management and Economic Analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design Methodology (e.g., design requirements, risk assessment, verification and validation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Physical Properties of Materials",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Mechanics of Materials",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 17,
+      "question_count_max": 26,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Axial Loading",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Shear and Transverse Loading",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bending",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Buckling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Torsion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Combined Loading",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Static Failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fatigue Failure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thermal Stresses and Interference Stresses",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 24.3,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Mechanical Attachments",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Bonds (e.g., welds, brazing, chemical bonds, adhesives)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Non-threaded Fasteners (e.g., lugs, shackles, retaining rings, pins, anchors, rivets)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Threaded Fasteners (e.g., screws, bolts, studs, anchors)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 13.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Power Transmission",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Gears and Gear Trains",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bearings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Belts, Chains, Clutches, Brakes, and Power Screws",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Shafts and Keys",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Motors and Engines",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 13.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Mechanical Components and Assemblies",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 16,
+      "question_count_max": 24,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pressurized Vessels and Piping",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydraulic and Pneumatic Components",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Beams, Trusses, and Frames",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Springs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vibrating Systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Basic Machines and Mechanisms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Basic Mechatronics (e.g., electromechanical interfaces, sensors, basic circuits, basic controls)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 22.6,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Supportive Knowledge (Machine Design and Materials)",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manufacturing Methods (e.g., material removal, heat treatment, assembly, additive manufacturing, forming, surface treatment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fits and Tolerances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Codes and Standards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Computational Methods (e.g., finite element analysis/method, computer-aided engineering, numerical methods)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Instrumentation, Testing, Inspection, and Quality",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chemical Processes (e.g., corrosion, oxidation, embrittlement)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.3,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2025/10/MDM_Oct-2025_CBT32.pdf",

@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.1",
-  "source_url": "https://ncees.org/exams/pe-exam/mechanical/",
+  "version": "CBT Exam Specifications Effective beginning October 2025",
+  "source_url": "https://ncees.org/wp-content/uploads/2025/10/HVAC_Oct-2025_CBT11.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass/fail",
   "total_questions": 80,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
   "exam_format": "computer based",
-  "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "duration_minutes": 540,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "the _PE Mechanical Reference Handbook_ is the only resource material you may use during the exam",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The exam is computer based. It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -51,34 +52,145 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "HVAC Loads and Psychrometrics",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 18,
+      "question_count_max": 27,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Heating/Cooling Loads",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Heating/Cooling Processes (sea level, 5,000-ft elevation, low temperature)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Humidification/Dehumidification Processes (sea level, 5,000-ft elevation,  \n\nlow temperature)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 25.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "HVAC and Refrigeration Distribution Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "HVAC and Refrigeration Distribution and Systems",
+      "question_count_min": 20,
+      "question_count_max": 30,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Air Distribution Systems and Ductwork (e.g., terminal devices, diffusers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Air Quality and Ventilation (e.g., filtration, dilution, mixing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fluid Distribution Systems and Piping (e.g., hydronic, fuel oil, fuel gas,  \n\nsteam/condensate)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Control Concepts (e.g., valves, dampers, sensors, actuators, temperature reset,  \n\nPID)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Refrigeration and Refrigeration Systems (e.g., processes, food processing and  \n\nstorage, properties, types, ventilation, refrigerants)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 28.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
+      "id": "",
       "name": "HVAC Equipment and Components",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 24,
+      "question_count_max": 36,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cooling Towers and Fluid Coolers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Boilers and Furnaces (e.g., efficiencies, fuel types, combustion)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Heat Exchangers (e.g., shell and tube, plate and frame)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Condensers/Evaporators (e.g., chillers, variable refrigerant flow, heat pumps,  \n\nthermal storage)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pumps, Compressors, and Fans (e.g., laws, efficiency, selection, cavitation,  \n\ncurves, NPSH)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cooling and Heating Coils",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy Recovery (e.g., enthalpy wheels, heat pipes, run-around systems)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 34.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Supportive Knowledge (HVAC and Refrigeration)",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Codes and Standards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Acoustics and Vibration Control (e.g., sound control, absorption, attenuators,  \n\nnoise level criteria, transmission effect, isolation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Economic Analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrical Concepts (e.g., power consumption, motor ratings, heat output,  \n\namperage)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.4,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2025/10/HVAC_Oct-2025_CBT11.pdf",

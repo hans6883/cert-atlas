@@ -13,19 +13,29 @@
   ],
   "exam_format": "written examination and operating test",
   "duration_minutes": 360,
+  "testing_centers": [
+    {
+      "provider": "facility licensee site",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "id_requirements": "You may be asked to provide the examiner with some form of positive identification.",
   "exam_rules": "Cheating on any part of the examination will result in a denial of your application or action against your license.",
+  "certification_validity_years": 6,
+  "renewal_required": true,
+  "renewal_options": "Complete and sign Form NRC-398 and include the number of the license for which renewal is sought.",
   "target_audience": "licensees and applicants for reactor operator and senior reactor operator licenses at power reactor facilities",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
-      "description": "the applicant must have performed five significant control manipulations on the facility for which the license is sought or on a plant-referenced simulator",
+      "description": "At a minimum, five significant control manipulations must be performed that affect reactivity or power level.",
       "is_required": true,
-      "source_url": "https://www.nrc.gov/docs/ML2125/ML21256A276.pdf"
+      "source_url": "https://www.ecfr.gov/current/title-10/chapter-I/part-55"
     }
   ],
   "retake_policy": {
-    "notes": "The applicant may file the second application 2 months after the date of denial of the first application; the third application 6 months after the date of denial of the second application; and successive applications 2 years after the date of each subsequent denial."
+    "notes": "An applicant may file a third application six months after the date of denial of the second application, and may file further successive applications two years after the date of denial of each prior application."
   },
   "domains": [
     {
@@ -113,6 +123,7 @@
       "objectives": []
     }
   ],
+  "official_objectives_url": "https://www.ecfr.gov/current/title-10/chapter-I/part-55/subpart-E/section-55.41",
   "aliases": [
     "NRC Reactor Operator License Exam"
   ],
@@ -385,6 +396,5 @@
     "examination": true,
     "verified_at": "2026-09-18T23:15:36Z",
     "evidence_url": "https://www.ecfr.gov/current/title-10/chapter-I/part-55/subpart-E/section-55.41"
-  },
-  "official_objectives_url": "https://www.ecfr.gov/current/title-10/chapter-I/part-55/subpart-E/section-55.41"
+  }
 }
