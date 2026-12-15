@@ -3,14 +3,14 @@
   "exam_name": "SAFe Agilist (SA)",
   "exam_code": "SA",
   "certifying_body": "Scaled Agile",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Certified AI-Empowered SAFe® Agilist",
+  "version": "AI-Empowered SA",
   "source_url": "https://support.scaledagile.com/en/articles/13835858-exam-study-guide-ai-empowered-sa-safe-agilist-exam-for-leading-safe",
-  "passing_score": 77,
-  "passing_score_scale": null,
+  "passing_score": 80,
+  "passing_score_scale": "80%",
   "total_questions": 45,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice, single-select"
   ],
   "exam_format": "Linear (online, included with training)",
   "duration_minutes": 90,
@@ -27,65 +27,191 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name must match registration.",
-  "exam_rules": "Closed-book. Online proctored. Exam is included with SAFe training course attendance. Must complete exam within 30 days of training.",
-  "certification_validity_years": 1,
+  "exam_rules": "Review and acceptance of the Candidate Agreement are required to start the exam",
+  "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "SAFe certifications expire annually. Renew by attending training, taking a renewal exam ($50 USD), or earning required Community of Practice credits.",
-  "continuing_education_units": null,
+  "renewal_options": "You will be required to earn a minimum of 24 Continuing Education Units (CEUs) within your two-year certification cycle. This amounts to 12 CEUs annually.",
+  "continuing_education_units": 24,
   "available_languages": [
-    "English"
+    "ENGLISH",
+    "FRENCH",
+    "GERMAN",
+    "JAPANESE",
+    "KOREAN",
+    "SIMPLIFIED CHINESE",
+    "SPANISH",
+    "BRAZILIAN PORTUGUESE"
   ],
-  "target_audience": null,
+  "target_audience": "SAFe Agilist (SA) is for current or aspiring leaders who need to drive transformation in increasingly complex environments.",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "training",
-      "description": "Attend a SAFe Agilist course (2-day)",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "No prerequisites required",
+      "is_required": false,
+      "source_url": "https://scaledagile.com/certification/safe-agilist/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": 2,
-    "notes": "First retake included free. Subsequent retakes $50 USD each. Must complete within 30 days of training."
+    "notes": "First retake (third attempt overall): Available immediately after the second failed attempt"
   },
   "domains": [
     {
       "id": "1",
       "name": "Adapt and Thrive with SAFe",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 7.0,
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Thriving in the Age of Disruption",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Build a Lean-Agile Organization",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Build a Foundation with Mindset, Value, and Principles",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 21.0,
+      "weight_max": 23.0,
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the Lean-Agile Mindset and SAFe Core Values",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply the SAFe Lean-Agile Principles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Empower Agility with AI",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Establish Team and Technical Agility",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 10.0,
+      "weight_max": 12.0,
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe Cross-functional Agile Teams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Organize Around the Flow of Value with Agile Release Trains (ARTs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Built-in Quality Practices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Build and Maintain a Continuous Delivery Pipeline with DevOps",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Product Development Flow",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 25.0,
+      "weight_max": 28.0,
+      "weight_percent": 26.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply Customer-Centricity and Design Thinking",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prioritize the ART Backlog",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Participate in PI Planning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Execute the PI",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Explore Lean Portfolio Management (LPM)",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 21.0,
+      "weight_max": 23.0,
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define a SAFe Portfolio",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Connect the Portfolio to Enterprise Strategy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Establish Portfolio Vision and Flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lean Budgets and Guardrails",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Lead the Change",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 7.0,
+      "weight_max": 9.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Lead by Example",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Lead the Change",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Empower Leaders with AI",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://support.scaledagile.com/en/articles/9791366-exam-study-guide-sa-6-0-safe-agilist",

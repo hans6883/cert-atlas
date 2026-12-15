@@ -3,9 +3,9 @@
   "exam_name": "Certified Scrum Professional — Product Owner (CSP-PO)",
   "exam_code": "CSP-PO",
   "certifying_body": "Scrum Alliance",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.scrumalliance.org/get-certified/product-owner-track/certified-scrum-professional-product-owner",
+  "certification_name": "Certified Scrum Professional® Product Owner",
+  "version": "January 2022",
+  "source_url": "https://www.scrumalliance.org/media/certifications/los/csp_po_learning_objectives_2022.pdf",
   "passing_score": 74,
   "passing_score_scale": null,
   "total_questions": 100,
@@ -16,7 +16,7 @@
   "exam_format": "Varies: online assessment (CSM) or training completion (CSPO, CSD, CAL)",
   "duration_minutes": 90,
   "exam_price_usd": 0.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "The cost of the Scrum Alliance product owner track certifications varies by instructor and other factors. You can compare fees and other details by viewing the available classes in the course search results.",
   "voucher_url": null,
   "exam_registration_url": "https://www.scrumalliance.org/get-certified",
   "testing_centers": [
@@ -28,22 +28,41 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "Scrum Alliance account required. Training attendance verified.",
-  "exam_rules": "Most certifications awarded upon completing certified training. CSM includes an 50-question online exam (74% pass). CSP-SM/CSP-PO require active lower-level certifications and experience.",
+  "exam_rules": "Successfully complete all components of an approved educational offering, including any necessary pre- or post-course work",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "All certifications expire every 2 years. Renew by earning 20 SEUs (Scrum Education Units) and paying renewal fee ($100).",
-  "continuing_education_units": null,
+  "renewal_options": "This involves accruing 40 Scrum Education Units (SEUs), completing the renewal application on the Scrum Alliance website, and paying the renewal fee of $250.",
+  "continuing_education_units": 40,
   "available_languages": [
     "English",
     "Multiple languages depending on trainer"
   ],
-  "target_audience": null,
+  "target_audience": "experienced POs who have demonstrated a higher level of mastery in coaching people in scrum and agile principles",
   "recommended_experience": null,
   "prerequisites": [
     {
       "prerequisite_type": "certification",
-      "description": "Active CSPO certification; 24 months product ownership experience; 70 SEUs",
-      "is_required": true
+      "description": "Hold an Advanced Certified Product Owner (A-CSPO) certification with Scrum Alliance (your A-CSPO can be active or expired, and both your A-CSPO and CSPO will renew automatically when you earn the CSP-PO)",
+      "is_required": true,
+      "source_url": "https://www.scrumalliance.org/get-certified/product-owner-track/certified-scrum-professional-product-owner"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Attend a certified CSP-PO educational offering to gain knowledge in implementing purpose and strategy, high-level approaches for testing product assumptions, and advanced product backlog management techniques",
+      "is_required": true,
+      "source_url": "https://www.scrumalliance.org/get-certified/product-owner-track/certified-scrum-professional-product-owner"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Validate at least 24 months of work experience specific to the role of product owner within the past five years",
+      "is_required": true,
+      "source_url": "https://www.scrumalliance.org/get-certified/product-owner-track/certified-scrum-professional-product-owner"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Accept the CSP-PO License Agreement and complete the Scrum Alliance membership profile",
+      "is_required": true,
+      "source_url": "https://www.scrumalliance.org/get-certified/product-owner-track/certified-scrum-professional-product-owner"
     }
   ],
   "retake_policy": {
@@ -54,31 +73,122 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Advanced Product Ownership",
-      "weight_percent": 30.0,
-      "objectives": []
+      "id": "",
+      "name": "Product Owner Core Competencies",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advanced Stakeholder Discussion",
+          "sub_objectives": [
+            "appraise how different organizational contexts might impact how a person is selected to be a Product Owner.",
+            "assess a facilitated session with stakeholders who are in conflict, providing two examples of how to improve facilitation.",
+            "compare at least two techniques for gathering, communicating, and leveraging information  from internal and external stakeholders.",
+            "evaluate how their stakeholder relationships and/or product could benefit from the adoption of the latest definition of Scrum."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Launching Scrum Teams",
+          "sub_objectives": [
+            "explain at least three reasons why the start of a new Scrum Team should be handled  differently from a traditional project kickoff or charter.",
+            "discuss the Product Owner’s responsibility to define expectations for quality when their Scrum Team forms.",
+            "plan the launch of a new Scrum Team."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Product Ownership with Multiple Teams",
+          "sub_objectives": [
+            "demonstrate at least two methods to support Product Backlog management across multiple Scrum Teams.",
+            "contrast at least two patterns for scaling the Product Owner role.",
+            "develop and then teach a topic related to product ownership."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Product Strategy and Innovation",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Implementing Goal Setting and Planning",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Market-Driven Product Strategy Practices",
+          "sub_objectives": [
+            "compare and contrast at least three business models for a product.",
+            "develop a business model for a product idea.",
+            "construct a competitive analysis."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Complex Product Planning and Forecasting",
+          "sub_objectives": [
+            "compare at least two techniques to develop a product plan or forecast.",
+            "develop an appropriate release strategy for a business model.",
+            "identify at least three measurable product launch goals.",
+            "identify at least five elements of a product launch plan."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Product Economics",
+          "sub_objectives": [
+            "apply at least two methods to determine the profitability of a product.",
+            "calculate the expected outcome or economic results of a product release, given fixed and variable costs, and forecasted return.",
+            "explain an iterative and incremental investment model for product development.",
+            "demonstrate at least three ways how return on investment can be improved.",
+            "calculate the cost of delay for a product feature.",
+            "compare at least two approaches to fund agile product development."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Stakeholder Management",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Advanced Interactions with Customers and Users",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advanced Interactions with Customers and Users",
+          "sub_objectives": [
+            "prepare a plan to integrate customer research into product discovery and development.",
+            "evaluate at least three techniques for customer research or product discovery."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Value-Driven Development",
-      "weight_percent": 20.0,
-      "objectives": []
+      "id": "",
+      "name": "Complex Product Assumption Validation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Complex Product Assumption Validation",
+          "sub_objectives": [
+            "select an appropriate experiment to test a hypothesis.",
+            "evaluate the results and impact of an experiment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Advanced Product Backlog Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advanced Product Backlog Management",
+          "sub_objectives": [
+            "assess how Scrum Teams and/or organizations emphasize outcomes and impact over output.",
+            "compare at least three techniques to  order a Product Backlog.",
+            "defend the order of a Product Backlog with one or more stakeholders.",
+            "evaluate their Scrum Team’s ability to effectively refine the Product Backlog."
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.scrumalliance.org/media/certifications/los/csp_po_learning_objectives_2022.pdf",
   "official_study_resources": [
     {
       "resource_type": "study_guide",
