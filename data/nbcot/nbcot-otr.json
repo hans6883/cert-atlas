@@ -3,23 +3,23 @@
   "exam_name": "OTR Certification Examination (Occupational Therapist Registered)",
   "exam_code": "OTR",
   "certifying_body": "NBCOT",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.nbcot.org/",
+  "certification_name": "Occupational Therapist Registered (OTR)",
+  "version": "January 2024",
+  "source_url": "https://www.nbcot.org/-/media/PDFs/Cert_Exam_Handbook.pdf",
   "passing_score": 450,
   "passing_score_scale": "Scaled score 300–600; passing score is 450 for both OTR and COTA exams",
-  "total_questions": 200,
+  "total_questions": 180,
   "question_types": [
     "Multiple Choice",
     "Multiple Response",
     "Computer-Adaptive"
   ],
-  "exam_format": "Computer-adaptive at Pearson VUE testing centers",
+  "exam_format": "timed, four-hour, computer-based exam taken in person at a test center",
   "duration_minutes": 240,
   "exam_price_usd": 595.0,
   "exam_price_notes": null,
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.nbcot.org",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -28,63 +28,80 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name must match NBCOT registration exactly. Secondary form of ID may be required.",
-  "exam_rules": "No personal items, notes, phones, or reference materials permitted in testing room. NBCOT eligibility verification required before scheduling. Exam includes scored and unscored (pretest) items; unscored items not identified. Results reported as pass/fail with scaled score; domain performance feedback provided.",
+  "id_requirements": "You must present two forms of ID: one primary and one secondary, or two primary.",
+  "exam_rules": "Prohibited items include ANY electronic device (cell phones, smartphones, tablets, computers, or any camera device), any watch, any jewelry outside of wedding and engagement rings, weapons, or any hard copy documentation.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "NBCOT certification renews on a 3-year cycle. 36 Professional Development Units (PDUs) required per renewal period. PDUs must align with NBCOT-approved categories (professional development, scholarship, service). Renewal fee applies; failure to renew results in certification lapse. Lapsed certification requires meeting current reinstatement requirements.",
-  "continuing_education_units": null,
+  "renewal_options": "There are two ways to renew certification: 1. Log in to your MyNBCOT account online. 2. Complete and mail in a paper application.",
+  "continuing_education_units": 36,
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Graduate of an ACOTE-accredited occupational therapy program (master's or doctoral level); completion of Level II fieldwork",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "OTR exam candidates must graduate with an entry-level occupational therapy degree from an ACOTE®- accredited occupational therapy (OT) program",
+      "is_required": true,
+      "source_url": "https://www.nbcot.org/-/media/PDFs/Cert_Exam_Handbook.pdf"
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 45,
+    "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": 4,
     "notes": "45-day waiting period between attempts. Maximum of 4 attempts; after the 4th failed attempt, candidate must demonstrate remediation (e.g., additional coursework) before NBCOT will approve further attempts. Each attempt requires full exam fee payment and new eligibility application."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Acquire and Interpret Information to Guide OT Practice",
+      "id": "",
+      "name": "Evaluation and Assessment",
       "weight_percent": 23.0,
-      "objectives": [],
-      "weight_min": 23.0,
-      "weight_max": 23.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Acquire information regarding factors that influence occupational performance on an ongoing basis throughout the occupational therapy process.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Formulate, Implement, Evaluate, and Modify an Intervention Plan",
+      "id": "",
+      "name": "Analysis, Interpretation, and Planning",
+      "weight_percent": 23.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Formulate conclusions regarding client needs and priorities to develop and monitor an intervention plan throughout the occupational therapy process.",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Select and Manage Interventions",
       "weight_percent": 38.0,
-      "objectives": [],
-      "weight_min": 38.0,
-      "weight_max": 38.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Select and implement interventions for managing a client-centered plan throughout the occupational therapy process.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Uphold Professional Standards and Responsibilities",
+      "id": "",
+      "name": "Competency and Practice Management",
       "weight_percent": 16.0,
-      "objectives": [],
-      "weight_min": 16.0,
-      "weight_max": 16.0
-    },
-    {
-      "id": "4",
-      "name": "Gather and Reason Through Information to Direct OT Practice",
-      "weight_percent": 23.0,
-      "objectives": [],
-      "weight_min": 23.0,
-      "weight_max": 23.0
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manage professional activities of self and relevant others as guided by evidence, regulatory compliance, and standards of practice to promote quality care.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.nbcot.org/-/media/PDFs/Cert_Exam_Handbook.pdf",
   "official_study_resources": [
     {
       "resource_type": "candidate_handbook",

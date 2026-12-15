@@ -5,30 +5,31 @@
   "certifying_body": "NCARB",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ncarb.org/pass-the-are/are-5/project-management",
+  "source_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": 95,
+  "passing_score_scale": "pass/fail",
+  "total_questions": 75,
   "question_types": [
-    "Multiple Choice",
-    "Case Study"
+    "multiple choice",
+    "check-all-that-apply",
+    "hotspot"
   ],
-  "exam_format": "Linear computer-based with case study sections (Prometric CBT)",
+  "exam_format": "The ARE is available at both PSI test centers and through the PSI Proctoring Platform.",
   "duration_minutes": 210,
   "exam_price_usd": 235.0,
-  "exam_price_notes": "95 multiple-choice questions + 2 case studies.",
+  "exam_price_notes": "For the most up-to-date fee information, please reference NCARB’s website.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.ncarb.org/pass-the-are",
+  "exam_registration_url": "https://my.ncarb.org/",
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/ncarb",
-      "notes": "Computer-based testing at Prometric test centers. All 6 ARE 5.0 divisions available year-round."
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCARB account exactly.",
-  "exam_rules": "Closed-book. No personal reference materials permitted. Open-book NOT permitted. Candidates must complete all 6 divisions within a 5-year rolling window. 60-day waiting period required between retakes of the same division.",
+  "online_proctoring_available": true,
+  "id_requirements": "Your identification must be valid (not expired) and include your full name, photo, and signature. The first and last name on the identification must be the same as the first and last name that appears in your NCARB Record.",
+  "exam_rules": "You may take any division of the ARE at any time, and in any sequence you choose.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "ARE 5.0 divisions passed are valid indefinitely once the full 6-division credential is earned. Individual passed divisions within the 5-year rolling window do not expire.",
@@ -36,41 +37,162 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "candidates seeking architectural licensure",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "NCARB AXP (Architectural Experience Program) completion recommended; state board eligibility required",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "If you meet the ARE eligibility requirements in the jurisdiction where you want to be licensed to practice architecture, the board will provide your exam eligibility",
+      "is_required": true,
+      "source_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 60,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "60-day waiting period between retakes of the same division. Unlimited retakes permitted. All 6 divisions must be passed within a 5-year rolling window. Full exam fee required for each retake."
+    "notes": "You can retake a failed division of the ARE as soon as 60 days after the previous attempt of that division."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Resource Management",
-      "weight_percent": 10.0,
-      "objectives": [],
       "weight_min": 7.0,
-      "weight_max": 13.0
+      "weight_max": 13.0,
+      "question_count_min": 5,
+      "question_count_max": 10,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine criteria required to assemble team (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess criteria required to allocate and manage project resources (A/E)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Project Planning and Development",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Project Work Planning",
+      "weight_min": 17.0,
+      "weight_max": 23.0,
+      "question_count_min": 13,
+      "question_count_max": 17,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Develop and maintain project work plan (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine criteria required to develop and maintain project schedule (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine appropriate communication to project team – owner, contractor, consultants and internal staff (U/A)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Construction Phase Services",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Contracts",
+      "weight_min": 25.0,
+      "weight_max": 31.0,
+      "question_count_min": 19,
+      "question_count_max": 23,
+      "weight_percent": 28.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluate and verify adherence to owner/architect agreement (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret key elements of, and verify adherence to architect/consultant agreement (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret key elements of the owner/contractor agreement (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret key elements of the owner/architect agreement to integrate an owner’s consultant’s work into the project (U/A)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Project Execution",
+      "weight_min": 17.0,
+      "weight_max": 23.0,
+      "question_count_min": 13,
+      "question_count_max": 17,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Monitor the project throughout its design and documentation for compliance with the construction budget (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate and address changes in scope of work and scope creep (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement appropriate policies and procedures to document a project for a specified delivery method (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and conform with the requirements set forth by authorities having jurisdiction in order to obtain approvals for the project (U/A)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Project Quality Control",
+      "weight_min": 19.0,
+      "weight_max": 25.0,
+      "question_count_min": 14,
+      "question_count_max": 19,
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Apply procedures required for adherence to laws and regulations relating to the project (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify processes, policies, and resources for quality control and risk reduction in the project (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement quality control processes to ensure project coordination and constructability (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Implement quality control processes to maintain integrity of design objectives (A/E)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.ncarb.org/pass-the-are/prepare/project-management",

@@ -5,29 +5,30 @@
   "certifying_body": "NCARB",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.ncarb.org/pass-the-are/are-5/practice-management",
+  "source_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass/fail",
   "total_questions": 65,
   "question_types": [
-    "Multiple Choice",
-    "Case Study"
+    "multiple choice",
+    "check-all-that-apply",
+    "hotspot"
   ],
-  "exam_format": "Linear computer-based with case study sections (Prometric CBT)",
-  "duration_minutes": 210,
+  "exam_format": "The ARE is available at both PSI test centers and through the PSI Proctoring Platform.",
+  "duration_minutes": 160,
   "exam_price_usd": 235.0,
-  "exam_price_notes": "65 multiple-choice questions + 2 case studies.",
+  "exam_price_notes": "For the most up-to-date fee information, please reference NCARB’s website.",
   "voucher_url": null,
-  "exam_registration_url": "https://www.ncarb.org/pass-the-are",
+  "exam_registration_url": "https://my.ncarb.org/",
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/ncarb",
-      "notes": "Computer-based testing at Prometric test centers. All 6 ARE 5.0 divisions available year-round."
+      "provider": "PSI",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCARB account exactly.",
+  "online_proctoring_available": true,
+  "id_requirements": "Your identification must be valid (not expired) and include your full name, photo, and signature. The first and last name on the identification must be the same as the first and last name that appears in your NCARB Record.",
   "exam_rules": "Closed-book. No personal reference materials permitted. Open-book NOT permitted. Candidates must complete all 6 divisions within a 5-year rolling window. 60-day waiting period required between retakes of the same division.",
   "certification_validity_years": null,
   "renewal_required": false,
@@ -36,47 +37,126 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "candidates seeking architectural licensure",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "experience",
-      "description": "NCARB AXP (Architectural Experience Program) completion recommended; state board eligibility required",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "To take the ARE, you must request exam eligibility through your NCARB Record",
+      "is_required": true,
+      "source_url": "https://www.ncarb.org/sites/default/files/ARE-5-Guidelines.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 60,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
     "notes": "60-day waiting period between retakes of the same division. Unlimited retakes permitted. All 6 divisions must be passed within a 5-year rolling window. Full exam fee required for each retake."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Business Operations",
-      "weight_percent": 23.0,
-      "objectives": [],
       "weight_min": 20.0,
-      "weight_max": 26.0
+      "weight_max": 26.0,
+      "question_count_min": 13,
+      "question_count_max": 17,
+      "weight_percent": 23.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Assess resources within the practice (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply the regulations and requirements governing the work environment (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply ethical standards to comply with accepted principles within a given situation (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply appropriate Standard of Care within a given situation (U/A)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Agreements and Contracts",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Finances, Risk, & Development of Practice",
+      "weight_min": 29.0,
+      "weight_max": 35.0,
+      "question_count_min": 19,
+      "question_count_max": 23,
+      "weight_percent": 32.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluate the financial well-being of the practice (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify practice policies and methodologies for risk, legal exposures, and resolutions (U/A)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Select and apply practice strategies for a given business situation and policy (U/A)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Financial Management",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Practice-Wide Delivery of Services",
+      "weight_min": 22.0,
+      "weight_max": 28.0,
+      "question_count_min": 14,
+      "question_count_max": 18,
+      "weight_percent": 25.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Analyze and determine response for client services requests (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze applicability of contract types and delivery methods (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand potential project risks and how a practice can mitigate those risks (A/E)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Regulations and Ethics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Practice Methodologies",
+      "weight_min": 17.0,
+      "weight_max": 23.0,
+      "question_count_min": 11,
+      "question_count_max": 15,
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify and compare practice and business structures relevant to an architectural practice (A/E)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and compare processes, policies, and resources used in the design, coordination, and documentation of different project types (A/E)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.ncarb.org/pass-the-are/prepare/practice-management",
