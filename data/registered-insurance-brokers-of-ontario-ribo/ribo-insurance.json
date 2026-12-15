@@ -3,43 +3,99 @@
   "exam_name": "RIBO Registered Insurance Broker Ontario",
   "exam_code": null,
   "certifying_body": "Registered Insurance Brokers of Ontario (RIBO)",
+  "certification_name": "registered insurance broker",
   "version": null,
   "source_url": "https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/",
-  "passing_score": "75%",
+  "passing_score": 75,
+  "passing_score_scale": "75%",
   "total_questions": 100,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "computer-based based in-person and/or virtually proctored online exams",
   "duration_minutes": 180,
+  "testing_centers": [
+    {
+      "provider": "Insurance Institute of Canada (IIC)",
+      "scheduling_url": null,
+      "notes": null
+    },
+    {
+      "provider": "Insurance Brokers Association of Ontario (IBAO)",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "Original, valid (non-expired) government-issued photo identification (e.g., passport, Canadian driver's license, Canadian health card, Canadian Permanent Resident card) is required for identity verification before taking the exam. Digital copies or photocopies are not accepted.",
+  "exam_rules": "Examinees are strictly prohibited from accessing physical or digital resources, including but not limited to, books, notes, cell phones, smartwatches, tablets, and headphones.",
+  "target_audience": "individuals wishing to write the RIBO exam to obtain licensing",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Passing the appropriate examination or its equivalency",
+      "is_required": true,
+      "source_url": "https://www.ribo.com/licensing/examinations/"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Satisfying the “only business or employment” requirement",
+      "is_required": true,
+      "source_url": "https://www.ribo.com/licensing/examinations/"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Employment with a RIBO registered general insurance brokerage firm. Employment (sponsorship) is not required to write the examination but is a requirement for registration.",
+      "is_required": true,
+      "source_url": "https://www.ribo.com/licensing/examinations/"
+    }
+  ],
+  "retake_policy": {
+    "notes": "Individuals are allowed two attempts at any RIBO exam in any eight-month period per Exam Service Provider."
+  },
   "domains": [
     {
       "id": "1",
       "name": "General Insurance and Industry Knowledge",
+      "question_count": 25,
+      "objectives": [],
       "weight_percent": 25.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Personal Lines Habitational",
+      "question_count": 25,
+      "objectives": [],
       "weight_percent": 25.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Travel Health",
+      "question_count": 5,
+      "objectives": [],
       "weight_percent": 5.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Personal Lines Automobile",
+      "question_count": 25,
+      "objectives": [],
       "weight_percent": 25.0,
-      "objectives": []
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Commercial Lines",
+      "question_count": 20,
+      "objectives": [],
       "weight_percent": 20.0,
-      "objectives": []
+      "weight_basis": "question_count"
     }
   ],
+  "official_objectives_url": "https://www.ribo.com/level-1-competency-profile-and-blueprint-effective-january-2025/",
   "aliases": [
     "RIBO Registered Insurance Broker Ontario"
   ],
@@ -190,6 +246,5 @@
     "examination": true,
     "verified_at": "2026-09-18T21:28:50Z",
     "evidence_url": "https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/"
-  },
-  "official_objectives_url": "https://www.ribo.com/level-1-competency-profile-and-blueprint-effective-january-2025/"
+  }
 }
