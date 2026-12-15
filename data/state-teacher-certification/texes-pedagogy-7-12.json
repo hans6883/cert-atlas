@@ -1,13 +1,13 @@
 {
   "exam_id": "texes-pedagogy-7-12",
   "exam_name": "TExES Pedagogy and Professional Responsibilities EC-12",
-  "exam_code": "TExES-PPR",
+  "exam_code": "160",
   "certifying_body": "State Teacher Certification",
   "certification_name": null,
   "version": null,
   "source_url": "https://www.tx.nesinc.com/",
   "passing_score": 240,
-  "passing_score_scale": "Scaled score (scale varies by state and exam program)",
+  "passing_score_scale": "scale ranging from 100 to 300",
   "total_questions": 100,
   "question_types": [
     "Selected-Response (Multiple Choice)",
@@ -23,14 +23,9 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "NES / Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Most FTCE, CSET, CBEST, TExES, NYSTCE, and MTTC exams are administered through NES (National Evaluation Series) / Pearson VUE testing centers. Online proctored options may be available for some exams."
-    },
-    {
-      "provider": "ETS",
-      "scheduling_url": "https://www.ets.org/",
-      "notes": "GACE and PPAT are administered through ETS. edTPA is submitted electronically through the Pearson ePortfolio system."
+      "provider": "Pearson",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -43,7 +38,14 @@
   "available_languages": [],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "educator candidates must be approved by their EPP",
+      "is_required": true,
+      "source_url": "https://www.tx.nesinc.com/content/Docs/TX_TechnicalAdministrationManual_20232024.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
@@ -88,7 +90,7 @@
       "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.tx.nesinc.com/content/Docs/TX_TechnicalAdministrationManual_20232024.pdf",
   "official_study_resources": [
     {
       "resource_type": "study_guide",
