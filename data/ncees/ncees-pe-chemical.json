@@ -4,18 +4,18 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.6",
-  "source_url": "https://ncees.org/exams/pe-exam/chemical/",
+  "version": "CHEMICAL CBT Exam Specifications Effective beginning January 1, 2020",
+  "source_url": "https://ncees.org/wp-content/uploads/2022/09/PE-Che_Jan2020-1.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 80,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions as well as alternative item types (AITs)"
   ],
-  "exam_format": "computer based",
+  "exam_format": "computer-based",
   "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +26,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "the _PE Chemical Reference Handbook_ is the only resource material you can use during the exam",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will \nnot be accepted.",
+  "exam_rules": "The PE Chemical exam is computer-based. It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +35,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -51,58 +51,210 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and \nno more than three times during any 12-month period. Some licensing boards have a more restrictive \npolicy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Chemical Reaction Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Mass/Energy Balances",
+      "weight_min": 12.0,
+      "weight_max": 18.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Mass Balances",
+          "sub_objectives": [
+            "Mass balances with no reaction (e.g., density, composition, purge,  \nbypass, recycle)",
+            "Mass balances with reaction (e.g., stoichiometry, combustion, incomplete \nreactions, excess reactant, purge, bypass, recycle)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Energy Balances",
+          "sub_objectives": [
+            "Energy balances with no reaction (e.g., sensible heat, latent heat, heat  \nof solution)",
+            "Energy balances with reaction (e.g., heat of reaction/combustion and  \ncombination with sensible heat, latent heat)"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Chemical Thermodynamics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Thermodynamics",
+      "weight_min": 11.0,
+      "weight_max": 17.0,
+      "weight_percent": 14.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic Thermodynamics",
+          "sub_objectives": [
+            "State functions (e.g., ideal gas law, nonideal gas, equations of state,  \ncompressibility)",
+            "First and second laws of thermodynamics (e.g., enthalpy, entropy,  \nwork, free energy, heat capacity)",
+            "Power cycles (e.g., refrigeration, engines, turbines, compressors, \nheat recovery)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Chemical Equilibria",
+          "sub_objectives": [
+            "Reaction equilibria (e.g., equilibrium composition, reversible/irreversible)",
+            "Temperature and pressure dependence (e.g., Le Chatelier Principle)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Phase Equilibria",
+          "sub_objectives": [
+            "Ideal systems (e.g., Henry’s Law, Raoult’s Law, vapor pressure,  \nClausius-Clapeyron equation)",
+            "Nonideal systems (e.g., activity coefficients, fugacity coefficients, \nazeotropes, immiscible/partially miscible phases)",
+            "Phase equilibrium applications (e.g., bubble point, dew point, flash,  \nsolubility, critical states)"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Fluids",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "4",
+      "id": "",
       "name": "Heat Transfer",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 9.0,
+      "weight_max": 14.0,
+      "weight_percent": 11.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fundamentals",
+          "sub_objectives": [
+            "Heat transfer with no phase change (e.g., conduction, convection,  \nradiation, mixed modes)",
+            "Heat transfer with phase change (e.g., vaporization, evaporation,  \ncondensation, sublimation)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Applications",
+          "sub_objectives": [
+            "Heat exchange equipment design (e.g., heat-transfer coefficients, fouling  \nfactors, LMTD, F-factor, equipment selection, insulation)",
+            "Heat exchange equipment analysis (e.g., pressure drop, fouling effects,  \nperformance evaluation/NTU)"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Mass Transfer and Separation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Chemical Reaction Engineering",
+      "weight_min": 6.0,
+      "weight_max": 10.0,
+      "weight_percent": 8.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fundamentals",
+          "sub_objectives": [
+            "Rate equation (e.g., rate constant, order of reaction, temperature/ \nconcentration/pressure dependence, Arrhenius equation)",
+            "Yield and selectivity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Applications",
+          "sub_objectives": [
+            "Conversion in reactors (e.g., batch reactor, PFR, CSTR, catalytic  \nreactors, reactors in series or parallel, recycle)",
+            "Heat effects in reactors (e.g., endothermic, exothermic, adiabatic)"
+          ]
+        }
+      ]
     },
     {
-      "id": "6",
-      "name": "Plant Design and Operations",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fluids",
+      "weight_min": 10.0,
+      "weight_max": 16.0,
+      "weight_percent": 13.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fundamentals",
+          "sub_objectives": [
+            "Mechanical-energy balance (e.g., Bernoulli equation, viscosity,  \nReynolds number)",
+            "Incompressible flow (e.g., piping systems, porous media)",
+            "Compressible flow (e.g., piping systems, sonic velocity, choked flow)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Applications",
+          "sub_objectives": [
+            "Pumps, compressors, turbines, fans, and blowers",
+            "Mixing",
+            "Flow measurement"
+          ]
+        }
+      ]
     },
     {
-      "id": "7",
-      "name": "Process Design and Economics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Mass Transfer",
+      "weight_min": 7.0,
+      "weight_max": 11.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fundamentals",
+          "sub_objectives": [
+            "Modes of mass transfer (e.g., diffusion, convection, mass-transfer coefficients)",
+            "Staged separations (e.g., theoretical stages, reflux rates, feed location,  \nminimum reflux, minimum stages)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Applications",
+          "sub_objectives": [
+            "Distillation (e.g., batch or continuous, trayed or packed, capacity/efficiency)",
+            "Gas-liquid operations (e.g., absorption, stripping, scrubbing)",
+            "Other separations (e.g., liquid-liquid, liquid-solid, gas-solid, extraction, drying,  \nadsorption, filtration, membrane separations, crystallization)"
+          ]
+        }
+      ]
     },
     {
-      "id": "8",
-      "name": "Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Plant Design and Operation",
+      "weight_min": 15.0,
+      "weight_max": 23.0,
+      "weight_percent": 19.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Safety, Health, and Environment",
+          "sub_objectives": [
+            "Hazards identification and management (e.g., chemical and reactivity  \nhazards, process hazard analysis, independent protection layers, Safety  \nData Sheets, exposure limits and control)",
+            "Protective systems (e.g., pressure relief, inerting, discharge location,  \nsecondary containment)",
+            "Environment (e.g., emissions evaluation, mitigation, remediation)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Design",
+          "sub_objectives": [
+            "Process design (e.g., scale-up, process or product development, process  \nflow diagrams, P&IDs, specifications, layout and siting considerations,  \neconomics)",
+            "Materials of construction (e.g., material properties and selection, corrosion)",
+            "Process equipment design (e.g., equipment selection, optimization, sizing)",
+            "Instrumentation and process control (e.g., sensors, controller actions,  \ncontrol valve sizing, alarms, safety instrumented systems)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Operation and Maintenance",
+          "sub_objectives": [
+            "Operation (e.g., procedures, startup/shutdown)",
+            "Process equipment and reliability (e.g., testing, maintenance, mechanical  \nintegrity, failure mechanisms)",
+            "Process improvement and troubleshooting (e.g., debottlenecking, optimization)"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2022/09/PE-Che_Jan2020-1.pdf",

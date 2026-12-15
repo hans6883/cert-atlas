@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.1",
-  "source_url": "https://ncees.org/exams/pe-exam/electrical-and-computer/",
+  "version": "Effective beginning with October 2025 examination",
+  "source_url": "https://ncees.org/wp-content/uploads/2025/01/FINAL_PE-Electrical_Computer_Oct_2025.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": 80,
+  "passing_score_scale": "pass or fail",
+  "total_questions": 85,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
   "exam_format": "computer based",
-  "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "duration_minutes": 570,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "Closed-book. NCEES provides an electronic reference handbook (FE Reference Handbook or PE Reference Handbook) on-screen during the exam — no personal reference materials allowed. On-screen calculator provided. Personal calculators NOT allowed. No notes or personal items in exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The PE Computer Engineering exam is computer based. It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "It is designed for engineers with a minimum of four years of post-college work experience in their chosen engineering discipline.",
+  "recommended_experience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -51,52 +52,275 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Circuits",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Data Representation",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Number representation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Character representation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Encoding/decoding schemes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Error detection and correction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data compression and decompression",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.2,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Signal Processing",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Computer Architecture",
+      "question_count_min": 12,
+      "question_count_max": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Computer system organization and processor design (e.g., memory, input/output devices, central processing unit, subsystem interfaces, special purpose processors, interrupt interfaces, power management, video, communication subsystem, life safety systems)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Embedded systems (e.g., I/O devices and system peripherals, interfacing and signal conditioning, applications, microprocessors and microcontrollers, fault tolerance/recovery, communication)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "System architecture (e.g., power provisioning and management, distributed/parallel processing systems [e.g., cloud, IoT, IIoT, massively parallel processing (MPP)], reliability, availability, and maintainability, large-scale system design)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Memory systems (e.g., cache systems, virtual memory, memory hierarchy, performance metrics, storage systems [e.g., network access storage (NAS), storage area network (SAN), redundant array of independent disks (RAID)], addressing and expansion)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "System performance (e.g., cycles per instruction [CPI], core utilization, power, bandwidth, speed-up, benchmarking, tuning and optimization)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 16.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Electronics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Systems Software",
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Operating systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Real-time operating systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Virtualization and containerization (e.g., microservices, resource-constrained functions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interrupts and exception handling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Firmware (e.g., unified extensible firmware interface [UEFI], basic input-output system [BIOS])",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 13.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Electromagnetic Compatibility",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Application Development",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Software design (e.g., structured programming, design methodologies, state transition diagrams, requirements definition, fault tolerance, safety critical software, model-based systems engineering, development of security operations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Quality assurance (e.g., testing, reviews and inspections, safety and security, validation and verification, root cause analysis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Software fundamentals (e.g., data structures, algorithms, handshaking and synchronization, control flow constructs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Development tools (e.g., debuggers, disassemblers and assemblers, trace tools, emulators, static analysis tools, code repositories)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Machine learning/artificial intelligence",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Control Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Digital Devices",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Memory devices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Standard modular devices (e.g., multiplexers, demultiplexers, encoders, decoders, adders, flip-flops, arithmetic logic units [ALUs] and floating point units [FPUs])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Application-specific integrated circuits (ASICs) and programmable devices (e.g., field-programmable gate array [FPGA], programmable logic devices [PLDs], programmable logic controllers [PLCs])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Combinational and sequential circuits (including tri-state logic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Synchronous and asynchronous sequential circuits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design for testability (DFT) and testing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "System design",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
-      "name": "Communications",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Digital Electronics",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic solid-state devices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operating parameters (e.g., fan-in, fan-out, loading, timing, noise and electromagnetic compatibility, thermal effects, voltage/current, power and energy management)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data conversion and instrumentation (e.g., ADC, DAC, op amps, sensors and transducers [input], actuators, and indicators [output], signal conditioner)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Circuit implementation (e.g., static CMOS implementation, logic families, signaling standards [low-voltage differential signaling (LVDS), controller area network (CAN), etc.], current-mode logic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Timing design and analysis (e.g., metastability, races, hazards, glitches, timing diagrams, clock generation, distribution, recovery, handshaking and synchronization)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "7",
-      "name": "Computer Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Computer Networks and Cybersecurity",
+      "question_count_min": 11,
+      "question_count_max": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Network design and testing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "System cybersecurity",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 15.8,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Quality Processes",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Product/project requirements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Test program development and process reviews",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Validation and verification (e.g., assertions, coverage)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.2,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2025/01/FINAL_PE-Electrical_Computer_Oct_2025.pdf",

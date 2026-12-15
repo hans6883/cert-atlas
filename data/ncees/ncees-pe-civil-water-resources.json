@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.2",
-  "source_url": "https://ncees.org/exams/pe-exam/civil/",
+  "version": "Effective Beginning April 2024",
+  "source_url": "https://ncees.org/wp-content/uploads/2026/09/PE-Civil-WRE-2027-Specs-2.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 80,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
-  "exam_format": "computer based",
+  "exam_format": "computer-based",
   "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "You will not be allowed to bring your personal copy of the _PE Civil Reference Handbook_ into the exam room. Instead, the computer-based exam will include a PDF version of the handbook for your use. No printed copies of the handbook will be allowed in the exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The exam is computer-based. It is closed book with electronic references. The NCEES PE Civil Reference Handbook is included in the exam along with the design standards shown on the last page.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "It is designed for engineers with a minimum of four years of post-college work experience in their chosen engineering discipline.",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -51,40 +52,470 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Hydraulics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Project Planning",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Quantity take-off methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost estimating",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project schedules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Activity identification and sequencing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Economic and sustainability analysis (e.g., present worth, lifecycle costs, comparison of alternatives)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
+      "id": "",
+      "name": "Soil Mechanics",
+      "question_count_min": 3,
+      "question_count_max": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Lateral earth pressure",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soil consolidation and compaction",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bearing capacity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Settlement",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Slope stability",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 4.5,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Materials",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Soil classification and boring log interpretation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soil properties (e.g., strength, permeability, compressibility, phase relationships)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Concrete (e.g., nonreinforced, reinforced)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Piping materials",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Material test methods and specification conformance",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.6,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Analysis and Design",
+      "question_count_min": 6,
+      "question_count_max": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Mass balance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydraulic loading",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solids loading (e.g., sediment loading, sludge)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydraulic flow measurement",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.4,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Hydraulics–Closed Conduit",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Energy and/or continuity equation (e.g., Bernoulli, grade line analyses, momentum equation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pressure conduit (e.g., single pipe, force mains, Hazen-Williams, Darcy-Weisbach, major and minor losses)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pump application and analysis, including wet wells, lift stations, and cavitation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pipe network analysis (e.g., series, parallel, loop networks)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Hydraulics–Open Channel",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Open-channel flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydraulic grade lines and energy dissipation (e.g., plunge pool, drop structure, culvert outlet)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stormwater collection and drainage (e.g., culvert, stormwater inlets, gutter flow, street flow, storm sewer pipes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sub- and supercritical flow",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Hydrology",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Storm characteristics (e.g., storm frequency, rainfall measurement, distribution)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Runoff analysis (e.g., rational and SCS/NRCS methods)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydrograph development and applications, including synthetic hydrographs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rainfall intensity, duration, frequency, and probability of exceedance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Time of concentration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Rainfall and stream gauging stations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Depletions (e.g., evaporation, detention, percolation, diversions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stormwater management and treatment (e.g., detention and retention ponds, infiltration, swales, constructed wetlands)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.2,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Water Treatment and Distribution",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Groundwater and Wells",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Aquifers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Groundwater flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Well and drawdown analysis",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
+      "id": "",
+      "name": "Surface Water and Groundwater Quality",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Stream degradation and oxygen dynamics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Total maximum daily load (TMDL) (e.g., nutrient contamination, DO, load allocation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Biological and chemical contaminants",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Drinking Water Distribution and Treatment",
+      "question_count_min": 6,
+      "question_count_max": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Drinking water distribution systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Drinking water treatment processes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Present, short-term, and long-term demands",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Storage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sedimentation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Coagulation and flocculation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Membrane processes and media filtration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Disinfection, including disinfection byproducts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hardness and softening",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Other treatment (e.g., ion exchange, carbon adsorption, ozone, UV, specific constituent removal)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.4,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Wastewater Collection and Treatment",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Wastewater collection systems (e.g., lift stations, sewer networks, infiltration, inflow, smoke testing, maintenance, odor control)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Wastewater treatment systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Preliminary treatment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Primary treatment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Secondary treatment (e.g., physical, chemical, biological processes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nutrient removal",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solids treatment, handling, and disposal",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Disinfection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Advanced treatment (e.g., advanced oxidation process, effluent filtration, adsorption, reclaimed water)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Stormwater Management",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Project Sitework",
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Excavation and embankment (e.g., grading, cut and fill)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Construction site layout and control",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Temporary and permanent soil erosion and sediment control (e.g., construction erosion control and permits, sediment transport, channel/outlet protection)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impact of construction on adjacent facilities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safety (e.g., construction, roadside, work zone)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Basic horizontal and vertical curve elements",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Retaining walls",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Construction methods",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 12.9,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2023/10/Civ-WRE-April-202473.pdf",

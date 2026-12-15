@@ -4,18 +4,18 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Edition 10.6",
-  "source_url": "https://ncees.org/engineering/fe/",
+  "version": "Effective Beginning with the July 2020 Examinations",
+  "source_url": "https://ncees.org/wp-content/uploads/2022/09/FE-Che-CBT-specs.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 110,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "computer based",
+  "exam_format": "computer-based test (CBT)",
   "duration_minutes": 360,
-  "exam_price_usd": 175.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 225,
+  "exam_price_notes": "Each time you register for an exam, you are required to pay the full exam fee.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +26,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "the _FE Reference Handbook_ is the only resource material you may use during the exam. Reviewing it before exam day will help you become familiar with the charts, formulas, tables, and other reference information provided. You won't be allowed to bring your personal copy of the handbook into the exam room. Instead, the computer-based exam will include a PDF version of the handbook for your use. No printed copies of the handbook will be allowed in the exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The FE exam is a computer-based test (CBT). It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -46,82 +46,603 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Mathematics",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 6.0,
+      "weight_max": 9.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Analytic geometry, logarithms, and trigonometry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Calculus (e.g., single-variable, integral, differential)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Differential equations (e.g., ordinary, partial, Laplace)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Numerical methods (e.g., error propagation, Taylor’s series, curve fitting, Newton-Raphson, Fourier series)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Algebra (e.g., fundamentals, matrix algebra, systems of equations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Accuracy, precision, and significant figures",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Ethics and Professional Practice",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Probability and Statistics",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Probability distributions (e.g., discrete, continuous, normal, binomial)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Expected value (weighted average) in decision making",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Hypothesis testing and design of experiments (e.g., t-test, outlier testing, analysis of the variance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Measures of central tendencies and dispersions (e.g., mean, mode, standard deviation, confidence intervals)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Regression and curve fitting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Statistical control (e.g., control limits)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Engineering Economics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Engineering Sciences",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Basic dynamics (e.g., friction, force, mass, acceleration, momentum)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Work, energy, and power (as applied to particles or rigid bodies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Electricity, current, and voltage laws (e.g., charge, energy, current, voltage, power, Kirchhoff's law, Ohm's law)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Chemistry",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Materials Science",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Chemical, electrical, mechanical, and physical properties (e.g., effect of temperature, pressure, stress, strain, failure)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Material types and compatibilities (e.g., engineered materials, ferrous and nonferrous metals)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Corrosion mechanisms and control",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Polymers, ceramics, and composites",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "5",
+      "id": "",
+      "name": "Chemistry and Biology",
+      "weight_min": 7.0,
+      "weight_max": 11.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Inorganic chemistry (e.g., molarity, normality, molality, acids, bases, redox reactions, valence, solubility product, pH, pK, electrochemistry, periodic table)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Organic chemistry (e.g., nomenclature, structure, balanced equations, reactions, synthesis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Analytical chemistry (e.g., wet chemistry and instrumental chemistry)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Biochemistry, microbiology, and molecular biology (e.g., organization and function of the cell; Krebs, glycolysis, Calvin cycles; enzymes and protein chemistry; genetics; protein synthesis, translation, transcription)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Bioprocessing (e.g., fermentation, biological treatment systems, aerobic, anaerobic process, nutrient removal)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Fluid Mechanics/Dynamics",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 8.0,
+      "weight_max": 12.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Fluid properties",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Dimensionless numbers (e.g., Reynolds number)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Mechanical energy balance (e.g., pipes, valves, fittings, pressure losses across packed beds, pipe networks)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Bernoulli equation (hydrostatic pressure, velocity head)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Laminar and turbulent flow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Flow measurement (e.g., orifices, Venturi meters)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "G. Pumps, turbines, compressors, and vacuum systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "H. Compressible flow and non-Newtonian fluids",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "6",
+      "id": "",
       "name": "Thermodynamics",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 8.0,
+      "weight_max": 12.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Thermodynamic properties of pure components and mixtures (e.g., specific volume, internal energy, enthalpy, entropy, free energy, ideal gas law)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Properties data and phase diagrams of pure components and mixtures (e.g., steam tables, psychrometric charts, T-s, P-h, x-y, T-x-y)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Thermodynamic laws (e.g., first law, second law)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Thermodynamic processes (e.g., isothermal, adiabatic, isentropic, phase changes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Cyclic processes and efficiencies (e.g., power, refrigeration, heat pump)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Phase equilibrium (e.g., fugacity, activity coefficient, Raoult's law)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "G. Chemical equilibrium",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "H. Heats of reaction and mixing",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "7",
+      "id": "",
+      "name": "Material/Energy Balances",
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Steady-state mass balance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Unsteady-state mass balance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Steady-state energy balance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Unsteady-state energy balance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Recycle/bypass processes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Reactive systems (e.g., combustion)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Heat Transfer",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 8.0,
+      "weight_max": 12.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Conductive heat transfer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Convective heat transfer (natural and forced)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Radiation heat transfer",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Heat-transfer coefficients (e.g., overall, local, fouling)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Heat-transfer equipment, operation, and design (e.g., double pipe, shell and tube, fouling, number of transfer units, log-mean temperature difference, flow configuration)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "8",
+      "id": "",
       "name": "Mass Transfer and Separation",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 8.0,
+      "weight_max": 12.0,
+      "weight_percent": 10.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Molecular diffusion (e.g., steady and unsteady state, physical property estimation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Convective mass transfer (e.g., mass-transfer coefficient, eddy diffusion)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Separation systems (e.g., distillation, absorption, extraction, membrane processes, adsorption)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Equilibrium stage methods (e.g., graphical methods, McCabe-Thiele, efficiency)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Continuous contact methods (e.g., number of transfer units, height equivalent to a theoretical plate, height of transfer unit, number of theoretical plates)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Humidification, drying, and evaporation",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "9",
+      "id": "",
+      "name": "Solids Handling",
+      "weight_min": 3.0,
+      "weight_max": 5.0,
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Particle properties (e.g., surface and bulk forces, particle size distribution)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Processing (e.g., crushing, grinding, crystallization)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Transportation and storage (e.g., belts, pneumatic, slurries, tanks, hoppers)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Chemical Reaction Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 7.0,
+      "weight_max": 11.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Reaction rates and order",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Rate constant (e.g., Arrhenius function)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Conversion, yield, and selectivity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Type of reactions (e.g., series, parallel, forward, reverse, homogeneous, heterogeneous, biological)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Reactor types (e.g., batch, semibatch, continuous stirred tank, plug flow, gas phase, liquid phase)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Catalysis (e.g., mechanisms, biocatalysis, physical properties)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "10",
-      "name": "Process Design and Economics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Economics",
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Time value of money (e.g., present worth, annual worth, future worth, rate of return)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Economic analyses (e.g., break-even, benefit-cost, optimal economic life)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Uncertainty (e.g., expected value and risk)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Project selection (e.g., comparison of projects with unequal lives, lease/buy/make, depreciation, discounted cash flow)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "11",
+      "id": "",
+      "name": "Process Design",
+      "weight_min": 7.0,
+      "weight_max": 11.0,
+      "weight_percent": 9.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Process flow diagrams and piping and instrumentation diagrams",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Equipment selection (e.g., sizing and scale-up)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Equipment and facilities cost estimation (e.g., cost indices, equipment costing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Process design and optimization (e.g., sustainability, efficiency, green engineering, inherently safer design, evaluation of specifications, product design)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Design standards (e.g., regulatory, ASTM, ISO, OSHA)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
       "name": "Process Control",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 4.0,
+      "weight_max": 6.0,
+      "weight_percent": 5.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Dynamics (e.g., first- and second-order processes, gains and time constants, stability, damping, and transfer functions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Control strategies (e.g., feedback, feedforward, cascade, ratio, PID controller tuning, alarms, other safety equipment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Control loop design and hardware (e.g., matching measured and manipulated variables, sensors, control valves, conceptual process control, distributed control system [DCS] programming, programmable logic controller [PLC] programming, interlocks)",
+          "sub_objectives": []
+        }
+      ]
     },
     {
-      "id": "12",
+      "id": "",
       "name": "Safety, Health, and Environment",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 5.0,
+      "weight_max": 8.0,
+      "weight_percent": 6.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Hazardous properties of materials, including SDS (e.g., corrosivity, flammability, toxicity, reactivity, handling, storage, transportation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Industrial hygiene (e.g., toxicity, noise, PPE, ergonomics)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Process safety, risk assessment, and hazard analysis (e.g., layer of protection analysis, hazard and operability [HAZOP] studies, fault and event tree analysis, dispersion modeling)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Overpressure and underpressure protection (e.g., relief, redundant control, inherently safe)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "E. Waste minimization, waste treatment, and regulation (e.g., air, water, solids, RCRA, CWA, other EPA, OSHA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "F. Reactivity hazards (e.g., inerting, runaway reactions, compatibility)",
+          "sub_objectives": []
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Ethics and Professional Practice",
+      "weight_min": 3.0,
+      "weight_max": 5.0,
+      "weight_percent": 4.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "A. Codes of ethics (professional and technical societies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "B. Agreements, contracts, and contract law (e.g., noncompete, nondisclosure, memorandum of understanding)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "C. Public health, safety, and welfare (e.g., public protection issues, licensing, professional liability, regulatory issues)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "D. Intellectual property (e.g., copyright, trade secrets, patents, trademarks)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2022/09/FE-Che-CBT-specs.pdf",

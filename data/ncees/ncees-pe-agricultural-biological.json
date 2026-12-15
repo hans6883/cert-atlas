@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.2",
-  "source_url": "https://ncees.org/exams/pe-exam/agricultural-and-biological/",
+  "version": "Effective Beginning October 1, 2023",
+  "source_url": "https://ncees.org/wp-content/uploads/2025/08/Ag_Bio-specs-October-2025.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": 80,
+  "passing_score_scale": "pass or fail",
+  "total_questions": 85,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
-  "exam_format": "computer based",
-  "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_format": "computer-based",
+  "duration_minutes": 570,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "Closed-book. NCEES provides an electronic reference handbook (FE Reference Handbook or PE Reference Handbook) on-screen during the exam — no personal reference materials allowed. On-screen calculator provided. Personal calculators NOT allowed. No notes or personal items in exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The PE Agricultural and Biological Engineering exam is computer-based. It is closed book with electronic references.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,44 +36,382 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "It is designed for engineers with a minimum of four years of post-college work experience in their chosen engineering discipline.",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
-      "description": "Must have passed FE exam and hold EIT/EI certification",
-      "is_required": true
-    },
-    {
-      "prerequisite_type": "experience",
-      "description": "4 years of progressive engineering experience",
-      "is_required": true
+      "prerequisite_type": "other",
+      "description": "Eligibility to sit for an NCEES exam varies and is determined by each licensing board.",
+      "is_required": true,
+      "source_url": "https://ncees.org/wp-content/uploads/2026/11/NCEESExamGuide_November-2026_3.pdf"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Mathematics, Science, and Engineering Fundamentals",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Common System Applications",
+      "question_count_min": 19,
+      "question_count_max": 29,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pump principles (e.g., type, materials, sizing, selection, efficiencies, affinity laws)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fan and blower principles (e.g., type, materials, sizing, selection, efficiencies, affinity laws)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy and mass balances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Piping systems (e.g., gravity, pressure, components, layout)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy sources (e.g., fossil fuels, solar, wind, biomass, hydro, geothermal)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engineering economics analysis (e.g., life-cycle costs, budgeting, replacement decisions, benefit-cost, time value of money, fixed and operating costs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engineering graphics (e.g., drawings, maps, schematics, nomographs, charts, CAD, GIS)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Environmental assessment (e.g., concerns, standards, methods)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Health and safety (e.g., operating procedures, manuals, human exposure, operator interface, protective devices)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Statistics (e.g., data analysis, experimental design, manufacturing and process control, risk analysis, probability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Strength of materials (e.g., deflection analysis, failure analysis, stress-strain relationships)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Process analysis (e.g., efficiency, capacity, performance, durability, unit cost)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy use assessment (e.g., windows, insulation, lighting, latent and sensible heat, energy auditing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Materials selection (e.g., corrosion resistance, weight, elasticity, cost, strength, machinability, constructability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Materials handling, storage, and disposal (e.g., facilities, equipment, storage volumes, practices/procedures, codes and standards, containment, permeability of materials, composting, incineration, landfill)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Codes, regulations, and standards in specific areas of practice (e.g., air quality, water quality, fire protection, EPA, ANSI, ASABE, NIOSH, FSMA, IBC, NRCS, NEC, FEMA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrical circuits and controls (e.g., determining load, conductor selection, controls, overload/fault protection, grounding, power factor)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sensors, instrumentation, data loggers, control circuits, communication systems, and devices (e.g., criteria for selection, application)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project management (e.g., scheduling, labor, materials, resources, estimation, critical path)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electric motors (e.g., ac, dc, variable frequency drives [VFDs], single-phase, three-phase, capacitor start, frame and enclosure types)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engineering surveying principles (e.g., topographic, stakeout, GPS, cuts and fills, interpretation)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 27.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Agricultural Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Natural Resources and Environmental Systems",
+      "question_count_min": 15,
+      "question_count_max": 23,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Environmental systems analysis (e.g., interaction of plant/animal/ microbial communities, constructed wetlands, stream restoration, floodplain, nitrification rate, chemical balance, water-holding capacity, oxidation/reduction, aerobic/anaerobic, loading N&P, pH)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Erosion control, soil stabilization, and sedimentation (e.g., risk analysis, conservation practices, basin design, universal soil loss equation [USLE], sediment loading, vegetative filter strip [VFS], Stokes' law, detachment, transport, deposition, turbidity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydrology (e.g., precipitation, infiltration, runoff, flood routing, groundwater, hydrographs, time of concentration, evapotranspiration, runoff curve number)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Irrigation principles (e.g., application methods/devices, efficiency, uniformity, pipeline design, pumping systems, evapotranspiration, rate, scheduling, consumptive use, managed allowable deficit [MAD])",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nutrient management/loading rates in soils (e.g., budget, comprehensive nutrient management plan [CNMP] principles, crop nutrient uptake, vegetative treatment areas, allowable levels, hot spots)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Open-channel hydraulics (e.g., natural and constructed channels, culverts, energy dissipation structures, partially filled conduits, weirs and flumes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soil and water (e.g., soil mechanics, soil physics, gravimetric water content, volumetric water content, potential, bearing capacity, shear strength, compaction, slope stability, infiltration, moisture content, soil physical properties, shrink-swell)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Surface and subsurface drainage (e.g., ditches, tile drainage, controlled drainage, pumped drainage)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stormwater management (e.g., design of retention ponds, calculating trapping efficiencies, combined permeability of layers, design of grass waterways, swale design, reducing peak flows)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Computer modeling (e.g., hydrologic and hydraulic simulation, evapotranspiration, delineating watersheds, time to peak flow for a basin)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Environmental policy (e.g., TMDLs, NPDES permits, water rights, threatened and endangered species, wetland delineation, regulations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Dams and reservoirs (e.g., sizing reservoirs, freeboard, design storm, dam height, spillways, side slopes)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 21.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Biological Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Processing Systems",
+      "question_count_min": 12,
+      "question_count_max": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Biological and chemical kinetics (e.g., rates, yields)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Biological transformation (e.g., fermentation, biofiltration, nitrification, denitrification)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bulk solids characterization (e.g., angle of repose, coefficient of friction, density)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mass transfer (e.g., drying, extraction, leaching, evaporative cooling, cooking)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Physical and chemical properties of biological materials (e.g., rheology, thermal properties, electrical properties, optical properties, corrosion, mixability, contamination, compatibility, water activity, D-value)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Applied psychrometric processes (e.g., drying, dehydration, crop water use, evaporation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Physical and chemical properties of water in all phases (e.g., enthalpy, latent heat of vaporization, latent heat of fusion)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Process heating and cooling (e.g., heat transfer, pasteurization, coolers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Food safety and quality control (e.g., quality control point [QCP], critical control point [CCP], allergen control, good manufacturing practice [GMP], hazard analysis and risk-based preventive controls [HARPC], pathogen control, pest control, condensation control)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 17.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Facilities and Structures",
+      "question_count_min": 12,
+      "question_count_max": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Animal facilities (e.g., environment, total confinement, pasture, open feedlots, runoff control, layout, animal welfare, space, manure systems, mortality management)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plant production facilities (e.g., greenhouses, environment, space requirements, lighting, nutrients)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Food and biomaterials processing and storage facilities (e.g., sanitary design, layout, drainage, material movement, allergen control, hygienic zones, food additives, biofuels, fermentation, grain handling)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Building materials (e.g., strength, corrosion resistance, moisture resistance, pest management, durability, concrete mixes, steel, aluminum, lumber, composites, cost)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Foundation design (e.g., soil bearing strength, footing, frost level, drainage, loading, reinforcement, floating pads, soil physics)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Post-frame building design (e.g., livestock shelters, bulk material storage, packing sheds, warehouses, post footing, diaphragms)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Structural analysis (e.g., one- and two-story buildings, bins, silos, tanks, retaining walls, waste storage, wood structures)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ventilation rate requirements (e.g., heat removal, moisture removal, gas removal, odor removal)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ventilation system requirements (e.g., air distribution, fan selection, control strategy, natural and/or mechanical, pressure drop)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Structural specification/codes and standards (e.g., wood, steel, concrete; dead, live, snow, and wind loads)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 17.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Machinery Systems",
+      "question_count_min": 12,
+      "question_count_max": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Hydraulic power component performance (e.g., pumps, motors, pipe size, valves, cylinders, logic controls)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydraulic circuit analysis (e.g., heat generation, pressure drop, constant pressure, constant flow, load sensing, unloading, sequencing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Internal combustion engines (e.g., power curves, specific fuel consumption, power density, combustion cycles, efficiency)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Machine and component power requirements (e.g., electrical, hydraulic, mechanical, pneumatic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Machines for materials handling/conveyance/processing (e.g., milking, feed handling, waste handling, grain elevator, size reduction)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Machines for off-road/field use (e.g., harvesters, planters, sprayers, heavy equipment, tillage equipment)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mechanical power transmission (e.g., chains, belts, clutches, gears, shafts, CVT, pulleys, U-joints)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Performance analysis of a machine (e.g., efficiency, throughput, suitability, purity, stability, vibration)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Structural analysis of machine components (e.g., power transmission systems and drive trains, frames, fatigue failure)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Component design (e.g., structural elements, functional elements, fasteners, screw elements, shafts, weld design, rollover protective structure)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 17.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2025/08/Ag_Bio-specs-October-2025.pdf",

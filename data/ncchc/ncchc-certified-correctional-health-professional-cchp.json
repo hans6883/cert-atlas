@@ -3,54 +3,416 @@
   "exam_name": "NCCHC Certified Correctional Health Professional (CCHP)",
   "exam_code": "",
   "certifying_body": "NCCHC",
+  "certification_name": "Certified Correctional Health Professional (CCHP)",
   "version": null,
   "source_url": "https://ncchc.org/wp-content/uploads/2026-CCHP-Handbook-Web.pdf",
+  "passing_score_scale": "Only a pass or fail will be reported to the candidate",
   "total_questions": "80 to 100",
+  "question_types": [
+    "multiple-choice, objective questions"
+  ],
+  "exam_format": "The proctored examination",
   "duration_minutes": 120,
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "The admission notice and a valid state photo ID or driver’s license are required to gain admission.",
+  "exam_rules": "No pagers, cell phones, alarms or similar devices may be operative during the exam. Personal digital assistants (PDAs) and other handheld computers also are prohibited. Any person using such devices will be dismissed from the test center and disqualified from the examination. No books, reference materials or study aids of any sort are allowed in the exam room.",
+  "target_audience": "All correctional health professionals are encouraged to apply.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "Credentials appropriate to the applicant’s field and employment position, and the requirements of the state in which the applicant is licensed. The credentials must be free of any restriction that would limit professional practice solely to the correctional setting. If a license or credential is not required for practice, then the credential is not required for certification.",
+      "is_required": true,
+      "source_url": "https://ncchc.org/wp-content/uploads/2026-CCHP-Handbook-Web.pdf"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "A current, active, full, and unrestricted license or registration from a State, the District of Columbia, the Commonwealth of Puerto Rico, a territory of the United States, or Canada.",
+      "is_required": true,
+      "source_url": "https://ncchc.org/wp-content/uploads/2026-CCHP-Handbook-Web.pdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Good character and fitness. Character and fitness are one of the most important components of the application. An applicant’s record of conduct should justify the trust of patients, employers and others.",
+      "is_required": true,
+      "source_url": "https://ncchc.org/wp-content/uploads/2026-CCHP-Handbook-Web.pdf"
+    }
+  ],
+  "retake_policy": {
+    "notes": "Candidates who do not attain a passing score on their first attempt may retake the exam two additional times within one year of the application approval date."
+  },
   "domains": [
     {
       "id": "1",
       "name": "GOVERNANCE AND ADMINISTRATION",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 20.0,
+      "weight_max": 25.0,
+      "weight_percent": 22.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Access to care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Responsible health authority and designated health staff",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Medical autonomy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Administrative meetings and reports",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Policies and procedures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Continuous quality improvement (CQI) program",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Confidentiality and privacy of care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Health records",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Procedure in the event of a death",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Grievance process for health care complaints",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "HEALTH PROMOTION, SAFETY, AND DISEASE PREVENTION",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 10.0,
+      "weight_max": 15.0,
+      "weight_percent": 12.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Healthy lifestyle promotion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Infection prevention and control",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinical preventive services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Medical surveillance of incarcerated workers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Suicide prevention and intervention",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Contraception services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Communication on patients’ health needs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Patient safety",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Staff safety",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "PERSONNEL AND TRAINING",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 5.0,
+      "weight_max": 10.0,
+      "weight_percent": 7.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Credentials",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinical peer review and competency enhancement",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Professional development",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Health training for custody staff",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Medication administration training",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Incarcerated workers in health services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Staffing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Health care liaison",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Orientation for health staff",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "ANCILLARY HEALTH CARE SERVICES",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 8.0,
+      "weight_max": 14.0,
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Pharmaceutical operations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Medication administration services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinic space, equipment and supplies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "On-site diagnostic services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nutrition services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency services and response plan",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hospital and specialty care",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "PATIENT CARE AND TREATMENT",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 15.0,
+      "weight_max": 20.0,
+      "weight_percent": 17.5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Information on health services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Receiving screening",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transfer screening",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Initial health assessment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mental health screening and evaluation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Oral care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nonemergency health care requests and services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nurse-initiated protocols and procedures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Continuity, coordination, and quality of care during incarceration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Discharge planning",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "SPECIALIZED PATIENT SERVICES",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 12.0,
+      "weight_max": 18.0,
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Chronic disease management and specialized health care services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mental health services",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Services for substance use disorder",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Response to sexual assault and abuse",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Care of the pregnant and postpartum patient",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Infirmary-level care",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Care for the terminally ill",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gender-affirmative health care services",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "MEDICAL-LEGAL ISSUES",
-      "weight_percent": null,
-      "objectives": []
+      "weight_min": 8.0,
+      "weight_max": 14.0,
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Restraint and seclusion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Restrictive housing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emergency psychotropic medication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Therapeutic relationship, forensic information, and disciplinary actions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Informed consent and right to refuse",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Medical and other research",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Executions (prisons only)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://ncchc.org/wp-content/uploads/2026-CCHP-Handbook-Web.pdf",
   "aliases": [
     "NCCHC Certified Correctional Health Professional (CCHP)"
   ],

@@ -4,15 +4,15 @@
   "exam_code": "FE Environmental",
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Edition 10.6",
-  "source_url": "https://ncees.org/engineering/fe/",
+  "version": "Effective Beginning with the July 2020 Examinations",
+  "source_url": "https://ncees.org/wp-content/uploads/2022/09/FE-Environmental-CBT-specs.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 110,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "computer based",
+  "exam_format": "computer-based test (CBT)",
   "duration_minutes": 360,
   "exam_price_usd": 175.0,
   "exam_price_notes": null,
@@ -27,7 +27,7 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "the _FE Reference Handbook_ is the only resource material you may use during the exam",
+  "exam_rules": "It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -52,64 +52,499 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Mathematics and Probability and Statistics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Mathematics",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Analytic geometry and trigonometry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Algebraic equations and roots",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculus (e.g., differential, integral, differential equations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Numerical methods (e.g., numerical integration, approximations, precision limits, error propagation)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
+      "id": "",
+      "name": "Probability and Statistics",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Measures of central tendencies and dispersions (e.g., mean, mode, standard deviation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Probability distributions (e.g., discrete, continuous, normal, binomial)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Estimation for a single mean (e.g., point, confidence intervals)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Regression (linear, multiple), curve fitting, and goodness of fit (e.g., correlation coefficient, least squares)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hypothesis testing (e.g., t-test, outlier testing, analysis of the variance)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Ethics and Professional Practice",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Codes of ethics (e.g., professional and technical societies, ethical and legal considerations)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Public health, safety, and welfare (e.g., public protection issues, licensing boards, professional liability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compliance with codes, standards, and regulations (e.g., CWA, CAA, RCRA, CERCLA, SDWA, NEPA, OSHA)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Engineer’s role in society (e.g., sustainability, resiliency, long-term viability)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Engineering Economics",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Time value of money (e.g., equivalence, present worth, equivalent annual worth, future worth, rate of return, annuities)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost types and breakdowns (e.g., fixed, variable, direct and indirect labor, incremental, average, sunk, O&M)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Economic analyses (e.g., benefit-cost, break-even, minimum cost, overhead, life cycle)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project selection (e.g., comparison of projects with unequal lives, lease/buy/make, depreciation, discounted cash flow)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Environmental Science",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fundamental Principles",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Population projections and demand calculations (e.g., water, wastewater, solid waste, energy)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reactors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Materials science (e.g., properties, corrosion, compatibility, stress strain)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Environmental Engineering Materials",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Environmental Chemistry",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Stoichiometry and chemical reactions (e.g., equilibrium, acid-base, oxidation-reduction, precipitation, pC-pH)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Kinetics (e.g., chemical conversion, growth and decay)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Organic chemistry (e.g., nomenclature, functional group reactions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Multimedia equilibrium partitioning (e.g., Henry’s law, octanol partitioning coefficient)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
-      "name": "Water and Wastewater Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Health Hazards and Risk Assessment",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Dose-response toxicity (e.g., carcinogen, noncarcinogen)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Exposure routes and pathways",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Occupational health (e.g., PPE, noise pollution, safety screening)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "7",
-      "name": "Air Quality Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Fluid Mechanics and Hydraulics",
+      "question_count_min": 12,
+      "question_count_max": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fluid statics (e.g., pressure, force analysis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Closed conduits (e.g., Darcy-Weisbach, Hazen-Williams, Moody)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Open channel (e.g., Manning, supercritical/subcritical, culverts, hydraulic elements)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pumps (e.g., power, operating point, parallel, series)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Flow measurement (e.g., weirs, orifices, flumes)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Blowers (e.g., power, inlet/outlet pressure, efficiency, operating point, parallel, series)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fluid dynamics (e.g., Bernoulli, laminar flow, turbulent flow, continuity equation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Steady and unsteady flow",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.8,
+      "weight_basis": "question_count"
     },
     {
-      "id": "8",
+      "id": "",
+      "name": "Thermodynamics",
+      "question_count_min": 3,
+      "question_count_max": 5,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Thermodynamic laws (e.g., first law, second law)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Energy, heat, and work (e.g., efficiencies, coefficient of performance, energy cycles, energy conversion, conduction, convection, radiation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Behavior of ideal gases",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Surface Water Resources and Hydrology",
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Runoff calculations (e.g., land use, land cover, time of concentration, duration, intensity, frequency, runoff control, runoff management)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Water storage sizing (e.g., reservoir, detention and retention basins)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Routing (e.g., channel, reservoir)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Water quality and modeling (e.g., erosion, channel stability, stormwater quality management, wetlands, Streeter-Phelps, eutrophication)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Water budget (e.g., evapotranspiration, precipitation, infiltration, soil moisture, storage)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 9.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Groundwater, Soils, and Sediments",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic hydrogeology (e.g., aquifer properties, soil characteristics, subsurface)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Groundwater flow (e.g., Darcy’s law, specific capacity, velocity, gradient, transport mechanisms)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Drawdown (e.g., Dupuit, Jacob, Theis, Thiem)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Remediation of soil, sediment, and/or groundwater (e.g., recovery, ex-situ/in-situ treatment)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.9,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Water and Wastewater",
+      "question_count_min": 12,
+      "question_count_max": 18,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Water and wastewater characteristics (e.g., physical, chemical, biological, nutrients)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mass balance and loading rates (e.g., removal efficiencies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Physical processes (e.g., sedimentation/clarification, filtration, adsorption, membrane, flocculation, headworks, flow equalization, air stripping, activated carbon)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Chemical processes (e.g., disinfection, ion exchange, softening, coagulation, precipitation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Biological processes (e.g., activated sludge, fixed film, lagoons, phytoremediation, aerobic, anaerobic, anoxic)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sludge treatment and handling (e.g., land application, digestion, sludge dewatering, composting)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Water conservation and reuse",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.8,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Air Quality and Control",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ambient and indoor air quality (e.g., criteria, toxic and hazardous air pollutants)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Mass and energy balances (e.g., STP basis, loading rates, heating values)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Emissions (e.g., factors, rates)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Atmospheric modeling and meteorology (e.g., stability classes, dispersion modeling, lapse rates)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Gas treatment technologies (e.g., biofiltration, scrubbers, adsorbers, incineration, catalytic reducers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Particle treatment technologies (e.g., baghouses, cyclones, electrostatic precipitators)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Indoor air quality modeling and controls (e.g., air exchanges, steady- and nonsteady-state reactor model)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.9,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Solid and Hazardous Waste",
-      "weight_percent": null,
-      "objectives": []
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Mass and energy balances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solid waste management (e.g., collection, transportation, storage, composting, recycling, waste to energy)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Solid waste disposal (e.g., landfills, leachate and gas collection)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hazardous waste compatibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Site characterization (e.g., sampling, monitoring, remedial investigation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hazardous and radioactive waste treatment and disposal (e.g., physical, chemical, thermal, biological)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "9",
-      "name": "Site Assessment and Remediation",
-      "weight_percent": null,
-      "objectives": []
-    },
-    {
-      "id": "10",
-      "name": "Environmental Laws, Regulations, and Standards",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Energy and Environment",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Energy sources concepts (e.g., conventional and alternative)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Environmental impact of energy sources and production (e.g., greenhouse gas production, carbon footprint, thermal, water needs)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/FE-Environmental-CBT-specs.pdf",

@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Version 2.2",
-  "source_url": "https://ncees.org/exams/pe-exam/civil/",
+  "version": "CIVIL–TRANSPORTATION CBT Exam Specifications Effective Beginning April 2024",
+  "source_url": "https://ncees.org/wp-content/uploads/2026/04/Civ-Tran-April-2024.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 80,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
-  "exam_format": "computer based",
-  "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_format": "computer-based",
+  "duration_minutes": 540,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "You will not be allowed to bring your personal copy of the _PE Civil Reference Handbook_ into the exam room. Instead, the computer-based exam will include a PDF version of the handbook for your use. No printed copies of the handbook will be allowed in the exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The exam is computer-based. It is closed book with electronic references. The NCEES PE Civil Reference Handbook is included in the exam along with the design standards shown on the last two pages.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "It is designed for engineers with a minimum of four years of post-college work experience in their chosen engineering discipline.",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -51,40 +52,285 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Traffic Engineering",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Project Management",
+      "question_count_min": 6,
+      "question_count_max": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Quantity and cost estimating",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Project schedules (e.g., activity identification and sequencing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Economic analysis (e.g., present worth, lifecycle costs)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.5,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Highway Geometric Design",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Traffic Engineering (Capacity Analysis, Transportation Planning, and Safety Analysis)",
+      "question_count_min": 10,
+      "question_count_max": 15,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Uninterrupted flow (e.g., level of service [LOS], capacity)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Street segment interrupted flow (e.g., level of service [LOS], running time, travel speed)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Intersection capacity (e.g., at grade, signalized, roundabout, interchange)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic analysis (e.g., volume studies, peak hour factor, speed studies, modal split, trip generation, traffic impact studies)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic safety analysis (e.g., conflict analysis, crash rates, collision diagrams)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nonmotorized facilities analysis (e.g., pedestrian, bicycle)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic forecasts and monitoring",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Highway safety analysis (e.g., crash modification factors, Highway Safety Manual)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 14.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Pavement Design",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Roadside and Cross-Section Design",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Forgiving roadside concepts (e.g., clear zone, recoverable slopes, roadside obstacles)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Barrier design (e.g., barrier types, end treatments, crash cushions)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cross-section elements (e.g., lane widths, shoulders, bike lane, sidewalks, retaining walls)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Nonmotorized design considerations (e.g., shared-use paths, bicycle facilities, pedestrian facilities, ADA compliance, traffic-calming features)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.2,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Traffic Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Horizontal Design",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic circular curve elements (e.g., middle ordinate, length, chord definition, radius definition, centerline stationing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sight distance considerations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Superelevation (e.g., rate, transitions, method, components)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Special horizontal curves (e.g., compound/reverse curves, curve widening, coordination with vertical geometry)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.3,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Site Development and Design",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Vertical Design",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Vertical alignment (e.g., geometrics, vertical clearance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Stopping and passing sight distance (e.g., crest curve, sag curve)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Intersection Geometry",
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Intersection sight distance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interchanges (e.g., freeway merge, entrance and exit design, horizontal design, vertical design)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "At-grade intersection layout, including roundabouts",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 10.2,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Traffic Signals",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Traffic signal timing (e.g., clearance intervals, phasing, pedestrian crossing timing, railroad preemption)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic signal warrants",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic signal design",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Traffic Control Design",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Permanent signs and pavement markings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Temporary traffic control",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.3,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Geotechnical and Pavement",
+      "question_count_min": 6,
+      "question_count_max": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sampling, testing, evaluation, and soil stabilization techniques (e.g., soil classifications, subgrade resilient modulus, CBR, R-values, field tests, slope stability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Soil properties (e.g., strength, permeability, compressibility, phase relationships)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compaction, excavation, embankment, and mass balance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Traffic characterization parameters, pavement design, and rehabilitation procedures (e.g., flexible and rigid pavement)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 8.5,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Drainage",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Hydrology, including runoff and water quality mitigation measures",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Hydraulics, including culvert and stormwater collection system design (e.g., inlet capacities, pipe flow, hydraulic energy dissipation, peak flow mitigation/detention, open-channel flow)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.3,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2026/04/Civ-Tran-April-2024.pdf",

@@ -4,18 +4,18 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": "Edition 10.6",
-  "source_url": "https://ncees.org/engineering/fe/",
+  "version": "Effective Beginning with the July 2020 Examinations",
+  "source_url": "https://ncees.org/wp-content/uploads/2022/09/FE-Electrical-and-Computer-CBT-specs.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 110,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "computer based",
+  "exam_format": "computer-based test (CBT)",
   "duration_minutes": 360,
-  "exam_price_usd": 175.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 225,
+  "exam_price_notes": "Each time you register for an exam, you are required to pay the full exam fee.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +26,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "the _FE Reference Handbook_ is the only resource material you may use during the exam",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The FE exam is a computer-based test (CBT). It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,7 +35,7 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "The Fundamentals of Engineering (FE) exam is generally your first step in the process to becoming a licensed professional engineer (P.E.).",
   "recommended_experience": null,
   "prerequisites": [
     {
@@ -46,130 +46,555 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period."
   },
   "domains": [
     {
-      "id": "1",
+      "id": "",
       "name": "Mathematics",
-      "weight_percent": 12.8,
-      "objectives": [],
-      "weight_min": 10.0,
-      "weight_max": 15.5
+      "question_count_min": 11,
+      "question_count_max": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Algebra and trigonometry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Complex numbers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Discrete mathematics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analytic geometry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Calculus (e.g., differential, integral, single-variable, multivariable)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ordinary differential equations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Linear algebra",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vector analysis",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
+      "id": "",
+      "name": "Probability and Statistics",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Measures of central tendencies and dispersions (e.g., mean, mode, standard deviation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Probability distributions (e.g., discrete, continuous, normal, binomial, conditional probability)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Expected value (weighted average)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Ethics and Professional Practice",
-      "weight_percent": 3.6,
-      "objectives": [],
-      "weight_min": 2.7,
-      "weight_max": 4.5
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Codes of ethics (e.g., professional and technical societies, NCEES Model Law and Model Rules)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Intellectual property (e.g., copyright, trade secrets, patents, trademarks)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Safety (e.g., grounding, material safety data, PPE, radiation protection)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
+      "id": "",
       "name": "Engineering Economics",
-      "weight_percent": 3.6,
-      "objectives": [],
-      "weight_min": 2.7,
-      "weight_max": 4.5
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Time value of money (e.g., present value, future value, annuities)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Cost estimation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Risk identification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analysis (e.g., cost-benefit, trade-off, break-even)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
+      "id": "",
       "name": "Properties of Electrical Materials",
-      "weight_percent": 4.5,
-      "objectives": [],
-      "weight_min": 3.6,
-      "weight_max": 5.5
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Semiconductor materials (e.g., tunneling, diffusion/drift current, energy bands, doping bands, p-n theory)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrical (e.g., conductivity, resistivity, permittivity, magnetic permeability, noise)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thermal (e.g., conductivity, expansion)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Engineering Sciences",
-      "weight_percent": 6.8,
-      "objectives": [],
-      "weight_min": 5.5,
-      "weight_max": 8.2
+      "id": "",
+      "name": "Circuit Analysis (DC and AC Steady State)",
+      "question_count_min": 11,
+      "question_count_max": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "KCL, KVL",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Series/parallel equivalent circuits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Thevenin and Norton theorems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Node and loop analysis",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Waveform analysis (e.g., RMS, average, frequency, phase, wavelength)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Phasors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impedance",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 11.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "6",
-      "name": "Circuit Analysis",
-      "weight_percent": 11.3,
-      "objectives": [],
-      "weight_min": 9.1,
-      "weight_max": 13.6
-    },
-    {
-      "id": "7",
+      "id": "",
       "name": "Linear Systems",
-      "weight_percent": 5.9,
-      "objectives": [],
-      "weight_min": 4.5,
-      "weight_max": 7.3
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Frequency/transient response",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Resonance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Laplace transforms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transfer functions",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "8",
+      "id": "",
       "name": "Signal Processing",
-      "weight_percent": 5.9,
-      "objectives": [],
-      "weight_min": 4.5,
-      "weight_max": 7.3
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Sampling (e.g., aliasing, Nyquist theorem)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analog filters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Digital filters (e.g., difference equations, Z-transforms)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "9",
+      "id": "",
       "name": "Electronics",
-      "weight_percent": 8.2,
-      "objectives": [],
-      "weight_min": 6.4,
-      "weight_max": 10.0
+      "question_count_min": 7,
+      "question_count_max": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Models, biasing, and performance of discrete devices (e.g., diodes, transistors, thyristors)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Amplifiers (e.g., single-stage/common emitter, differential, biasing)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operational amplifiers (e.g., ideal, nonideal)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Instrumentation (e.g., measurements, data acquisition, transducers)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Power electronics (e.g., rectifiers, inverters, converters)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "10",
-      "name": "Power",
-      "weight_percent": 9.1,
-      "objectives": [],
-      "weight_min": 7.3,
-      "weight_max": 10.9
+      "id": "",
+      "name": "Power Systems",
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Power theory (e.g., power factor, single and three phase, voltage regulation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transmission and distribution (e.g., real and reactive losses, efficiency, voltage drop, delta and wye connections)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transformers (e.g., single-phase and three-phase connections, reflected impedance)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Motors and generators (e.g., synchronous, induction, dc)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "11",
+      "id": "",
       "name": "Electromagnetics",
-      "weight_percent": 5.9,
-      "objectives": [],
-      "weight_min": 4.5,
-      "weight_max": 7.3
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Electrostatics/magnetostatics (e.g., spatial relationships, vector analysis)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Electrodynamics (e.g., Maxwell equations, wave propagation)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Transmission lines (high frequency)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "12",
+      "id": "",
       "name": "Control Systems",
-      "weight_percent": 6.8,
-      "objectives": [],
-      "weight_min": 5.5,
-      "weight_max": 8.2
-    },
-    {
-      "id": "13",
-      "name": "Communications",
+      "question_count_min": 6,
+      "question_count_max": 9,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Block diagrams (e.g. feedforward, feedback)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Bode plots",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Closed-loop response, open-loop response, and stability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Controller performance (e.g., steady-state errors, settling time, overshoot)",
+          "sub_objectives": []
+        }
+      ],
       "weight_percent": 5.9,
-      "objectives": [],
-      "weight_min": 4.5,
-      "weight_max": 7.3
+      "weight_basis": "question_count"
     },
     {
-      "id": "14",
+      "id": "",
+      "name": "Communications",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic modulation/demodulation concepts (e.g., AM, FM, PCM)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Fourier transforms/Fourier series",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Multiplexing (e.g., time division, frequency division, code division)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Digital communications",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
       "name": "Computer Networks",
-      "weight_percent": 3.6,
-      "objectives": [],
-      "weight_min": 2.7,
-      "weight_max": 4.5
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Routing and switching",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Network topologies (e.g., mesh, ring, star)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Network types (e.g., LAN, WAN, internet)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Network models (e.g., OSI, TCP/IP)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Network intrusion detection and prevention (e.g., firewalls, endpoint detection, network detection)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Security (e.g., port scanning, network vulnerability testing, web vulnerability testing, penetration testing, security triad)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
     },
     {
-      "id": "15",
+      "id": "",
       "name": "Digital Systems",
-      "weight_percent": 8.2,
-      "objectives": [],
-      "weight_min": 6.4,
-      "weight_max": 10.0
+      "question_count_min": 8,
+      "question_count_max": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Number systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Boolean logic",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Logic gates and circuits",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Logic minimization (e.g., SOP, POS, Karnaugh maps)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Flip-flops and counters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Programmable logic devices and gate arrays",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "State machine design",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Timing (e.g., diagrams, asynchronous inputs, race conditions and other hazards)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 7.9,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Computer Systems",
+      "question_count_min": 5,
+      "question_count_max": 8,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Microprocessors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Memory technology and systems",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interfacing",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 5.1,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Software Engineering",
+      "question_count_min": 4,
+      "question_count_max": 6,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Algorithms (e.g., sorting, searching, complexity, big-O)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data structures (e.g., lists, trees, vectors, structures, arrays)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Software implementation (e.g., iteration, conditionals, recursion, control flow, scripting, testing)",
+          "sub_objectives": []
+        }
+      ],
+      "weight_percent": 3.9,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2022/09/FE-Electrical-and-Computer-CBT-specs.pdf",
