@@ -3,19 +3,19 @@
   "exam_name": "CCSA R82 (Check Point Certified Security Administrator)",
   "exam_code": "156-215.82",
   "certifying_body": "Check Point",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Check Point Certified Security Administrator (CCSA)",
+  "version": "R82",
   "source_url": "https://www.checkpoint.com/certifications/certified-security-administrator-ccsa/",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (70% passing)",
-  "total_questions": 90,
+  "passing_score_scale": "70%",
+  "total_questions": 100,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Pearson VUE Authorized Testing Center or via OnVUE online proctored testing",
   "duration_minutes": 90,
-  "exam_price_usd": 250.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 300,
+  "exam_price_notes": "The fee is $300 USD, but this can vary by region and testing center. Always confirm the exact price during registration on Pearson VUE.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -25,17 +25,36 @@
       "notes": "In-person test centers only; online proctoring not available for all exams"
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Closed-book exam; no personal items, notes, or reference materials permitted. No open-book policy. Scratch paper may be provided by the testing center. CCSE prereq: CCSA required. CCSM prereq: CCSE required. Online proctoring not available for all Check Point exams.",
+  "online_proctoring_available": true,
+  "id_requirements": "Verify your ID requirements with Pearson VUE in advance to avoid any issues.",
+  "exam_rules": "If choosing OnVUE, ensure you have a stable Internet connection, a quiet environment, a functioning webcam, and a microphone.",
   "certification_validity_years": 3,
   "renewal_required": true,
   "renewal_options": "Renew by passing the recertification exam before the 3-year validity period expires.",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "network security administrators, system engineers, security analysts, and anyone involved in the day-to-day management of Check Point Security Gateways and Management Servers",
+  "recommended_experience": "Check Point suggests candidates have 6-12 months of hands-on experience working with Check Point products. Additionally, a solid understanding of general networking principles, TCP/IP, and basic Linux command-line knowledge is very beneficial.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no required prerequisites for the exam.",
+      "is_required": false,
+      "source_url": "https://www.checkpoint.com/downloads/training/CCSA-Exam-Prep-Guide.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Base Knowledge (Recommended) - Unix/Linux and/or Windows OS, Internet & Networking Fundamentals and TCP/IP Networking",
+      "is_required": false,
+      "source_url": "https://www.checkpoint.com/downloads/training/CCSA-Exam-Prep-Guide.pdf"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Check Point Course (Recommended) - Check Point Deployment Administrator",
+      "is_required": false,
+      "source_url": "https://www.checkpoint.com/downloads/training/CCSA-Exam-Prep-Guide.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,

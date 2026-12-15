@@ -12,35 +12,72 @@
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Computer-based or paper test at DMV office; closed-book",
+  "exam_format": "Knowledge testing is available at all DC DMV Service Centers on a first-come, first-serve basis.",
   "duration_minutes": null,
   "exam_price_usd": 20.0,
-  "exam_price_notes": "$20 new driver's license fee",
+  "exam_price_notes": "You must pay a fee to take the knowledge test, whether you pass or fail.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV Office",
-      "scheduling_url": "https://www.dmv.org/",
-      "notes": "Walk-in or appointment at local DMV/motor vehicle office; no third-party testing center."
+      "provider": "DC DMV Service Centers",
+      "scheduling_url": null,
+      "notes": null
+    },
+    {
+      "provider": "Test Proctoring Center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
-  "online_proctoring_available": false,
-  "id_requirements": "Valid proof of identity, Social Security number, and proof of residency required. Requirements vary by state. Acceptable documents typically include a birth certificate or passport (identity), Social Security card or W-2 (SSN), and utility bill or bank statement (residency). REAL ID-compliant licenses require additional documentation.",
-  "exam_rules": "Closed-book written test on traffic laws, road signs, and safe driving practices. Calculators and personal items not permitted. Most states allow 2–3 free attempts; additional fees may apply after failures. Test administered at local DMV office on a computer terminal or paper. Most states require in-person testing; a small number offer online options for renewals.",
+  "online_proctoring_available": true,
+  "id_requirements": "present all required eligibility documents to obtain your learner permit or driver license",
+  "exam_rules": "Using smart devices (i.e. cellphone or watch), study materials, talking, etc. during the test is considered cheating and will result in a failed test.",
   "certification_validity_years": 8,
   "renewal_required": true,
   "renewal_options": "License renewal required every 4–8 years depending on state. Renewal typically does not require re-taking the written test unless the license has been expired for an extended period (usually 1–4 years, varies by state). Many states offer online or mail-in renewal for standard licenses.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "available_languages": [
+    "English",
+    "Amharic",
+    "Arabic",
+    "Cantonese",
+    "French",
+    "German",
+    "Japanese",
+    "Korean",
+    "Mandarin",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Tagalog",
+    "Thai",
+    "Vietnamese",
+    "Turkish",
+    "Hungarian",
+    "Finnish",
+    "Danish",
+    "Indonesian",
+    "Dutch",
+    "Farsi",
+    "Italian",
+    "Swedish"
+  ],
+  "target_audience": "beginning drivers",
+  "recommended_experience": "Be sure to study the manual of the license you are testing for before you take the knowledge test.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "must be at least 16 years old to get a DC DMV learner permit, and you must pass vision screening and knowledge tests",
+      "is_required": true,
+      "source_url": "https://dmv.dc.gov/service/learner-permits-and-provisional-licenses"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 1,
-    "max_attempts_per_year": null,
+    "waiting_period_days": 3,
+    "max_attempts_per_year": 6,
     "max_attempts_total": null,
-    "notes": "Most states require a 1-day wait between attempts. Some states allow same-day retake. Fees may apply for retakes after the first 2–3 attempts."
+    "notes": "If you do not receive a passing score six times within a 12-month period, you will not be allowed to take the seventh test until 12 months after you failed the first test."
   },
   "domains": [
     {

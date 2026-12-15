@@ -3,16 +3,16 @@
   "exam_name": "CDL Passenger Transport Endorsement Test",
   "exam_code": "P",
   "certifying_body": "CDL / Commercial Driver Licensing",
-  "certification_name": null,
-  "version": "2005 CDL Testing System",
+  "certification_name": "passenger endorsement",
+  "version": "2005 CDL Testing System (July 2014)",
   "source_url": "https://www.fmcsa.dot.gov/",
   "passing_score": 80,
   "passing_score_scale": "Percentage (80% passing for all CDL knowledge tests)",
   "total_questions": 20,
   "question_types": [
-    "Multiple Choice"
+    "knowledge test"
   ],
-  "exam_format": "Linear (computer-based at state DMV)",
+  "exam_format": "knowledge test on Sections 2 and 4 of this manual",
   "duration_minutes": null,
   "exam_price_usd": null,
   "exam_price_notes": "Varies by state ($0–$25)",
@@ -20,14 +20,14 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV / Driver Licensing Office",
-      "scheduling_url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license",
-      "notes": "Knowledge tests administered at state DMV or driver licensing offices. No Pearson VUE or Prometric involvement. Skills test administered at state-approved CDL third-party testing sites or DMV."
+      "provider": "State Driver License Agencies (SDLAs)",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": "Valid state-issued identification required. Must have a valid non-CDL driver's license to apply for a CDL learner's permit. DOT medical certificate (DOT physical) required for CDL issuance.",
-  "exam_rules": "Bus drivers must have a passenger endorsement on their commercial driver license. To get the endorsement you must pass a knowledge test on Sections 2 and 4 of this manual. (If your bus has air brakes, you must also pass a knowledge test on Section 5.) You must also pass the skills tests required for the class of vehicle you drive.",
+  "exam_rules": "To get the endorsement you must pass a knowledge test on Sections 2 and 4 of this manual. (If your bus has air brakes, you must also pass a knowledge test on Section 5.) You must also pass the skills tests required for the class of vehicle you drive.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "CDL valid for 4–8 years depending on state. Renewal requires current DOT medical certificate. HazMat endorsement must be renewed every 5 years (TSA STA also renewed). Contact your state DMV for state-specific renewal requirements.",
@@ -37,9 +37,10 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Required for bus drivers (school buses, charter buses, etc.)",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "Bus drivers must have a commercial driver license if they drive a vehicle designed to seat more than 16 or more persons, including the driver.",
+      "is_required": true,
+      "source_url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/2005%20CDL%20Driver%20Manual%20-July%202014%20-%20FINAL.pdf"
     }
   ],
   "retake_policy": {

@@ -4,7 +4,7 @@
   "exam_code": null,
   "certifying_body": "CDL / Commercial Driver Licensing",
   "certification_name": null,
-  "version": null,
+  "version": "2005 CDL Testing System",
   "source_url": "https://www.fmcsa.dot.gov/",
   "passing_score": 80,
   "passing_score_scale": "Percentage (80% passing for all CDL knowledge tests)",
@@ -20,9 +20,9 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "State DMV / Driver Licensing Office",
-      "scheduling_url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license",
-      "notes": "Knowledge tests administered at state DMV or driver licensing offices. No Pearson VUE or Prometric involvement. Skills test administered at state-approved CDL third-party testing sites or DMV."
+      "provider": "State Driver License Agencies (SDLAs)",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
@@ -32,14 +32,17 @@
   "renewal_required": true,
   "renewal_options": "CDL valid for 4–8 years depending on state. Renewal requires current DOT medical certificate. HazMat endorsement must be renewed every 5 years (TSA STA also renewed). Contact your state DMV for state-specific renewal requirements.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "drivers who wish to have a commercial driver license (CDL)",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Required to remove the air brake restriction from CDL",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "If you want to drive a truck or bus with air brakes, or pull a trailer with air brakes, you need to read this section.",
+      "is_required": true,
+      "source_url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/2005%20CDL%20Driver%20Manual%20-July%202014%20-%20FINAL.pdf"
     }
   ],
   "retake_policy": {
