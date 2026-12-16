@@ -3,10 +3,10 @@
   "exam_name": "IBM Certified watsonx Generative AI Engineer - Associate",
   "exam_code": null,
   "certifying_body": "IBM",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.ibm.com/training/certification/ibm-certified-watsonx-generative-ai-engineer-associate-C9007000",
-  "passing_score": null,
+  "certification_name": "IBM Certified watsonx Generative AI Engineer - Associate",
+  "version": "IBM watsonx Generative AI Engineer v1 - Associate",
+  "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-185",
+  "passing_score": 70,
   "passing_score_scale": null,
   "total_questions": 62,
   "question_types": [
@@ -38,7 +38,14 @@
   ],
   "target_audience": null,
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "Associate level certifications test foundational level skills in either a product or solution area. These exams presume that a candidate has six months to a year of hands-on experience with the product or solution.",
+      "is_required": true,
+      "source_url": "https://www.ibm.com/training/credentials/getCert/C9007000"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
@@ -50,40 +57,231 @@
       "id": "1",
       "name": "Analyze and Design a Generative AI Solution",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the five capabilities of GenAI/LLMs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Articulate the components in Gen AI Patterns",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand the limitations of GenAI/LLMs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand use cases and identify Gen AI application opportunities",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand how to choose the appropriate model for a use case",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Articulate the optimal model architecture based on a use case",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and apply various tools and techniques like AI agents, RAG , LangChain , etc",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand security risks associated with LLMs, prompt engineering, prompt, and data",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Prompt Engineering",
       "weight_percent": 16.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Differentiate between zero-shot and few-shot prompting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design prompts based on use case",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Generate prompt templates",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine the best model parameters for each GenAI prompt",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the benefits of using prompt variables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the benefits of Prompt Lab",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Articulate hyper parameter tuning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Articulate model risks",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Fine-Tuning",
       "weight_percent": 31.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the difference between hard and soft prompts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reconstruct prompts to reduce the cost of using GenAI models",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plan for Data elements for application usage",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Articulate model quantization techniques",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "LoRA",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Prepare the dataset for training",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Customize LLMs with InstructLab",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Generate synthetic data using the User Interface",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Retrieval-Augmented Generation (RAG)",
       "weight_percent": 17.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe embeddings in the context of GenAI",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Generate vector embeddings utilizing models",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe when to use a vector database",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop using libraries",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Deployment",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Plan for a deployment based on client needs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy AI Assets",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy a custom model",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plan out deployment of prompts for versioning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "High level architecture for deployment options",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Integration with Model Orchestration",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Integrate watsonx.ai with Other Services/Manage APIs and SDKs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Orchestrate AI Workflows",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand real-world Integration Scenarios",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop LLM based applications with LangChain",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": "https://www.ibm.com/training/certification/ibm-certified-watsonx-generative-ai-engineer-associate-C9007000",
+  "official_objectives_url": "https://www.ibm.com/training/credentials/getExam/C1000-185",
   "official_study_resources": [
     {
       "resource_type": "online_course",

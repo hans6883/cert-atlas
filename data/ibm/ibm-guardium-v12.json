@@ -3,10 +3,10 @@
   "exam_name": "IBM Certified Guardium Data Protection v12.x Administrator - Professional",
   "exam_code": null,
   "certifying_body": "IBM",
-  "certification_name": null,
+  "certification_name": "IBM Certified Guardium Data Protection v12.x Administrator - Professional",
   "version": null,
-  "source_url": "https://www.ibm.com/training/certification/ibm-certified-guardium-data-protection-v12x-administrator-professional-C9008300",
-  "passing_score": null,
+  "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-197",
+  "passing_score": 68,
   "passing_score_scale": null,
   "total_questions": 60,
   "question_types": [
@@ -36,9 +36,46 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "This intermediate level certification is intended for professionals who wish to validate their comprehensive knowledge of the administration of IBM Guardium Data Protection v12.x.",
+  "recommended_experience": "An IBM Certified Guardium Data Protection v12.x Administrator is an individual familiar with the architecture and use cases of IBM Guardium Data Protection (IBM GDP). They can plan, install, configure, support, and maintain the IBM GDP environment.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Knowledge of cloud concepts",
+      "is_required": true,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-197"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Knowledge of SQL fundamentals",
+      "is_required": true,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-197"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Working knowledge of networking and protocols",
+      "is_required": true,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-197"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Working knowledge of hardware or virtual machines",
+      "is_required": true,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-197"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Working knowledge of operating systems and databases",
+      "is_required": true,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-197"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Knowledge of risk/vulnerability management, auditing, and compliance",
+      "is_required": true,
+      "source_url": "https://www.ibm.com/training/credentials/getExam/C1000-197"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
@@ -50,52 +87,210 @@
       "id": "1",
       "name": "Architecture / Planning / Designing",
       "weight_percent": 13.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain GDP Architecture",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Monitoring Methods",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define License Types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Plan advanced analytics",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Deploy and Configure",
       "weight_percent": 23.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Appliances",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Anomaly Detection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy Monitoring Agents",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure Advanced Analytics",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage Groups",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create Data Source Definitions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure Integrations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Access Management",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Discover, Assess and Harden",
       "weight_percent": 8.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Database Discovery",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Sensitive Data Discovery & Classification",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Vulnerability Assessment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "CAS",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Policy Management",
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define Policy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Install a Policy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Policy Maintenance",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Reporting and Alerting",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Report Building",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Alerts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Investigation Dashboard",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "System Health",
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Check Guardium Deployment Health",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Data Management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Alert Builder",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Maintenance",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Appliance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Agents",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Troubleshooting",
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Support",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reviewing Configurations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshooting Problems",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": "https://www.ibm.com/training/certification/ibm-certified-guardium-data-protection-v12x-administrator-professional-C9008300",
+  "official_objectives_url": "https://www.ibm.com/training/credentials/getExam/C1000-197",
   "official_study_resources": [
     {
       "resource_type": "online_course",
