@@ -7,12 +7,12 @@
   "version": null,
   "source_url": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa",
   "passing_score": 71,
-  "passing_score_scale": "percentage",
-  "total_questions": 115,
+  "passing_score_scale": "71%",
+  "total_questions": 82,
   "question_types": [
-    "Performance-Based"
+    "performance-based challenges"
   ],
-  "exam_format": "Multiple Choice",
+  "exam_format": "hands-on exam format that replaces traditional multiple-choice testing with performance-based challenges in realistic lab environments",
   "duration_minutes": 180,
   "exam_price_usd": 949.0,
   "exam_price_notes": null,
@@ -20,19 +20,19 @@
   "exam_registration_url": "https://exams.giac.org/pages/attempts",
   "testing_centers": [
     {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/giac",
-      "notes": "Available at Pearson VUE test centers worldwide"
-    },
-    {
       "provider": "ProctorU (Remote)",
       "scheduling_url": "https://www.proctoru.com/",
       "notes": "Online remote proctoring via ProctorU"
+    },
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": "https://home.pearsonvue.com/giac",
+      "notes": "Available at Pearson VUE test centers worldwide"
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. ID must match the name on the exam registration. Acceptable forms include passport, driver's license, or national ID card.",
-  "exam_rules": "Open-book exam. Physical and electronic notes are permitted — building a comprehensive index is a key preparation strategy. No internet access during the exam except to pre-loaded approved materials. Proctored at Pearson VUE centers or online via ProctorU. Candidates have a 4-month window to schedule and take the exam after registration.",
+  "exam_rules": "All GIAC Certification exams are web-based and required to be proctored.",
   "certification_validity_years": 4,
   "renewal_required": true,
   "renewal_options": "Certifications are valid for 4 years. Renewal requires 36 CPE (Continuing Professional Education) credits earned over the 4-year period, plus a $429 renewal fee. Alternatively, candidates may retake the current exam to renew.",
@@ -41,7 +41,7 @@
     "English"
   ],
   "target_audience": "Incident Response Team members, Threat hunters, SOC analysts, Experienced digital forensic analysts, Information security professionals, Federal agents and law enforcement professionals, Red Team members, penetration testers, and exploit developers",
-  "recommended_experience": "Not explicitly detailed in content",
+  "recommended_experience": "Practical work experience can help ensure that you have mastered the skills necessary for certification",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -59,62 +59,112 @@
     {
       "id": "1",
       "name": "Analyzing Volatile Malicious Event Artifacts",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of abnormal activity within the structure of Windows memory and be able to identify artifacts such as malicious processes, suspicious drivers and malware techniques such as code injection and rootkits.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Analyzing Volatile Windows Event Artifacts",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of normal activity within the structure of Windows memory and be able to identify artifacts such as network connections, memory resident command line artifacts and processes, handles and threads.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Enterprise Environment Incident Response",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the steps of the incident response process, attack progression, and adversary fundamentals and how to rapidly assess and analyze systems in an enterprise environment scaling tools to meet the demands of large investigations.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "File System Timeline Artifact Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the Windows filesystem time structure and how these artifacts are modified by system and user activity.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Identification of Malicious System and User Activity",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the techniques required to identify and document indicators of compromise on a system, detect malware and attacker tools, attribute activity to events and accounts, and identify and compensate for anti-forensic actions using memory and disk resident artifacts.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Identification of Normal System and User Activity",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the techniques required to identify, document, and differentiate normal and abnormal system and user activity using memory and disk resident artifacts.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Introduction to File System Timeline Forensics",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of the methodology required to collect and process timeline data from a Windows system.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Introduction to Memory Forensics",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of how and when to collect volatile data from a system and how to document and preserve the integrity of volatile evidence.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
       "name": "NTFS Artifact Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of core structures of the Windows filesystems, and the ability to identify, recover, and analyze evidence from any file system layer, including the data storage layer, metadata layer, and filename layer.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
       "name": "Windows Artifact Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "The candidate will demonstrate an understanding of Windows system artifacts and how to collect and analyze data such as system back up and restore data and evidence of application execution.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/",
