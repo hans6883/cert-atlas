@@ -3,22 +3,21 @@
   "exam_name": "CCNP Enterprise Core (ENCOR)",
   "exam_code": "350-401",
   "certifying_body": "Cisco",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Cisco Certified Specialist - Enterprise Core",
+  "version": "v1.2",
   "source_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-401-ENCORE-v1.2.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass/fail",
   "total_questions": 100,
   "question_types": [
-    "Multiple Choice",
-    "Drag and Drop",
-    "Fill in the Blank",
-    "Testlet"
+    "performance-based questions",
+    "multiple choice",
+    "drag-and-drop"
   ],
   "exam_format": "Linear",
   "duration_minutes": 120,
   "exam_price_usd": 400.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "$US400, or use Cisco Learning Credits",
   "voucher_url": null,
   "exam_registration_url": "https://home.pearsonvue.com/cisco",
   "testing_centers": [
@@ -33,12 +32,11 @@
   "exam_rules": "No notes, books, or electronic devices. Scratch paper or whiteboard provided. No breaks for most exams; timer continues during any unscheduled break.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn Continuing Education (CE) credits, pass any Associate or higher exam, pass any technology core exam, or pass a Professional or Specialist exam. Credits tracked on cisco.com.",
+  "renewal_options": "You can renew with Continuing Education credits or retake exams before they expire.",
   "continuing_education_units": null,
   "available_languages": [
     "English",
-    "Japanese",
-    "Simplified Chinese"
+    "Japanese"
   ],
   "target_audience": null,
   "recommended_experience": null,
@@ -54,37 +52,222 @@
       "id": "1",
       "name": "Architecture",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the different design principles used in an enterprise network",
+          "sub_objectives": [
+            "High-level enterprise network design such as 2-tier, 3-tier, fabric, and cloud",
+            "High availability techniques such as redundancy, FHRP, and SSO"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the working principles of the Cisco Catalyst SD-WAN solution",
+          "sub_objectives": [
+            "SD-WAN control and data planes elements",
+            "Benefits and limitations of Catalyst SD-WAN solution"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Explain the working principles of the Cisco SD-Access solution",
+          "sub_objectives": [
+            "SD-Access control and data planes elements",
+            "Traditional campus interoperating with SD-Access"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interpret QoS configurations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Virtualization",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe device virtualization technologies",
+          "sub_objectives": [
+            "Hypervisor type 1 and 2",
+            "Virtual machine",
+            "Virtual switching"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure and verify data path virtualization technologies",
+          "sub_objectives": [
+            "VRF",
+            "GRE and IPsec tunneling"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe network virtualization concepts",
+          "sub_objectives": [
+            "LISP",
+            "VXLAN"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Infrastructure",
       "weight_percent": 30.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Layer 2",
+          "sub_objectives": [
+            "Troubleshoot static and dynamic 802.1q trunking protocols",
+            "Troubleshoot static and dynamic EtherChannels",
+            "Configure and verify common Spanning Tree Protocols (RSTP, MST) and Spanning Tree enhancements such as root guard and BPDU guard"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Layer 3",
+          "sub_objectives": [
+            "Compare routing concepts of EIGRP and OSPF (advanced distance vector vs. link state, load balancing, path selection, path operations, metrics, and area types)",
+            "Configure simple OSPFv2/v3 environments, including multiple normal areas, summarization, and filtering (neighbor adjacency, point-to-point, and broadcast network types, and passive-interface)",
+            "Configure and verify eBGP between directly connected neighbors (best path selection algorithm and neighbor relationships)",
+            "Describe policy-based routing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "IP Services",
+          "sub_objectives": [
+            "Interpret network time protocol configurations such as NTP and PTP",
+            "Configure NAT/PAT",
+            "Configure first hop redundancy protocols, such as HSRP, VRRP",
+            "Describe multicast protocols, such as RPF check, PIM SM, IGMP v2/v3, SSM, bidir, and MSDP"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Network Assurance",
       "weight_percent": 10.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Diagnose network problems using such as debugs, conditional debugs, traceroute, ping, SNMP, and syslog",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify Flexible NetFlow",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure SPAN/RSPAN/ERSPAN",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify IPSLA",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe how Cisco Catalyst Center (formerly Cisco DNA Center) is used to apply network configuration, monitoring, and management using traditional and AI-powered workflows",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and verify NETCONF and RESTCONF",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Security",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure and verify device access control",
+          "sub_objectives": [
+            "Lines and local user authentication",
+            "Authentication and authorization using AAA"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure and verify infrastructure security features",
+          "sub_objectives": [
+            "ACLs",
+            "CoPP"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe REST API security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the components of network security design",
+          "sub_objectives": [
+            "Threat defense",
+            "Endpoint security",
+            "Next-generation firewall",
+            "TrustSec and MACsec"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Automation and Artificial Intelligence",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Interpret basic Python components and scripts",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Construct valid JSON-encoded files",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the high-level principles and benefits of a data modeling language, such as YANG",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe APIs for Cisco Catalyst Center and SD-WAN Manager",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret REST API response codes and results in payload using Cisco Catalyst Center and RESTCONF",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Construct an EEM applet to automate configuration, troubleshooting, or data collection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare agent vs. agentless orchestration tools",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-401-ENCORE-v1.2.pdf",

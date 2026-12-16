@@ -4,73 +4,607 @@
   "exam_code": "Series 65",
   "certifying_body": "FINRA",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.finra.org/registration-exams-ce/qualification-exams/series65",
-  "passing_score": 72,
-  "passing_score_scale": null,
+  "version": "Series 65 Test Specifications",
+  "source_url": "https://www.nasaa.org/wp-content/uploads/2023/02/Series-65-Outline-June-2023.pdf",
+  "passing_score": 92,
+  "passing_score_scale": "92/130",
   "total_questions": 130,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "closed book test",
   "duration_minutes": 180,
   "exam_price_usd": 187.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "pay the $187 examination fee to FINRA",
   "voucher_url": null,
-  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams",
+  "exam_registration_url": "https://www.finra.org/registration-exams-ce/qualification-exams/enroll",
   "testing_centers": [
     {
-      "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/finra",
-      "notes": "In-person at Prometric testing centers; online proctoring available for some exams"
+      "provider": "FINRA",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Two forms of ID required: one government-issued photo ID (primary) and one secondary ID. Name on ID must match FINRA registration exactly.",
-  "exam_rules": "Closed-book. No personal items in exam room. On-screen calculator provided. Scratch paper provided. No phones or electronic devices. Monitored by proctor.",
+  "exam_rules": "The Series 65 examination is conducted as a closed book test. Although not necessary, scratch paper may be used by a candidate and will be provided by a testing proctor upon request. (Scratch paper must be returned to the proctor after the test.)",
   "certification_validity_years": null,
   "renewal_required": true,
-  "renewal_options": "FINRA licenses remain active as long as registered with a member firm. Regulatory Element continuing education required within 120 days of 2-year anniversary, then every 3 years. Firm Element CE also required annually. If registration lapses, must retake exam after 2+ years of inactivity.",
+  "renewal_options": "The IAR EVEP program allows eligible individuals the opportunity to maintain the validity of their Series 65 exam for up to five years for states that adopt the model rule by completing annual CE requirements.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "designed to qualify candidates as investment adviser representatives",
   "recommended_experience": null,
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period after first and second failed attempts. 180-day waiting period after third failed attempt and any subsequent failures. Full exam fee required for each retake."
+    "notes": "a minimum of 30 days after failing the first examination before the second taking of the examination can be scheduled; (2) a minimum of 30 days after failing the examination for the second time before the third taking of the examination can be scheduled; and (3) a minimum of 180 days after failing the examination for a third time before the fourth taking of the examination (and each subsequent taking) can be scheduled."
   },
   "domains": [
     {
       "id": "1",
       "name": "Economic Factors and Business Information",
       "weight_percent": 15.0,
-      "objectives": []
+      "question_count": 20,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Basic Economic Concepts",
+          "sub_objectives": [
+            "business cycles",
+            "monetary and fiscal policies",
+            "global factors",
+            "currency valuation and effective exchange rates",
+            "sovereign debt",
+            "geopolitical",
+            "inflation/deflation",
+            "interest rates, yield curves, credit spreads",
+            "economic indicators",
+            "Gross Domestic Product (GDP)",
+            "employment indicators",
+            "trade deficit",
+            "Consumer Price Index (CPI)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Financial Reporting",
+          "sub_objectives": [
+            "financial reports",
+            "income statement",
+            "balance sheet",
+            "statement of cash flow",
+            "auditor disclosures (qualified vs unqualified)",
+            "corporate SEC filings",
+            "annual reports",
+            "Accounting Fundamentals",
+            "audited v. unaudited",
+            "cash v. accrual accounting"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Analytical Methods",
+          "sub_objectives": [
+            "time value of money concepts",
+            "internal rate of return (IRR)",
+            "net present value (NPV)",
+            "future value (FV)",
+            "descriptive statistics (e.g., mean; median; mode; range; standard deviation; Alpha, Beta, and Sharpe ratios; correlation)",
+            "financial ratio interpretation and calculation",
+            "current ratio",
+            "quick ratio",
+            "debt-to-equity ratio",
+            "valuation factors, interpretation and calculation",
+            "price-to-earnings",
+            "price-to-book"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Types of Risk",
+          "sub_objectives": [
+            "systematic risks (e.g., interest rate risk, sector risk, geopolitical risk)",
+            "unsystematic risks (e.g., credit risk, legal/regulatory risk, financial risk, issuer specific risk)",
+            "opportunity cost",
+            "capital structure including liquidation priority (e.g., debt, preferred stock, common stock)"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Investment Vehicle Characteristics",
       "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 32,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Types and Characteristics of Cash and Cash Equivalents",
+          "sub_objectives": [
+            "insured deposits",
+            "demand deposits",
+            "certificates of deposit",
+            "money market instruments",
+            "commercial paper",
+            "Treasury bills"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Types of Fixed Income Securities",
+          "sub_objectives": [
+            "U.S. government securities",
+            "Treasury securities (e.g., Bills, Notes, Bonds)",
+            "Treasury Inflation-Protected Securities (TIPS)",
+            "asset-backed securities",
+            "corporate bonds",
+            "municipal bonds",
+            "general obligation",
+            "revenue",
+            "insured",
+            "tax implications",
+            "foreign-issued bonds",
+            "government/sovereign debt",
+            "corporate debt"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Characteristics and Valuation Factors of Fixed Income Securities",
+          "sub_objectives": [
+            "fixed income characteristics",
+            "tax implications",
+            "bond ratings",
+            "market liquidity",
+            "liquidation preference (e.g., debt, preferred stock)",
+            "call features",
+            "coupon v. zero coupon",
+            "duration",
+            "pricing (par, premium, or discount)",
+            "risk",
+            "yield",
+            "fixed income valuation factors",
+            "duration",
+            "maturity",
+            "yield to call",
+            "yield to maturity",
+            "coupon",
+            "conversion valuation",
+            "bond ratings",
+            "credit spread",
+            "discounted cash flow"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Types of Equity Securities",
+          "sub_objectives": [
+            "common stock (domestic, foreign, American Depositary Receipt (ADR))",
+            "preferred, convertible preferred stock, floating rate preferred"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Characteristics of Equity Securities",
+          "sub_objectives": [
+            "shareholder rights",
+            "voting rights",
+            "antidilution (preemptive right)",
+            "liquidation preferences",
+            "restricted stock and resale restrictions",
+            "dividends",
+            "employee stock options",
+            "incentive",
+            "nonqualified"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Methods Used to Determine the Value of Equity Securities",
+          "sub_objectives": [
+            "technical analysis",
+            "fundamental analysis",
+            "dividend discount",
+            "discounted cash flow"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Equity Public Offering",
+          "sub_objectives": [
+            "initial public offering (IPO)",
+            "secondary offering",
+            "special purpose acquisition companies (SPAC)/blind pools/blank check"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Types of Pooled Investments",
+          "sub_objectives": [
+            "mutual funds",
+            "open-end",
+            "closed-end",
+            "private funds",
+            "hedge funds",
+            "private equity",
+            "venture capital",
+            "unit investment trusts (UITs)",
+            "exchange traded funds (ETFs)",
+            "real estate investment trusts (REITs) (liquid and non-liquid)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Characteristics of Pooled Investments",
+          "sub_objectives": [
+            "share classes",
+            "liquidity",
+            "tax implications",
+            "fee structures and other costs",
+            "pricing",
+            "net asset value",
+            "discount/premium (e.g., ETFs, closed-end funds)",
+            "benefits and risks",
+            "relative comparisons",
+            "benchmarks",
+            "manager tenure",
+            "change in investment policy",
+            "style"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Types of Derivative Securities",
+          "sub_objectives": [
+            "options and warrants (definitions)",
+            "futures (definitions)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Characteristics of Derivative Securities",
+          "sub_objectives": [
+            "costs, benefits, and risks of derivative securities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Alternative Investments",
+          "sub_objectives": [
+            "limited partnerships",
+            "exchange traded notes",
+            "leveraged funds",
+            "inverse funds",
+            "structured products"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Insured-Based Products",
+          "sub_objectives": [
+            "annuities (definitions)",
+            "variable annuities",
+            "fixed annuities",
+            "indexed annuities",
+            "life insurance (definitions)",
+            "whole",
+            "term",
+            "universal",
+            "variable"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other Assets",
+          "sub_objectives": [
+            "commodities and precious metals",
+            "Digital assets (definition) (distinction, characteristics, and risks, securities, currencies, and assets)"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Client Investment Recommendations and Strategies",
       "weight_percent": 30.0,
-      "objectives": []
+      "question_count": 39,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Type of Client",
+          "sub_objectives": [
+            "individual, natural person(s), sole proprietorship",
+            "business entities",
+            "general partnership",
+            "limited partnership",
+            "limited liability company (LLC)",
+            "C and S-corporations",
+            "trusts and estates",
+            "foundations and charities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Client Profile",
+          "sub_objectives": [
+            "financial goals and objectives",
+            "current and future financial situation",
+            "cash flow",
+            "balance sheet",
+            "existing investments",
+            "tax situation",
+            "social security and pensions",
+            "risk tolerance",
+            "nonfinancial investment considerations (e.g., values including environmental, social, governance, and religious criteria; experience; life events; life stage; behavioral finance)",
+            "client data gathering (e.g., client identification; questionnaires; interviews)",
+            "time horizon."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Capital Market Theory",
+          "sub_objectives": [
+            "investment theories, models, and hypotheses",
+            "Capital Asset Pricing Model (CAPM)",
+            "Modern Portfolio Theory",
+            "Efficient Market Hypothesis"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Portfolio Management Strategies, Styles and Techniques",
+          "sub_objectives": [
+            "strategies",
+            "strategic asset allocation",
+            "tactical asset allocation",
+            "styles",
+            "active",
+            "passive",
+            "growth",
+            "value",
+            "income",
+            "capital appreciation",
+            "techniques",
+            "diversification",
+            "sector rotation",
+            "dollar-cost averaging",
+            "purchasing or selling options",
+            "leveraging",
+            "volatility management",
+            "inverse strategies",
+            "high frequency trading"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tax Considerations",
+          "sub_objectives": [
+            "income tax fundamentals: individual",
+            "capital gains",
+            "qualified dividends",
+            "tax basis",
+            "marginal bracket",
+            "alternative minimum tax",
+            "pension and retirement plan distributions (e.g., required minimum distributions (RMD))",
+            "government benefit implications (definition) (e.g., income related monthly adjustment amounts (IRMAA))",
+            "income tax fundamentals: corporate (C vs S), trusts, passthrough entities (REIT, MLP, LLC)",
+            "wealth transfer: estate tax and gift tax fundamentals (e.g., exemptions; unified credit; annual vs lifetime; portability)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Retirement Plans",
+          "sub_objectives": [
+            "Individual Retirement Accounts (traditional and Roth)",
+            "Solo 401(k) (traditional and Roth)",
+            "qualified retirement plans (e.g., defined benefit and defined contribution plans; company 401(k); 403(b) plan; 457 plan; SIMPLE IRA; SEP)",
+            "nonqualified retirement plans"
+          ]
+        },
+        {
+          "id": "",
+          "title": "ERISA Issues",
+          "sub_objectives": [
+            "fiduciary issues",
+            "investment, qualified default investment alternative (QDIA), and diversification choices",
+            "investment policy statement",
+            "prohibited transactions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Special Types of Accounts",
+          "sub_objectives": [
+            "education-related",
+            "529s",
+            "Coverdell IRA",
+            "Uniform Transfers to Minors Act (UTMA)/Uniform Gift to Minors Act (UGMA)",
+            "health-savings accounts (HSA)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Ownership and Estate Planning Techniques",
+          "sub_objectives": [
+            "types of ownership (joint tenants with rights of survivorship (JTWROS); tenants in common (TIC); tenancy by the entirety (TBE), community property with rights of survivorship (CPWROS))",
+            "joint tenants with rights of survivorship (JTWROS)",
+            "tenants in common (TIC)",
+            "tenancy by the entirety (TBE)",
+            "transfer-on-death (TOD)/pay-on-death (POD)",
+            "beneficiary designation including per stirpes",
+            "trusts and wills (basic concepts)",
+            "qualified domestic relations order (QDROs)",
+            "donor advised funds"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Trading Securities",
+          "sub_objectives": [
+            "terminology",
+            "bids",
+            "offers",
+            "market, limit, or stop order",
+            "short sale",
+            "cash accounts",
+            "margin accounts",
+            "principal or agency trades",
+            "payment for order flow",
+            "role of introducing broker-dealers, clearing broker-dealers/custodians, market makers, and exchanges",
+            "costs of trading securities",
+            "commissions",
+            "markups",
+            "spread",
+            "best execution"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Portfolio Performance Measures",
+          "sub_objectives": [
+            "returns (e.g., risk-adjusted; time-weighted; dollar-weighted; annualized; total; indexed; holding period; internal rate of return (IRR); expected; inflation-adjusted; after tax)",
+            "risk-adjusted",
+            "time-weighted",
+            "dollar-weighted",
+            "annualized",
+            "total",
+            "holding period",
+            "internal rate of return (IRR)",
+            "expected",
+            "inflation-adjusted",
+            "after tax",
+            "current yield",
+            "relevant benchmarks"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Laws, Regulations, and Guidelines Including Prohibition on Unethical Business Practices",
       "weight_percent": 30.0,
-      "objectives": []
+      "question_count": 39,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Regulation of Investment Advisers, Including State-Registered and Federal Covered Advisers",
+          "sub_objectives": [
+            "definitions of Investment Advisers (e.g., Investment Adviser, Exempt Reporting Adviser)",
+            "notice filing requirements",
+            "registration/post-registration",
+            "books and records requirements",
+            "registration maintenance requirements (e.g., update uniform forms, continuing education requirements for IARs)",
+            "Investment Adviser Representative supervision"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Regulation of Investment Adviser Representatives",
+          "sub_objectives": [
+            "definition of an Investment Adviser Representative",
+            "registration/post-registration",
+            "activities requiring registration, exclusions from registration, and registration authority",
+            "registration maintenance requirements (e.g., update uniform forms, continuing education requirements, disclosure of reportable events)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Regulation of Broker-Dealers",
+          "sub_objectives": [
+            "definitions of Broker-Dealers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Regulation of Agents of Broker-Dealers",
+          "sub_objectives": [
+            "definition of an Agent of a Broker-Dealer"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Regulation of Securities and Issuers",
+          "sub_objectives": [
+            "securities",
+            "definitions",
+            "state registration requirements/post-registration requirements",
+            "exemptions and exclusions from registration (basic concepts)",
+            "issuers",
+            "definition",
+            "registration of issuer Agents",
+            "finders",
+            "state enforcement and antifraud authority"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Remedies and Administrative Provisions",
+          "sub_objectives": [
+            "authority of state securities Administrator",
+            "administrative actions",
+            "other penalties and liabilities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Communication with Clients and Prospects",
+          "sub_objectives": [
+            "required disclosures to clients",
+            "unlawful representations concerning registrations",
+            "performance guarantees prohibition",
+            "client contracts",
+            "correspondence and advertising",
+            "social media",
+            "email/digital messaging",
+            "website and internet communications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Ethical Practices and Fiduciary Obligations",
+          "sub_objectives": [
+            "compensation",
+            "fees",
+            "commissions",
+            "performance based fees",
+            "soft dollars",
+            "disclosure of compensation",
+            "client funds and securities",
+            "custody",
+            "discretion",
+            "trading authorization",
+            "recommendation/advice to client standard of care",
+            "anti-money laundering (AML)",
+            "custody definition and obligations",
+            "conflicts of interest, impermissible activities, fiduciary and other ethics issues",
+            "loans to and from customers",
+            "sharing in profits and losses in a customer account",
+            "client confidentiality",
+            "insider trading",
+            "selling away",
+            "market manipulation",
+            "personal securities transactions",
+            "outside securities accounts",
+            "initial holdings and quarterly reports",
+            "political contribution",
+            "excessive trading",
+            "exploitation of vulnerable adults",
+            "other prohibited activities",
+            "cyber security, privacy, and data protection.",
+            "business continuity plan",
+            "disaster recovery",
+            "succession planning"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.nasaa.org/wp-content/uploads/2023/02/Series-65-Outline-June-2023.pdf",
   "official_study_resources": [
     {
       "resource_type": "pdf",

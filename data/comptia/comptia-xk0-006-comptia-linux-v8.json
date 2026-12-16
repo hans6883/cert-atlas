@@ -4,12 +4,15 @@
   "exam_code": "XK0-006",
   "certifying_body": "CompTIA",
   "certification_name": "CompTIA Linux+",
-  "version": null,
-  "source_url": "https://www.comptia.org/en/certifications/linux/",
+  "version": "V8",
+  "source_url": "https://www.comptia.org/en/certifications/linux",
   "passing_score": 720,
-  "passing_score_scale": null,
-  "total_questions": null,
-  "question_types": [],
+  "passing_score_scale": "on a scale of 100–900",
+  "total_questions": 90,
+  "question_types": [
+    "multiple-choice",
+    "performance-based"
+  ],
   "exam_format": null,
   "duration_minutes": 90,
   "exam_price_usd": null,
@@ -27,52 +30,77 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "roles like Linux systems administrator, systems engineer, and network engineer",
+  "recommended_experience": "12 months of hands-on experience with Linux servers; CompTIA A+, Network+, or Server+, or comparable knowledge is recommended.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "12 months of hands-on experience with Linux servers",
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/certifications/linux"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "CompTIA A+, Network+, or Server+, or comparable knowledge is recommended",
+      "is_required": false,
+      "source_url": "https://www.comptia.org/en/certifications/linux"
+    }
+  ],
   "retake_policy": null,
   "domains": [
     {
       "id": "1.0",
       "name": "System Management",
       "weight_percent": 23.0,
-      "weight_min": 23.0,
-      "weight_max": 23.0,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Linux basics: Identify boot process steps, kernel, filesystems, and architectures.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Linux basics:",
+          "sub_objectives": [
+            "Identify boot process steps, kernel, filesystems, and architectures."
+          ]
         },
         {
-          "id": "1.2",
-          "title": "Device management: Manage kernel modules, hardware components, and device utilities.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Device management:",
+          "sub_objectives": [
+            "Manage kernel modules, hardware components, and device utilities."
+          ]
         },
         {
-          "id": "1.3",
-          "title": "Storage management: Configure LVM, RAID, partitions, and mounted storage.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Storage management:",
+          "sub_objectives": [
+            "Configure LVM, RAID, partitions, and mounted storage."
+          ]
         },
         {
-          "id": "1.4",
-          "title": "Network configuration: Set up hosts, DNS, interfaces, and network tools.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Network configuration:",
+          "sub_objectives": [
+            "Set up hosts, DNS, interfaces, and network tools."
+          ]
         },
         {
-          "id": "1.5",
-          "title": "Shell operations: Use navigation, editing, redirection, and environment variables.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Shell operations:",
+          "sub_objectives": [
+            "Use navigation, editing, redirection, and environment variables."
+          ]
         },
         {
-          "id": "1.6",
-          "title": "Backups and restores: Perform archiving, compression, and data recovery.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Backups and restores:",
+          "sub_objectives": [
+            "Perform archiving, compression, and data recovery."
+          ]
         },
         {
-          "id": "1.7",
-          "title": "Virtualization: Deploy hypervisors, create VMs, and manage disk images.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Virtualization:",
+          "sub_objectives": [
+            "Deploy hypervisors, create VMs, and manage disk images."
+          ]
         }
       ]
     },
@@ -80,38 +108,48 @@
       "id": "2.0",
       "name": "Services and User Management",
       "weight_percent": 20.0,
-      "weight_min": 20.0,
-      "weight_max": 20.0,
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Files & directories: Control permissions, create links, and manage special files.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Files & directories:",
+          "sub_objectives": [
+            "Control permissions, create links, and manage special files."
+          ]
         },
         {
-          "id": "2.2",
-          "title": "Account management: Add, remove, and modify users and groups.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Account management:",
+          "sub_objectives": [
+            "Add, remove, and modify users and groups."
+          ]
         },
         {
-          "id": "2.3",
-          "title": "Process control: Monitor states, adjust priorities, and schedule jobs.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Process control:",
+          "sub_objectives": [
+            "Monitor states, adjust priorities, and schedule jobs."
+          ]
         },
         {
-          "id": "2.4",
-          "title": "Software management: Install, update, or remove packages and repositories.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Software management:",
+          "sub_objectives": [
+            "Install, update, or remove packages and repositories."
+          ]
         },
         {
-          "id": "2.5",
-          "title": "Systems management: Start, stop, and review services, logs, and timers.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Systems management:",
+          "sub_objectives": [
+            "Start, stop, and review services, logs, and timers."
+          ]
         },
         {
-          "id": "2.6",
-          "title": "Containers: Operate container runtimes, manage images, and create networks.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Containers:",
+          "sub_objectives": [
+            "Operate container runtimes, manage images, and create networks."
+          ]
         }
       ]
     },
@@ -119,38 +157,48 @@
       "id": "3.0",
       "name": "Security",
       "weight_percent": 18.0,
-      "weight_min": 18.0,
-      "weight_max": 18.0,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Auth & accounting: Configure PAM, LDAP, Kerberos, and enable auditing.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Auth & accounting:",
+          "sub_objectives": [
+            "Configure PAM, LDAP, Kerberos, and enable auditing."
+          ]
         },
         {
-          "id": "3.2",
-          "title": "Firewalls: Set firewalls using iptables, nftables, UFW, and zone rules.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Firewalls:",
+          "sub_objectives": [
+            "Set firewalls using iptables, nftables, UFW, and zone rules."
+          ]
         },
         {
-          "id": "3.3",
-          "title": "OS hardening: Apply permissions, configure sudo, and secure remote access.",
-          "sub_objectives": []
+          "id": "",
+          "title": "OS hardening:",
+          "sub_objectives": [
+            "Apply permissions, configure sudo, and secure remote access."
+          ]
         },
         {
-          "id": "3.4",
-          "title": "Account security: Enforce password policies, restrict shells, and enable MFA.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Account security:",
+          "sub_objectives": [
+            "Enforce password policies, restrict shells, and enable MFA."
+          ]
         },
         {
-          "id": "3.5",
-          "title": "Cryptography: Encrypt files, use hashing, and manage certificates.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Cryptography:",
+          "sub_objectives": [
+            "Encrypt files, use hashing, and manage certificates."
+          ]
         },
         {
-          "id": "3.6",
-          "title": "Compliance: Verify integrity, run scans, and maintain standards.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Compliance:",
+          "sub_objectives": [
+            "Verify integrity, run scans, and maintain standards."
+          ]
         }
       ]
     },
@@ -158,33 +206,41 @@
       "id": "4.0",
       "name": "Automation, Orchestration, and Scripting",
       "weight_percent": 17.0,
-      "weight_min": 17.0,
-      "weight_max": 17.0,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Automation: Automate tasks with Ansible, Puppet, and CI/CD tools.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Automation:",
+          "sub_objectives": [
+            "Automate tasks with Ansible, Puppet, and CI/CD tools."
+          ]
         },
         {
-          "id": "4.2",
-          "title": "Shell scripting: Write and troubleshoot variables, functions, and logic flows.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Shell scripting:",
+          "sub_objectives": [
+            "Write and troubleshoot variables, functions, and logic flows."
+          ]
         },
         {
-          "id": "4.3",
-          "title": "Python basics: Develop scripts using environments, packages, and data types.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Python basics:",
+          "sub_objectives": [
+            "Develop scripts using environments, packages, and data types."
+          ]
         },
         {
-          "id": "4.4",
-          "title": "Version control: Manage code with Git workflows and tagging.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Version control:",
+          "sub_objectives": [
+            "Manage code with Git workflows and tagging."
+          ]
         },
         {
-          "id": "4.5",
-          "title": "AI best practices: Apply code generation and prompt engineering responsibly.",
-          "sub_objectives": []
+          "id": "",
+          "title": "AI best practices:",
+          "sub_objectives": [
+            "Apply code generation and prompt engineering responsibly."
+          ]
         }
       ]
     },
@@ -192,33 +248,41 @@
       "id": "5.0",
       "name": "Troubleshooting",
       "weight_percent": 22.0,
-      "weight_min": 22.0,
-      "weight_max": 22.0,
       "objectives": [
         {
-          "id": "5.1",
-          "title": "System monitoring: Monitor health, logs, and event alerts.",
-          "sub_objectives": []
+          "id": "",
+          "title": "System monitoring:",
+          "sub_objectives": [
+            "Monitor health, logs, and event alerts."
+          ]
         },
         {
-          "id": "5.2",
-          "title": "Hardware/storage: Diagnose boot, mount, and repair issues.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Hardware/storage:",
+          "sub_objectives": [
+            "Diagnose boot, mount, and repair issues."
+          ]
         },
         {
-          "id": "5.3",
-          "title": "Networking: Resolve firewall, routing, DNS, and connectivity problems.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Networking:",
+          "sub_objectives": [
+            "Resolve firewall, routing, DNS, and connectivity problems."
+          ]
         },
         {
-          "id": "5.4",
-          "title": "Security: Fix SELinux, permission, and vulnerability issues.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Security:",
+          "sub_objectives": [
+            "Fix SELinux, permission, and vulnerability issues."
+          ]
         },
         {
-          "id": "5.5",
-          "title": "Performance: Analyze CPU, memory, I/O, and optimize response times.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Performance:",
+          "sub_objectives": [
+            "Analyze CPU, memory, I/O, and optimize response times."
+          ]
         }
       ]
     }
