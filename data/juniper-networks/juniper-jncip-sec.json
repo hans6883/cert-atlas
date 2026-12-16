@@ -3,13 +3,15 @@
   "exam_name": "JNCIP-SEC",
   "exam_code": "JN0-637",
   "certifying_body": "Juniper Networks",
-  "certification_name": null,
+  "certification_name": "JNCIP-SEC",
   "version": null,
   "source_url": "https://www.juniper.net/us/en/training/certification/tracks/security/jncip-sec.html",
   "passing_score": 70,
-  "passing_score_scale": "percentage",
+  "passing_score_scale": "Pass/fail",
   "total_questions": 65,
-  "question_types": [],
+  "question_types": [
+    "multiple-choice"
+  ],
   "exam_format": "Multiple Choice",
   "duration_minutes": 90,
   "exam_price_usd": 400.0,
@@ -30,14 +32,17 @@
   "renewal_required": true,
   "renewal_options": "Associate and Specialist certifications do not expire. Professional certifications do not expire. JNCIE (Expert) certifications are valid for 2 years and require retaking the lab exam for renewal.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "networking professionals with advanced knowledge of the HPE Juniper Networking Junos OS for SRX Series devices",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "JNCIS-SEC required",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "JNCIS-SEC",
+      "is_required": true,
+      "source_url": "https://www.juniper.net/us/en/training/certification/tracks/security/jncip-sec.html"
     }
   ],
   "retake_policy": {
@@ -50,50 +55,166 @@
     {
       "id": "1",
       "name": "Troubleshooting Security Policies and Security Zones",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a scenario, demonstrate how to troubleshoot or monitor security policies or security zones.",
+          "sub_objectives": [
+            "Tools",
+            "Logging or tracing",
+            "Other outputs"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Logical Systems and Tenant Systems",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of logical systems.",
+          "sub_objectives": [
+            "Administrative roles",
+            "Security profiles",
+            "Logical system communication"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of tenant systems.",
+          "sub_objectives": [
+            "Primary system and tenant system administrators",
+            "Tenant system capacity"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Layer 2 Security",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of Layer 2 Security.",
+          "sub_objectives": [
+            "Transparent mode",
+            "Mixed mode",
+            "Secure wire",
+            "MACsec",
+            "Ethernet VPN-Virtual Extensible LAN (EVPN-VXLAN) security"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, demonstrate how to configure or monitor Layer 2 Security.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Advanced Network Address Translation (NAT)",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of advanced NAT.",
+          "sub_objectives": [
+            "Persistent NAT",
+            "Domain Name System (DNS) doctoring",
+            "IPv6 NAT"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, demonstrate how to configure, troubleshoot, or monitor advanced NAT scenarios.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Advanced IPsec VPNs",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of advanced IPsec VPNs.",
+          "sub_objectives": [
+            "Hub-and-spoke VPNs",
+            "Public Key Infrastructure (PKI)",
+            "Auto discovery VPNs (ADVPNs)",
+            "Routing with IPsec",
+            "Overlapping IP addresses",
+            "Dynamic gateways",
+            "IPsec Class of Service (CoS)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, demonstrate how to configure, troubleshoot, or monitor advanced IPsec VPNs.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Advanced Policy-Based Routing (APBR)",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of advanced policy-based routing.",
+          "sub_objectives": [
+            "Profiles",
+            "Policies",
+            "Routing instances",
+            "APBR options"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, demonstrate how to configure or monitor advanced policy-based routing.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Multinode High Availability (HA)",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of multinode HA.",
+          "sub_objectives": [
+            "Concepts",
+            "Chassis cluster versus multinode HA",
+            "Deployment modes",
+            "Services redundancy group (SRG)",
+            "Interchassis link",
+            "Active/active mode",
+            "Active/passive mode",
+            "Active node behavior (determination and enforcement)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Given a scenario, demonstrate how to configure or monitor multinode HA.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
       "name": "Automated Threat Mitigation",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of Automated Threat Mitigation.",
+          "sub_objectives": [
+            "Third-party or multicloud integration",
+            "Secure Enterprise"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.juniper.net/us/en/training/certification/tracks/security/jncip-sec.html",
