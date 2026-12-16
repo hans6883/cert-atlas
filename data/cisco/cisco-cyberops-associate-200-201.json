@@ -3,24 +3,23 @@
   "exam_name": "Cisco CyberOps Associate",
   "exam_code": "200-201",
   "certifying_body": "Cisco",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CBROPS-v1.2_2024Oct01.pdf",
+  "certification_name": "CCNA Cybersecurity Certification",
+  "version": "v1.2",
+  "source_url": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass/fail",
   "total_questions": 95,
   "question_types": [
-    "Multiple Choice",
-    "Drag and Drop",
-    "Fill in the Blank",
-    "Testlet"
+    "performance-based questions",
+    "multiple choice",
+    "drag-and-drop"
   ],
   "exam_format": "Linear",
   "duration_minutes": 120,
-  "exam_price_usd": 330.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 300,
+  "exam_price_notes": "$300 USD or you can use Cisco Learning Credits",
   "voucher_url": null,
-  "exam_registration_url": "https://home.pearsonvue.com/cisco",
+  "exam_registration_url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/ccna-cybersecurity/index.html",
   "testing_centers": [
     {
       "provider": "Pearson VUE",
@@ -29,56 +28,473 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "One valid, government-issued photo ID with full name, photo, and signature.",
+  "id_requirements": "You will need your legal name as it appears on a government-issued ID",
   "exam_rules": "No notes, books, or electronic devices. Scratch paper or whiteboard provided. No breaks for most exams; timer continues during any unscheduled break.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn Continuing Education (CE) credits, pass any Associate or higher exam, pass any technology core exam, or pass a Professional or Specialist exam. Credits tracked on cisco.com.",
-  "continuing_education_units": null,
+  "renewal_options": "Pass the current CCNA Cybersecurity (200-201 CCNACBR) or any higher-level Cisco certification exam. Earn 30 CE credits by attending Cisco training or webinars, or by completing approved courses.",
+  "continuing_education_units": 30,
   "available_languages": [
-    "English",
-    "Japanese",
-    "Simplified Chinese"
+    "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "entry-to-mid-level IT professionals who want to specialize in essential cybersecurity skills, concepts, and technologies",
+  "recommended_experience": "Although there are no formal prerequisites, the CCNA Cybersecurity certification assumes that you have foundational networking and IT knowledge.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There are no prerequisites for this training.",
+      "is_required": false,
+      "source_url": "https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccnacbr.html"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 5,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "5-day waiting period before retaking the same exam. After 3 failed attempts, 180-day waiting period. No limit on total attempts."
+    "notes": "If you need to retake the exam, you must wait five calendar days after your previous attempt."
   },
   "domains": [
     {
       "id": "1",
       "name": "Security Concepts",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the CIA triad",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare security deployments",
+          "sub_objectives": [
+            "Network, endpoint, and application security systems",
+            "Agentless and agent-based protections",
+            "Legacy antivirus and antimalware",
+            "SIEM, SOAR, and log management",
+            "Container and virtual environments",
+            "Cloud security deployments"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe security terms",
+          "sub_objectives": [
+            "Threat intelligence (TI)",
+            "Threat hunting",
+            "Malware analysis",
+            "Threat actor",
+            "Run book automation (RBA)",
+            "Reverse engineering",
+            "Sliding window anomaly detection",
+            "Threat modeling",
+            "DevSecOps"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compare security concepts",
+          "sub_objectives": [
+            "Risk (risk scoring/risk weighting, risk reduction, risk assessment)",
+            "Threat",
+            "Vulnerability",
+            "Exploit"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the principles of the defense-in-depth strategy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare access control models",
+          "sub_objectives": [
+            "Discretionary access control",
+            "Mandatory access control",
+            "Nondiscretionary access control",
+            "Authentication, authorization, accounting",
+            "Rule-based access control",
+            "Time-based access control",
+            "Role-based access control",
+            "Attribute-based access control"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe terms as defined in CVSS",
+          "sub_objectives": [
+            "Attack vector",
+            "Attack complexity",
+            "Privileges required",
+            "User interaction",
+            "Scope",
+            "Temporal metrics",
+            "Environmental metrics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify the challenges of data visibility (network, host, and cloud) in detection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify potential data loss from traffic profiles",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret the 5-tuple approach to isolate a compromised host in a grouped set of logs",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare rule-based detection vs. behavioral and statistical detection",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Security Monitoring",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Compare attack surface and vulnerability",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the types of data provided by these technologies",
+          "sub_objectives": [
+            "TCP dump",
+            "NetFlow",
+            "Next-gen firewall",
+            "Traditional stateful firewall",
+            "Application visibility and control",
+            "Web content filtering",
+            "Email content filtering"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the impact of these technologies on data visibility",
+          "sub_objectives": [
+            "Access control list",
+            "NAT/PAT",
+            "Tunneling",
+            "TOR",
+            "Encryption",
+            "P2P",
+            "Encapsulation",
+            "Load balancing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the uses of these data types in security monitoring",
+          "sub_objectives": [
+            "Full packet capture",
+            "Session data",
+            "Transaction data",
+            "Statistical data",
+            "Metadata",
+            "Alert data"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe network attacks, such as protocol-based, denial of service, distributed denial of service, and man-in-the-middle",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe web application attacks, such as SQL injection, command injections, and cross-site scripting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe social engineering attacks (manual and generative AI)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe endpoint-based attacks, such as buffer overflows, command and control (C2), malware, and ransomware",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe evasion and obfuscation techniques, such as tunneling, encryption, and proxies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the impact of certificates on security (includes PKI, public/private crossing the network, asymmetric/symmetric)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the certificate components in a given scenario",
+          "sub_objectives": [
+            "Cipher-suite",
+            "X.509 certificates",
+            "Key exchange",
+            "Protocol version",
+            "PKCS"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Host-Based Analysis",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the functionality of these endpoint technologies in regard to security monitoring utilizing rules, signatures, and predictive AI",
+          "sub_objectives": [
+            "Host-based intrusion detection",
+            "Antimalware and antivirus",
+            "Host-based firewall"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify components of an operating system (such as Windows and Linux) in a given scenario",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the role of attribution in an investigation",
+          "sub_objectives": [
+            "Assets",
+            "Threat actor",
+            "Indicators of compromise",
+            "Indicators of attack",
+            "Chain of custody"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify type of evidence used based on provided logs",
+          "sub_objectives": [
+            "Best evidence",
+            "Corroborative evidence",
+            "Indirect evidence"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interpret operating system, SIEM, SOAR platform, application, or command line logs to identify an event",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret the output report of malware analysis tools such as a detonation chamber or sandbox",
+          "sub_objectives": [
+            "Hashes",
+            "URLs",
+            "Systems, events, and networking"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Network Intrusion Analysis",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Map the provided events to source technologies",
+          "sub_objectives": [
+            "IDS/IPS",
+            "Firewall",
+            "Network application control",
+            "Proxy logs",
+            "Antivirus",
+            "Transaction data (NetFlow)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compare impact and no impact for these items",
+          "sub_objectives": [
+            "False positive",
+            "False negative",
+            "True positive",
+            "True negative",
+            "Benign"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Compare deep packet inspection with packet filtering and stateful firewall operation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare inline traffic interrogation and taps or traffic monitoring",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare the characteristics of data obtained from taps or traffic monitoring and transactional data (NetFlow) in the analysis of network traffic",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Extract files from a TCP stream when given a PCAP file and Wireshark",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify key elements in an intrusion from a given PCAP file",
+          "sub_objectives": [
+            "Source address",
+            "Destination address",
+            "Source port",
+            "Destination port",
+            "Protocols",
+            "Payloads"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interpret the fields in protocol headers as related to intrusion analysis",
+          "sub_objectives": [
+            "Ethernet frame",
+            "IPv4",
+            "IPv6",
+            "TCP",
+            "UDP",
+            "ICMP",
+            "DNS",
+            "SMTP/POP3/IMAP",
+            "HTTP/HTTPS/HTTP2",
+            "ARP"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interpret common artifact elements from an event to identify an alert",
+          "sub_objectives": [
+            "IP address (source / destination)",
+            "Client and server port identity",
+            "Process (file or registry)",
+            "System (API calls)",
+            "Hashes",
+            "URI / URL"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interpret basic regular expressions",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Security Policies and Procedures",
       "weight_percent": 15.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe management concepts",
+          "sub_objectives": [
+            "Asset management",
+            "Configuration management",
+            "Mobile device management",
+            "Patch management",
+            "Vulnerability management"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the elements in an incident response plan as stated in NIST.SP800-61",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply the incident handling process such as NIST.SP800-61 to an event",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Map elements to these steps of analysis based on the NIST.SP800-61",
+          "sub_objectives": [
+            "Preparation",
+            "Detection and analysis",
+            "Containment, eradication, and recovery",
+            "Post-incident analysis (lessons learned)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Map the organization stakeholders against the NIST IR categories (CMMC, NIST.SP800-61)",
+          "sub_objectives": [
+            "Preparation",
+            "Detection and analysis",
+            "Containment, eradication, and recovery",
+            "Post-incident analysis (lessons learned)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe concepts as documented in NIST.SP800-86",
+          "sub_objectives": [
+            "Evidence collection order",
+            "Data integrity",
+            "Data preservation",
+            "Volatile data collection"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify these elements used for network profiling",
+          "sub_objectives": [
+            "Total throughput",
+            "Session duration",
+            "Ports used",
+            "Critical asset address space"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify these elements used for server profiling",
+          "sub_objectives": [
+            "Listening ports",
+            "Logged in users/service accounts",
+            "Running processes",
+            "Running tasks",
+            "Applications"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify protected data in a network",
+          "sub_objectives": [
+            "PII",
+            "PSI",
+            "PHI",
+            "Intellectual property"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Classify intrusion events into categories as defined by security models, such as Cyber Kill Chain Model and Diamond Model of Intrusion",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the relationship of SOC metrics to scope analysis (time to detect, time to contain, time to respond, time to control)",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.cisco.com/c/en/us/training-events/training-certifications/exams/current-list/200-201-cbrops.html",
