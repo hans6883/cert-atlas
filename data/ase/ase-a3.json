@@ -20,14 +20,14 @@
   "exam_registration_url": "https://ase.com/tests/register-now/",
   "testing_centers": [
     {
-      "notes": "Computer-based testing at Prometric test centers and ASE-authorized locations.",
       "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/ase"
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "unexpired, government-issued photo ID",
-  "exam_rules": "Except for inspected English-foreign language dictionaries, you may not bring any aids, manuals, books, or notes into the testing room.",
+  "exam_rules": "After you start your test, the computer screen will continuously display the amount of time \nleft. If you finish early, return to questions you aren’t sure about. After submitting the test \nfor scoring, you cannot go back.",
   "certification_validity_years": 5,
   "renewal_required": true,
   "renewal_options": "ASE certifications are valid for 5 years. Recertification is achieved by retaking and passing the current version of the test before the expiration date. No continuing education requirement — recertification is exam-only.",
@@ -35,8 +35,8 @@
   "available_languages": [
     "Spanish"
   ],
-  "target_audience": "Tests A1 through A9 are intended for technicians who perform vehicle repairs.",
-  "recommended_experience": null,
+  "target_audience": "those who have never been certified in the specific test area",
+  "recommended_experience": "All other tests - 2 years",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -111,10 +111,12 @@
     }
   ],
   "aliases": [
+    "A3 Manual Drive Train and Axles",
     "a3",
     "a3 manual drive train and axles",
     "ase a3",
     "ase-a3",
+    "ase-a3-manual-drivetrain-axles",
     "axles certification",
     "manual drive train certification"
   ],

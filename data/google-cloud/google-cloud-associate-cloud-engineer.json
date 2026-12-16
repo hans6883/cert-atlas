@@ -3,27 +3,26 @@
   "exam_name": "Associate Cloud Engineer",
   "exam_code": null,
   "certifying_body": "Google Cloud",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://cloud.google.com/learn/certification/guides/cloud-engineer",
+  "certification_name": "Associate Cloud Engineer",
+  "version": "new version of the Associate Cloud Engineer standard exam guide",
+  "source_url": "https://services.google.com/fh/files/misc/063026_associate_cloud_engineer_exam_guide_english.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": 50,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple choice and multiple select"
   ],
-  "exam_format": "Linear",
+  "exam_format": "50-60 multiple choice and multiple select questions",
   "duration_minutes": 120,
-  "exam_price_usd": 200.0,
-  "exam_price_notes": null,
+  "exam_price_usd": 125,
+  "exam_price_notes": "$125 (plus tax where applicable)",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/googlecloud",
   "testing_centers": [
     {
-      "provider": "Kryterion / Webassessor",
-      "scheduling_url": "https://www.webassessor.com/googlecloud",
-      "notes": "In-person and online proctored via Kryterion Webassessor"
+      "provider": "testing center",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -31,14 +30,16 @@
   "exam_rules": "No notes, books, electronic devices, or study materials. Online: alone in room, no dual monitors, must show room scan via webcam.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Recertify by passing the same or higher-level exam before expiry. Associate certs valid 3 years; Professional certs valid 2 years.",
+  "renewal_options": "renew by taking the standard exam, a shorter renewal exam or completing designated courses or skill badges in Google Skills",
   "continuing_education_units": null,
   "available_languages": [
     "English",
-    "Japanese"
+    "Japanese",
+    "Spanish",
+    "Portuguese"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "An Associate Cloud Engineer deploys and secures applications, services, and infrastructure, monitors the operations of multiple projects, and maintains enterprise solutions to meet target performance metrics.",
+  "recommended_experience": "6+ months hands on experience with Google Cloud",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 14,
@@ -51,31 +52,195 @@
       "id": "1",
       "name": "Setting up a cloud solution environment",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Setting up cloud projects and accounts. Considerations include:",
+          "sub_objectives": [
+            "Creating a resource hierarchy",
+            "Applying organizational policies to the resource hierarchy",
+            "Granting members Identity and Access Management (IAM) roles within a project",
+            "Managing users and groups in Cloud Identity (manually and automated)",
+            "Enabling APIs within projects",
+            "Provisioning and setting up products in Google Cloud Observability",
+            "Assessing quotas and requesting increases",
+            "Setting up standalone organizations",
+            "Setting up cloud networking",
+            "Verifying product availability across geographical locations (e.g., regions, zones)",
+            "Configuring Cloud Asset Inventory and using Gemini Cloud Assist to analyze resources",
+            "Configuring Workforce Identity Federation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 Managing billing configuration. Considerations include:",
+          "sub_objectives": [
+            "Creating one or more billing accounts",
+            "Linking projects to a billing account",
+            "Establishing billing budgets and alerts",
+            "Setting up billing exports"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "Planning and configuring a cloud solution",
-      "weight_percent": 17.5,
-      "objectives": []
+      "name": "Planning and implementing a cloud solution",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Planning and implementing compute resources. Considerations include:",
+          "sub_objectives": [
+            "Selecting appropriate compute choices for a given workload (e.g., Compute Engine, Google Kubernetes Engine [GKE], Cloud Run, Cloud Run functions, Agent Runtime on Gemini Enterprise Agent Platform [formerly Vertex AI Agent Engine])",
+            "Launching a compute instance (e.g., availability policy, SSH keys)",
+            "Choosing the appropriate storage for Compute Engine (e.g., zonal Persistent Disk, regional Persistent Disk, Google Cloud Hyperdisk)",
+            "Creating an autoscaled managed instance group by using an instance template",
+            "Configuring OS Login",
+            "Configuring VM Manager",
+            "Using Spot VM instances and custom machine types",
+            "Installing and configuring the command-line interface (CLI) for Kubernetes (kubectl)",
+            "Deploying a GKE cluster with different configurations (e.g., GKE Autopilot, regional clusters, private clusters)",
+            "Deploying a containerized application to GKE",
+            "Deploying an application to serverless compute platforms, including for the processing of Google Cloud events (e.g., Pub/Sub events, Cloud Storage object change notification events, Eventarc)",
+            "Identifying whether to use GPUs or TPUs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 Planning and implementing storage and data solutions. Considerations include:",
+          "sub_objectives": [
+            "Choosing and deploying data products (e.g., Cloud SQL, BigQuery, Firestore, Spanner, Bigtable, AlloyDB, Dataflow, Pub/Sub, Google Cloud Managed Service for Apache Kafka, Memorystore)",
+            "Choosing and deploying storage products (e.g., Cloud Storage, Filestore, Google Cloud NetApp Volumes, Google Cloud Managed Lustre) and Cloud Storage options (e.g., Standard, Nearline, Coldline, Archive)",
+            "Loading data (e.g., command-line upload, load data from Cloud Storage, Storage Transfer Service)",
+            "Maintaining multi-region redundancy across data solutions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Planning and implementing networking resources. Considerations include:",
+          "sub_objectives": [
+            "Creating a VPC with subnets (e.g., custom mode VPC, Shared VPC, VPC Network Peering)",
+            "Creating and applying VPC firewalls rules and Cloud Next Generation Firewall (Cloud NGFW) policies with ingress and egress rules and attributes (e.g., action, source, destination, targets, protocols, ports)",
+            "Using Tags (e.g., secure Tags) and service accounts in Cloud NGFW policy rules",
+            "Establishing network connectivity (e.g., Cloud VPN, VPC Network Peering, Cloud Interconnect)",
+            "Choosing and deploying load balancers",
+            "Differentiating Network Service Tiers"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 Planning and implementing resources using tooling. Considerations include:",
+          "sub_objectives": [
+            "Infrastructure as Code tooling (e.g., Fabric FAST, Config Connector, Terraform, Helm)",
+            "AI-assisted planning and implementation (e.g., Gemini CLI, Google Antigravity, Gemini Cloud Assist, Application Design Center)"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Deploying and implementing a cloud solution",
-      "weight_percent": 25.0,
-      "objectives": []
+      "name": "Ensuring the successful operation of a cloud solution",
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Managing compute resources. Considerations include:",
+          "sub_objectives": [
+            "Remotely connecting to a Compute Engine instance",
+            "Viewing current running Compute Engine instances",
+            "Working with snapshots and images (e.g., create, view, and delete images or snapshots; schedule a snapshot)",
+            "Viewing current running GKE cluster inventory (e.g., nodes, Pods, Services)",
+            "Configuring GKE to access Artifact Registry",
+            "Working with GKE node pools (e.g., add, edit, or remove a node pool; autoscaling node pool)",
+            "Working with Kubernetes resources (e.g., Pods, Services, StatefulSets)",
+            "Managing horizontal and vertical Pod autoscaling configurations",
+            "Managing GKE Autopilot Pod resource requests",
+            "Deploying new versions of a Cloud Run application",
+            "Adjusting application traffic splitting parameters (e.g., Cloud Run, Cloud Run functions, GKE)",
+            "Configuring autoscaling for a Cloud Run application",
+            "Attaching GPUs and TPUs",
+            "Deploying an agent to Agent Runtime on Gemini Enterprise Agent Platform (formerly Vertex AI Agent Engine)",
+            "Managing notebooks in Gemini Enterprise Agent Platform Workbench (formerly Vertex AI Workbench) and BigQuery",
+            "Managing developer environments (e.g., Cloud Workstations)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Managing storage and data solutions. Considerations include:",
+          "sub_objectives": [
+            "Managing and securing objects in Cloud Storage buckets",
+            "Setting object lifecycle management policies for Cloud Storage buckets",
+            "Executing queries to retrieve data from data instances (e.g., Cloud SQL, BigQuery, Bigtable, Spanner, Firestore, AlloyDB)",
+            "Estimating costs of data storage resources",
+            "Backing up and restoring database instances (e.g., Cloud SQL, Firestore, Spanner, AlloyDB, Bigtable)",
+            "Reviewing job status (e.g., Dataflow, BigQuery)",
+            "Using Database Center to manage the Google Cloud database fleet",
+            "Configuring customer-managed encryption keys (CMEK)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.3 Managing networking resources. Considerations include:",
+          "sub_objectives": [
+            "Resizing a subnet’s IPv4 address range",
+            "Reserving static external or internal IP addresses",
+            "Adding custom static routes in a VPC",
+            "Using Cloud DNS and Cloud NAT",
+            "Managing VPC firewall rules and Cloud NGFW policies"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.4 Monitoring and logging. Considerations include:",
+          "sub_objectives": [
+            "Creating Cloud Monitoring alerts based on resource metrics",
+            "Creating and ingesting Cloud Monitoring custom metrics (e.g., from applications or logs)",
+            "Configuring audit logs (e.g., VPC Flow Logs, audit logs, firewall logs)",
+            "Exporting logs to external systems (e.g., on-premises, BigQuery)",
+            "Configuring log buckets, log analytics, and log routers",
+            "Viewing and filtering logs in Cloud Logging",
+            "Viewing specific log message details in Cloud Logging",
+            "Using cloud diagnostic tools (e.g., Cloud Trace, Cloud Profiler, Query Insights, index advisor) to investigate an application issue",
+            "Viewing the Personalized Service Health dashboard",
+            "Configuring and deploying Ops Agent",
+            "Deploying Google Cloud Managed Service for Prometheus",
+            "Using Gemini Cloud Assist for Cloud Monitoring",
+            "Using Active Assist to optimize resource utilization",
+            "Using Cloud Hub to monitor active events and application health data"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "Ensuring successful operation of a cloud solution",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
       "name": "Configuring access and security",
-      "weight_percent": 17.5,
-      "objectives": []
+      "weight_percent": 20.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Managing IAM. Considerations include:",
+          "sub_objectives": [
+            "Viewing and creating IAM policies",
+            "Attaching roles and policy inheritance in the Organization hierarchy",
+            "Managing the various role types and defining custom IAM roles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 Managing service accounts. Considerations include:",
+          "sub_objectives": [
+            "Creating service accounts, including Google-managed service accounts",
+            "Using service accounts in IAM policies with minimum permissions",
+            "Assigning service accounts to resources",
+            "Managing IAM permissions of a service account",
+            "Managing service account impersonation",
+            "Creating and managing short-lived service account credentials",
+            "Using a Google Cloud service account with a GKE application",
+            "Provisioning Workload Identity Federation"
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://cloud.google.com/learn/certification/guides/cloud-engineer",
@@ -100,11 +265,120 @@
     }
   ],
   "aliases": [
+    "Associate Cloud Engineer",
     "ace",
     "associate cloud engineer",
-    "google-cloud-associate-cloud-engineer"
+    "google-associate-cloud-engineer",
+    "google-cloud-associate-cloud-engineer",
+    "google_cloud-associate-cloud-engineer"
   ],
   "practice_url": "https://quizforge.ai/tests/google-cloud-associate-cloud-engineer",
+  "editorial": {
+    "meta_description": "Prepare for the Google Cloud Associate Cloud Engineer exam with 120 minutes of testing across four core cloud solution domains and requirements.",
+    "overview": "The Associate Cloud Engineer certification, offered by Google Cloud, tests your ability to successfully set up cloud solution environments, plan and implement various cloud solutions, ensure successful operations, and configure access and security controls within the platform architecture during the exact 120 minutes of testing allotted for all candidates taking the examination.",
+    "who_should_take": "IT professionals, cloud practitioners, and system administrators with hands-on technical experience deploying workloads, managing complex projects, and configuring vital resources within enterprise Google Cloud environments.",
+    "skills_summary": [
+      "Setting up a cloud solution environment",
+      "Planning and implementing a cloud solution",
+      "Ensuring successful operation of a cloud solution",
+      "Configuring access and security"
+    ],
+    "preparation_strategy": "Carefully review the official Google Cloud documentation for Identity and Access Management, Virtual Private Cloud networking, and Cloud Storage to comprehensively understand resource hierarchies, role grants, and storage configurations before taking the certification test and completing the formal evaluation process for the exam.",
+    "domain_guidance": [
+      {
+        "domain_id": "1",
+        "summary": "This domain focuses intensely on setting up a cloud solution environment, accounting for 20.0 percent of the official exam content and covering all initial configuration tasks required by administrators.",
+        "study_focus": [
+          "Project and billing setup",
+          "IAM configuration",
+          "Console and CLI usage"
+        ],
+        "source_ids": [
+          "google-associate-cloud-engineer-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "2",
+        "summary": "This domain covers planning and implementing a cloud solution, representing 30.0 percent of the overall evaluation by specifically addressing resource deployment, network design, and infrastructure tasks for successful platform execution.",
+        "study_focus": [
+          "Compute instance planning",
+          "VPC network creation",
+          "Storage bucket provisioning"
+        ],
+        "source_ids": [
+          "google-associate-cloud-engineer-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "3",
+        "summary": "This domain addresses ensuring successful operation of a cloud solution, making up 30.0 percent of the exam and focusing heavily on daily management, resource monitoring, logging configurations, and backup tasks.",
+        "study_focus": [
+          "Resource monitoring",
+          "Logging configuration",
+          "Backup and recovery tasks"
+        ],
+        "source_ids": [
+          "google-associate-cloud-engineer-exam_guide"
+        ]
+      },
+      {
+        "domain_id": "4",
+        "summary": "This domain concentrates completely on configuring access and security, carrying a 20.0 percent weight for managing Identity and Access Management policies, role assignments, service accounts, and network firewall rules.",
+        "study_focus": [
+          "Role and permission assignment",
+          "Service account management",
+          "Firewall rule configuration"
+        ],
+        "source_ids": [
+          "google-associate-cloud-engineer-exam_guide"
+        ]
+      }
+    ],
+    "exam_day_guidance": "Manage your time across the four domains during the 120 minutes provided for the exam. Read each question carefully to identify specific resource and IAM requirements.",
+    "faq": [
+      {
+        "question_title": "How many domains are on the exam?",
+        "answer_text": "The certification exam features exactly 4 distinct domains covering setting up environments, planning solutions, ensuring successful operations, and configuring access and security controls for all candidates taking the test."
+      },
+      {
+        "question_title": "What is the duration of the exam?",
+        "answer_text": "Candidates are given a total duration of 120 minutes to complete all questions across all of the tested domains in the official examination provided by Google Cloud."
+      },
+      {
+        "question_title": "Is this exam currently available?",
+        "answer_text": "This certification page is about the Associate Cloud Engineer exam, which is available now. If you need long-term certification path details, check with Google Cloud."
+      },
+      {
+        "question_title": "What topics does domain two cover?",
+        "answer_text": "Domain two covers planning and implementing a cloud solution, which accounts for 30.0 percent of the total exam weight and involves resource deployment and network design."
+      }
+    ],
+    "methodology": {
+      "summary": "This preparation index was built using the official Google Cloud exam guide and primary product documentation covering IAM, VPC, and Cloud Storage.",
+      "source_ids": [
+        "google-associate-cloud-engineer-exam_guide"
+      ]
+    },
+    "source_ids": [
+      "google-associate-cloud-engineer-exam_guide"
+    ]
+  },
+  "sources": [
+    {
+      "id": "google-associate-cloud-engineer-exam_guide",
+      "url": "https://services.google.com/fh/files/misc/associate_cloud_engineer_exam_guide_english.pdf",
+      "title": "Google Cloud exam guide",
+      "publisher": "Google Cloud",
+      "source_type": "official_exam_guide",
+      "accessed": "2026-09-10",
+      "content_hash": "sha256:5afbc0fcf543d77aafa5b27ed8f823ae152801ec4a80edff0201b5e6fc4f7760"
+    }
+  ],
+  "content_quality": {
+    "status": "reviewed",
+    "publishable": true,
+    "reviewed_at": "2026-09-10T18:36:57+00:00"
+  },
   "lifecycle": {
     "status": "current",
     "summary": "Confirmed current on the issuer host on 2026-09-19: \"If this is your first time getting certified, or your certification has expired, you must take the standard exam.\"",

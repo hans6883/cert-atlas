@@ -3,74 +3,205 @@
   "exam_name": "CBCP: Certified Business Continuity Professional",
   "exam_code": "CBCP",
   "certifying_body": "DRI International",
-  "version": null,
+  "certification_name": "Certified Business Continuity Professional (CBCP)",
+  "version": "Qualifying Exam 2026 Version",
   "source_url": "https://drii.org/resources/professionalpractices/EN",
-  "passing_score": "75%",
+  "passing_score": 75,
+  "passing_score_scale": "minimum score of 75%",
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "multiple-choice format test",
   "duration_minutes": 150,
+  "exam_price_usd": 750,
+  "exam_price_notes": "The fee for the Qualifying Examination is included in the price of many DRI International training courses.",
+  "exam_rules": "Applicants are reminded that all course, exam, and results materials are confidential and should not be shared online or with other certified professionals.",
+  "renewal_required": true,
+  "renewal_options": "Regular recertification requires an ongoing commitment to continuing education and industry activities.",
+  "continuing_education_units": 80,
+  "available_languages": [
+    "English",
+    "Chinese",
+    "Português",
+    "French",
+    "FR Canadian",
+    "Hebrew",
+    "Español",
+    "Arabic",
+    "Japanese"
+  ],
+  "target_audience": "professionals that have demonstrated both knowledge and skill in the business continuity/disaster recovery industry",
+  "recommended_experience": "more than two (2) years of experience",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "Possess at least two years of significant, practical experience in five of the subject areas of the Professional Practices for Business Continuity Management.",
+      "is_required": true,
+      "source_url": "https://drii.org/certification/cbcp"
+    },
+    {
+      "prerequisite_type": "certification",
+      "description": "Pass the Qualifying Examination with a minimum score of 75%.",
+      "is_required": true,
+      "source_url": "https://drii.org/certification/cbcp"
+    }
+  ],
+  "retake_policy": {
+    "notes": "the discounted exam retake fee of $250 is only available to those who have already taken the associated DRI course"
+  },
   "domains": [
     {
       "id": "1",
-      "name": "1. Program Management",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Program Management",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Establish the need for a business continuity program.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Introduce key concepts, such as program management, risk awareness, impact to critical functions/processes, recovery strategies, training and awareness, and exercising/testing.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "2. Risk Assessment",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Risk Assessment",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify risks that could impact an entity’s resources, processes or reputation.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess risks to determine the potential impacts to the entity, enabling the entity to determine the most effective means to reduce them.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "3. Business Impact Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Business Impact Analysis",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify and prioritize all of the entity’s functions, processes, and dependencies in order to determine the greatest impact upon the entity should the functions not be available. This analysis should be retained and available to assist the entity in understanding incidents and/or the resulting consequences. Quantify the impact to the entity, its services, and the affected parties.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze, document, and communicate the findings to highlight all gaps between the entity’s requirements and its current capabilities.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "4. Business Continuity Strategies",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Business Continuity Strategies",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Select strategies to reduce gaps as identified during the risk assessment and business impact analysis.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the major functions of the entity, including potential third-party service providers, with the support of the responsible party for the business impact analysis.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "5. Incident Preparedness and Response",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Incident Preparedness and Response",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the types of incidents that could threaten life, property, operations, or the environment and their potential impacts.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Establish and maintain capabilities to protect life, property, operations, and the environment from potential incidents through the implementation of an incident management system to command, control, and coordinate response, continuity, and recovery activities with internal and external resources.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
-      "name": "6. Plan Development and Implementation",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Plan Development and Implementation",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Document plans to be used during an incident that will enable the entity to continue to function.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define the exercise/testing criteria to validate that the plans will accomplish the desired goal.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
-      "name": "7. Awareness and Training Programs",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Awareness and Training Programs",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Establish and maintain training and awareness programs that result in personnel being able to respond to disruptive incidents in a calm and efficient manner.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "8",
-      "name": "8. Business Continuity Plan Exercise/Test, Assessment, and Maintenance",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Business Continuity Plan Exercise/Test, Assessment, and Maintenance",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Establish a business continuity plan exercise/test, assessment and maintenance program to maintain a state of readiness of the entity.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "9",
-      "name": "9. Crisis Communications",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Crisis Communications",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Create and maintain a crisis communications plan.",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Ensure that the crisis communications plan will provide for timely, effective communication with internal and external parties.",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "10",
-      "name": "10. Coordination with External Agencies and Resources",
-      "weight_percent": null,
-      "objectives": []
+      "name": "Coordination with External Agencies and Resources",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Establish policies and procedures to coordinate response activities with applicable public entities and private resources in accordance with Professional Practice Five: Incident Preparedness and Response.",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://drii.org/resources/professionalpractices/EN",
   "aliases": [
-    "CBCP: Certified Business Continuity Professional"
+    "CBCP Certified Business Continuity Professional (DRI)",
+    "CBCP: Certified Business Continuity Professional",
+    "bci-certified-business-continuity-professional",
+    "cbcp certified business continuity professional dri"
   ],
   "practice_url": "https://quizforge.ai/tests/certified-business-continuity-professional-cbcp",
   "editorial": {
@@ -298,6 +429,5 @@
     "examination": true,
     "verified_at": "2026-09-20T03:01:23Z",
     "evidence_url": "https://drii.org/certification/cbcp"
-  },
-  "official_objectives_url": "https://drii.org/resources/professionalpractices/EN"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "exam_id": "aicp-certified-planner-urban",
   "exam_name": "AICP Certified Planner Examination",
-  "exam_code": "",
+  "exam_code": "AICP",
   "certifying_body": "American Planning Association (AICP)",
   "certification_name": "AICP certification",
   "version": "AICP Certification Exam Content Outline, Updated December 9, 2021",
@@ -12,7 +12,37 @@
   ],
   "exam_format": "scenario questions where 3 to 5 questions relate to one scenario",
   "duration_minutes": 210,
+  "exam_price_usd": 305,
+  "exam_price_notes": "The standard exam costs $305, while the pilot exam is offered at a reduced fee of $100.",
+  "exam_registration_url": "https://www.planning.org/certification/",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
+  "id_requirements": "The first and last name on your AICP registration must exactly match the name on your government-issued ID. (Middle names are optional.)",
+  "exam_rules": "Exams must be taken during the same testing window in which you registered.\nRegistration fees are non-refundable.",
+  "available_languages": [
+    "English"
+  ],
   "target_audience": "candidates preparing to take the exam",
+  "recommended_experience": "Given the breadth of information covered by the exam, studying for multiple months is recommended.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Are you an APA member? That's the only requirement to take the AICP exam — even if you do not have a degree or have earned your professional planning experience.",
+      "is_required": true,
+      "source_url": "https://www.planning.org/certification/get-started/"
+    }
+  ],
+  "retake_policy": {
+    "notes": "You can take the exam up to three times per window.",
+    "waiting_period_days": 30,
+    "max_attempts_total": 3
+  },
   "domains": [
     {
       "id": "1",
@@ -520,7 +550,16 @@
   ],
   "official_objectives_url": "https://www.planning.org/certification/examprep/subjectmatter/",
   "aliases": [
-    "AICP Certified Planner Examination"
+    "AICP - American Institute of Certified Planners",
+    "AICP - American Institute of Certified Planners Exam",
+    "AICP Certified Planner Examination",
+    "Certified Planner (AICP)",
+    "aicp - american institute of certified planners",
+    "aicp - american institute of certified planners exam",
+    "aicp-american-institute-certified-planners",
+    "aicp-certified-planner-examination",
+    "apa-aicp-certified-planner-exam",
+    "certified planner aicp"
   ],
   "practice_url": "https://quizforge.ai/tests/aicp-certified-planner-urban",
   "editorial": {
@@ -722,5 +761,18 @@
     "status": "reviewed",
     "publishable": true,
     "reviewed_at": "2026-09-14T03:21:59+00:00"
+  },
+  "lifecycle": {
+    "status": "current",
+    "summary": "Confirmed current on the issuer host on 2026-09-19: \"The exam consists of 170 multiple-choice questions (20 of which are unidentified questions in development that do not count toward the final score).\"",
+    "evidence_url": "https://www.planning.org/certification/examprep/subjectmatter/",
+    "verified_at": "2026-09-19T22:24:05+00:00"
+  },
+  "credential": {
+    "type": "certification",
+    "label": "certification examination",
+    "examination": true,
+    "verified_at": "2026-09-18T19:57:30Z",
+    "evidence_url": "https://www.planning.org/certification/"
   }
 }

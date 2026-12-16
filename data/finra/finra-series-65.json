@@ -28,8 +28,8 @@
   "online_proctoring_available": true,
   "id_requirements": "Two forms of ID required: one government-issued photo ID (primary) and one secondary ID. Name on ID must match FINRA registration exactly.",
   "exam_rules": "The Series 65 examination is conducted as a closed book test. Although not necessary, scratch paper may be used by a candidate and will be provided by a testing proctor upon request. (Scratch paper must be returned to the proctor after the test.)",
-  "certification_validity_years": null,
-  "renewal_required": true,
+  "certification_validity_years": 2,
+  "renewal_required": false,
   "renewal_options": "The IAR EVEP program allows eligible individuals the opportunity to maintain the validity of their Series 65 exam for up to five years for states that adopt the model rule by completing annual CE requirements.",
   "continuing_education_units": null,
   "available_languages": [
@@ -37,7 +37,14 @@
   ],
   "target_audience": "designed to qualify candidates as investment adviser representatives",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Passage of the Series 65 examination (or possession of certain qualifying professional designations) is normally a prerequisite for licensure to conduct business as an investment adviser representative in a state.",
+      "is_required": true,
+      "source_url": "https://www.nasaa.org/wp-content/uploads/2023/09/NASAA-Series-65-Exam-Study-Guide.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
@@ -617,9 +624,11 @@
     }
   ],
   "aliases": [
+    "Series 65 Uniform Investment Adviser Law Examination",
     "finra-series-65",
     "s65",
     "series 65",
+    "series-65-investment-adviser-exam",
     "uniform investment adviser law exam series 65"
   ],
   "practice_url": "https://quizforge.ai/tests/series-65",

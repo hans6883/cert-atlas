@@ -5,22 +5,30 @@
   "certifying_body": "ETS",
   "certification_name": null,
   "version": "2026 version of the test",
-  "source_url": "https://www.ets.org/toefl/",
+  "source_url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-test-specifications-2026.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": null,
+  "passing_score_scale": "There are no passing or failing scores set by the TOEFL Program or ETS",
+  "total_questions": 120,
   "question_types": [
-    "Multiple Choice",
-    "Select All That Apply",
-    "Numeric Entry",
-    "Essay (constructed response)"
+    "Complete the Words",
+    "Read in Daily Life",
+    "Read an Academic Passage",
+    "Listen and Choose a Response",
+    "Listen to a Conversation",
+    "Listen to an Announcement",
+    "Listen to an Academic Talk",
+    "Build a Sentence",
+    "Write an Email",
+    "Write for an Academic Discussion",
+    "Listen and Repeat",
+    "Take an Interview"
   ],
   "exam_format": "at a test center or at home",
-  "duration_minutes": 120,
+  "duration_minutes": 89,
   "exam_price_usd": 185.0,
-  "exam_price_notes": "Price varies by country: $185-$300 USD. Check ets.org/toefl for country-specific fees.",
+  "exam_price_notes": "The TOEFL iBT test fee varies by location",
   "voucher_url": null,
-  "exam_registration_url": null,
+  "exam_registration_url": "https://www.ets.org/toefl/test-takers/ibt/register.html",
   "testing_centers": [
     {
       "provider": "Prometric",
@@ -31,7 +39,7 @@
   "online_proctoring_available": true,
   "id_requirements": "The name on your ID must exactly match the name you used when you registered, excluding any accent marks.",
   "exam_rules": "Mobile devices, watches, personal items, food and drinks are not allowed in the testing area.",
-  "certification_validity_years": null,
+  "certification_validity_years": 2,
   "renewal_required": false,
   "renewal_options": "ETS exam scores are not certifications requiring renewal. GRE scores are valid for 5 years from the test date. TOEFL iBT scores are valid for 2 years from the test date. Candidates may retake exams to obtain more recent scores.",
   "continuing_education_units": null,
@@ -49,35 +57,101 @@
     }
   ],
   "retake_policy": {
-    "waiting_period_days": 21,
+    "waiting_period_days": 3,
     "max_attempts_per_year": 5,
     "max_attempts_total": null,
-    "notes": "GRE General: once every 21 days, maximum 5 times in any continuous rolling 12-month period. GRE Subject Tests: offered only 3 times per year (Sep, Oct, Apr); one attempt per administration. TOEFL iBT: once every 3 days; unlimited attempts. Praxis: retake policies vary by state; typically a 21-28 day waiting period after a failed attempt."
+    "notes": "There is no limit to the number of times you can take the test"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Reading Comprehension",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Reading",
+      "question_count": 50,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Process academic written texts for meaning and form",
+          "sub_objectives": [
+            "Can use word-ordering rules, lexical knowledge, and reading comprehension to construct meaningful text"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Read and comprehend information presented in a variety of formats",
+          "sub_objectives": [
+            "Understand short non-academic written texts",
+            "Understand academic text by identifying main ideas, key details, inferred meanings, idea relationships, and rhetorical structures"
+          ]
+        }
+      ],
+      "weight_percent": 41.7,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Listening Comprehension",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Listening",
+      "question_count": 47,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Listen to conversational dialogue between two people",
+          "sub_objectives": [
+            "Understand a single-exchange dialogue between two people",
+            "Understand short conversations between two people"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Listen to and comprehend extended monologic (e.g., lecture) speech",
+          "sub_objectives": [
+            "Understand classroom or campus-related announcements",
+            "Understand academic talks, including identifying main and supporting ideas, making inferences, and sometimes interpreting less common or idiomatic vocabulary."
+          ]
+        }
+      ],
+      "weight_percent": 39.2,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Speaking",
-      "weight_percent": 25.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
+      "id": "",
       "name": "Writing",
-      "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 12,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Reconstruct sentences with appropriate grammar",
+          "sub_objectives": [
+            "Reconstruct a range of sentence structures"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Write effective responses to common situations in academic contexts",
+          "sub_objectives": [
+            "Write appropriate multi-sentence text",
+            "Write academic paragraph text that present a clear, well-supported argument using varied grammar and vocabulary"
+          ]
+        }
+      ],
+      "weight_percent": 10.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "Speaking",
+      "question_count": 11,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Speak spontaneously and meaningfully in response to questions in an interview format",
+          "sub_objectives": [
+            "Speak in a way that is intelligible to proficient speakers of English",
+            "Speak spontaneously and meaningfully responding to questions in an interview format"
+          ]
+        }
+      ],
+      "weight_percent": 9.2,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-test-specifications-2026.pdf",
@@ -120,13 +194,15 @@
     }
   ],
   "aliases": [
+    "TOEFL iBT",
     "english proficiency test",
     "test of english as a foreign language",
     "toefl exam",
     "toefl ibt",
     "toefl ibt home edition",
     "toefl internet-based test",
-    "toefl-ibt"
+    "toefl-ibt",
+    "toefl-ibt-test-english-foreign-language"
   ],
   "practice_url": "https://quizforge.ai/tests/toefl-ibt",
   "lifecycle": {

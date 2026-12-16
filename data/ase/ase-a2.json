@@ -21,22 +21,22 @@
   "testing_centers": [
     {
       "provider": "Prometric",
-      "scheduling_url": "https://www.prometric.com/ase",
-      "notes": "Computer-based testing at Prometric test centers and ASE-authorized locations."
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": "One government-issued photo ID with full name. Name must match ASE registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials. ASE exams report Pass/Fail only — no numeric score is provided to the test-taker. Recertification required every 5 years by retaking the test.",
+  "exam_rules": "After submitting the test for scoring, you cannot go back.",
   "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "Technicians must retest every five years to retain their certification.",
-  "continuing_education_units": null,
+  "renewal_options": "participate in the ASE Renewal App, a subscription service that makes questions available monthly to help you earn extensions to your certification",
+  "continuing_education_units": 8,
   "available_languages": [
     "Spanish"
   ],
-  "target_audience": "Tests A1 through A9 are intended for technicians who perform vehicle repairs.",
-  "recommended_experience": "To become ASE Certified, you must pass an ASE test and have full-time, hands-on work experience (or a combination of formal training and experience).",
+  "target_audience": "those Automobile and Light Truck (up to Class 3) Technicians who can demonstrate knowledge of the skills necessary to diagnose, service, and repair cars, SUVs, and light duty trucks",
+  "recommended_experience": "All other tests - 2 years",
   "prerequisites": [
     {
       "prerequisite_type": "experience",
@@ -204,9 +204,11 @@
     }
   ],
   "aliases": [
+    "A2 Automatic Transmission/Transaxle",
     "a2 automatic transmission transaxle",
     "ase a2",
     "ase-a2",
+    "ase-a2-automatic-transmission",
     "automatic transmission certification",
     "transaxle certification"
   ],

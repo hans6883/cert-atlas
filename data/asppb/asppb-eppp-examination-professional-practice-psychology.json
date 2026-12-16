@@ -10,14 +10,35 @@
   "total_questions": 225,
   "exam_format": "computerized delivery format through the Pearson VUE network of computer testing centers",
   "duration_minutes": 255,
+  "exam_price_usd": 600,
   "exam_price_notes": "$600 USD per sitting $91.88 USD Pearson VUE sitting fee EPPP (Part 2-Skills) $450 USD per sitting $91.88 USD Pearson VUE sitting fee",
+  "testing_centers": [
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "id_requirements": "Candidates must arrive 30 minutes prior to their scheduled appointment and present two forms of identification. One must be a current valid, government-issued photo ID (e.g., passport, driver’s license). The other form of identiﬁcation must be imprinted with their name and containing a signature or recent photo (e.g., credit card, CPR card).",
   "exam_rules": "Whiteboards can be requested from the testing center staff if needed for use during the exam and will be collected once the exam has ended. These do not require pre-approval. Candidates are not allowed to bring personal items into the testing room.",
+  "available_languages": [
+    "English",
+    "French"
+  ],
   "target_audience": "licensure candidates in any of its 66 member jurisdictions in the U.S. and Canada",
   "recommended_experience": "Most Candidates taking the EPPP have obtained a doctoral degree in psychology, a year of doctoral supervised experience, and appropriate postdoctoral experience.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "To take the EPPP, an individual must first apply for a license in psychology in one of the 66 ASPPB Member Jurisdictions—the state, province, or territory where they wish to practice.",
+      "is_required": true,
+      "source_url": "https://asppb.net/wp-content/uploads/The-EPPP-Candidate-Handbook_FINAL-November-2026-1.pdf"
+    }
+  ],
   "retake_policy": {
     "max_attempts_per_year": 4,
-    "notes": "It is recommended that candidates wait for approximately 90 days from their last exam date to allow sufficient time to prepare to retake the EPPP."
+    "notes": "It is recommended that candidates wait for approximately 90 days from their last exam date to allow sufficient time to prepare to retake the EPPP.",
+    "waiting_period_days": 90
   },
   "domains": [
     {
@@ -71,7 +92,10 @@
   ],
   "official_objectives_url": "https://asppb.net/exams/asppb-examination-for-professional-psychology-eppp/eppp-exam-topics/",
   "aliases": [
-    "EPPP - Examination for Professional Practice in Psychology"
+    "EPPP - Examination for Professional Practice in Psychology",
+    "EPPP Examination for Professional Practice in Psychology",
+    "eppp examination for professional practice in psychology",
+    "eppp-psychology"
   ],
   "practice_url": "https://quizforge.ai/tests/asppb-eppp-examination-professional-practice-psychology",
   "editorial": {

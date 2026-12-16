@@ -3,53 +3,314 @@
   "exam_name": "Enterprise Routing and Switching, Specialist (JNCIS-ENT) JN0-352",
   "exam_code": "JN0-352",
   "certifying_body": "Juniper Networks",
-  "source_url": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=14355",
+  "source_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncis-ent.html",
+  "passing_score_scale": "Pass/fail",
   "total_questions": 65,
+  "question_types": [
+    "multiple-choice"
+  ],
+  "exam_format": "65 multiple-choice questions",
   "duration_minutes": 90,
+  "exam_registration_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncis-ent.html",
+  "testing_centers": [
+    {
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "exam_rules": "Pass/fail status is available immediately after taking the exam. The exam is only provided in English.",
+  "certification_validity_years": 3,
+  "renewal_required": true,
+  "renewal_options": "Juniper certifications are valid for three years.",
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "experienced networking professionals with beginner to intermediate knowledge of routing and switching implementations in Junos",
+  "recommended_experience": "beginner to intermediate knowledge of routing and switching implementations in Junos",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "JNCIA-Junos",
+      "is_required": true,
+      "source_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncis-ent.html"
+    }
+  ],
   "domains": [
     {
       "id": "1",
-      "name": "Layer 2 Switching or VLANs"
+      "name": "Layer 2 Switching or VLANs",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the concepts, operations, or functionalities of Layer 2 switching for the Junos OS:",
+          "sub_objectives": [
+            "Bridging components",
+            "Frame processing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Describe the concepts, benefits, or functionalities of VLANs:",
+          "sub_objectives": [
+            "Ports",
+            "Tagging",
+            "Native VLANs and voice VLANs",
+            "Inter-VLAN routing"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge how to configure, monitor, or troubleshoot Layer 2 switching or VLANs:",
+          "sub_objectives": [
+            "Interfaces and ports",
+            "VLANs",
+            "Inter-VLAN routing"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
-      "name": "Spanning Tree"
+      "name": "Spanning Tree",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, benefits, operations, or functionalities of the Spanning Tree Protocol (STP):",
+          "sub_objectives": [
+            "STP and Rapid Spanning Tree Protocol (RSTP) concepts",
+            "Port roles and states",
+            "Bridge Protocol Data Units (BPDUs)",
+            "Convergence and reconvergence"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge how to configure, monitor, or troubleshoot Spanning Tree:",
+          "sub_objectives": [
+            "STP",
+            "RSTP"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
-      "name": "Layer 2 Security"
+      "name": "Layer 2 Security",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the concepts, benefits, or operations of various Layer 2 protection or security features:",
+          "sub_objectives": [
+            "BPDU, loop or root protection",
+            "Port security, including MAC limiting, DHCP snooping, Dynamic ARP inspection (DAI) or IP source guard",
+            "MACsec",
+            "Storm control"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify the concepts, benefits, or operations of Layer 2 firewall filters:",
+          "sub_objectives": [
+            "Filter types",
+            "Processing order",
+            "Match criteria and actions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge how to configure, monitor, or troubleshoot Layer 2 security:",
+          "sub_objectives": [
+            "Protection",
+            "Port security",
+            "Storm control",
+            "Firewall filter configuration and application"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
-      "name": "Protocol Independent Routing"
+      "name": "Protocol Independent Routing",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the concepts, operations, or functionalities of various protocol-independent routing components:",
+          "sub_objectives": [
+            "Static, aggregate, and generated routes",
+            "Martian addresses",
+            "Routing instances, including routing information base (RIB) groups",
+            "Load balancing",
+            "Filter-based forwarding"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge how to configure, monitor, or troubleshoot various protocol-independent routing components:",
+          "sub_objectives": [
+            "Static, aggregate, and generated routes",
+            "Load balancing",
+            "Filter-based forwarding"
+          ]
+        }
+      ]
     },
     {
       "id": "5",
-      "name": "OSPF"
+      "name": "OSPF",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of OSPF:",
+          "sub_objectives": [
+            "Link-state database",
+            "OSPF packet types",
+            "Router ID",
+            "Adjacencies and neighbors",
+            "Designated router (DR) and backup designated router (BDR)",
+            "OSPF area and router types",
+            "Realms",
+            "Link-state advertisement (LSA) packet types"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge how to configure, monitor, or troubleshoot OSPF:",
+          "sub_objectives": [
+            "Areas, interfaces, and neighbors",
+            "Additional basic options",
+            "Routing policy application",
+            "Troubleshooting tools (ping, traceroute, traceoptions, show commands, logging)"
+          ]
+        }
+      ]
     },
     {
       "id": "6",
-      "name": "IS-IS"
+      "name": "IS-IS",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of IS-IS:",
+          "sub_objectives": [
+            "Link-state database",
+            "IS-IS Protocol Data Units (PDUs)",
+            "Type, length, and values (TLVs)",
+            "Adjacencies and neighbors",
+            "Levels and areas",
+            "Designated intermediate system (DIS)",
+            "Metrics"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge of how to configure, monitor, or troubleshoot IS-IS:",
+          "sub_objectives": [
+            "Levels, interfaces, and adjacencies",
+            "Additional basic options",
+            "Routing policy application",
+            "Troubleshooting tools (ping, traceroute, traceoptions, show commands, logging)"
+          ]
+        }
+      ]
     },
     {
       "id": "7",
-      "name": "BGP"
+      "name": "BGP",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Describe the concepts, operations, or functionalities of BGP:",
+          "sub_objectives": [
+            "BGP basic operation",
+            "BGP message types",
+            "Attributes",
+            "Route/path selection process",
+            "Internal and external BGP (IBGP and EBGP) functionality and interaction"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge of how to configure, monitor, or troubleshoot BGP:",
+          "sub_objectives": [
+            "Groups and peers",
+            "Additional basic options",
+            "Routing policy application",
+            "Troubleshooting tools (ping, traceroute, traceoptions, show commands, logging)"
+          ]
+        }
+      ]
     },
     {
       "id": "8",
-      "name": "Tunnels"
+      "name": "Tunnels",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the concepts, requirements, or functionalities of IP tunneling:",
+          "sub_objectives": [
+            "Tunneling applications and considerations",
+            "Generic Routing Encapsulation (GRE)",
+            "IP-IP"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge of how to configure, monitor, or troubleshoot IP tunnels:",
+          "sub_objectives": [
+            "GRE",
+            "IP-IP",
+            "Troubleshooting tools (ping, traceroute, traceoptions, show commands, logging)"
+          ]
+        }
+      ]
     },
     {
       "id": "9",
-      "name": "High Availability"
+      "name": "High Availability",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify the concepts, benefits, applications, or requirements for high availability in a Junos OS environment:",
+          "sub_objectives": [
+            "Link aggregation groups (LAG)",
+            "Redundant trunk groups (RTG)",
+            "Virtual chassis",
+            "Graceful restart",
+            "Graceful Routing Engine switchover (GRES)",
+            "Nonstop active routing (NSR)",
+            "Nonstop bridging (NSB)",
+            "Bidirectional Forwarding Detection (BFD)",
+            "Virtual Router Redundancy Protocol (VRRP)",
+            "Unified In-Service Software Upgrade (ISSU)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Demonstrate knowledge of how to configure, monitor, or troubleshoot high availability components:",
+          "sub_objectives": [
+            "LAG and RTG",
+            "Virtual chassis",
+            "Graceful restart, GRES, NSB, and NSR",
+            "VRRP",
+            "ISSU",
+            "Troubleshooting tools (traceoptions, show commands, logging)"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncis-ent.html",
   "aliases": [
     "enterprise routing and switching specialist",
+    "enterprise routing and switching specialist jncis-ent",
     "jn0-348",
     "jn0-351",
+    "jn0-352",
+    "jn0-352 enterprise routing and switching specialist jncis-ent",
     "jncis-ent",
     "juniper specialist enterprise",
+    "juniper-jn0-352-enterprise-routing-and-switching-specialist-jncis-ent",
     "juniper-jncis-ent"
   ],
   "practice_url": "https://quizforge.ai/?q=Enterprise%20Routing%20and%20Switching%2C%20Specialist%20%28JNCIS-ENT%29%20JN0-352",
@@ -59,6 +320,5 @@
     "examination": true,
     "verified_at": "2026-09-25T06:48:33Z",
     "evidence_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncis-ent.html"
-  },
-  "official_objectives_url": "https://www.juniper.net/us/en/training/certification/tracks/enterprise-routing-switching/jncis-ent.html"
+  }
 }
