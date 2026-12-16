@@ -3,16 +3,16 @@
   "exam_name": "Certified in Transformation for Supply Chain (CTSC)",
   "exam_code": "CTSC",
   "certifying_body": "APICS (ASCM)",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.ascm.org/certifications/ctsc/",
+  "certification_name": "APICS CTSC designation",
+  "version": "Version 1.0",
+  "source_url": "https://sandiego.ascm.org/images/downloads/Courses/ctsc_exam_content_manual.pdf",
   "passing_score": 300,
-  "passing_score_scale": "Scaled score 200–350; 300 required to pass",
-  "total_questions": 100,
+  "passing_score_scale": "scaled score range is 200 – 350",
+  "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "computer-based multiple choice questions",
   "duration_minutes": 150,
   "exam_price_usd": 1295.0,
   "exam_price_notes": "ASCM member price $995. Non-member price $1,295.",
@@ -27,50 +27,261 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "One valid, government-issued photo ID with full name. Name must match ASCM registration exactly.",
-  "exam_rules": "Closed-book. No notes or study materials permitted. On-screen calculator provided. 3-year access to official study materials included with exam registration. 30-day waiting period required before retaking.",
+  "exam_rules": "Candidates who fail an APICS exam must wait 14 full days before retaking the same exam.",
   "certification_validity_years": 5,
   "renewal_required": true,
-  "renewal_options": "Earn 75 PDCs (Professional Development Credits) every 5 years. PDCs earned through education, professional activities, and volunteering. Submit PDCs via the ASCM certification portal.",
+  "renewal_options": "collect 75 certification maintenance points in these five-year intervals to keep their certification active for an additional five years",
   "continuing_education_units": 75,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "The CTSC program is primarily intended for professionals engaged in supply chain transformation.",
   "recommended_experience": null,
-  "prerequisites": [],
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "There is no eligibility requirement to purchase and take the CTSC exam.",
+      "is_required": false,
+      "source_url": "https://www.ascm.org/globalassets/ascm_website_assets/docs/credentials/ctsc-faqs.pdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Must wait 30 days before retaking. Full exam fee required for each retake attempt."
+    "notes": "Candidates who fail an APICS exam must wait 14 full days before retaking the same exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Digital Transformation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Supply Chain Transformation Overview",
+      "weight_percent": 33.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Supply Chain Transformation Introduction",
+          "sub_objectives": [
+            "Define and Classify the Types of Supply Chains",
+            "Learn the Supply Chain Maturity Stages",
+            "Explore Business Cases for Transformation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Supply Chain Transformation Strategy Overview",
+          "sub_objectives": [
+            "Understand Organizational Supply Chain Strategies",
+            "Comprehend Organizational Value Proposition",
+            "Research Models, Frameworks, and Benchmarking Tools",
+            "Explore Cost and Service Optimization Roadmaps",
+            "Understand Organizational Design",
+            "Understand Risk Management Methodology",
+            "Understand Supply Chain Security Landscape"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The Drivers of Supply Chain Transformation",
+          "sub_objectives": [
+            "Recognize the Internal and External Organizational Context",
+            "Discuss Benchmarking and Relative Performances",
+            "Outline Environmental, Social, and Governance (ESG) and Corporate Social Responsibility (CSR) Requirements"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Supply Chain Transformation Leadership and Culture",
+          "sub_objectives": [
+            "Identify Supply Chain Transformation Leadership Skills",
+            "Understand Organizational Culture to Enable Transformation Efforts"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Supply Chain Strategy",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Preparing for Supply Chain Transformation",
+      "weight_percent": 41.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Select Supply Chain Transformation Drivers",
+          "sub_objectives": [
+            "Macroeconomics",
+            "Legal and Regulatory Landscape",
+            "Geopolitical",
+            "Industry and Market Characteristics",
+            "Voice of the Customer (VOC) and Voice of the Process (VOP)",
+            "Strategic Imperatives",
+            "Sustainability",
+            "Digitization",
+            "Process and Performance Metrics Benchmark"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Assess Supply Chain Current State",
+          "sub_objectives": [
+            "Perform Gap Assessments",
+            "Conduct Maturity Assessments",
+            "Identify Common Misalignments"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Conceptualize the Future State Supply Chain Operation Model",
+          "sub_objectives": [
+            "Perform Process and Geographic Mapping",
+            "Develop Modeling and Simulations",
+            "Analyze Alternatives",
+            "Refine the Target Value and Benefits"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Identify Initiatives to Address Gaps",
+          "sub_objectives": [
+            "Identify Transformation Initiatives",
+            "Scope Using Data and Strategic Assessment",
+            "Prioritize Initiatives",
+            "Define To-Be State Metrics to Analyze As-Is Performance in Detail"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Initiate Transformation Workstreams and Projects",
+          "sub_objectives": [
+            "Create Project Charters",
+            "Set Transformation Program Kickoff and Milestones",
+            "Develop Resource Management Plan(s)",
+            "Document Communication Plan(s)",
+            "Document Change Management Plan(s)",
+            "Create Stakeholder Management Plan(s)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Develop and Iterate Transformation Preliminary Business Case(s)",
+          "sub_objectives": [
+            "Set Targeted Value Drivers",
+            "Quantify Financial Value of Supply Chain Improvements",
+            "Determine Resources Needed",
+            "Estimate Cost and Schedule",
+            "Select KPIs",
+            "Craft Messaging Content"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Select Supply Chain Transformation Framework(s)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop Supply Chain Transformation Roadmap(s)",
+          "sub_objectives": [
+            "Assemble Project Portfolio",
+            "Validate Costs, Schedules, Resources, and KPIs"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Develop Supply Chain Transformation Detailed Business Case(s)",
+          "sub_objectives": [
+            "Specify Supply Chain Value Drivers",
+            "Assess Financial Value of Supply Chain Improvements",
+            "Conduct Analysis of Alternatives"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Draft Execution Plan(s)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Establish and Align Portfolio Governance",
+          "sub_objectives": [
+            "Define Portfolio",
+            "Prioritize the Projects",
+            "Determine Target Value and Benefits",
+            "Establish Oversight Mechanisms and Frequencies"
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Change Management",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Executing Supply Chain Transformation",
+      "weight_percent": 15.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Adopt a Change Management Plan",
+          "sub_objectives": [
+            "Tailor Change Management Process",
+            "Assign Roles and Responsibilities",
+            "Confirm Process and Channels of Communication",
+            "Provide Training",
+            "Identify and Implement Incentives"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Design and Implement Supply Chain Transformation Workstreams and Projects",
+          "sub_objectives": [
+            "Collaborate with Internal and External Stakeholders",
+            "Design and Test Solutions",
+            "Implement Project KPIs",
+            "Implement Individual Projects",
+            "Scale-Up to Enterprise-Wide Solutions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implement Governance and Risk Management Framework",
+          "sub_objectives": [
+            "Set Portfolio and Project Management Governance",
+            "Implement Portfolio and Project Risk Management",
+            "Institute Supply Chain Information Security",
+            "Establish Resilient Supply Chain Benchmarks",
+            "Obtain ASCM Enterprise Certification for Sustainability"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Data and Analytics",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Review of Supply Chain Transformation",
+      "weight_percent": 11.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Assess the Transformation",
+          "sub_objectives": [
+            "Review and Provide Feedback on Project Portfolio Performance",
+            "Assess Supply Chain Transformation Maturity"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Communicate Results with Internal and External Stakeholders",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Reflect on the Transformation",
+          "sub_objectives": [
+            "Gather Feedback",
+            "Document Lessons Learned",
+            "Implement Continual Improvement",
+            "Identify Future Initiatives"
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://sandiego.ascm.org/images/downloads/Courses/ctsc_exam_content_manual.pdf",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",
