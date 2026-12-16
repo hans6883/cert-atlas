@@ -7,15 +7,15 @@
   "version": null,
   "source_url": "https://candidate.psiexams.com/",
   "passing_score": 70,
-  "passing_score_scale": "Percentage (typically 70%; 72% for California C-36)",
-  "total_questions": null,
+  "passing_score_scale": "70%",
+  "total_questions": 100,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Computer-based or paper test at testing center; most states allow the relevant plumbing code book (IPC or UPC) as a reference during the exam.",
-  "duration_minutes": null,
-  "exam_price_usd": null,
-  "exam_price_notes": null,
+  "exam_format": "The examination will be administered via computer.  You will be using a mouse and computer keyboard.",
+  "duration_minutes": 240,
+  "exam_price_usd": 65,
+  "exam_price_notes": "Payment of the registration fee is valid for one examination only.  Examination registration fees are not refundable and are not transferable. Examination registration fees are valid for one year.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -36,8 +36,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Open-book allowed in most states (IPC or UPC codebook); approved calculator permitted; government-issued photo ID required. Exams are computer-based or paper-based at a testing center; no online proctoring option for most plumber license exams.",
+  "id_requirements": "Candidates must register for the exam with their LEGAL first and last name as it appears on their government issued identification. The required identification below must match the first and last name under which the candidate is registered. Candidates are required to bring one (1) form of a valid (non-expired) signature bearing identification to the test site.",
+  "exam_rules": "This examination is OPEN BOOK.  Candidates may bring in reference books.  However, no study guides are allowed.  Reference books may be indexed, and may contain highlighted or underlined text.  All materials must be unmarked (not written in) and may not contain additional papers (loose or attached).",
   "certification_validity_years": 2,
   "renewal_required": true,
   "renewal_options": "License renewal every 2–3 years; continuing education required (8–16 hours depending on state); plumbing code editions update every 3 years and may require code-update training.",
@@ -47,51 +47,129 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Journeyman gas fitter license and required years of experience (varies by state)",
-      "is_required": false
+      "prerequisite_type": "experience",
+      "description": "Must have certification of approved work experience under the direction of a licensed Maryland Master Plumber for at least a two-year period, including 3,750 working hours of practical experience as a licensed Maryland Journey Plumber.",
+      "is_required": true,
+      "source_url": null
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "All applicants for examination are required to submit a non-expired, approved 32-hour course in Backflow Prevention Device Testing.",
+      "is_required": true,
+      "source_url": null
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Typically a 30-day waiting period between failed attempts. Most states allow 3–5 attempts per year. Some states require reapplication after multiple consecutive failures."
+    "notes": "If you do not pass, you may submit a new registration form to PSI with the appropriate fee and schedule a new appointment to retake the exam."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Gas Piping Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "PLUMBING FUNDAMENTALS AND SAFETY",
+      "question_count": 5,
+      "objectives": [],
+      "weight_percent": 5.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Plumbing System Design and Installation",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "MATERIALS, USES, AND SPECIFICATIONS",
+      "question_count": 6,
+      "objectives": [],
+      "weight_percent": 6.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Fixtures and Faucets",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "TRAPS, INTERCEPTORS, AND BACKWATER \nVALVES",
+      "question_count": 4,
+      "objectives": [],
+      "weight_percent": 4.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Safety and OSHA Requirements",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "PLUMBING FIXTURES, FIXTURE FITTINGS, \nAND PLUMBING APPLIANCES",
+      "question_count": 4,
+      "objectives": [],
+      "weight_percent": 4.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "International Plumbing Code (IPC) or Uniform Plumbing Code (UPC)",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "WATER SUPPLY SYSTEMS",
+      "question_count": 8,
+      "objectives": [],
+      "weight_percent": 8.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "BACKFLOW PREVENTION",
+      "question_count": 10,
+      "objectives": [],
+      "weight_percent": 10.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "DRAIN, WASTE, AND VENT SYSTEMS",
+      "question_count": 13,
+      "objectives": [],
+      "weight_percent": 13.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "SPECIAL TOPICS",
+      "question_count": 3,
+      "objectives": [],
+      "weight_percent": 3.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "GAS APPLIANCES AND PIPING",
+      "question_count": 40,
+      "objectives": [],
+      "weight_percent": 40.0,
+      "weight_basis": "question_count"
+    },
+    {
+      "id": "",
+      "name": "PLUMBING MATHEMATICS",
+      "question_count": 7,
+      "objectives": [],
+      "weight_percent": 7.0,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": null,
   "official_study_resources": [],
+  "source_basis": {
+    "tier": "secondary",
+    "publishers": [
+      "labor.maryland.gov"
+    ],
+    "outline_url": "https://labor.maryland.gov/license/pl/pl-psibulletincandidateinfo.pdf",
+    "fields": [
+      "domains",
+      "duration_minutes",
+      "exam_format",
+      "exam_price_notes",
+      "exam_price_usd",
+      "exam_rules",
+      "id_requirements",
+      "passing_score_scale",
+      "prerequisites",
+      "retake_policy.notes",
+      "retake_policy.waiting_period_days",
+      "total_questions"
+    ]
+  },
   "aliases": [
     "master gas fitter exam",
     "master-gf",

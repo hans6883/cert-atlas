@@ -15,7 +15,7 @@
   "exam_format": "Linear; national and state portions (most states); online proctored or test center",
   "duration_minutes": 210,
   "exam_price_usd": 36.75,
-  "exam_price_notes": null,
+  "exam_price_notes": "Candidates must pay the examination fee at the time of reservation by credit card or electronic check.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -31,7 +31,7 @@
     }
   ],
   "online_proctoring_available": true,
-  "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly. Some states require two forms of ID.",
+  "id_requirements": "Two (2) forms of signature identification, one of which bears your picture, address that must match the name as provided to the Department of Business and Professional Regulation on the application for licensure, signature and is government issued: driver’s license, state identification card, passport or military identification card.",
   "exam_rules": "No personal items, notes, or reference materials permitted during exam. Most state exams consist of a national portion and a state-specific portion; both portions must be passed (may be taken separately or together depending on state). Pre-license education hours must be completed before sitting for the exam. Background check required for license application in most states.",
   "certification_validity_years": 2,
   "renewal_required": true,
@@ -42,16 +42,17 @@
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "63-hour pre-license course required before exam; administered by Florida DBPR",
-      "is_required": false
+      "prerequisite_type": "education",
+      "description": "Certification of Pre-licensing Education Completion (Sales and broker candidates only).",
+      "is_required": true,
+      "source_url": null
     }
   ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Retake policies vary by state. Most states allow unlimited retakes with a waiting period (typically 24 hours to 30 days). Some states charge the full exam fee for each attempt. CA allows unlimited retakes; TX requires waiting 24 hours after failure."
+    "notes": "Candidates who fail an examination must wait 24 hours to schedule are examination. Reservations may not be made at the test center."
   },
   "domains": [
     {
@@ -136,6 +137,19 @@
       "notes": "Free candidate bulletin with exam content outline available at pearsonvue.com"
     }
   ],
+  "source_basis": {
+    "tier": "secondary",
+    "publishers": [
+      "pearsonvue.com"
+    ],
+    "outline_url": null,
+    "fields": [
+      "exam_price_notes",
+      "id_requirements",
+      "prerequisites",
+      "retake_policy.notes"
+    ]
+  },
   "aliases": [
     "dbpr sales associate exam",
     "fl-re-sales",

@@ -12,10 +12,10 @@
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based",
   "duration_minutes": 480,
-  "exam_price_usd": null,
-  "exam_price_notes": "See NCEES exam page; fees are set by NCEES and the licensing board.",
+  "exam_price_usd": 375,
+  "exam_price_notes": "Fees for each attempt are as follows:",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +26,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": "Closed book with an electronic reference handbook supplied at the test center.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The Principles and Practice of Surveying (PS) Exam is computer-based. It is closed-book with an electronic PS Reference Handbook. You will not be allowed to bring your personal copy of the Handbook with you to the exam.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -38,7 +38,10 @@
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": null,
-  "retake_policy": null,
+  "retake_policy": {
+    "max_attempts_per_year": 3,
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period."
+  },
   "domains": [
     {
       "id": "1",
