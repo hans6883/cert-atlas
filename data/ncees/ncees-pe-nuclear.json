@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://ncees.org/exams/pe-exam/nuclear/",
+  "version": "NUCLEAR Exam Specifications Effective beginning October 1, 2021",
+  "source_url": "https://ncees.org/wp-content/uploads/2026/11/PE-Nuclear-2027.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
-  "total_questions": 80,
+  "passing_score_scale": "pass or fail",
+  "total_questions": 85,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
-  "exam_format": "Linear (computer-based)",
-  "duration_minutes": 480,
-  "exam_price_usd": 375.0,
-  "exam_price_notes": null,
+  "exam_format": "computer-based",
+  "duration_minutes": 570,
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One valid, unexpired government-issued photo ID. Name must match NCEES MyNCEES account exactly.",
-  "exam_rules": "Closed-book. NCEES provides an electronic reference handbook (FE Reference Handbook or PE Reference Handbook) on-screen during the exam — no personal reference materials allowed. On-screen calculator provided. Personal calculators NOT allowed. No notes or personal items in exam room.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The PE Nuclear exam is computer-based. It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "PE and SE licenses must be renewed per state board requirements. Typically every 2 years with Continuing Professional Competency (CPC) requirements. Requirements vary by state.",
@@ -35,8 +36,8 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "It is designed for engineers with a minimum of four years of post-college work experience in their chosen engineering discipline.",
+  "recommended_experience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": [
     {
       "prerequisite_type": "required_certification",
@@ -51,40 +52,212 @@
   ],
   "retake_policy": {
     "waiting_period_days": 0,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 3,
     "max_attempts_total": null,
-    "notes": "FE exams: can register immediately after receiving score report. PE exams: most states allow unlimited attempts; check your state board. Full exam fee required for each retake."
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Nuclear Physics and Reactor Theory",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Radiological Analysis and Consequences",
+      "question_count_min": 18,
+      "question_count_max": 27,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Radiation Principles",
+          "sub_objectives": [
+            "Radioactive decay (e.g., half-lives, chains, branching)",
+            "Nuclear reactions (e.g., fission yield, charged particles, transformations)",
+            "Energy release from nuclear processes (e.g., binding energy, prompt  \ngamma, fusion)",
+            "Radioactive materials (e.g., fission products, activation products,  \nspent fuel, naturally occurring radioactive material)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interaction of Radiation with Matter",
+          "sub_objectives": [
+            "Interaction of photons with matter (e.g., interaction coefficients,  \nCompton scattering, pair production, photoelectric effect)",
+            "Energy deposition (e.g., local, distributed, thermal analysis of shields)",
+            "Shield design (e.g., buildup factors, high-Z vs. low-Z materials, neutron  \nabsorbers, streaming)",
+            "Radiation effects on materials (e.g., swelling, creep, embrittlement)",
+            "Neutron activation and interaction with matter",
+            "Radiological imaging and therapy (e.g., PET, gamma/proton knives,  \nindustrial radiography)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Radiation Detection and Protection",
+          "sub_objectives": [
+            "Radiation detection and measurement (e.g., types, detector sensitivity,  \ncounting statistics)",
+            "Dose assessment (e.g., source geometry, biological effects, quality factors)",
+            "Dosimetry (e.g., calibration, dosimeter, bioassay)",
+            "Emergency preparedness (e.g., evacuation, exclusion zone, emergency  \ndeclarations)",
+            "Occupational and public safety (e.g., dose limits, ALARA)"
+          ]
+        }
+      ],
+      "weight_percent": 25.4,
+      "weight_basis": "question_count"
     },
     {
-      "id": "2",
-      "name": "Nuclear Engineering Systems",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Nuclear Fuel Cycle",
+      "question_count_min": 9,
+      "question_count_max": 14,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Fuel Cycle Front and Back End",
+          "sub_objectives": [
+            "Fuel cycle analysis (e.g., enrichment processes, material balance,  \neconomics)",
+            "Nuclear material accountability and control (e.g., inventory and  \naccountability, special nuclear material regulations, proliferation- \nresistant design)",
+            "Transportation and package design (e.g., Safety Analysis Report for  \nPackaging, criticality, shielding)",
+            "Storage and disposition (e.g., spent fuel pool, interim storage, geologic  \ndisposal, fuel cycle policy)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fuel Design and Performance",
+          "sub_objectives": [
+            "Fuel design (e.g., fissile enrichment, materials behavior, thermal  \nperformance)",
+            "Cladding design (e.g., integrity, corrosion, strength, neutron cross section)",
+            "Depletion, burnup, and transmutation"
+          ]
+        }
+      ],
+      "weight_percent": 13.0,
+      "weight_basis": "question_count"
     },
     {
-      "id": "3",
-      "name": "Radiation Protection",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Nuclear Systems and Components",
+      "question_count_min": 13,
+      "question_count_max": 20,
+      "objectives": [
+        {
+          "id": "",
+          "title": "System and Component Design",
+          "sub_objectives": [
+            "Reactor concepts (e.g., PWR, BWR, LMR, HTGR, CANDU, MSR, SMR,  \nspace reactors, accelerator-driven systems, fusion reactors)",
+            "Power conversion systems (e.g., turbines, heat exchangers,  steam  \ngenerator, condenser)",
+            "Emergency core cooling system (ECCS) (e.g., high-pressure injection,  \nlow-pressure injection, accumulators, emergency power)",
+            "Materials (e.g., thermophysical and neutronic properties, performance  \ncharacteristics)",
+            "Mechanical and hydraulic systems (e.g., pump and turbomachinery  \nperformance, fluid-structure interactions)",
+            "Instrumentation and control (e.g., pressure and temperature sensors,  \nflow meters, interlocks and permissives, nuclear instrumentation)",
+            "Containment systems (e.g., pressure suppression, containment spray,  \ncontrol of radionuclides, hydrogen control)",
+            "Nuclear steam supply system (NSSS) (e.g., water chemistry, corrosion  \ncontrol, soluble poison)",
+            "Safety-related software (e.g., verification and validation, software QA,  \ncyber security)",
+            "Codes and standards (e.g., interpretation of excerpts of ANSI/ANS  \nstandards, general design criteria)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "System and Component Performance",
+          "sub_objectives": [
+            "Energy generation and conversion (e.g., Carnot and Rankine cycles,  \nreactor-type specific)",
+            "Reactor coolant system performance (e.g., heat balance, natural  \ncirculation, decay heat removal)",
+            "Reactor core performance (e.g., peaking factors, critical heat flux, flow  \noscillations)",
+            "Systems interactions (e.g., integrated plant behavior, coupling and feedback)",
+            "Reliability analysis (e.g., failure modes and effects analysis, parts count  \nanalysis, stress margin analysis)",
+            "Engineered safety feature analysis (e.g., uncertainty, setpoints)",
+            "Engineering decision-making (e.g., cost-benefit analysis, environmental  \nimpact, economics)"
+          ]
+        }
+      ],
+      "weight_percent": 18.6,
+      "weight_basis": "question_count"
     },
     {
-      "id": "4",
-      "name": "Nuclear Instrumentation and Control",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Reactor Physics and Criticality Safety",
+      "question_count_min": 19,
+      "question_count_max": 29,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Neutronics Principles",
+          "sub_objectives": [
+            "Cross sections (e.g., macroscopic and microscopic, scattering,  \nabsorption/capture, Doppler broadening)",
+            "Neutron transport (e.g., neutron balance, deterministic methods,  \nMonte Carlo methods, multigroup, flux, streaming)",
+            "Nuclear reaction rates (e.g., capture, scattering, fission, neutron sources  \nand production)",
+            "Diffusion theory (e.g., Fick’s law, diffusion approximation, diffusion  \ncoefficients)",
+            "Slowing down and thermalization (e.g., lethargy, scattering kernels, 1/v)",
+            "Delayed neutrons (e.g., precursor concentration (ß), energy spectra)",
+            "Fission product poisoning (e.g., xenon, samarium)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Steady-State Systems",
+          "sub_objectives": [
+            "Thermal reactor analysis (e.g., four- and six-factor formulas,  \nhomogeneous/heterogeneous effects, moderator effectiveness, spectral  \nshift)",
+            "Fast reactor analysis (e.g., breeding ratio, fuel types, fast nonleakage  \nprobability, fuel utilization factor, reproduction factor)",
+            "Neutron absorbers (e.g., differential and integral control rod worth,  \nshutdown margin, burnable poisons, self-shielding, chemical shim)",
+            "Subcritical systems (e.g., accelerator-driven, spallation sources)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Critical System Dynamics",
+          "sub_objectives": [
+            "Reactor kinetics (e.g., doubling time, approach to criticality, one-group  \ndelayed neutron approximation)",
+            "Point kinetics (e.g., k-effective, delayed neutron fraction, fission  \nspectrum, reactivity, neutron lifetime, Inhour equation)",
+            "Reactivity coefficients (e.g., moderator/coolant temperature, void,  \nDoppler, power)",
+            "Spatially dependent kinetics (e.g., xenon oscillations, local control rod  \neffects, impact on local detectors)",
+            "Reactivity-initiated accident neutronics (e.g., rod drop/ejection)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Criticality Safety",
+          "sub_objectives": [
+            "Subcritical system analysis (e.g., neutron sources, neutron reflection,  \nleakage, subcritical margin, process analysis)",
+            "Minimum critical mass (e.g., different fissile materials, bare and  \nreflected, H/U ratio)",
+            "Criticality safety regulations and standards",
+            "Lessons learned from case histories (e.g., SL-1, Tokai-mura)"
+          ]
+        }
+      ],
+      "weight_percent": 27.1,
+      "weight_basis": "question_count"
     },
     {
-      "id": "5",
-      "name": "Nuclear Criticality Safety",
-      "weight_percent": null,
-      "objectives": []
+      "id": "",
+      "name": "Safety Analysis",
+      "question_count_min": 11,
+      "question_count_max": 17,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Design Basis Analysis",
+          "sub_objectives": [
+            "Application and interpretation of experimental data and software results  \n(e.g., biases and uncertainties in data, conservatism)",
+            "Fuel behavior (performance) analysis (e.g., pellet-clad interaction)",
+            "Core thermal-hydraulic analysis (e.g., critical heat flux, departure from  \nnucleate boiling ratio)",
+            "Non-LOCA transient analysis (e.g., overcooling, loss of flow, steam line  \nbreak)",
+            "LOCA transient analysis (e.g., acceptance criteria, long-term cooling)",
+            "Core protection setpoint analysis  ",
+            "Containment performance (e.g., ECCS performance, containment pressure  \nand temperature, containment sumps)",
+            "Licensing and regulations (e.g., technical specifications, safety analysis  \nreport, environmental impact statement, regulatory compliance)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Probabilistic Risk Assessment and Severe Accident Analysis",
+          "sub_objectives": [
+            "Fault and event trees, cut-set analysis, and reliability block diagrams",
+            "Quantitative risk assessments",
+            "Risk metrics (e.g., large early release frequency [LERF] and core damage  \nfrequency [CDF], importance measures)",
+            "Beyond design basis events (e.g., station blackout, unprotected events,  \nFLEX)",
+            "Risk mitigation systems (e.g., alternate ac power generator, alternate  \nfeedwater flow path)",
+            "Severe accident phenomena (e.g., degraded core, zirconium-water reaction,  \natmospheric dispersion, lessons learned)",
+            "Safety goal policy statement (e.g., uncertainty, risk-based assessment,  \ndefense in depth)"
+          ]
+        }
+      ],
+      "weight_percent": 15.8,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2025/06/PE-Nuclear-specs-October-2021_2025-update.pdf",

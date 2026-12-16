@@ -4,17 +4,15 @@
   "exam_code": "MBE",
   "certifying_body": "NCBE",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.ncbex.org/exams/mbe/",
+  "version": "MBE Subject Matter Outline",
+  "source_url": "https://www.ncbex.org/exams/mbe/preparing-mbe",
   "passing_score": null,
   "passing_score_scale": "Scaled 0–200 (200-question component of UBE/state bar exams)",
   "total_questions": 200,
   "question_types": [
-    "Multiple Choice (MBE and MPRE)",
-    "Essay (MEE — 6 questions, 30 min each)",
-    "Performance Test (MPT — 2 tasks, 90 min each)"
+    "multiple-choice"
   ],
-  "exam_format": "Multi-component exam administered over two days",
+  "exam_format": "The exam is divided into morning and afternoon testing sessions of three hours each, with 100 questions in each session.",
   "duration_minutes": 360,
   "exam_price_usd": null,
   "exam_price_notes": "Component of the UBE and many state bar exams. Fee included in state bar exam fee.",
@@ -29,7 +27,7 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. ID must match bar exam or NCBE registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials. On-screen calculator provided for some calculations. UBE: essays and MPT tasks allow basic calculator. MPRE: no supplementary materials. Personal electronic devices not permitted.",
+  "exam_rules": "Examinees should mark only one answer for each question; multiple answers will be scored as incorrect. Scores are based on the number of questions answered correctly. Points are not subtracted for incorrect answers.",
   "certification_validity_years": null,
   "renewal_required": true,
   "renewal_options": "Bar license renewal requirements set by individual state bar boards. Typically requires Continuing Legal Education (CLE) credits annually. Annual bar dues also required.",
@@ -56,58 +54,635 @@
     {
       "id": "1",
       "name": "Civil Procedure",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Jurisdiction and venue",
+          "sub_objectives": [
+            "Federal subject-matter jurisdiction (federal question, diversity, supplemental, and removal)",
+            "Personal jurisdiction",
+            "Service of process and notice",
+            "Venue, forum non conveniens, and transfer"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Law applied by federal courts",
+          "sub_objectives": [
+            "State law in federal court",
+            "Federal common law"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Pretrial procedures",
+          "sub_objectives": [
+            "Preliminary injunctions and temporary restraining orders",
+            "Pleadings and amended and supplemental pleadings",
+            "Rule 11",
+            "Joinder of parties and claims (including class actions)",
+            "Discovery (including e-discovery), disclosure, and sanctions",
+            "Adjudication without a trial",
+            "Pretrial conference and order"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Jury trials",
+          "sub_objectives": [
+            "Right to jury trial",
+            "Selection and composition of juries",
+            "Requests for and objections to jury instructions"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Motions",
+          "sub_objectives": [
+            "Pretrial motions, including motions addressed to face of pleadings, motions to dismiss, and summary judgment motions",
+            "Motions for judgments as a matter of law (directed verdicts and judgments notwithstanding the verdict)",
+            "Posttrial motions, including motions for relief from judgment and for new trial"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Verdicts and judgments",
+          "sub_objectives": [
+            "Defaults and dismissals",
+            "Jury verdicts—types and challenges",
+            "Judicial findings and conclusions",
+            "Effect; claim and issue preclusion"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Appealability and review",
+          "sub_objectives": [
+            "Availability of interlocutory review",
+            "Final judgment rule",
+            "Scope of review for judge and jury"
+          ]
+        }
+      ],
       "weight_percent": 14.3,
-      "objectives": [],
-      "weight_min": 14.29,
-      "weight_max": 14.29
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Constitutional Law",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "The nature of judicial review",
+          "sub_objectives": [
+            "Organization and relationship of state and federal courts in a federal system",
+            "Jurisdiction",
+            "Congressional power to define and limit",
+            "The Eleventh Amendment and state sovereign immunity",
+            "Judicial review in operation",
+            "The “case or controversy” requirement, including the prohibition on advisory opinions, standing, ripeness, and mootness",
+            "The “adequate and independent state ground”",
+            "Political questions and justiciability"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The separation of powers",
+          "sub_objectives": [
+            "The powers of Congress",
+            "Commerce, taxing, and spending powers",
+            "War, defense, and foreign affairs powers",
+            "Power to enforce the 13th, 14th, and 15th Amendments",
+            "Other powers",
+            "The powers of the president",
+            "As chief executive, including the “take care” clause",
+            "As commander in chief",
+            "Treaty and foreign affairs powers",
+            "Appointment and removal of officials",
+            "Federal interbranch relationships",
+            "Congressional limits on the executive",
+            "The presentment requirement and the president’s power to veto or to withhold action",
+            "Nondelegation doctrine",
+            "Executive, legislative, and judicial immunities"
+          ]
+        },
+        {
+          "id": "",
+          "title": "The relation of nation and states in a federal system",
+          "sub_objectives": [
+            "Intergovernmental immunities",
+            "Federal immunity from state law",
+            "State immunity from federal law, including the 10th Amendment",
+            "Federalism-based limits on state authority",
+            "Negative implications of the commerce clause",
+            "Supremacy clause and preemption",
+            "Authorization of otherwise invalid state action"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Individual rights",
+          "sub_objectives": [
+            "State action",
+            "Due process",
+            "Substantive due process",
+            "Fundamental rights",
+            "Other rights and interests",
+            "Procedural due process",
+            "Equal protection",
+            "Fundamental rights",
+            "Classifications subject to heightened scrutiny",
+            "Rational basis review",
+            "Takings",
+            "Other protections, including the privileges and immunities clauses, the contracts clause, unconstitutional conditions, bills of attainder, and ex post facto laws",
+            "First Amendment freedoms",
+            "Freedom of religion and separation of church and state",
+            "Free exercise",
+            "Establishment",
+            "Freedom of expression",
+            "Content-based regulation of protected expression",
+            "Content-neutral regulation of protected expression",
+            "Regulation of unprotected expression",
+            "Regulation of commercial speech",
+            "Regulation of, or impositions upon, public school students, public employment, licenses, or benefits based upon exercise of expressive or associational rights",
+            "Regulation of expressive conduct",
+            "Prior restraint, vagueness, and overbreadth",
+            "Freedom of the press",
+            "Freedom of association"
+          ]
+        }
+      ],
       "weight_percent": 14.3,
-      "objectives": [],
-      "weight_min": 14.29,
-      "weight_max": 14.29
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Contracts",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Formation of contracts",
+          "sub_objectives": [
+            "Mutual assent (including offer and acceptance, and unilateral, bilateral, and implied-in-fact contracts)",
+            "Indefiniteness and absence of terms",
+            "Consideration (bargained-for exchange)",
+            "Obligations enforceable without a bargained-for exchange (including reliance and restitution)",
+            "Modification of contracts"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Defenses to enforceability",
+          "sub_objectives": [
+            "Incapacity to contract",
+            "Duress and undue influence",
+            "Mistake and misunderstanding",
+            "Fraud, misrepresentation, and nondisclosure",
+            "Illegality, unconscionability, and public policy",
+            "Statute of frauds"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Contract content and meaning",
+          "sub_objectives": [
+            "Parol evidence",
+            "Interpretation",
+            "Omitted and implied terms"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Performance, breach, and discharge",
+          "sub_objectives": [
+            "Conditions (express and constructive)",
+            "Excuse of conditions",
+            "Breach (including material and partial breach, and anticipatory repudiation)",
+            "Obligations of good faith and fair dealing",
+            "Express and implied warranties in sale-of-goods contracts",
+            "Other performance matters (including cure, identification, notice, and risk of loss)",
+            "Impossibility, impracticability, and frustration of purpose",
+            "Discharge of duties (including accord and satisfaction, substituted contract, novation, rescission, and release)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Remedies",
+          "sub_objectives": [
+            "Expectation interest (including direct, incidental, and consequential damages)",
+            "Causation, certainty, and foreseeability",
+            "Liquidated damages and penalties, and limitation of remedies",
+            "Avoidable consequences and mitigation of damages",
+            "Rescission and reformation",
+            "Specific performance and injunction",
+            "Reliance and restitution interests",
+            "Remedial rights of breaching parties"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Third-party rights",
+          "sub_objectives": [
+            "Third-party beneficiaries",
+            "Assignment of rights and delegation of duties"
+          ]
+        }
+      ],
       "weight_percent": 14.3,
-      "objectives": [],
-      "weight_min": 14.29,
-      "weight_max": 14.29
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Criminal Law and Procedure",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Homicide",
+          "sub_objectives": [
+            "Intended killings",
+            "Premeditation, deliberation",
+            "Provocation",
+            "Unintended killings",
+            "Intent to injure",
+            "Reckless and negligent killings",
+            "Felony murder",
+            "Misdemeanor manslaughter"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other crimes",
+          "sub_objectives": [
+            "Theft and receiving stolen goods",
+            "Robbery",
+            "Burglary",
+            "Assault and battery",
+            "Rape; statutory rape",
+            "Kidnapping",
+            "Arson",
+            "Possession offenses"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Inchoate crimes; parties",
+          "sub_objectives": [
+            "Inchoate offenses",
+            "Attempts",
+            "Conspiracy",
+            "Solicitation",
+            "Parties to crime"
+          ]
+        },
+        {
+          "id": "",
+          "title": "General principles",
+          "sub_objectives": [
+            "Acts and omissions",
+            "State of mind",
+            "Required mental state",
+            "Strict liability",
+            "Mistake of fact or law",
+            "Responsibility",
+            "Mental disorder",
+            "Intoxication",
+            "Causation",
+            "Justification and excuse",
+            "Jurisdiction"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Constitutional protection of accused persons",
+          "sub_objectives": [
+            "Arrest, search and seizure",
+            "Confessions and privilege against self-incrimination",
+            "Lineups and other forms of identification",
+            "Right to counsel",
+            "Fair trial and guilty pleas",
+            "Double jeopardy",
+            "Cruel and unusual punishment",
+            "Burdens of proof and persuasion",
+            "Appeal and error"
+          ]
+        }
+      ],
       "weight_percent": 14.3,
-      "objectives": [],
-      "weight_min": 14.29,
-      "weight_max": 14.29
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Evidence",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Presentation of evidence",
+          "sub_objectives": [
+            "Introduction of evidence",
+            "Requirement of personal knowledge",
+            "Refreshing recollection",
+            "Objections and offers of proof",
+            "Lay opinions",
+            "Competency of witnesses",
+            "Judicial notice",
+            "Roles of judge and jury",
+            "Limited admissibility",
+            "Presumptions",
+            "Mode and order",
+            "Control by court",
+            "Scope of examination",
+            "Form of questions",
+            "Exclusion of witnesses",
+            "Impeachment, contradiction, and rehabilitation",
+            "Inconsistent statements and conduct",
+            "Bias and interest",
+            "Conviction of crime",
+            "Specific instances of conduct",
+            "Character for truthfulness",
+            "Ability to observe, remember, or relate accurately",
+            "Impeachment of hearsay declarants",
+            "Rehabilitation of impeached witnesses",
+            "Contradiction",
+            "Proceedings to which evidence rules apply"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Relevancy and reasons for excluding relevant evidence",
+          "sub_objectives": [
+            "Probative value",
+            "Relevancy",
+            "Exclusion for unfair prejudice, confusion, or waste of time",
+            "Authentication and identification",
+            "Character and related concepts",
+            "Admissibility of character",
+            "Methods of proving character",
+            "Habit and routine practice",
+            "Other crimes, acts, transactions, and events",
+            "Prior sexual misconduct of a defendant",
+            "Expert testimony",
+            "Qualifications of witnesses",
+            "Bases of testimony",
+            "Ultimate issue rule",
+            "Reliability and relevancy",
+            "Proper subject matter for expert testimony",
+            "Real, demonstrative, and experimental evidence"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Privileges and other policy exclusions",
+          "sub_objectives": [
+            "Spousal immunity and marital communications",
+            "Attorney-client and work product",
+            "Physician/psychotherapist-patient",
+            "Other privileges",
+            "Insurance coverage",
+            "Remedial measures",
+            "Compromise, payment of medical expenses, and plea negotiations",
+            "Past sexual conduct of a victim"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Writings, recordings, and photographs",
+          "sub_objectives": [
+            "Requirement of original",
+            "Summaries",
+            "Completeness rule"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Hearsay and circumstances of its admissibility",
+          "sub_objectives": [
+            "Definition of hearsay",
+            "What is hearsay",
+            "Prior statements by witness",
+            "Statements attributable to party-opponent",
+            "Multiple hearsay",
+            "Present sense impressions and excited utterances",
+            "Statements of mental, emotional, or physical condition",
+            "Statements for purposes of medical diagnosis and treatment",
+            "Past recollection recorded",
+            "Business records",
+            "Public records and reports",
+            "Learned treatises",
+            "Former testimony; depositions",
+            "Statements against interest",
+            "Other exceptions to the hearsay rule",
+            "Right to confront witnesses"
+          ]
+        }
+      ],
       "weight_percent": 14.3,
-      "objectives": [],
-      "weight_min": 14.29,
-      "weight_max": 14.29
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Real Property",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Ownership of real property",
+          "sub_objectives": [
+            "Present estates and future interests",
+            "Present estates",
+            "Fees simple",
+            "Defeasible fees",
+            "Life estates",
+            "Future interests",
+            "Reversions",
+            "Remainders, vested and contingent",
+            "Executory interests",
+            "Possibilities of reverter, powers of termination",
+            "Rules affecting these interests (including survivorship, class gifts, waste, and cy pres)",
+            "Cotenancy",
+            "Types: tenancy in common and joint tenancy",
+            "Rights and obligations of cotenants",
+            "Partition",
+            "Severance",
+            "Relations among cotenants",
+            "Landlord-tenant law",
+            "Types of tenancies",
+            "Possession and rent",
+            "Transfers by landlord or tenant",
+            "Termination (including surrender, mitigation of damages, anticipatory breach, and security deposits)",
+            "Habitability and suitability",
+            "Special problems",
+            "Rule against perpetuities: common law rule and statutory reforms",
+            "Alienability, descendibility, and devisability of present and future interests",
+            "Fair housing/discrimination",
+            "Conflicts of law related to disputes involving real property"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Rights in real property",
+          "sub_objectives": [
+            "Restrictive covenants",
+            "Nature and type",
+            "Creation",
+            "Scope",
+            "Transfer",
+            "Termination",
+            "Property owners’ associations and common interest ownership communities",
+            "Easements, profits, and licenses",
+            "Nature and type",
+            "Methods of creation",
+            "Express",
+            "Implied",
+            "Prescription",
+            "Scope and apportionment",
+            "Transfer",
+            "Termination",
+            "Fixtures",
+            "Zoning (fundamentals other than regulatory taking)",
+            "Zoning laws",
+            "Protection of pre-existing property rights",
+            "Rezoning and other zoning changes"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Real estate contracts",
+          "sub_objectives": [
+            "Real estate brokerage",
+            "Creation and construction",
+            "Statute of frauds and exceptions",
+            "Essential terms",
+            "Time for performance",
+            "Remedies for breach",
+            "Marketability of title",
+            "Equitable conversion (including risk of loss)",
+            "Options and rights of first refusal",
+            "Fitness and suitability",
+            "Merger"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Mortgages/security devices",
+          "sub_objectives": [
+            "Types of security devices",
+            "Mortgages (including deeds of trust)",
+            "In general",
+            "Purchase money mortgages",
+            "Future advance mortgages",
+            "Installment land contracts",
+            "Absolute deeds as security",
+            "Security relationships",
+            "Necessity and nature of obligation",
+            "Mortgage theories: title, lien, and intermediate",
+            "Rights and duties prior to foreclosure",
+            "Right to redeem and clogging the equity of redemption",
+            "Transfers",
+            "By mortgagor",
+            "Assumption and transfer subject to",
+            "Rights and obligations",
+            "Application of subrogation and suretyship principles",
+            "Restrictions on transfer (including due-on-sale clauses)",
+            "By mortgagee",
+            "Discharge of the mortgage",
+            "Payment (including prepayment)",
+            "Deed in lieu of foreclosure",
+            "Foreclosure",
+            "Types",
+            "Acceleration",
+            "Parties to the proceeding",
+            "Deficiency and surplus",
+            "Redemption after foreclosure"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Titles",
+          "sub_objectives": [
+            "Adverse possession",
+            "Transfer by deed",
+            "Requirements for deed",
+            "Types of deeds (including covenants for title)",
+            "Drafting, review, and negotiation of closing documents",
+            "Persons authorized to execute documents",
+            "Transfer by operation of law and by will",
+            "In general",
+            "Ademption",
+            "Exoneration",
+            "Lapse",
+            "Title assurance systems",
+            "Recording acts",
+            "Types",
+            "Indexes",
+            "Chain of title",
+            "Hidden risks (e.g., undelivered or forged deed)",
+            "Title insurance",
+            "Special problems (including estoppel by deed and judgment and tax liens)"
+          ]
+        }
+      ],
       "weight_percent": 14.3,
-      "objectives": [],
-      "weight_min": 14.29,
-      "weight_max": 14.29
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "Torts",
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Intentional torts",
+          "sub_objectives": [
+            "Harms to the person, such as assault, battery, false imprisonment, and infliction of mental distress; and harms to property interests, such as trespass to land and chattels, and conversion",
+            "Defenses to claims for physical harms",
+            "Consent",
+            "Privileges and immunities: protection of self and others; protection of property interests; parental discipline; protection of public interests; necessity; incomplete privilege"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Negligence",
+          "sub_objectives": [
+            "The duty question, including failure to act, unforeseeable plaintiffs, and obligations to control the conduct of third parties",
+            "The standard of care",
+            "The reasonably prudent person: including children, physically and mentally impaired individuals, professional people, and other special classes",
+            "Rules of conduct derived from statutes and custom",
+            "Problems relating to proof of fault, including res ipsa loquitur",
+            "Problems relating to causation",
+            "But for and substantial causes",
+            "Harms traceable to multiple causes",
+            "Questions of apportionment of responsibility among multiple tortfeasors, including joint and several liability",
+            "Limitations on liability and special rules of liability",
+            "Problems relating to “remote” or “unforeseeable” causes, “legal” or “proximate” cause, and “superseding” causes",
+            "Claims against owners and occupiers of land",
+            "Claims for mental distress not arising from physical harm; other intangible injuries",
+            "Claims for pure economic loss",
+            "Liability for acts of others",
+            "Employees and other agents",
+            "Independent contractors and nondelegable duties",
+            "Defenses",
+            "Contributory fault, including common law contributory negligence and last clear chance, and the various forms of comparative negligence",
+            "Assumption of risk"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Other torts",
+          "sub_objectives": [
+            "Claims based on nuisance, and defenses",
+            "Claims based on defamation and invasion of privacy, defenses, and constitutional limitations",
+            "Claims based on misrepresentations, and defenses",
+            "Claims based on intentional interference with business relations, and defenses"
+          ]
+        }
+      ],
       "weight_percent": 14.3,
-      "objectives": [],
-      "weight_min": 14.29,
-      "weight_max": 14.29
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://www.ncbex.org/exams/mbe/preparing",
