@@ -4,51 +4,60 @@
   "exam_code": "ATPA",
   "certifying_body": "Society of Actuaries",
   "certification_name": "Associate of the Society of Actuaries (ASA) pathway component — ATPA",
-  "version": "as of 2022-01-01",
+  "version": "October-December 2026",
   "source_url": "https://www.soa.org/globalassets/assets/files/edu/2022/2022-01-atpa-learning-objectives.pdf",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
   "question_types": [],
-  "exam_format": null,
+  "exam_format": "take-home assessment",
   "duration_minutes": 5760,
   "exam_price_usd": 1255.0,
-  "exam_price_notes": "Official SOA ATPA page (fee $1,255*) and Components page (retrieval 2026-08-27): e-learning modules plus a take-home assessment. Submit before the earliest of 96 hours after downloading the assessment or the version submission deadline. Syllabus/Learning Objectives PDF linked from the ATPA page is t",
+  "exam_price_notes": "Exam Fee: $1255.00 USD – ATPAV010202026",
   "voucher_url": null,
-  "exam_registration_url": "https://www.soa.org/education/exam-req/edu-exam-atpa/",
+  "exam_registration_url": "https://www.soa.org/education/exam-req/registration/edu-registration",
   "testing_centers": [],
   "online_proctoring_available": null,
-  "id_requirements": null,
-  "exam_rules": null,
+  "id_requirements": "Print your first and last name as it appears on your valid government issued ID (middle name optional), your date of birth, address, daytime telephone number, and valid e-mail address.",
+  "exam_rules": "Once downloaded, the ATPA Assessment must be completed within 96 hours or, if downloaded less than 96 hours before a submission deadline, by the deadline for submitting that version of the ATPA Assessment.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": null,
+  "recommended_experience": "Knowledge of content from the following ASA pathway components is assumed: VEE Mathematical Statistics Probability (P) Exam Statistics for Risk Modeling (SRM) Exam Predictive Analytics (PA) Exam",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "A thorough knowledge of probability (as covered in Exam P), mathematical statistics (as covered in VEE Mathematical Statistics), and selected models and methods for analyzing data (as covered in Exams SRM and PA) is assumed.",
+      "is_required": true,
+      "source_url": "https://www.soa.org/globalassets/assets/files/edu/2022/2022-01-atpa-learning-objectives.pdf"
+    }
+  ],
+  "retake_policy": {
+    "notes": "If any of these events occur before you complete and submit the assessment, you are no longer eligible to submit your current version of the ATPA assessment. You will need to retake a future version."
+  },
   "domains": [
     {
       "id": "1.0",
       "name": "Ethical Foundations",
-      "weight_percent": 7.5,
       "weight_min": 5.0,
       "weight_max": 10.0,
+      "weight_percent": 7.5,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Apply a general ethical framework for working with data and models.",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Discuss and comply with relevant standards of practice.",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Discuss and comply with relevant regulations that apply to working with data and models.",
           "sub_objectives": []
         }
@@ -57,37 +66,51 @@
     {
       "id": "2.0",
       "name": "Working with Data",
-      "weight_percent": 25.0,
       "weight_min": 20.0,
       "weight_max": 30.0,
+      "weight_percent": 25.0,
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Understand the basic structure of a data pipeline, including being able to: Evaluate the quality of appropriate data sources for a problem; Explain the difference between a database, data lake, and data warehouse; Describe how different data structures can be used in different analytical tasks.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Understand the basic structure of a data pipeline, including being able to perform the following tasks:",
+          "sub_objectives": [
+            "Evaluate the quality of appropriate data sources for a problem",
+            "Explain the difference between a database, data lake, and data warehouse",
+            "Describe how different data structures can be used in different analytical tasks."
+          ]
         },
         {
-          "id": "2.2",
-          "title": "Explain the basics concepts of database management, in particular, extract, transform, and load (ETL) operations.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Explain the basics concepts of database management, in particular, extract, transform, and load (ETL) operations. Demonstrate these skills by performing the following:",
+          "sub_objectives": [
+            "Extract data from various file structures",
+            "Subset, aggregate, summarize, and otherwise modify data for specific exploratory or modeling purposes",
+            "Create data sets as a final product of extracting and transforming data that can be used in a predictive model."
+          ]
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Assess the accuracy and quality of data.",
-          "sub_objectives": []
+          "sub_objectives": [
+            "Describe how data collection practices and assumptions affect data quality.",
+            "Validate the data for internal consistency."
+          ]
         },
         {
-          "id": "2.4",
+          "id": "",
           "title": "Explain the terminology and structure of relational databases and be able to use common keys between collections of data to merge information from multiple sources.",
           "sub_objectives": []
         },
         {
-          "id": "2.5",
-          "title": "Clean and organize data by performing: Check for outliers, both univariate and multivariate; Handle missing data (including understanding the types of missing data) by selecting the appropriate action from deletion of the record, imputation, and adding a missing value flag.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Clean and organize data by performing each of the following:",
+          "sub_objectives": [
+            "Check for outliers, both univariate and multivariate",
+            "Handle missing data (including understanding the types of missing data) by selecting the appropriate action from deletion of the record, imputation, and adding a missing value flag."
+          ]
         },
         {
-          "id": "2.6",
+          "id": "",
           "title": "Detect possible biases introduced when preparing data for a predictive model.",
           "sub_objectives": []
         }
@@ -96,81 +119,100 @@
     {
       "id": "3.0",
       "name": "Advanced Predictive Analytics Models",
-      "weight_percent": 37.5,
       "weight_min": 30.0,
       "weight_max": 45.0,
+      "weight_percent": 37.5,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Explain the importance of model accuracy.",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
-          "title": "Explain, fit, evaluate, and make predictions with each of the following models: Additive models; Linear mixed models; Neural networks.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Explain, fit, evaluate, and make predictions with each of the following models:",
+          "sub_objectives": [
+            "Additive models",
+            "Linear mixed models",
+            "Neural networks."
+          ]
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Apply Bayesian techniques to predictive models.",
           "sub_objectives": []
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Compare model results with those from linear and tree-based methods.",
           "sub_objectives": []
         },
         {
-          "id": "3.5",
+          "id": "",
           "title": "Explain the benefits of and demonstrate the combination of multiple models via stacking and blending.",
           "sub_objectives": []
         },
         {
-          "id": "3.6",
+          "id": "",
           "title": "Select and justify a modeling approach based on accuracy, explainability, stability, analytical effort, computational efficiency, and table importability, taking into account the business context of the problem.",
           "sub_objectives": []
         },
         {
-          "id": "3.7",
-          "title": "Recognize and mitigate the effect of: Starting with too many variables; Repeated use of train/test/validate sets; Model bias, including fairness concepts and proxy discrimination.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Recognize and mitigate the effect of:",
+          "sub_objectives": [
+            "Starting with too many variables",
+            "Repeated use of train/test/validate sets",
+            "Model bias, including fairness concepts and proxy discrimination."
+          ]
         }
       ]
     },
     {
       "id": "4.0",
       "name": "Model Explainability and Communication",
-      "weight_percent": 30.0,
       "weight_min": 25.0,
       "weight_max": 35.0,
+      "weight_percent": 30.0,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Understand aspects of explainability, in particular: The connection between ethics and explainability; Suitability, decomposability, algorithmic transparency, and post-hoc interpretability; The difference between explainability and interpretability; When a lack of explainability may be acceptable.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Understand aspects of explainability, in particular:",
+          "sub_objectives": [
+            "The connection between ethics and explainability",
+            "Suitability, decomposability, algorithmic transparency, and post-hoc interpretability",
+            "The difference between explainability and interpretability",
+            "When a lack of explainability may be acceptable."
+          ]
         },
         {
-          "id": "4.2",
-          "title": "Communicate and justify a recommended analytics solution, including use as appropriate of: Variable importance plots; Partial dependence plots; Individual conditional expectation plots; Shapley values; Lift and gain charts.",
-          "sub_objectives": []
+          "id": "",
+          "title": "Communicate and justify a recommended analytics solution, including use as appropriate of:",
+          "sub_objectives": [
+            "Variable importance plots",
+            "Partial dependence plots",
+            "Individual conditional expectation plots",
+            "Shapley values",
+            "Lift and gain charts."
+          ]
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Explain why a model is predicting certain values for certain records.",
           "sub_objectives": []
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Perform data and model governance and develop model documentation in an ethical context.",
           "sub_objectives": []
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Communicate in a clear and straightforward manner using common language that is appropriate for the intended audience.",
           "sub_objectives": []
         },
         {
-          "id": "4.6",
+          "id": "",
           "title": "Structure a report in an effective manner while following standards of practice for actuarial communication.",
           "sub_objectives": []
         }

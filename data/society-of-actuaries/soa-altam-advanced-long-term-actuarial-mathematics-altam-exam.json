@@ -4,81 +4,94 @@
   "exam_code": "ALTAM",
   "certifying_body": "Society of Actuaries",
   "certification_name": "Associate of the Society of Actuaries (ASA) pathway component — ALTAM",
-  "version": null,
+  "version": "OCTOBER 2026",
   "source_url": "https://www.soa.org/globalassets/assets/files/edu/2026/fall/syllabi/2026-10-altam-syllabus.pdf",
   "passing_score": null,
   "passing_score_scale": null,
-  "total_questions": null,
+  "total_questions": 6,
   "question_types": [],
-  "exam_format": null,
+  "exam_format": "The exam will be taken at Prometric testing centers. The questions will be displayed on the computer.",
   "duration_minutes": 180,
   "exam_price_usd": 500.0,
-  "exam_price_notes": "Official SOA ALTAM exam home (fee $500*) and October 2026 syllabus PDF (retrieval 2026-08-27). Three-hour Prometric exam, six questions worth 60 points; one Excel workbook question and five booklet questions. Passing score and exam languages not published on retrieved pages. Spring 2026 syllabus top",
+  "exam_price_notes": "Regular Exam Fee: Tier 1 Rate:           $500.00",
   "voucher_url": null,
-  "exam_registration_url": "https://www.soa.org/education/exam-req/edu-exam-altam/",
-  "testing_centers": [],
+  "exam_registration_url": "https://www.soa.org/education/exam-req/registration/edu-registration",
+  "testing_centers": [
+    {
+      "provider": "Prometric",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": null,
   "id_requirements": null,
-  "exam_rules": null,
+  "exam_rules": "Five of the questions are to be answered in pen in exam answer booklets provided by Prometric.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Knowledge of the FM, P, and FAM exams, and the Mathematical Statistics VEE material is assumed for the ALTAM Exam.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Knowledge of the FM, P, and FAM exams, and the Mathematical Statistics VEE material is assumed for the ALTAM Exam.",
+      "is_required": true,
+      "source_url": "https://www.soa.org/globalassets/assets/files/edu/2026/fall/syllabi/2026-10-altam-syllabus.pdf"
+    }
+  ],
   "retake_policy": null,
   "domains": [
     {
       "id": "1.0",
       "name": "Survival Models for Contingent Cash Flows",
-      "weight_percent": 15.0,
       "weight_min": 10.0,
       "weight_max": 20.0,
+      "weight_percent": 15.0,
       "objectives": [
         {
-          "id": "1.1",
+          "id": "",
           "title": "Understand and explain features of typical mortality curves and heterogeneities in mortality.",
           "sub_objectives": []
         },
         {
-          "id": "1.2",
+          "id": "",
           "title": "Apply Markov multiple state models to state-contingent life and long-term health insurance benefits, and Continuing Care Retirement Communities (CCRCs).",
           "sub_objectives": []
         },
         {
-          "id": "1.3",
+          "id": "",
           "title": "Understand and critique the assumptions underlying Markov multiple state models for long-term insurance benefits.",
           "sub_objectives": []
         },
         {
-          "id": "1.4",
+          "id": "",
           "title": "Derive and apply Kolmogorov’s forward equations for continuous time Markov multiple state models.",
           "sub_objectives": []
         },
         {
-          "id": "1.5",
+          "id": "",
           "title": "Calculate state-dependent probabilities for continuous time Markov models.",
           "sub_objectives": []
         },
         {
-          "id": "1.6",
+          "id": "",
           "title": "Apply the Chapman-Kolmogorov equations to calculate discrete time transition probabilities in the Markov model.",
           "sub_objectives": []
         },
         {
-          "id": "1.7",
+          "id": "",
           "title": "Construct and deconstruct multiple decrement tables using the associated single decrement models and appropriate fractional age assumptions.",
           "sub_objectives": []
         },
         {
-          "id": "1.8",
+          "id": "",
           "title": "Calculate maximum likelihood estimates of transition intensities and probabilities for multiple state and multiple decrement models, assuming piecewise constant transition intensities.",
           "sub_objectives": []
         },
         {
-          "id": "1.9",
+          "id": "",
           "title": "Calculate approximate confidence intervals for the estimators in Topic 1(h), using asymptotic properties of the maximum likelihood estimators.",
           "sub_objectives": []
         }
@@ -87,32 +100,32 @@
     {
       "id": "2.0",
       "name": "Premium and Policy Valuation for Long-Term State-Dependent Coverages",
-      "weight_percent": 16.0,
       "weight_min": 12.0,
       "weight_max": 20.0,
+      "weight_percent": 16.0,
       "objectives": [
         {
-          "id": "2.1",
+          "id": "",
           "title": "Define and interpret state-dependent insurance and annuity present value random variables and identify and calculate their expected values.",
           "sub_objectives": []
         },
         {
-          "id": "2.2",
+          "id": "",
           "title": "Derive and apply two-term and three-term Woolhouse approximations for calculating expected present values of state-dependent cash flows.",
           "sub_objectives": []
         },
         {
-          "id": "2.3",
+          "id": "",
           "title": "Calculate premiums for state-dependent life insurance, long-term health insurance, and CCRCs using the equivalence principle.",
           "sub_objectives": []
         },
         {
-          "id": "2.4",
+          "id": "",
           "title": "Calculate policy values for state-dependent life insurance, long-term health insurance, and CCRCs.",
           "sub_objectives": []
         },
         {
-          "id": "2.5",
+          "id": "",
           "title": "Identify and apply Thiele’s differential equation in a single life or multiple state setting.",
           "sub_objectives": []
         }
@@ -121,27 +134,27 @@
     {
       "id": "3.0",
       "name": "Joint Life Insurance and Annuities",
-      "weight_percent": 12.0,
       "weight_min": 8.0,
       "weight_max": 16.0,
+      "weight_percent": 12.0,
       "objectives": [
         {
-          "id": "3.1",
+          "id": "",
           "title": "Understand how joint-life mortality can be modelled using (i) a time-to-status-failure random variable, and (ii) a multiple state model.",
           "sub_objectives": []
         },
         {
-          "id": "3.2",
+          "id": "",
           "title": "Understand the implications of independence or dependence of future lifetimes in both versions of the joint life model from 3(a). Identify sources of dependence and understand how they are accommodated in the models.",
           "sub_objectives": []
         },
         {
-          "id": "3.3",
+          "id": "",
           "title": "Calculate premiums for insurance and annuities on joint lives using the equivalence principle.",
           "sub_objectives": []
         },
         {
-          "id": "3.4",
+          "id": "",
           "title": "Calculate policy values for insurance and annuities on joint lives.",
           "sub_objectives": []
         }
@@ -150,32 +163,32 @@
     {
       "id": "4.0",
       "name": "Profit Analysis",
-      "weight_percent": 15.0,
       "weight_min": 10.0,
       "weight_max": 20.0,
+      "weight_percent": 15.0,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Calculate and interpret expected profit and actual profit.",
+          "id": "",
+          "title": "Calculate and interpret expected profit and actual profit,",
           "sub_objectives": []
         },
         {
-          "id": "4.2",
+          "id": "",
           "title": "Analyze and interpret gains by source.",
           "sub_objectives": []
         },
         {
-          "id": "4.3",
+          "id": "",
           "title": "Calculate and interpret profit signature, profit vector, net present value, internal rate of return, profit margin, and discounted payback period for long-term life and health insurance, and annuity contracts.",
           "sub_objectives": []
         },
         {
-          "id": "4.4",
+          "id": "",
           "title": "Calculate premiums for long-term life and health insurance and annuity contracts based on a specified profit objective.",
           "sub_objectives": []
         },
         {
-          "id": "4.5",
+          "id": "",
           "title": "Calculate reserves for long-term life and health insurance and annuity contracts using profit testing.",
           "sub_objectives": []
         }
@@ -184,32 +197,32 @@
     {
       "id": "5.0",
       "name": "Pension Plans and Retirement Benefits",
-      "weight_percent": 14.0,
       "weight_min": 10.0,
       "weight_max": 18.0,
+      "weight_percent": 14.0,
       "objectives": [
         {
-          "id": "5.1",
+          "id": "",
           "title": "Calculate replacement ratios for Defined Contribution (DC), and Defined Benefit (DB) plans, including final average salary (FAS), career average earnings (CAE), and career average revalued earnings (CARE) plans.",
           "sub_objectives": []
         },
         {
-          "id": "5.2",
+          "id": "",
           "title": "Calculate the required contribution rate to meet a target replacement ratio for a DC plan participant, using a deterministic approach.",
           "sub_objectives": []
         },
         {
-          "id": "5.3",
+          "id": "",
           "title": "Identify, interpret, and apply service table and salary scale functions for pension plan valuation.",
           "sub_objectives": []
         },
         {
-          "id": "5.4",
+          "id": "",
           "title": "For a DB plan, calculate and interpret accrued benefits, including benefits on early exit from the plan.",
           "sub_objectives": []
         },
         {
-          "id": "5.5",
+          "id": "",
           "title": "For a DB plan, calculate and interpret the actuarial accrued liability and the normal cost for benefits payable on age retirement or early exit using the projected unit credit (PUC) and traditional unit credit (TUC) valuation methods.",
           "sub_objectives": []
         }
@@ -218,23 +231,23 @@
     {
       "id": "6.0",
       "name": "Universal Life Insurance",
-      "weight_percent": 14.0,
       "weight_min": 10.0,
       "weight_max": 18.0,
+      "weight_percent": 14.0,
       "objectives": [
         {
-          "id": "6.1",
+          "id": "",
           "title": "Understand the cashflows and calculate account values and benefits under Type A and Type B Universal Life policies.",
           "sub_objectives": []
         },
         {
-          "id": "6.2",
+          "id": "",
           "title": "Calculate reserves for no-lapse guarantees.",
           "sub_objectives": []
         },
         {
-          "id": "6.3",
-          "title": "Use deterministic profit testing to calculate premiums or reserves, and assess emerging surplus for Universal Life insurance, including profit signature, profit vector, net present value, internal rate of return, profit margin, and discounted payback periods, under best estimate or stress test assum",
+          "id": "",
+          "title": "Use deterministic profit testing to calculate premiums or reserves, and assess emerging surplus for Universal Life insurance, including profit signature, profit vector, net present value, internal rate of return, profit margin, and discounted payback periods, under best estimate or stress test assumptions.",
           "sub_objectives": []
         }
       ]
@@ -242,32 +255,40 @@
     {
       "id": "7.0",
       "name": "Embedded Options in Life Insurance and Annuity Products",
-      "weight_percent": 14.0,
       "weight_min": 10.0,
       "weight_max": 18.0,
+      "weight_percent": 14.0,
       "objectives": [
         {
-          "id": "7.1",
-          "title": "Define and calculate payoffs under each of the following options embedded in insurance and annuity contracts: Guaranteed minimum death benefit; Guaranteed minimum maturity benefit; Guaranteed minimum income benefit; Guaranteed minimum withdrawal benefit.",
+          "id": "",
+          "title": "Define and calculate payoffs under each of the following options embedded in insurance and annuity contracts:",
+          "sub_objectives": [
+            "Guaranteed minimum death benefit",
+            "Guaranteed minimum maturity benefit",
+            "Guaranteed minimum income benefit",
+            "Guaranteed minimum withdrawal benefit"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Value the following options embedded in insurance and annuity contracts, using the Black-Scholes model:",
+          "sub_objectives": [
+            "Guaranteed minimum death benefit",
+            "Guaranteed minimum accumulation/maturity benefit"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Construct a replicating portfolio for the options in 7(b) using delta-hedging",
           "sub_objectives": []
         },
         {
-          "id": "7.2",
-          "title": "Value the following options embedded in insurance and annuity contracts, using the Black-Scholes model: Guaranteed minimum death benefit; Guaranteed minimum accumulation/maturity benefit.",
-          "sub_objectives": []
-        },
-        {
-          "id": "7.3",
-          "title": "Construct a replicating portfolio for the options in 7(b) using delta-hedging.",
-          "sub_objectives": []
-        },
-        {
-          "id": "7.4",
+          "id": "",
           "title": "Understand and evaluate the costs associated with discrete-time rebalancing.",
           "sub_objectives": []
         },
         {
-          "id": "7.5",
+          "id": "",
           "title": "Use deterministic profit testing to assess emerging surplus for equity-linked life insurance cash flows, including profit signature, profit vector, net present value, internal rate of return, profit margin, and discounted payback periods, under best estimate or stress test assumptions.",
           "sub_objectives": []
         }
