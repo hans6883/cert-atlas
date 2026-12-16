@@ -4,18 +4,19 @@
   "exam_code": null,
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://ncees.org/exams/pe-exam/architectural/",
+  "version": "Effective Beginning October 2026",
+  "source_url": "https://ncees.org/wp-content/uploads/2025/12/Final-PE-Arch-Oct-2026-Specs.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 85,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice questions",
+    "alternative item types (AITs)"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer based",
   "duration_minutes": 570,
-  "exam_price_usd": null,
-  "exam_price_notes": "See NCEES exam page; fees are set by NCEES and the licensing board.",
+  "exam_price_usd": 400,
+  "exam_price_notes": "A $400 exam fee is payable directly to NCEES. Some licensing boards may require you to file a separate application and pay an application fee as part of the approval process to qualify you for a seat for an NCEES exam.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +27,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": "Closed book with an electronic reference handbook supplied at the test center.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The exam is divided into two sections. Examinees receive all their exam time at the beginning of the exam. There are no individually timed sections.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -35,278 +36,273 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "engineers with a minimum of four years of post-college work experience in their chosen engineering discipline",
+  "recommended_experience": "a minimum of four years of post-college work experience in their chosen engineering discipline",
   "prerequisites": null,
-  "retake_policy": null,
+  "retake_policy": {
+    "max_attempts_per_year": 3,
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Electrical Systems",
-      "weight_percent": 32.8,
-      "question_range": [
-        23,
-        35
-      ],
+      "question_count_min": 23,
+      "question_count_max": 35,
       "objectives": [
         {
-          "id": "1.A",
+          "id": "",
           "title": "Power distribution design",
           "sub_objectives": []
         },
         {
-          "id": "1.B",
+          "id": "",
           "title": "Emergency and standby power systems",
           "sub_objectives": []
         },
         {
-          "id": "1.C",
+          "id": "",
           "title": "Overcurrent protection (e.g., principles, methods, device coordination)",
           "sub_objectives": []
         },
         {
-          "id": "1.D",
+          "id": "",
           "title": "Grounding and bonding principles",
           "sub_objectives": []
         },
         {
-          "id": "1.E",
+          "id": "",
           "title": "Electrical construction methods and materials (e.g., cabling and conductors, enclosure ratings, pathways)",
           "sub_objectives": []
         },
         {
-          "id": "1.F",
+          "id": "",
           "title": "Equipment and device layout",
           "sub_objectives": []
         },
         {
-          "id": "1.G",
+          "id": "",
           "title": "Branch circuit design",
           "sub_objectives": []
         },
         {
-          "id": "1.H",
+          "id": "",
           "title": "Power factor analysis",
           "sub_objectives": []
         },
         {
-          "id": "1.I",
+          "id": "",
           "title": "Voltage drop analysis",
           "sub_objectives": []
         },
         {
-          "id": "1.J",
+          "id": "",
           "title": "Short circuit analysis",
           "sub_objectives": []
         },
         {
-          "id": "1.K",
+          "id": "",
           "title": "Lighting systems (e.g., luminaire layout, illumination calculations)",
           "sub_objectives": []
         },
         {
-          "id": "1.L",
+          "id": "",
           "title": "Lighting control systems (e.g., manual and automatic controls, zoning)",
           "sub_objectives": []
         },
         {
-          "id": "1.M",
+          "id": "",
           "title": "Fire alarm systems",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 23-35 of 85 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 32.8,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Mechanical Systems",
-      "weight_percent": 35.6,
-      "question_range": [
-        25,
-        38
-      ],
+      "question_count_min": 25,
+      "question_count_max": 38,
       "objectives": [
         {
-          "id": "2.A",
+          "id": "",
           "title": "Heat gain and loss calculations",
           "sub_objectives": []
         },
         {
-          "id": "2.B",
+          "id": "",
           "title": "Psychrometrics",
           "sub_objectives": []
         },
         {
-          "id": "2.C",
+          "id": "",
           "title": "HVAC system analysis and selection (e.g., equipment, distribution)",
           "sub_objectives": []
         },
         {
-          "id": "2.D",
+          "id": "",
           "title": "Flow and riser schematics (e.g., primary/secondary, constant/variable flow)",
           "sub_objectives": []
         },
         {
-          "id": "2.E",
+          "id": "",
           "title": "Sequences of operation for building controls",
           "sub_objectives": []
         },
         {
-          "id": "2.F",
+          "id": "",
           "title": "Fan affinity laws",
           "sub_objectives": []
         },
         {
-          "id": "2.G",
+          "id": "",
           "title": "Pump affinity laws",
           "sub_objectives": []
         },
         {
-          "id": "2.H",
+          "id": "",
           "title": "Air distribution",
           "sub_objectives": []
         },
         {
-          "id": "2.I",
+          "id": "",
           "title": "Pressure calculations (e.g., air, hydronic)",
           "sub_objectives": []
         },
         {
-          "id": "2.J",
+          "id": "",
           "title": "Hydronic distribution",
           "sub_objectives": []
         },
         {
-          "id": "2.K",
+          "id": "",
           "title": "Specialty piping systems (e.g., fuel oil, natural gas)",
           "sub_objectives": []
         },
         {
-          "id": "2.L",
+          "id": "",
           "title": "Mechanical construction methods and materials (e.g., ductwork and piping materials, insulation)",
           "sub_objectives": []
         },
         {
-          "id": "2.M",
+          "id": "",
           "title": "Indoor air quality",
           "sub_objectives": []
         },
         {
-          "id": "2.N",
+          "id": "",
           "title": "Domestic water systems (e.g., equipment, layout, sizing)",
           "sub_objectives": []
         },
         {
-          "id": "2.O",
+          "id": "",
           "title": "Sanitary waste and vent systems (e.g., routing, sizing, slope, invert, equipment)",
           "sub_objectives": []
         },
         {
-          "id": "2.P",
+          "id": "",
           "title": "Building stormwater systems (e.g., routing, sizing, slope, invert, equipment)",
           "sub_objectives": []
         },
         {
-          "id": "2.Q",
+          "id": "",
           "title": "Fire protection system coordination (e.g., system types, hazards, standpipes, equipment)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 25-38 of 85 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 35.6,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Structural Systems",
-      "weight_percent": 21.5,
-      "question_range": [
-        15,
-        23
-      ],
+      "question_count_min": 15,
+      "question_count_max": 23,
       "objectives": [
         {
-          "id": "3.A",
+          "id": "",
           "title": "Design criteria (e.g., code analysis, suitable construction types, occupancy use)",
           "sub_objectives": []
         },
         {
-          "id": "3.B",
+          "id": "",
           "title": "Material properties (e.g., strength, stiffness, hardness, modulus)",
           "sub_objectives": []
         },
         {
-          "id": "3.C",
+          "id": "",
           "title": "Gravity loads (e.g., dead loads, live loads, environmental loads)",
           "sub_objectives": []
         },
         {
-          "id": "3.D",
+          "id": "",
           "title": "Lateral loads (e.g., wind [MWFRS, Components and Cladding], seismic)",
           "sub_objectives": []
         },
         {
-          "id": "3.E",
+          "id": "",
           "title": "Analysis of components (e.g., truss, frames, beams, stability of elements)",
           "sub_objectives": []
         },
         {
-          "id": "3.F",
+          "id": "",
           "title": "Foundations (e.g., piles, piers, spread, geotechnical reports)",
           "sub_objectives": []
         },
         {
-          "id": "3.G",
+          "id": "",
           "title": "Wood structures (e.g., compression and flexural members, walls)",
           "sub_objectives": []
         },
         {
-          "id": "3.H",
+          "id": "",
           "title": "Masonry structures (e.g., compression and flexural members, walls)",
           "sub_objectives": []
         },
         {
-          "id": "3.I",
+          "id": "",
           "title": "Steel structures (e.g., connections, compression, flexural and tension members)",
           "sub_objectives": []
         },
         {
-          "id": "3.J",
+          "id": "",
           "title": "Concrete structures (e.g., compression, shear, flexural, anchorage to concrete, elevated slabs)",
           "sub_objectives": []
         },
         {
-          "id": "3.K",
+          "id": "",
           "title": "Serviceability and constructability (e.g., deflection, elongation, temporary structures, vibrations)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 15-23 of 85 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 21.5,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Project Administration",
-      "weight_percent": 10.2,
-      "question_range": [
-        7,
-        11
-      ],
+      "question_count_min": 7,
+      "question_count_max": 11,
       "objectives": [
         {
-          "id": "4.A",
+          "id": "",
           "title": "Scheduling and process (e.g., design tasks, sequence of activities, critical path method, cost estimation)",
           "sub_objectives": []
         },
         {
-          "id": "4.B",
+          "id": "",
           "title": "Construction administration (e.g., contract documentation, conformance with contract documents, differing site conditions)",
           "sub_objectives": []
         },
         {
-          "id": "4.C",
-          "title": "Legal impacts (e.g., scope of services, impact of decisions that may result in lawsuit, errors, and omissions) supplied in the exam as searchable, electronic pdf files with links for easy navigation. This NCEES YouTube video shows how the standards will be presented on the exam. Standards will be provided as individual chapters on the exam, and only one chapter at a time can be opened and searched. This ensures the exam software runs large files effectively. year shown. Solutions based on other standards will not receive credit. All questions use the U.S. Customary accessible from your MyNCEES account. Design standards are available through the publisher or a bookseller. companion commentaries), 2016, The Masonry Society, Longmont, CO. edition, American Wood Council, Leesburg, VA.",
+          "id": "",
+          "title": "Legal impacts (e.g., scope of services, impact of decisions that may result in lawsuit, errors, and omissions)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 7-11 of 85 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 10.2,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2025/12/Final-PE-Arch-Oct-2026-Specs.pdf",

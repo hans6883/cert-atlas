@@ -3,17 +3,41 @@
   "exam_name": "Residential Building Inspector - B1",
   "exam_code": "B1",
   "certifying_body": "ICC",
-  "source_url": "https://www.iccsafe.org/certification-exam-catalog/",
+  "certification_name": "Residential Building Inspector",
+  "source_url": "https://www.iccsafe.org/wp-content/uploads/safety_profexams/b1_content.pdf",
   "total_questions": 60,
+  "question_types": [
+    "multiple-choice"
+  ],
   "duration_minutes": 120,
+  "testing_centers": [
+    {
+      "provider": "Meazure Exam Platform",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "target_audience": "A Residential Building Inspector will be responsible for performing inspections of structures to determine compliance with the various Building Codes and Standards adopted by his / her jurisdiction. At this level of certification, the Inspector shall be able to inspect one-and-two family dwellings, townhomes not more than three stories in height, and accessory structures.",
   "domains": [
     {
       "id": "1",
       "name": "Code Administration",
       "weight_percent": 4.0,
       "objectives": [
-        "Project Administration (2%)",
-        "Public Information and Legal (2%)"
+        {
+          "id": "",
+          "title": "Project Administration",
+          "sub_objectives": [
+            "Verify that project information is provided and is adequate. Verify that the project is designed by approved persons when required, and has required approvals. Verify that products not detailed in the building code are approved by the building official and installed according to their listing. Verify that the required approved plans and specifications are available when required and retained by the building official for the period required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Public Information and Legal",
+          "sub_objectives": [
+            "For new and existing structures, answer questions about the need for permits and inspections, general code compliance of designs, procedures, and materials. Communicate, issue, and maintain inspection reports, correction notices, stop work orders, and data for the issuance of the certificate of occupancy."
+          ]
+        }
       ]
     },
     {
@@ -21,9 +45,27 @@
       "name": "Building Planning",
       "weight_percent": 8.0,
       "objectives": [
-        "Unit Separation (3%)",
-        "Building Location (3%)",
-        "Room and Opening Dimensions (2%)"
+        {
+          "id": "",
+          "title": "Unit Separation",
+          "sub_objectives": [
+            "Verify that the unit separation is in compliance with the code and tested assembly requirements. Verify that unit separation walls and floor/ceiling assemblies are located where required and have correct fire-resistance."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Building Location",
+          "sub_objectives": [
+            "Inspect the construction site to see that the building or structure location is in compliance with the requirements of the local ordinances, fire separation regulations, and the site plan. Verify that final grade will provide the required slope away from the footing or foundation wall. Verify finish floor elevation in flood-hazard areas for compliance with local and federal requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Room and Opening Dimensions",
+          "sub_objectives": [
+            "Verify that the actual and allowable floor area calculations are correct. Inspect for compliance that the room dimensions and openings are minimum for light and ventilation."
+          ]
+        }
       ]
     },
     {
@@ -31,10 +73,34 @@
       "name": "Footings and Foundations",
       "weight_percent": 16.0,
       "objectives": [
-        "Footings (5%)",
-        "Stepped Footings and Special Foundations (3%)",
-        "Columns and Piers (3%)",
-        "Site Preparations, Foundations, and Basement Walls (5%)"
+        {
+          "id": "",
+          "title": "Footings",
+          "sub_objectives": [
+            "Verify that the building site's soil load-bearing capacity and stability complies with approved plans or reports. Verify that footings are laid out with correct depth, size, and setbacks, and that footings extend below the frost line. Inspect footing drains for basements and crawl spaces for compliance with the code. Verify that materials used in footings and foundations are in compliance with approved plans and code requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Stepped Footings and Special Foundations",
+          "sub_objectives": [
+            "Verify that stepped footings and specialized foundations are used as per the approved plans or code."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Columns and Piers",
+          "sub_objectives": [
+            "Verify that columns and piers are correctly supported and anchored, and that wood members are protected against termites and decay."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Site Preparations, Foundation, and Basement Walls",
+          "sub_objectives": [
+            "Verify that the area within the foundation walls is properly prepared. Verify that foundation stem walls are correctly sized and have sufficient height above grade. Verify that foundation wall materials, reinforcement, anchor bolts, and fasteners are correct type, size, and grade and are placed in accordance with building code requirements. Verify that foundation dampproofing and waterproofing is installed where required. Verify maximum unbalanced fill height. Verify that foundation and basement walls are properly braced prior to backfill."
+          ]
+        }
       ]
     },
     {
@@ -42,12 +108,48 @@
       "name": "Floor Construction",
       "weight_percent": 14.0,
       "objectives": [
-        "Lumber Quality – Floors (3%)",
-        "Floor Joist Framing (3%)",
-        "Concrete Slab Inspection (2%)",
-        "Subflooring and Decking (2%)",
-        "Crawl Spaces (2%)",
-        "Draftstops (2%)"
+        {
+          "id": "",
+          "title": "Lumber Quality - Floors",
+          "sub_objectives": [
+            "Verify that wood materials are in compliance with the markings, standards, and the material characteristics. Verify that the cutting, notching, and borings are within the limitations permitted by code, and that wood members are protected against termites and decay where required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Floor Joist Framing",
+          "sub_objectives": [
+            "Inspect floor joist framing for proper spans, bearing, and connections. Verify that the pre-engineered floor framing is in accordance with the approved drawings and manufacturer's specifications."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Concrete Slab Inspection",
+          "sub_objectives": [
+            "Verify that concrete slabs are placed in compliance with standards and material characteristics, and that proper precautions are used in adverse weather conditions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Subflooring and Decking",
+          "sub_objectives": [
+            "Verify that subflooring and decking has required thickness, span, and grade and meets installation specifications. Verify compliance of floor design and fasteners."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Crawl Spaces",
+          "sub_objectives": [
+            "Verify that crawlspaces have required clearance, ventilation, insulation, screening, and access openings."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Draftstops",
+          "sub_objectives": [
+            "Verify that draftstops are provided where required."
+          ]
+        }
       ]
     },
     {
@@ -55,17 +157,83 @@
       "name": "Wall Construction and Coverings",
       "weight_percent": 27.0,
       "objectives": [
-        "Lumber Quality – Walls (4%)",
-        "Wood Framing – Walls (4%)",
-        "Header Spans (2%)",
-        "Steel Framing (2%)",
-        "Fireblocking (2%)",
-        "Masonry Materials and Placement (2%)",
-        "Concrete Wall Inspection (2%)",
-        "Braced Wall Panels (2%)",
-        "Interior Coverings (2%)",
-        "Exterior Sheathing, Veneers, and Weather-Resistant Coverings (3%)",
-        "Exterior Plaster, Stucco, and Lath (2%)"
+        {
+          "id": "",
+          "title": "Lumber Quality - Walls",
+          "sub_objectives": [
+            "Verify that wood materials used in walls are in compliance with the markings, standards, and the material characteristics. Verify that cutting, notching, and borings are within the limitations permitted by code, and that wood members are protected against termites and decay where required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Wood Framing - Walls",
+          "sub_objectives": [
+            "Inspect wood wall framing for proper spacing, bearing, and connections. Verify that pre-engineered wall systems are in accordance with the approved drawings and manufacturer's specifications."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Header Spans",
+          "sub_objectives": [
+            "Inspect header spans for proper span, bearing, and connections."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Steel Framing",
+          "sub_objectives": [
+            "Verify that steel framing is in compliance with the markings, standards, and the material characteristics."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fireblocking",
+          "sub_objectives": [
+            "Verify that fireblocking is provided where required."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Masonry Materials and Placement",
+          "sub_objectives": [
+            "Verify that masonry materials are in compliance with markings, standards, and the material characteristics. Inspect bonding, mortar type, mortar joint thickness, height, size, lintels, and distance between lateral supports for masonry walls. Verify that masonry is grouted where required. Verify that weather conditions are suitable for masonry construction and that proper precautions are used for adverse weather conditions. Inspect masonry reinforcement for size, length of lap splices, clearances between bars, clearances to masonry units and outside face of walls, alignment, cleanouts, and presence of loose rust, oil, or millscale."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Concrete Wall Inspection",
+          "sub_objectives": [
+            "Verify that concrete walls are in compliance with standards and material characteristics, and that proper precautions are used for adverse weather conditions.  Verify that prefabricated walls and wall forms are installed in accordance with manufacturer's instructions and approved plans."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Braced Wall Panels",
+          "sub_objectives": [
+            "Verify that walls are braced to prevent lateral displacement and that loads are transferred to the foundation."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Interior Coverings",
+          "sub_objectives": [
+            "Verify that wall and ceiling coverings are correct type and thickness and are correctly supported and fastened.  Inspect walls, floor, and ceiling finishes in bathtub and shower spaces for compliance with the code."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exterior Sheathing, Veneers, and Weather-Resistant Coverings",
+          "sub_objectives": [
+            "Verify that exterior sheathing, veneers, and weather-resistant siding materials are correctly sized, identified, and installed; protected against termites and decay; and have appropriate clearances to finish grade. Verify that exterior veneers and weather-resistive siding have correct anchorage, support, and backing. Verify that a weather-resistant barrier is correctly installed for all walls and around all wall openings."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exterior Plaster, Stucco, and Lath",
+          "sub_objectives": [
+            "Verify that plaster, stucco, and metal lath have correct thickness and fasteners, and are correctly installed."
+          ]
+        }
       ]
     },
     {
@@ -73,12 +241,48 @@
       "name": "Roof/Ceiling Construction",
       "weight_percent": 14.0,
       "objectives": [
-        "Roof/Ceiling Insulation and Vapor Barriers (2%)",
-        "Attics/Ceiling (2%)",
-        "Roof Framing (4%)",
-        "Roof Sheathing (2%)",
-        "Roofs and Roof Coverings and Reroofing (2%)",
-        "Fireplaces and Chimneys (2%)"
+        {
+          "id": "",
+          "title": "Roof/Ceiling Insulation and Vapor Barriers",
+          "sub_objectives": [
+            "Verify that insulation is of permitted materials, is provided where required, and is correctly installed. Verify that vapor and moisture barriers are correctly installed."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Attics/Ceiling",
+          "sub_objectives": [
+            "Verify that attic and ceiling area construction has proper ventilation, screens, and access."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Roof Framing",
+          "sub_objectives": [
+            "Inspect roof rafters, collar beams, and ceiling joists for compliance with span, grade, type, connections, bearing, and quality requirements. Verify that trusses are in accordance with the drawings and properly spaced, braced, and supported."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Roof Sheathing",
+          "sub_objectives": [
+            "Inspect roof sheathing for proper thickness, grade, support, and fastening."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Roofs and Roof Coverings and Reroofing",
+          "sub_objectives": [
+            "Verify correct classification of roof coverings, roof slope, installation, flashings, and details, and method of roof drainage. Verify that residences that are reroofed comply with code, design, and installation standards."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Fireplaces and Chimneys",
+          "sub_objectives": [
+            "Verify that fireplaces, flues, and chimneys are correctly designed and have required clearances from combustible construction."
+          ]
+        }
       ]
     },
     {
@@ -86,15 +290,52 @@
       "name": "Public Safety and Special Construction",
       "weight_percent": 17.0,
       "objectives": [
-        "Means of Egress (4%)",
-        "Exit Stairways and Ramps (3%)",
-        "Exterior Construction (3%)",
-        "Smoke Detectors (2%)",
-        "Flamespread of Insulation and Finishes (2%)",
-        "Safety Glazing (3%)"
+        {
+          "id": "",
+          "title": "Means of Egress",
+          "sub_objectives": [
+            "Inspect for compliance with the means of egress requirements for the building, including emergency egress for sleeping areas. Verify that doors and windows intended for use as emergency egress have correct clear opening areas, width, and heights."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exit Stairways and Ramps",
+          "sub_objectives": [
+            "Verify that stairways and ramps have correct width, rise, run, slope, landings, headroom, height, guardrails, and handrails."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Exterior Construction",
+          "sub_objectives": [
+            "Verify that exterior stairs, ramps, porches, decks, and balconies which are open to the weather are constructed to support designed loads; are of suitable materials; and have required slope and width, tread, riser, headroom, guardrails, and handrail dimensions."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Smoke Detectors",
+          "sub_objectives": [
+            "Inspect smoke detectors for compliance with proper installation, power supply, and locations."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Flamespread of Insulation and Finishes",
+          "sub_objectives": [
+            "Verify that interior wall and ceiling finishes, insulation, and foam plastics comply with flame spread and smoke density requirements."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Safety Glazing",
+          "sub_objectives": [
+            "Verify that safety glazing is installed and labeled where required."
+          ]
+        }
       ]
     }
   ],
+  "official_objectives_url": "https://www.iccsafe.org/wp-content/uploads/safety_profexams/b1_content.pdf",
   "practice_url": "https://quizforge.ai/?q=Residential%20Building%20Inspector%20-%20B1",
   "credential": {
     "type": "certification",

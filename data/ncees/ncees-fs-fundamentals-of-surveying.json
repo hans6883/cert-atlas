@@ -4,18 +4,18 @@
   "exam_code": "FS",
   "certifying_body": "NCEES",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://ncees.org/exams/fs-exam/",
+  "version": "Exam Specifications Effective Beginning with the July 2020 Examinations",
+  "source_url": "https://ncees.org/wp-content/uploads/2026/11/FS-CBT-specs-2027.pdf",
   "passing_score": null,
-  "passing_score_scale": null,
+  "passing_score_scale": "pass or fail",
   "total_questions": 110,
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based test (CBT). It is closed book with an electronic reference",
   "duration_minutes": 360,
-  "exam_price_usd": null,
-  "exam_price_notes": "See NCEES exam page; fees are set by NCEES and the licensing board.",
+  "exam_price_usd": 225,
+  "exam_price_notes": "A $225 exam fee is payable directly to NCEES.",
   "voucher_url": null,
   "exam_registration_url": "https://account.ncees.org/",
   "testing_centers": [
@@ -26,8 +26,8 @@
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": null,
-  "exam_rules": "Closed book with an electronic reference handbook supplied at the test center.",
+  "id_requirements": "You must present one of the following physical photo IDs upon arrival at the test center. Digital IDs will not be accepted.",
+  "exam_rules": "The FS exam is a computer-based test (CBT). It is closed book with an electronic reference.",
   "certification_validity_years": null,
   "renewal_required": null,
   "renewal_options": null,
@@ -35,339 +35,335 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
+  "target_audience": "It is designed for recent graduates and students who are close to finishing an undergraduate surveying degree from an ABET-accredited program.",
   "recommended_experience": null,
-  "prerequisites": null,
-  "retake_policy": null,
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "It is designed for recent graduates and students who are close to finishing an undergraduate surveying degree from an ABET-accredited program.",
+      "is_required": false,
+      "source_url": "https://ncees.org/exams/fs-exam/"
+    }
+  ],
+  "retake_policy": {
+    "max_attempts_per_year": 3,
+    "notes": "NCEES policy states examinees may attempt a particular NCEES exam one time per testing window and no more than three times during any 12-month period. Some licensing boards have a more restrictive policy."
+  },
   "domains": [
     {
       "id": "1",
       "name": "Surveying Processes and Methods",
-      "weight_percent": 15.9,
-      "question_range": [
-        16,
-        24
-      ],
+      "question_count_min": 16,
+      "question_count_max": 24,
       "objectives": [
         {
-          "id": "1.A",
+          "id": "",
           "title": "Instrumentation (e.g., GNSS/GPS, levels, total stations, robotic total stations, scanners, UAS)",
           "sub_objectives": []
         },
         {
-          "id": "1.B",
+          "id": "",
           "title": "GNSS/GPS surveys (e.g., static, kinematic, OPUS, real-time networks)",
           "sub_objectives": []
         },
         {
-          "id": "1.C",
+          "id": "",
           "title": "Control surveys (e.g., horizontal, vertical, network design, accuracy standards)",
           "sub_objectives": []
         },
         {
-          "id": "1.D",
+          "id": "",
           "title": "Cadastral (e.g., Public Land Survey System [PLSS], boundary, metes and bounds, land title)",
           "sub_objectives": []
         },
         {
-          "id": "1.E",
+          "id": "",
           "title": "Topographic surveys",
           "sub_objectives": []
         },
         {
-          "id": "1.F",
+          "id": "",
           "title": "Construction surveys (e.g., layout, as-built, quantity)",
           "sub_objectives": []
         },
         {
-          "id": "1.G",
+          "id": "",
           "title": "Land development (e.g., subdivision design/platting, land use, environmental, flood plains, wetlands)",
           "sub_objectives": []
         },
         {
-          "id": "1.H",
+          "id": "",
           "title": "Field record keeping and documentation (e.g., procedures, field books, raw data files)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 16-24 of 110 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 15.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "2",
       "name": "Mapping Processes and Methods",
-      "weight_percent": 13.9,
-      "question_range": [
-        14,
-        21
-      ],
+      "question_count_min": 14,
+      "question_count_max": 21,
       "objectives": [
         {
-          "id": "2.A",
+          "id": "",
           "title": "Basic mapping concepts (e.g., scaling, symbols, features, legend, contours, cartography)",
           "sub_objectives": []
         },
         {
-          "id": "2.B",
-          "title": "Types of maps (e.g., plan and profile, cross section, plat, record of survey,",
+          "id": "",
+          "title": "Types of maps (e.g., plan and profile, cross section, plat, record of survey, ALTA, topographic, planimetric)",
           "sub_objectives": []
         },
         {
-          "id": "2.C",
+          "id": "",
           "title": "CAD (e.g., 2-D, 3-D, building information modeling [BIM])",
           "sub_objectives": []
         },
         {
-          "id": "2.D",
+          "id": "",
           "title": "GIS (e.g., feature collection, map projections, coordinate systems, metadata, database design and management, spatial data analysis, GIS applications)",
           "sub_objectives": []
         },
         {
-          "id": "2.E",
-          "title": "Digital terrain model (e.g., machine control, triangulated irregular network",
+          "id": "",
+          "title": "Digital terrain model (e.g., machine control, triangulated irregular network [TIN], digital surface model, digital elevation model)",
           "sub_objectives": []
         },
         {
-          "id": "2.F",
-          "title": "Photogrammetry and remote sensing (e.g., close range, conventional, softcopy, ground control, quality control, flight planning, project planning, UAS, drone,",
+          "id": "",
+          "title": "Photogrammetry and remote sensing (e.g., close range, conventional, softcopy, ground control, quality control, flight planning, project planning, UAS, drone, LiDAR, satellite, digital image analysis and processing)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 14-21 of 110 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 13.9,
+      "weight_basis": "question_count"
     },
     {
       "id": "3",
       "name": "Boundary Law and Real Property Principles",
-      "weight_percent": 19.0,
-      "question_range": [
-        19,
-        29
-      ],
+      "question_count_min": 19,
+      "question_count_max": 29,
       "objectives": [
         {
-          "id": "3.A",
+          "id": "",
           "title": "Public records and descriptions (e.g., land descriptions, mineral rights, ownership rights, weighting evidence)",
           "sub_objectives": []
         },
         {
-          "id": "3.B",
+          "id": "",
           "title": "Common law principles (e.g., controlling elements, unwritten rights, adverse possession)",
           "sub_objectives": []
         },
         {
-          "id": "3.C",
+          "id": "",
           "title": "Easements (e.g., granted, implied/prescriptive)",
           "sub_objectives": []
         },
         {
-          "id": "3.D",
+          "id": "",
           "title": "Simultaneous and sequential conveyances",
           "sub_objectives": []
         },
         {
-          "id": "3.E",
+          "id": "",
           "title": "Metes and bounds",
           "sub_objectives": []
         },
         {
-          "id": "3.F",
+          "id": "",
           "title": "PLSS",
           "sub_objectives": []
         },
         {
-          "id": "3.G",
+          "id": "",
           "title": "Water law (e.g., riparian, littoral rights, water marks/levels)",
           "sub_objectives": []
         },
         {
-          "id": "3.H",
+          "id": "",
           "title": "Sources of law (e.g., federal/state/local, administrative, common, citations, legal research)",
           "sub_objectives": []
         },
         {
-          "id": "3.I",
+          "id": "",
           "title": "Encumbrances (e.g., restrictive covenants, mortgages, liens)",
           "sub_objectives": []
         },
         {
-          "id": "3.J",
+          "id": "",
           "title": "Real property law (e.g., deeds, chains of title)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 19-29 of 110 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 19.0,
+      "weight_basis": "question_count"
     },
     {
       "id": "4",
       "name": "Surveying Principles",
-      "weight_percent": 13.1,
-      "question_range": [
-        13,
-        20
-      ],
+      "question_count_min": 13,
+      "question_count_max": 20,
       "objectives": [
         {
-          "id": "4.A",
+          "id": "",
           "title": "Basic surveying (e.g., horizontal surveys, vertical surveys, understanding of historical methods and instruments, route surveying, magnetic declination)",
           "sub_objectives": []
         },
         {
-          "id": "4.B",
+          "id": "",
           "title": "Geodesy (e.g., spherical trigonometry, geometric, physical, geodetic coordinates, orthometric corrections, convergence, geodetic reductions, gravity modeling, geoid modeling)",
           "sub_objectives": []
         },
         {
-          "id": "4.C",
+          "id": "",
           "title": "Applied geodesy (e.g., datums and datum conversions, latitude/longitude, coordinate transformations, state plane coordinate system [SPCS], map projections, control networks, reduction of observations, deflection of vertical, satellite coordinate systems)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 13-20 of 110 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 13.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "5",
       "name": "Survey Computations and Computer Applications",
-      "weight_percent": 17.1,
-      "question_range": [
-        17,
-        26
-      ],
+      "question_count_min": 17,
+      "question_count_max": 26,
       "objectives": [
         {
-          "id": "5.A",
+          "id": "",
           "title": "Coordinate geometry",
           "sub_objectives": []
         },
         {
-          "id": "5.B",
+          "id": "",
           "title": "Traverse closure and adjustments",
           "sub_objectives": []
         },
         {
-          "id": "5.C",
+          "id": "",
           "title": "Leveling (e.g., differential, trigonometric, reciprocal, precise)",
           "sub_objectives": []
         },
         {
-          "id": "5.D",
+          "id": "",
           "title": "Least squares adjustments",
           "sub_objectives": []
         },
         {
-          "id": "5.E",
+          "id": "",
           "title": "Area",
           "sub_objectives": []
         },
         {
-          "id": "5.F",
+          "id": "",
           "title": "Horizontal curves",
           "sub_objectives": []
         },
         {
-          "id": "5.G",
+          "id": "",
           "title": "Vertical curves",
           "sub_objectives": []
         },
         {
-          "id": "5.H",
+          "id": "",
           "title": "Volume (e.g., mass diagrams, earthwork)",
           "sub_objectives": []
         },
         {
-          "id": "5.I",
+          "id": "",
           "title": "Spreadsheets",
           "sub_objectives": []
         },
         {
-          "id": "5.J",
+          "id": "",
           "title": "Slopes and grades",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 17-26 of 110 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 17.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "6",
       "name": "Business Concepts",
-      "weight_percent": 11.1,
-      "question_range": [
-        11,
-        17
-      ],
+      "question_count_min": 11,
+      "question_count_max": 17,
       "objectives": [
         {
-          "id": "6.A",
+          "id": "",
           "title": "Project planning (e.g., resource management, scheduling, cost estimation, tracking)",
           "sub_objectives": []
         },
         {
-          "id": "6.B",
+          "id": "",
           "title": "Safety (e.g., signage, basic first aid, safety equipment)",
           "sub_objectives": []
         },
         {
-          "id": "6.C",
+          "id": "",
           "title": "Liabilities (e.g., negligence, employee behavior, errors and omissions)",
           "sub_objectives": []
         },
         {
-          "id": "6.D",
+          "id": "",
           "title": "Contracts (e.g., basic elements, scope of work, specifications)",
           "sub_objectives": []
         },
         {
-          "id": "6.E",
+          "id": "",
           "title": "Supervision (e.g., survey team leadership, personnel management)",
           "sub_objectives": []
         },
         {
-          "id": "6.F",
+          "id": "",
           "title": "Project documentation and record management",
           "sub_objectives": []
         },
         {
-          "id": "6.G",
+          "id": "",
           "title": "Ethics",
           "sub_objectives": []
         },
         {
-          "id": "6.H",
+          "id": "",
           "title": "Communication (e.g., written communication, oral communication, alternate forms of communication, conflict resolution)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 11-17 of 110 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 11.1,
+      "weight_basis": "question_count"
     },
     {
       "id": "7",
       "name": "Applied Mathematics and Statistics",
-      "weight_percent": 9.9,
-      "question_range": [
-        10,
-        15
-      ],
+      "question_count_min": 10,
+      "question_count_max": 15,
       "objectives": [
         {
-          "id": "7.A",
+          "id": "",
           "title": "College mathematics (e.g., trigonometry, analytical geometry and calculus, linear algebra and matrix theory)",
           "sub_objectives": []
         },
         {
-          "id": "7.B",
+          "id": "",
           "title": "Probability and statistics (e.g., mean, median, mode, hypothesis testing, normal distribution, linear regression)",
           "sub_objectives": []
         },
         {
-          "id": "7.C",
+          "id": "",
           "title": "Measurement science (e.g., error analysis, error propagation, positional tolerance, positional accuracy, random/systematic/blunder errors, unit conversions)",
           "sub_objectives": []
         },
         {
-          "id": "7.D",
-          "title": "Quantitative reasoning (e.g., critical thinking, data analysis and validation, blunder detection, data quality, redundancy) searchable, electronic pdf files with links for easy navigation. This NCEES YouTube video shows how standards will be presented on the exam. Standards will be provided as individual documents on the exam, and only one document at a time can be opened and searched. This ensures the exam software runs large files effectively. The handbook and standards will be available the entire exam. shown. Solutions based on other standards will not receive credit. from your MyNCEES account.",
+          "id": "",
+          "title": "Quantitative reasoning (e.g., critical thinking, data analysis and validation, blunder detection, data quality, redundancy)",
           "sub_objectives": []
         }
       ],
-      "weight_basis": "NCEES publishes 10-15 of 110 questions for this domain; the range midpoint normalised across all domains gives this percentage. NCEES does not publish a percentage."
+      "weight_percent": 9.9,
+      "weight_basis": "question_count"
     }
   ],
   "official_objectives_url": "https://ncees.org/wp-content/uploads/2026/08/FS-CBT-specs-2024.pdf",
