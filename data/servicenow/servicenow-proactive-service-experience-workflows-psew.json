@@ -3,16 +3,16 @@
   "exam_name": "ServiceNow Proactive Service Experience Workflows (PSEW)",
   "exam_code": null,
   "certifying_body": "ServiceNow",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "Proactive Service Experience Workflows credential",
+  "version": "Proactive Service Experience Workflows (PSEW) Accreditation Specification",
   "passing_score": null,
-  "passing_score_scale": "Scaled score; the cut score is not publicly disclosed and is not always 70%.",
+  "passing_score_scale": "conditional pass or fail result",
   "total_questions": 16,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "Multiple Choice (single answer)",
+    "Multiple Select (select all that apply)"
   ],
-  "exam_format": "Linear",
+  "exam_format": "not a proctored exam and is taken in ServiceNow University",
   "duration_minutes": null,
   "exam_price_usd": null,
   "exam_price_notes": "Included with ServiceNow University access; see ServiceNow for current pricing.",
@@ -27,22 +27,35 @@
   ],
   "online_proctoring_available": false,
   "id_requirements": null,
-  "exam_rules": "Online assessment delivered through ServiceNow University.",
+  "exam_rules": "The pass result is conditional, meaning the exam at any time can be audited, reviewed, and the accreditation may be revoked after investigation if it is found that the ServiceNow Test Security Policies have been violated.",
   "certification_validity_years": null,
-  "renewal_required": false,
-  "renewal_options": "No annual maintenance exam required. Earn a Credly digital badge on completion.",
+  "renewal_required": true,
+  "renewal_options": "pass delta exams",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "ServiceNow customers, partners, employees, and others interested in becoming an Implementer of Proactive Service Experience Workflows",
+  "recommended_experience": "Six months of experience using and/or maintaining a ServiceNow instance",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "ServiceNow recommends the completion of the following prerequisite training course(s) in preparation for the Proactive Service Experience Workflows Accreditation Exam.",
+      "is_required": false,
+      "source_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0012500"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "ServiceNow requires completion of the following training course(s). The content in these courses covers the exam learning domains and will help you prepare for the exam.",
+      "is_required": true,
+      "source_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0012500"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "Refer to ServiceNow University for retake details."
+    "notes": "For the next exam attempt, focus on the learning domains with the lowest percentage scores."
   },
   "domains": [
     {
@@ -96,7 +109,7 @@
       ]
     }
   ],
-  "official_objectives_url": "https://learning.servicenow.com/kb_view.do?sys_kb_id=5290ccad937d4e5056aeb94c5cba1054",
+  "official_objectives_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0012500",
   "official_study_resources": [
     {
       "resource_type": "online_course",

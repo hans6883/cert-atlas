@@ -1,16 +1,18 @@
 {
   "exam_id": "vmware-vcap-dcv-deploy",
   "exam_name": "VCAP-DCV Deploy 2021",
-  "exam_code": "2V0-21.20D",
+  "exam_code": "3V0-22.21N",
   "certifying_body": "VMware (Broadcom)",
-  "certification_name": null,
+  "certification_name": "VMware Certified Advanced Professional – Data Center Virtualization 2024 (VCAP-DCV Deploy 2024)",
   "version": null,
-  "source_url": "https://www.broadcom.com/support/education/vmware/certification/vcap-dcv",
+  "source_url": "https://docs.broadcom.com/doc/vmware-advanced-deploy-exam-guide",
   "passing_score": 300,
-  "passing_score_scale": "100-500",
-  "total_questions": null,
-  "question_types": [],
-  "exam_format": "Multiple Choice (VCP/VCAP Design); Hands-on Lab (VCAP Deploy); Panel Defense (VCDX)",
+  "passing_score_scale": "scaled scoring method",
+  "total_questions": 17,
+  "question_types": [
+    "lab-based"
+  ],
+  "exam_format": "proctored exam delivered through Pearson VUE",
   "duration_minutes": 205,
   "exam_price_usd": 350.0,
   "exam_price_notes": null,
@@ -30,9 +32,11 @@
   "renewal_required": true,
   "renewal_options": "All VMware certifications are valid for 2 years. Renewal requires passing the current version of the exam or a higher-level exam in the same track before expiry. No CE credit option — exam retake is the only renewal path.",
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "The minimally qualified candidate (MQC) has about 12 months hands-on experience installing, configuring, and managing a vSphere® solution. The MQC is typically a senior administrator, capable of deploying, optimizing, operating, and troubleshooting virtualized environments.",
+  "recommended_experience": "The MQC has knowledge of storage, networking, hardware, security, scripting, business critical applications, business continuity and disaster recovery concepts. The MQC may need occasional mentoring with advanced, complex tasks.",
   "prerequisites": [
     {
       "prerequisite_type": "recommended",
@@ -50,29 +54,162 @@
     {
       "id": "1",
       "name": "Installing, Configuring, and Setup",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Set up VMware vCenter Server® and single sign-on (SSO)",
+          "sub_objectives": [
+            "Deploy and configure VMware vCenter Server® and VMware ESXi™",
+            "Configure identity sources"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Set up a clustering solution for VMware vSphere® High Availability (HA)",
+          "sub_objectives": [
+            "Configure and manage High Availability options"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Set up a cluster solution for VMware vSphere® Distributed Resource Scheduler™ (DRS)",
+          "sub_objectives": [
+            "Configure VMware vSphere® vMotion",
+            "Configure scalable shares"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Set up a cluster solution for VMware vSAN™",
+          "sub_objectives": [
+            "Set up a cluster solution for VMware vSAN™"
+          ]
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Performance-tuning, Optimization, and Upgrades",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manage advanced virtual machine configurations (per VM EVC, latency sensitivity)",
+          "sub_objectives": [
+            "Identify and implement vSphere® resource optimization opportunities"
+          ]
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Troubleshooting and Repairing",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Troubleshoot resource issues",
+          "sub_objectives": [
+            "Troubleshoot vSphere® configuration issues",
+            "Troubleshoot resource pool configuration issues (e.g. Limits/Sharing, hierarchy)",
+            "Troubleshoot virtual machine (VM) issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot network and storage issues",
+          "sub_objectives": [
+            "Troubleshoot storage issues",
+            "Troubleshoot network issues"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot vSphere® infrastructure issues",
+          "sub_objectives": [
+            "Troubleshoot VMware ESXi ™ host issues",
+            "Troubleshoot resource issues of the VMware vCenter Server®"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot vSphere® 7.x clusters",
+          "sub_objectives": [
+            "Troubleshoot virtual machine reservations and VMware Admission Control"
+          ]
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Administrative and Operational Tasks",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Set up networking and storage",
+          "sub_objectives": [
+            "Deploy and manage VMware vSphere® Standard Switch (vSS)",
+            "Deploy and manage VMware  vSphere® Distributed Switch (VDS)",
+            "Configure and manage advanced storage configurations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Set up log collection and VMware vCenter Server® backup",
+          "sub_objectives": [
+            "Manage and review VMware vSphere® log files",
+            "Configure VMware vCenter Server® file-based backup",
+            "Configure and manage VMware vCenter Server® backup and restore options",
+            "Configure VMware vCenter Server® profiles"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Manage and remediate host and clusters",
+          "sub_objectives": [
+            "Configure and manage advanced cluster configurations (Quickstart, Admission Control)",
+            "Create and manage host profiles (e.g. edit and apply host profiles)",
+            "Manage and remediate clusters using vSphere® Lifecycle Manager™",
+            "Configure and manage Lifecycle Manager™ components"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Work with content libraries",
+          "sub_objectives": [
+            "Configure and manage a content library",
+            "Update virtual machine templates in a content library"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure role-based access control (RBAC)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and manage advanced security options",
+          "sub_objectives": [
+            "Configure CPU scheduler for security options"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Implement VMware vSphere® virtual machine encryption (VM encryption)",
+          "sub_objectives": [
+            "Configure and manage a Key Management solution",
+            "Create an encrypted virtual machine"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Configure and manage advanced host configurations",
+          "sub_objectives": [
+            "Configure the VMware Tools and vSphere® Client repository (productLocker)."
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": "https://www.broadcom.com/support/education/vmware/certification/vcap-dcv",
+  "official_objectives_url": "https://docs.broadcom.com/doc/vmware-advanced-deploy-exam-guide",
   "official_study_resources": [
     {
       "resource_type": "online_course",
