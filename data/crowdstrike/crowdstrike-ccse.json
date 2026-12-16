@@ -3,12 +3,12 @@
   "exam_name": "CCSE (CrowdStrike Certified SIEM Engineer)",
   "exam_code": "CCSE",
   "certifying_body": "CrowdStrike",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "CCSE certification",
+  "version": "Last Updated: February 2026",
   "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/ccse-certification-exam-guidepdf",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing)",
-  "total_questions": null,
+  "total_questions": 60,
   "question_types": [
     "Multiple Choice"
   ],
@@ -27,14 +27,14 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored: must be alone in room, no second monitors, no virtual machines or remote desktop. CCFH: CCFA recommended as prerequisite but not strictly enforced.",
+  "exam_rules": "Refrain from conduct that violates the CrowdStrike Certification Exam Agreement",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Renew by retaking and passing the current version of the exam before expiry.",
+  "renewal_options": "Recertification requires passing the most current version of the exam upon expiration of certification",
   "continuing_education_units": null,
   "available_languages": [],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "Candidates should have at least six (6) months of experience with the Falcon platform in a production environment",
+  "recommended_experience": "Candidates should have at least six (6) months of experience with the Falcon platform in a production environment",
   "prerequisites": [],
   "retake_policy": {
     "waiting_period_days": 30,
@@ -46,32 +46,182 @@
     {
       "id": "1",
       "name": "User Management",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Configure required user roles and permissions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create custom roles",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Data Ingestion",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify first-party and third-party data",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate appropriate ingest methods for data integration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and manage built-in data connectors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define common components of third-party data source connectors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify necessary sizing requirements for log collector clients",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure and deploy the Falcon Log Collector",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure fleet management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Monitor and troubleshoot ingestion issues",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Parsing",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Understand the CrowdStrike Parsing Standards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply the CrowdStrike Parsing Standard for data normalization",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify log formats",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create parser test cases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clone and modify default parsers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create custom parsers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create an AI-generated parser",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply advanced language features for parsing",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Monitor and troubleshoot parsing errors",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Content Creation",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Manage, create, and utilize lookup files",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize built-in dashboards to monitor activity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Design and build CQL queries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Optimize CQL queries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create custom dashboards",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create correlation rules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manage and tune correlation rules",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Distinguish between first-party and third-party detections",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Automation and Integration",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Leverage Falcon Fusion SOAR workflows for automation",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create API access tokens",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leverage APIs through FalconPy",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccse-certification-exam-guide.pdf",

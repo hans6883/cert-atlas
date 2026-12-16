@@ -3,12 +3,12 @@
   "exam_name": "CCCS (CrowdStrike Certified Cloud Specialist)",
   "exam_code": "CCCS",
   "certifying_body": "CrowdStrike",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "CCCS certification",
+  "version": "Last Updated: February 2026",
   "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/cccs-certification-exam-guidepdf",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing)",
-  "total_questions": null,
+  "total_questions": 60,
   "question_types": [
     "Multiple Choice"
   ],
@@ -20,9 +20,9 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "PSI Online",
-      "scheduling_url": "https://www.crowdstrike.com/en-us/services/training/",
-      "notes": "Online proctored exams via PSI"
+      "provider": "Pearson",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -30,60 +30,229 @@
   "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored: must be alone in room, no second monitors, no virtual machines or remote desktop. CCFH: CCFA recommended as prerequisite but not strictly enforced.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Renew by retaking and passing the current version of the exam before expiry.",
+  "renewal_options": "Recertification requires passing the most current version of the \nexam upon expiration of certification.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Candidates should have at least six (6) months of experience with CrowdStrike \nFalcon in a production environment.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Accept the CrowdStrike Certification Exam Agreement",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/cccs-certification-exam-guidepdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/cccs-certification-exam-guidepdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Purchase a CrowdStrike exam voucher to register for the exam",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/cccs-certification-exam-guidepdf"
+    }
+  ],
   "retake_policy": {
-    "waiting_period_days": 30,
+    "waiting_period_days": 48,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between failed attempts. No limit on total attempts."
+    "notes": "After the second attempt, a candidate will need to wait seven (7) days for the third attempt \nand any subsequent attempts. Wait time begins the day after the attempt."
   },
   "domains": [
     {
       "id": "1",
       "name": "Falcon Cloud Security Features and Services",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the benefits of CrowdStrike's cloud security products and services — including cloud \nsecurity posture management (CSPM), cloud workload protection (CWP), application security \nposture management (ASPM), data security posture management (DSPM), and infrastructure \nas code (laC) security — and how they work together",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose and use requirements of one-click sensor deployment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose and use requirements of the Kubernetes admission controller",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Cloud Account Registration",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a specific use case, determine the most efficient and secure registration method to use \nfor your cloud environment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Determine which roles are required to perform actions with CrowdStrike Falcon® Cloud Security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Organize cloud resources into cloud groups to reduce noise and assign responsibility",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Configure cloud security scan exclusion settings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot issues related to cloud account registrations",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Cloud Security Policies and Rules",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Given a use case, configure CSPM policies",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a use case, recommend an image assessment policy and exclusions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a use case, recommend a Kubernetes admission controller policy configuration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a use case, recommend a runtime sensor policy configuration",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Pre-Runtime Protection",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Add, edit and delete registry connection details and settings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Given a use case, recommend an appropriate image assessment method for \nyour environment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify potential security issues — such as malware presence, high-severity \nCommon Vulnerabilities and Exposures (CVEs), detected leaked secrets and Docker \nfile misconfigurations — from the image assessment report",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify vulnerabilities and installed packages",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Runtime Protection",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Determine the best CrowdStrike Falcon® sensor to use when given a specific Kubernetes \nand container environment configuration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Troubleshoot issues related to Kubernetes and container sensor deployment",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify deployment misconfigurations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify unassessed images used in production",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify indicators of attack (IOAs), rogue containers and drift",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify network connections",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Findings and Detection Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Evaluate cloud security controls and configurations to identify indicators of misconfiguration \n(IOMs), vulnerabilities and/or high-risk practices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify suspicious/malicious activity (IOAs) and associated persistence mechanisms",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Audit user account activity and permissions to identify risks",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare cloud, Docker and Kubernetes configurations to the latest industry benchmarks to \ndetermine compliance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Find unmanaged, public-facing cloud and container assets",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Remediating and Reporting Issues",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Identify recommended remediation steps for findings and detections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose and use requirements of scheduled reports for cloud security",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the purpose and use requirements of CrowdStrike Falcon® Fusion SOAR workflows \nto notify individuals about cloud-related policies, detections, incidents, infrastructure as code \nand image assessments",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/cccs-certification-exam-guide.pdf",

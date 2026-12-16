@@ -3,8 +3,8 @@
   "exam_name": "CCFH (CrowdStrike Certified Falcon Hunter)",
   "exam_code": "CCFH",
   "certifying_body": "CrowdStrike",
-  "certification_name": null,
-  "version": null,
+  "certification_name": "CrowdStrike Certified Falcon Hunter",
+  "version": "CCFH Certification Guide, Last Updated: July 2026",
   "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/ccfh-certification-exam-guidepdf",
   "passing_score": 70,
   "passing_score_scale": "Percentage (70% passing)",
@@ -12,7 +12,7 @@
   "question_types": [
     "Multiple Choice"
   ],
-  "exam_format": "Linear",
+  "exam_format": "90-minute, 60-question assessment",
   "duration_minutes": 90,
   "exam_price_usd": null,
   "exam_price_notes": null,
@@ -20,9 +20,9 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "PSI Online",
-      "scheduling_url": "https://www.crowdstrike.com/en-us/services/training/",
-      "notes": "Online proctored exams via PSI"
+      "provider": "Pearson VUE",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": true,
@@ -30,12 +30,31 @@
   "exam_rules": "No personal items, notes, or reference materials permitted. Online proctored: must be alone in room, no second monitors, no virtual machines or remote desktop. CCFH: CCFA recommended as prerequisite but not strictly enforced.",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Renew by retaking and passing the current version of the exam before expiry.",
+  "renewal_options": "Recertification requires passing the most current version of the exam upon expiration of certification.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "recommended_experience": "Candidates should have at least six (6) months of experience with CrowdStrike Falcon in a production environment.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "Accept the CrowdStrike Certification Exam Agreement",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/ccfh-certification-exam-guidepdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Be at least 18 years of age",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/ccfh-certification-exam-guidepdf"
+    },
+    {
+      "prerequisite_type": "other",
+      "description": "Purchase a CrowdStrike exam voucher to register for the exam",
+      "is_required": true,
+      "source_url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/ccfh-certification-exam-guidepdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
@@ -45,45 +64,215 @@
   "domains": [
     {
       "id": "1",
-      "name": "MITRE ATT&CK Frameworks",
-      "weight_percent": null,
-      "objectives": []
+      "name": "MITRE ATT&CK® Frameworks",
+      "objectives": [
+        {
+          "id": "",
+          "title": "Demonstrate knowledge of the cyber kill chain (e.g., reconnaissance, scanning, enumeration, gaining access, escalation of privileges, maintaining access, covering tracks) and recognize intelligence gaps",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize the MITRE ATT&CK Framework to model threat actor behaviors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Operationalize the MITRE ATT&CK Framework to research threat models, TTPs and threat actors, and pivot as necessary and convey to non-technical audiences",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Detection Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Analyze information displayed in the Host Timeline to understand host states and events",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Analyze the information displayed in the Process Timeline to understand the flow of events and detections",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pivot from the detection page to additional investigative tools",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Search and Investigation Tools",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Analyze and interpret metadata around files and processes recorded by Falcon",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate use of Investigate Module tools available in Falcon",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand use cases for various search options (e.g., Users, Hosts, Hash search, IP addresses, and Bulk domains)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret search result information displayed in dashboards to determine additional investigation or action",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Event Search",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Define key syntax of CrowdStrike Query Language (CQL)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Build a query and perform a search using CQL",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Format event data for user readability, export or charting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Filter event data and analyze results",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the process relationship of (Target/Parent/Context)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Define key data event types",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Convert and format Unix times to UTC readable time",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a custom dashboard to display Advanced Event Search results",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "5",
       "name": "Reports and References",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Use the built-in Hunt reports to refine event details",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use the built-in Visibility reports to refine event details",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leverage the Events Reference (Events Data Dictionary) documentation to learn information about specific events",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "6",
       "name": "Hunting Analytics",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Analyze and recognize suspicious overt malicious behaviors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand target systems (asset inventory and who would target those assets)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Evaluate information for reliability, validity and relevance for use in the process of elimination",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify alternative analytical interpretations to minimize and reduce false positives",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Decode and understand PowerShell/CMD activity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recognize patterns such as an enterprise-wide file infection process to determine the root cause or source of the infection",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate testing, DevOps or general user activity from adversary behavior",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the vulnerability exploited from an initial attack vector",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "7",
       "name": "Hunting Methodology",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Conduct routine active hunt operations within your environment in order to determine if your environment has been breached",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform outlier analysis with the Falcon tool",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Conduct hypothesis and hunting lead generation in order to prove them using Falcon tools",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Construct simple and complex EAM queries in Falcon",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Investigate a process tree",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfh-certification-exam-guide.pdf",
