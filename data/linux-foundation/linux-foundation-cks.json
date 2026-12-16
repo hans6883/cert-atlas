@@ -4,20 +4,20 @@
   "exam_code": "CKS",
   "certifying_body": "Linux Foundation",
   "certification_name": "Certified Kubernetes Security Specialist (CKS)",
-  "version": null,
-  "source_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+  "version": "CKS exam program changes went into effect October 15, 2024",
+  "source_url": "https://training.linuxfoundation.org/cks-program-changes/",
   "passing_score": 67,
   "passing_score_scale": null,
   "total_questions": null,
   "question_types": [
-    "Performance-Based (hands-on tasks in live Kubernetes/Linux environment)"
+    "performance-based"
   ],
-  "exam_format": "Performance-Based / Practical",
+  "exam_format": "online, proctored, performance-based test that requires solving multiple tasks from a command line running Kubernetes",
   "duration_minutes": 120,
-  "exam_price_usd": 395.0,
-  "exam_price_notes": "Exam only: $445; Exam + THRIVE-ONE Annual Subscription: $625; Exam + Kubernetes Security Essentials (LFS260) course: $645",
+  "exam_price_usd": 445,
+  "exam_price_notes": "Certification exam only – $445",
   "voucher_url": null,
-  "exam_registration_url": "https://training.linuxfoundation.org/certification/",
+  "exam_registration_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
   "testing_centers": [
     {
       "provider": "PSI",
@@ -35,13 +35,14 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": "DevOps, SRE, SysAdmin, and Cloud Professionals",
+  "target_audience": "advanced professionals working as DevOps, SRE, SysAdmin, and Cloud Professionals",
   "recommended_experience": "Intermediate",
   "prerequisites": [
     {
-      "prerequisite_type": "required_certification",
-      "description": "Active CKA certification required before taking CKS",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "Certified Kubernetes Security Specialist (CKS) candidates must have taken and passed the Certified Kubernetes Administrator (CKA) exam prior to attempting the CKS exam.",
+      "is_required": true,
+      "source_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/"
     }
   ],
   "retake_policy": {
@@ -55,31 +56,29 @@
       "id": "Cluster Setup",
       "name": "Cluster Setup",
       "weight_percent": 15.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Use Network security policies to restrict cluster level access",
+          "id": "",
           "title": "Use Network security policies to restrict cluster level access",
           "sub_objectives": []
         },
         {
-          "id": "Use CIS benchmark to review the security configuration of Kubernetes components (etcd, kubelet, kubedns, kubeapi)",
+          "id": "",
           "title": "Use CIS benchmark to review the security configuration of Kubernetes components (etcd, kubelet, kubedns, kubeapi)",
           "sub_objectives": []
         },
         {
-          "id": "Properly set up Ingress with TLS",
+          "id": "",
           "title": "Properly set up Ingress with TLS",
           "sub_objectives": []
         },
         {
-          "id": "Protect node metadata and endpoints",
+          "id": "",
           "title": "Protect node metadata and endpoints",
           "sub_objectives": []
         },
         {
-          "id": "Verify platform binaries before deploying",
+          "id": "",
           "title": "Verify platform binaries before deploying",
           "sub_objectives": []
         }
@@ -89,26 +88,24 @@
       "id": "Cluster Hardening",
       "name": "Cluster Hardening",
       "weight_percent": 15.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Use Role Based Access Controls to minimize exposure",
+          "id": "",
           "title": "Use Role Based Access Controls to minimize exposure",
           "sub_objectives": []
         },
         {
-          "id": "Exercise caution in using service accounts e.g. disable defaults, minimize permissions on newly created ones",
+          "id": "",
           "title": "Exercise caution in using service accounts e.g. disable defaults, minimize permissions on newly created ones",
           "sub_objectives": []
         },
         {
-          "id": "Restrict access to Kubernetes API",
+          "id": "",
           "title": "Restrict access to Kubernetes API",
           "sub_objectives": []
         },
         {
-          "id": "Upgrade Kubernetes to avoid vulnerabilities",
+          "id": "",
           "title": "Upgrade Kubernetes to avoid vulnerabilities",
           "sub_objectives": []
         }
@@ -118,26 +115,24 @@
       "id": "System Hardening",
       "name": "System Hardening",
       "weight_percent": 10.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Minimize host OS footprint (reduce attack surface)",
+          "id": "",
           "title": "Minimize host OS footprint (reduce attack surface)",
           "sub_objectives": []
         },
         {
-          "id": "Using least-privilege identity and access management",
+          "id": "",
           "title": "Using least-privilege identity and access management",
           "sub_objectives": []
         },
         {
-          "id": "Minimize external access to the network",
+          "id": "",
           "title": "Minimize external access to the network",
           "sub_objectives": []
         },
         {
-          "id": "Appropriately use kernel hardening tools such as AppArmor, seccomp",
+          "id": "",
           "title": "Appropriately use kernel hardening tools such as AppArmor, seccomp",
           "sub_objectives": []
         }
@@ -147,27 +142,25 @@
       "id": "Minimize Microservice Vulnerabilities",
       "name": "Minimize Microservice Vulnerabilities",
       "weight_percent": 20.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Use appropriate pod security standards",
+          "id": "",
           "title": "Use appropriate pod security standards",
           "sub_objectives": []
         },
         {
-          "id": "Manage Kubernetes secrets",
+          "id": "",
           "title": "Manage Kubernetes secrets",
           "sub_objectives": []
         },
         {
-          "id": "Understand and implement isolation techniques (multi-tenancy, sandboxed containers, etc.)",
+          "id": "",
           "title": "Understand and implement isolation techniques (multi-tenancy, sandboxed containers, etc.)",
           "sub_objectives": []
         },
         {
-          "id": "Implement Pod-to-Pod encryption (Cilium, Istio)",
-          "title": "Implement Pod-to-Pod encryption (Cilium, Istio)",
+          "id": "",
+          "title": "Implement Pod-to-Pod encryption using Cilium",
           "sub_objectives": []
         }
       ]
@@ -176,26 +169,24 @@
       "id": "Supply Chain Security",
       "name": "Supply Chain Security",
       "weight_percent": 20.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Minimize base image footprint",
+          "id": "",
           "title": "Minimize base image footprint",
           "sub_objectives": []
         },
         {
-          "id": "Understand your supply chain (e.g. SBOM, CI/CD, artifact repositories)",
+          "id": "",
           "title": "Understand your supply chain (e.g. SBOM, CI/CD, artifact repositories)",
           "sub_objectives": []
         },
         {
-          "id": "Secure your supply chain (permitted registries, sign and validate artifacts, etc.)",
+          "id": "",
           "title": "Secure your supply chain (permitted registries, sign and validate artifacts, etc.)",
           "sub_objectives": []
         },
         {
-          "id": "Perform static analysis of user workloads and container images (e.g. Kubesec, KubeLinter)",
+          "id": "",
           "title": "Perform static analysis of user workloads and container images (e.g. Kubesec, KubeLinter)",
           "sub_objectives": []
         }
@@ -205,31 +196,29 @@
       "id": "Monitoring, Logging and Runtime Security",
       "name": "Monitoring, Logging and Runtime Security",
       "weight_percent": 20.0,
-      "weight_min": null,
-      "weight_max": null,
       "objectives": [
         {
-          "id": "Perform behavioral analytics to detect malicious activities",
+          "id": "",
           "title": "Perform behavioral analytics to detect malicious activities",
           "sub_objectives": []
         },
         {
-          "id": "Detect threats within physical infrastructure, apps, networks, data, users and workloads",
+          "id": "",
           "title": "Detect threats within physical infrastructure, apps, networks, data, users and workloads",
           "sub_objectives": []
         },
         {
-          "id": "Investigate and identify phases of attack and bad actors within the environment",
+          "id": "",
           "title": "Investigate and identify phases of attack and bad actors within the environment",
           "sub_objectives": []
         },
         {
-          "id": "Ensure immutability of containers at runtime",
+          "id": "",
           "title": "Ensure immutability of containers at runtime",
           "sub_objectives": []
         },
         {
-          "id": "Use Kubernetes audit logs to monitor access",
+          "id": "",
           "title": "Use Kubernetes audit logs to monitor access",
           "sub_objectives": []
         }
