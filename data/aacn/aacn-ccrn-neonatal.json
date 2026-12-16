@@ -4,15 +4,15 @@
   "exam_code": "CCRN-Neonatal",
   "certifying_body": "AACN",
   "certification_name": null,
-  "version": null,
-  "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf",
+  "version": "Neonatal CCRN Test Plan",
+  "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf?la=en&hash=8BBB27CC65125C86A0764E0A704E353C966AD1EB",
   "passing_score": 87,
   "passing_score_scale": null,
   "total_questions": 150,
   "question_types": [
-    "Multiple Choice"
+    "multiple-choice"
   ],
-  "exam_format": "Linear (computer-based)",
+  "exam_format": "computer-based testing",
   "duration_minutes": 180,
   "exam_price_usd": 280.0,
   "exam_price_notes": "AACN member price $280. Non-member price $430.",
@@ -23,82 +23,175 @@
       "provider": "PSI",
       "scheduling_url": "https://candidate.psiexams.com/",
       "notes": "Computer-based testing at PSI test centers for most AACN exams."
-    },
-    {
-      "provider": "Pearson VUE",
-      "scheduling_url": "https://home.pearsonvue.com/",
-      "notes": "Pearson VUE test centers available for select AACN credentials."
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "One government-issued photo ID with full name and signature. Name must match AACN registration exactly.",
-  "exam_rules": "Closed-book. No notes or reference materials permitted. Linear computer-based exam. Unscored pretest items are distributed randomly throughout the exam.",
-  "certification_validity_years": 5,
+  "id_requirements": "Use your legal name on the application. This name must match photo identification used for exam entry and will be the name printed on your certificate.",
+  "exam_rules": "I understand that I may apply for and take the same certification exam up to four times in a rolling 12-month period, and that after 12 months signing a new honor statement is required.",
+  "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Earn 100 CERPs (Continuing Education Recognition Points) every 5 years including required clinical practice hours, OR retake and pass the certification exam. Annual maintenance fee applies.",
+  "renewal_options": "Renewal by Synergy CERPs or Renewal by Exam",
   "continuing_education_units": 100,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
+  "target_audience": "the nurse providing care to or influencing the care of acutely/critically ill adult, pediatric or neonatal patients",
+  "recommended_experience": "AACN Certification Corporation recommends that you be ready to test before applying for the CCRN exam.",
   "prerequisites": [
     {
-      "prerequisite_type": "license",
-      "description": "Current, unencumbered RN license in the United States",
-      "is_required": true
+      "prerequisite_type": "certification",
+      "description": "A current, unencumbered U.S. RN or APRN license is required.",
+      "is_required": true,
+      "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf?la=en&hash=8BBB27CC65125C86A0764E0A704E353C966AD1EB"
     },
     {
       "prerequisite_type": "experience",
-      "description": "1,750 hours of direct care of acutely/critically ill neonatal patients within the past 2 years, with 875 hours in the most recent year",
-      "is_required": true
+      "description": "Practice as an RN or APRN for 1,750 hours in direct care of acutely/critically ill patients during the previous 2 years, with 875 of those hours accrued in the most recent year preceding application.",
+      "is_required": true,
+      "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf?la=en&hash=8BBB27CC65125C86A0764E0A704E353C966AD1EB"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Practice as an RN or APRN during the previous 5 years with a minimum of 2,000 hours in direct care of acutely/critically ill patients, with 144 of those hours accrued in the most recent year preceding application.",
+      "is_required": true,
+      "source_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf?la=en&hash=8BBB27CC65125C86A0764E0A704E353C966AD1EB"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
-    "max_attempts_per_year": null,
+    "max_attempts_per_year": 4,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between attempts. Full exam fee required for each retake attempt."
+    "notes": "after 12 months signing a new honor statement is required"
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Cardiovascular",
-      "weight_percent": 10.0,
-      "objectives": []
+      "id": "",
+      "name": "CLINICAL JUDGMENT",
+      "weight_percent": 80.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Cardiovascular",
+          "sub_objectives": [
+            "Acquired cardiac conditions",
+            "Alteration in the transition to extrauterine life (e.g., PDA, PFO, PPHN)",
+            "Cardiac tamponade",
+            "Congenital heart defects",
+            "Dysrhythmias",
+            "Heart failure (e.g., high output, congestive, secondary)",
+            "Hemodynamic instability",
+            "Surgery"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Respiratory",
+          "sub_objectives": [
+            "Acute respiratory distress and/or failure",
+            "Alteration in the transition to extrauterine life (e.g., surfactant deficiency, secondary apnea)",
+            "Apnea of prematurity",
+            "Aspiration (e.g., meconium, secretions, milk, gastric contents)",
+            "Chronic conditions (e.g., CLD/BPD, PIE)",
+            "Congenital anomalies (e.g., CDH, TEF-EA, choanal atresia, tracheal malacia/stenosis/atresia, CPAM, chylothorax)",
+            "Infection (bacterial, viral, and fungal)",
+            "Pleural space abnormalities (e.g., pneumothorax, hemothorax, empyema, pleural effusions)",
+            "Pulmonary hemorrhage",
+            "Pulmonary hypertension (e.g., PPHN, structural failure)",
+            "Respiratory distress syndrome (RDS)",
+            "Surgery",
+            "Transient tachypnea of the newborn (TTN)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Endocrine, Hematology/Immunology, GI, Renal/ GU, Integumentary",
+          "sub_objectives": [
+            "Endocrine",
+            "Hematology and Immunology",
+            "Gastrointestinal",
+            "Renal and Genitourinary",
+            "Integumentary"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Musculoskeletal, Neurological, Behavioral/ Psychosocial",
+          "sub_objectives": [
+            "Musculoskeletal",
+            "Neurological",
+            "Behavioral and Psychosocial"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Multisystem",
+          "sub_objectives": [
+            "Acid-base and fluid/electrolyte imbalance",
+            "Birth trauma",
+            "Conditions requiring advanced therapy (e.g., ECMO, CRRT, dialysis, therapeutic hypothermia)",
+            "Delay in growth and/or developmental milestones",
+            "Genetic conditions",
+            "Healthcare-acquired conditions (e.g., CAUTI, CLABSI, VAE, HAPI, PIVIE, MDRO)",
+            "Hydrops fetalis",
+            "Hyperbilirubinemia",
+            "Infant of a diabetic mother (IDM)",
+            "Life-threatening maternal/fetal complications (e.g., eclampsia, HELLP syndrome, maternal- fetal transfusion, placental abruption, placenta previa)",
+            "Multi-organ failure",
+            "Sensory impairment (e.g., retinopathy of prematurity, glaucoma, congenital hearing impairment)",
+            "Sepsis (early and late onset)",
+            "Sequences (e.g., VACTERL, Pierre Robin)",
+            "Shock states (e.g., hypovolemic, septic, cardiogenic, obstructive)",
+            "Terminal conditions (e.g., end-of-life, palliative care, death and dying)",
+            "Thermoregulation",
+            "Toxin/drug exposure (e.g., withdrawal from maternal or iatrogenic substances, fetal alcohol spectrum syndrome)"
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Respiratory",
-      "weight_percent": 15.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "4",
-      "name": "Musculoskeletal, Neurological, Behavioral/Psychosocial",
-      "weight_percent": 13.0,
-      "objectives": []
-    },
-    {
-      "id": "5",
-      "name": "Multisystem",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "6",
+      "id": "",
       "name": "PROFESSIONAL CARING & ETHICAL PRACTICE",
       "weight_percent": 20.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Advocacy/Moral Agency",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Caring Practices",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Clinical Inquiry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Collaboration",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Facilitation of Learning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Response to Diversity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Systems Thinking",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.aacn.org/-/media/aacn-website/certification/get-certified/handbooks/ccrnexamhandbook.pdf?la=en&hash=8BBB27CC65125C86A0764E0A704E353C966AD1EB",
   "official_study_resources": [
     {
       "resource_type": "official_study_guide",

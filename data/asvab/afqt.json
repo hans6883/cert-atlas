@@ -5,15 +5,14 @@
   "certifying_body": "ASVAB",
   "certification_name": null,
   "version": null,
-  "source_url": "https://www.officialasvab.com/applicants/afqt/",
+  "source_url": "https://www.officialasvab.com/researchers/scores/",
   "passing_score": null,
-  "passing_score_scale": "AFQT percentile score 1-99. Branch-specific line scores determine job (MOS/rating) eligibility.",
+  "passing_score_scale": "percentiles between 1-99",
   "total_questions": null,
   "question_types": [
-    "Multiple Choice (CAT adaptive or paper)",
-    "Computer-Adaptive (CAT-ASVAB)"
+    "Multiple Choice"
   ],
-  "exam_format": "Computer-adaptive (CAT) or paper multiple choice; 10 subtests",
+  "exam_format": "The AFQT is a percentile score computed from four ASVAB subtests. ASVAB has computer and paper-and-pencil formats.",
   "duration_minutes": null,
   "exam_price_usd": 0.0,
   "exam_price_notes": null,
@@ -28,72 +27,63 @@
     {
       "provider": "High Schools (Student ASVAB)",
       "scheduling_url": "https://www.officialasvab.com/educators/",
-      "notes": "Career exploration version administered at participating high schools. Not valid for enlistment."
+      "notes": "School ASVAB scores may be used for enlistment when verified. School Staff Testing also requires a Verification Test."
     }
   ],
   "online_proctoring_available": false,
-  "id_requirements": "Government-issued photo ID required. Recruiter will coordinate identity verification prior to MEPS appointment.",
-  "exam_rules": "Free test administered by the U.S. military. Government-issued ID required. No study materials, notes, or electronic devices allowed during test. Candidates must be accompanied or referred by a military recruiter for enlistment versions.",
+  "id_requirements": "you’ll need to bring valid identification to be admitted into the testing room",
+  "exam_rules": "You cannot use a calculator when taking the ASVAB.",
   "certification_validity_years": 2,
   "renewal_required": false,
   "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
+  "available_languages": [
+    "English"
+  ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "Requires ASVAB (CAT-ASVAB or P&P-ASVAB)",
-      "is_required": false
+      "prerequisite_type": "other",
+      "description": "Before an applicant is allowed to test, the recruiter will conduct an interview looking for disqualifying factors such as too young or old, too many dependents, a medical problem, drug usage, or criminal history.",
+      "is_required": true,
+      "source_url": "https://www.officialasvab.com/applicants/faqs/"
     }
   ],
   "retake_policy": {
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "1-month wait after first attempt, 1 month after second attempt, then 6-month waiting periods for each subsequent attempt. Recruiter authorization required to retest."
+    "notes": "After you take your initial ASVAB, you must wait one calendar month to retake the test. You must wait an additional calendar month to retest a second time. After that, you must wait six calendar months to retake the ASVAB."
   },
   "domains": [
     {
       "id": "1",
       "name": "Arithmetic Reasoning (AR)",
-      "weight_percent": 16.7,
-      "objectives": [],
-      "weight_min": 16.67,
-      "weight_max": 16.67
+      "objectives": []
     },
     {
       "id": "2",
       "name": "Mathematics Knowledge (MK)",
-      "weight_percent": 16.7,
-      "objectives": [],
-      "weight_min": 16.67,
-      "weight_max": 16.67
+      "objectives": []
     },
     {
       "id": "3",
       "name": "Paragraph Comprehension (PC)",
-      "weight_percent": 33.3,
-      "objectives": [],
-      "weight_min": 33.33,
-      "weight_max": 33.33
+      "objectives": []
     },
     {
       "id": "4",
       "name": "Word Knowledge (WK)",
-      "weight_percent": 33.3,
-      "objectives": [],
-      "weight_min": 33.33,
-      "weight_max": 33.33
+      "objectives": []
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://www.officialasvab.com/researchers/scores/",
   "official_study_resources": [
     {
       "resource_type": "practice_exam",
-      "title": "ASVAB Practice Tests",
-      "url": "https://www.officialasvab.com/test-takers/sample-questions/",
+      "title": "Official ASVAB Sample Questions",
+      "url": "https://www.officialasvab.com/applicants/sample-questions/",
       "provider": "ASVAB Program",
       "is_official": true,
       "price_usd": 0.0,
