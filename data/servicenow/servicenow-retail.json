@@ -4,15 +4,15 @@
   "exam_code": null,
   "certifying_body": "ServiceNow",
   "certification_name": null,
-  "version": null,
+  "version": "v3.0 (Latest Version)",
   "passing_score": null,
-  "passing_score_scale": "Scaled score; the cut score is not publicly disclosed and is not always 70%.",
-  "total_questions": 27,
+  "passing_score_scale": "conditional pass or fail result",
+  "total_questions": 31,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "Multiple Choice (single answer)",
+    "Multiple Select (select all that apply)"
   ],
-  "exam_format": "Linear",
+  "exam_format": "not proctored and is taken in Now Learning",
   "duration_minutes": null,
   "exam_price_usd": null,
   "exam_price_notes": "Included with ServiceNow University access; see ServiceNow for current pricing.",
@@ -20,14 +20,14 @@
   "exam_registration_url": "https://learning.servicenow.com",
   "testing_centers": [
     {
-      "provider": "ServiceNow University",
-      "scheduling_url": "https://learning.servicenow.com",
-      "notes": "Online, non-proctored assessment delivered in ServiceNow University"
+      "provider": "Now Learning",
+      "scheduling_url": null,
+      "notes": null
     }
   ],
   "online_proctoring_available": false,
   "id_requirements": null,
-  "exam_rules": "Online assessment delivered through ServiceNow University.",
+  "exam_rules": "The pass result is conditional, meaning the exam at any time can be audited and reviewed, and the accreditation may be revoked after investigation if it is found that the ServiceNow Test Security Policies have been violated.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "No annual maintenance exam required. Earn a Credly digital badge on completion.",
@@ -35,9 +35,22 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "ServiceNow customers, partners, employees, and others interested in becoming an expert as a ServiceNow Retail Implementor",
+  "recommended_experience": "General familiarity with industry standards, terminology, and acronyms\nThree to six months of field experience participating in ServiceNow deployment projects or maintaining ServiceNow instances",
+  "prerequisites": [
+    {
+      "prerequisite_type": "education",
+      "description": "Customer Service Management (CSM) Essentials\nService Model Foundations (SMF) Essentials",
+      "is_required": false,
+      "source_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0013396"
+    },
+    {
+      "prerequisite_type": "education",
+      "description": "Retail Essentials – Zurich",
+      "is_required": true,
+      "source_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0013396"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
@@ -91,7 +104,7 @@
       ]
     }
   ],
-  "official_objectives_url": "https://learning.servicenow.com/kb_view.do?sys_kb_id=462cf247473eb6d0b8d109b4f16d43de",
+  "official_objectives_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0013396",
   "official_study_resources": [
     {
       "resource_type": "online_course",
