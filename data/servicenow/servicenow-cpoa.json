@@ -3,19 +3,21 @@
   "exam_name": "ServiceNow Certified Platform Owner Associate (CPOA)",
   "exam_code": "CPOA",
   "certifying_body": "ServiceNow",
-  "certification_name": null,
+  "certification_name": "Certified Platform Owner Associate certification",
   "version": "Updated November 2025",
   "passing_score": null,
-  "passing_score_scale": "Scaled score; the cut score is not publicly disclosed and is not always 70%.",
+  "passing_score_scale": "conditional pass or fail",
   "total_questions": 70,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "Drag/Drop Item",
+    "Multiple Choice (single answer)",
+    "Multiple Select (select all that apply)",
+    "Scenario Based Item"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Choose to take your exam at a Pearson test center or online with OnVUE, where proctors observe via a webcam.",
   "duration_minutes": 90,
-  "exam_price_usd": null,
-  "exam_price_notes": "Registration is payment; learning credits or credit card accepted. Instructor-led training completion includes one free exam attempt.",
+  "exam_price_usd": 300,
+  "exam_price_notes": "Customer and partner discounts may apply; contact your organization’s training administrator for details.",
   "voucher_url": null,
   "exam_registration_url": "https://home.pearsonvue.com/servicenow",
   "testing_centers": [
@@ -35,14 +37,21 @@
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
+  "target_audience": "The ServiceNow Certified Platform Owner Associate exam is available to ServiceNow customers, partners, employees, and others who typically have three to five years of ServiceNow Platform experience in varying roles administering and maintaining the platform and up to three years of experience in the role of Platform Owner.",
+  "recommended_experience": "3 to 5 years of ServiceNow Platform Experience\nCSA Certified",
+  "prerequisites": [
+    {
+      "prerequisite_type": "certification",
+      "description": "CSA Certified",
+      "is_required": false,
+      "source_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0012914"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "A waiting period applies between attempts; the full exam fee is required for each retake. See the Credentialing Program Guide for details."
+    "notes": "The retake policy requires a waiting period between attempts and payment of the exam fee for each attempt."
   },
   "domains": [
     {
@@ -147,7 +156,7 @@
       ]
     }
   ],
-  "official_objectives_url": "https://learning.servicenow.com/kb_view.do?sys_kb_id=dff5c2f693787a1056aeb94c5cba1043",
+  "official_objectives_url": "https://learning.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0012914",
   "official_study_resources": [
     {
       "resource_type": "online_course",
