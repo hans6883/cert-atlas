@@ -5,18 +5,18 @@
   "certifying_body": "Databricks",
   "certification_name": "Databricks Certified Machine Learning Associate",
   "version": null,
-  "source_url": "https://www.databricks.com/learn/certification/machine-learning-associate",
+  "source_url": "https://www.databricks.com/sites/default/files/2026-11/Databricks-Certified-Machine-Learning-Associate-Transition-Exam-Guide-Dec-9-2026.pdf",
   "passing_score": 70,
   "passing_score_scale": null,
   "total_questions": 45,
   "question_types": [
-    "Multiple Choice",
-    "Multiple Select"
+    "multiple-choice",
+    "multiple-selection"
   ],
-  "exam_format": "Linear",
+  "exam_format": "Online proctored or test center",
   "duration_minutes": 90,
   "exam_price_usd": 200.0,
-  "exam_price_notes": null,
+  "exam_price_notes": "USD 200, plus applicable taxes as required per local law",
   "voucher_url": null,
   "exam_registration_url": "https://www.webassessor.com/databricks",
   "testing_centers": [
@@ -28,68 +28,330 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID with full name. Name must match Webassessor registration exactly.",
-  "exam_rules": "Closed-book. No notes or Databricks workspace access. Proctor monitors via webcam.",
+  "exam_rules": "None allowed",
   "certification_validity_years": 2,
   "renewal_required": true,
-  "renewal_options": "Certifications valid for 2 years. Renew by retaking the current version of the exam.",
+  "renewal_options": "Recertification is required every two years to maintain your certified status. To recertify, you must take the current live exam.",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": "6+ months of hands-on experience performing the machine learning tasks outlined in the exam guide",
-  "prerequisites": [],
+  "target_audience": "an individual's ability to use Databricks to perform basic machine learning tasks",
+  "recommended_experience": "Six months of hands-on experience in Databricks Platform with the listed exam outline are highly recommended",
+  "prerequisites": [
+    {
+      "prerequisite_type": "other",
+      "description": "None required; but related training highly recommended",
+      "is_required": false,
+      "source_url": "https://www.databricks.com/sites/default/files/2026-11/Databricks-Certified-Machine-Learning-Associate-Transition-Exam-Guide-Dec-9-2026.pdf"
+    }
+  ],
   "retake_policy": {
     "waiting_period_days": 14,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "14-day waiting period after failed attempt. Full exam fee required for retake."
+    "notes": "You can retake the exam as many times as you would like, but you have to wait 14 days between each take. Each attempt is charged at the same price as the original exam."
   },
   "domains": [
     {
-      "id": "1.0",
+      "id": "",
       "name": "Databricks Machine Learning",
-      "weight_percent": 38.0,
+      "weight_percent": 36.0,
       "objectives": [
         {
-          "id": "1.1",
-          "title": "Understand and use Databricks and its machine learning capabilities like AutoML, Unity Catalog and select features of MLflow",
+          "id": "",
+          "title": "Identify the best practices of an MLOps strategy",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the advantages of using ML runtimes",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the benefits of creating feature store tables at the account level in Unity Catalog in Databricks vs at the workspace level",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a feature store table in Unity Catalog",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Write data to a feature store table",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Train a model with features from a feature store table",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Score a model using features from a feature store table",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the differences between online and offline feature tables",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the best run using the MLflow Client API",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Manually log metrics, artifacts, and models in an MLflow Run",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify information available in the MLflow UI",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Register a model using the MLflow Client API in the Unity Catalog registry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify benefits of registering models in the Unity Catalog registry over the workspace registry",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify scenarios where promoting code is preferred over promoting models and vice versa",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Set or remove a tag for a model",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Promote a challenger model to a champion model using aliases",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare the performance of two MLflow runs to select a model for production",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Autologging to simplify the capture of performance metrics and hyperparameters",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "2.0",
-      "name": "ML Workflows",
-      "weight_percent": 19.0,
+      "id": "",
+      "name": "Data Processing",
+      "weight_percent": 20.0,
       "objectives": [
         {
-          "id": "2.1",
-          "title": "Explore data and perform feature engineering",
+          "id": "",
+          "title": "Compute summary statistics on a Spark DataFrame using .summary() or dbutils data summaries",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Remove outliers from a Spark DataFrame based on standard deviation or IQR",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create visualizations for categorical or continuous features",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare two categorical or two continuous features using the appropriate method",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare and contrast imputing missing values with the mean or median or mode value",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Impute missing values with the mode, mean, or median value",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use one-hot encoding for categorical features",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and explain the model types or data sets for which one-hot encoding is or is not appropriate",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify scenarios where log scale transformation is appropriate",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "3.0",
+      "id": "",
       "name": "Model Development",
       "weight_percent": 31.0,
       "objectives": [
         {
-          "id": "3.1",
-          "title": "Model building through training, tuning and evaluation and selection",
+          "id": "",
+          "title": "Use ML foundations to select the appropriate algorithm for a given model scenario",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify methods to mitigate data imbalance in training data",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare estimators and transformers",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Develop a training pipeline",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform random or grid search or Bayesian search as a method for tuning hyperparameters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Parallelize single node models for hyperparameter tuning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Describe the benefits and downsides of using cross-validation over a train-validation split",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Perform cross-validation as a part of model fitting",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the number of models being trained in conjunction with a grid-search and cross-validation process",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use common classification metrics: F1, Log Loss, ROC/AUC, etc",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use common regression metrics: RMSE, MAE, R-squared, etc",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose the most appropriate metric for a given scenario objective",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify the need to exponentiate log-transformed variables before calculating evaluation metrics or interpreting predictions",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess the impact of model complexity and the bias variance tradeoff on model performance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use Optuna to perform distributed hyperparameter tuning",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess whether a machine learning approach is appropriate for a business problem based on data availability, baseline performance, and ROI considerations",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Compare the computational requirements, training time, and data needs of deep learning versus traditional machine learning algorithms for a given problem",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use SHAP values to explain individual model predictions and identify the most influential features for stakeholder communication",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use feature importance scores to perform feature selection and reduce model complexity",
           "sub_objectives": []
         }
       ]
     },
     {
-      "id": "4.0",
-      "name": "Model Deployment",
-      "weight_percent": 12.0,
+      "id": "",
+      "name": "Model Deployment and Monitoring",
+      "weight_percent": 13.0,
       "objectives": [
         {
-          "id": "4.1",
-          "title": "Deploy machine learning models",
+          "id": "",
+          "title": "Identify the differences and advantages of model serving approaches: batch, realtime, and streaming",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy a custom model to a model endpoint",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use pandas to perform batch inference",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify how streaming inference is performed with Lakeflow pipelines",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Deploy and query a model for realtime inference",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Split data between endpoints for realtime inference",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Detect various drift types using Databricks Data profiling",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Create a custom metric to support a given ML modeling need",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Choose a deploy code or deploy model approach based on model size, training cost, and organizational complexity",
           "sub_objectives": []
         }
       ]
