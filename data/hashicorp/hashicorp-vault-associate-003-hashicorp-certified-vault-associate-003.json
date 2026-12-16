@@ -3,34 +3,63 @@
   "exam_name": "HashiCorp Certified: Vault Associate (003)",
   "exam_code": "003",
   "certifying_body": "HashiCorp",
-  "certification_name": "HashiCorp Certified: Vault Associate",
-  "version": null,
+  "certification_name": "Vault Associate",
+  "version": "003",
   "source_url": "https://developer.hashicorp.com/vault/tutorials/associate-cert-003/associate-review-003",
   "passing_score": null,
   "passing_score_scale": null,
   "total_questions": null,
-  "question_types": [],
-  "exam_format": null,
+  "question_types": [
+    "Multiple choice"
+  ],
+  "exam_format": "Online proctored",
   "duration_minutes": 60,
   "exam_price_usd": 70.5,
-  "exam_price_notes": "Official Security Automation page: Assessment Type Multiple choice; Format Online proctored; Duration 1 hour; Price $70.50 USD plus locally applicable taxes and fees; Free retake not included; Credential expiration 2 years. Exam tests Vault 1.16. Domain weights and passing score not published. Objec",
+  "exam_price_notes": "$70.50 USD, plus locally applicable taxes and fees. Free retake not included",
   "voucher_url": null,
   "exam_registration_url": "https://developer.hashicorp.com/certifications/security-automation",
-  "testing_centers": [],
-  "online_proctoring_available": null,
+  "testing_centers": [
+    {
+      "provider": "Online proctored",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
+  "online_proctoring_available": true,
   "id_requirements": null,
   "exam_rules": null,
-  "certification_validity_years": null,
-  "renewal_required": null,
-  "renewal_options": null,
+  "certification_validity_years": 2,
+  "renewal_required": true,
+  "renewal_options": "Option 1: Pass the Vault Operations Professional exam\nExtend your Associate credentials' expiration date\nEarn a new professional-level badge and certificate\nOption 2: Pass the 003 version of the Vault Associate exam starting 6 months before expiration\nExtend your Associate credentials' expiration date",
   "continuing_education_units": null,
   "available_languages": [
     "English"
   ],
-  "target_audience": null,
-  "recommended_experience": null,
-  "prerequisites": [],
-  "retake_policy": null,
+  "target_audience": "You should take the Vault Associate certification exam if you are a Cloud Engineer with foundational Vault knowledge and skills. You may specialize in security, development, or operations.",
+  "recommended_experience": "While professional experience is recommended, you can also prepare by practicing the exam objectives in a personal demo setup.",
+  "prerequisites": [
+    {
+      "prerequisite_type": "experience",
+      "description": "Basic terminal skills",
+      "is_required": true,
+      "source_url": "https://developer.hashicorp.com/certifications/security-automation"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Understanding of on-premises/cloud architecture",
+      "is_required": true,
+      "source_url": "https://developer.hashicorp.com/certifications/security-automation"
+    },
+    {
+      "prerequisite_type": "experience",
+      "description": "Understanding of security",
+      "is_required": true,
+      "source_url": "https://developer.hashicorp.com/certifications/security-automation"
+    }
+  ],
+  "retake_policy": {
+    "notes": "Free retake not included"
+  },
   "domains": [
     {
       "id": "1.0",

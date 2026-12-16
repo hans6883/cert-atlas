@@ -4,44 +4,260 @@
   "exam_code": null,
   "certifying_body": "Google",
   "certification_name": "Professional Cloud DevOps Engineer",
-  "source_url": "https://services.google.com/fh/files/misc/professional_cloud_devops_engineer_exam_guide_english.pdf",
+  "source_url": "https://services.google.com/fh/files/misc/112326_professional_cloud_devops_engineer_exam_guide_english.pdf",
   "total_questions": 49,
   "question_types": [
-    "multiple_choice"
+    "multiple choice"
   ],
+  "exam_format": "50-60 multiple choice questions",
   "duration_minutes": 120,
+  "exam_price_usd": 200,
+  "exam_price_notes": "$200 (plus tax where applicable)",
+  "online_proctoring_available": true,
+  "certification_validity_years": 2,
+  "renewal_required": true,
+  "renewal_options": "Designated courses and/or skill badges in the renewal learning path",
+  "available_languages": [
+    "English",
+    "Japanese"
+  ],
+  "target_audience": "A Professional Cloud DevOps Engineer implements processes and capabilities throughout the systems development lifecycle using Google-recommended methodologies, tools, and agents.",
+  "recommended_experience": "3+ years of industry experience including 1+ years designing and managing production systems using Google Cloud.",
   "domains": [
     {
-      "id": "1",
-      "name": "Section 1: Bootstrapping and maintaining a Google Cloud organization",
-      "weight_percent": 20.0,
-      "objectives": []
-    },
-    {
-      "id": "2",
-      "name": "Section 2: Building and implementing CI/CD pipelines, including continuous testing, for application, infrastructure, and machine learning workloads",
-      "weight_percent": 25.0,
-      "objectives": []
-    },
-    {
-      "id": "3",
-      "name": "Section 3: Applying site reliability engineering practices",
+      "id": "",
+      "name": "Establishing and bootstrapping foundational infrastructure and organizational governance",
+      "weight_min": 18.0,
+      "weight_max": 18.0,
       "weight_percent": 18.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "1.1 Designing the overall resource hierarchy for a Google Cloud organization. Considerations include:",
+          "sub_objectives": [
+            "Organizing resources (e.g., application-centric, projects, folders)",
+            "Shared networking (e.g., Shared VPC, VPC Network Peering, Network Connectivity Center, Private Service Connect)",
+            "Multi-project monitoring and logging",
+            "Identity and Access Management (IAM) roles and organization-level policies",
+            "Creating and managing service accounts",
+            "Data residency"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.2 Managing infrastructure. Considerations include:",
+          "sub_objectives": [
+            "Infrastructure-as-code tooling and managed services (e.g., Application Design Center, Infrastructure Manager, Config Connector, GitOps, Terraform, Helm)",
+            "Making infrastructure changes using Google-recommended practices and blueprints (e.g., Terraform modules and blueprints)",
+            "Automation with scripting (e.g., Python, Go)",
+            "Implementing Provisioned Throughput for agent reliability"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.3 Designing a CI/CD architecture stack in Google Cloud, hybrid, and multicloud environments. Considerations include:",
+          "sub_objectives": [
+            "CI with Cloud Build",
+            "CD with Cloud Deploy, including Kustomize and Skaffold",
+            "Artifact Registry configuration",
+            "Widely used third-party tooling (e.g., Git, Argo CD, Flux, kpt)",
+            "Security of CI/CD tooling"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.4 Managing multiple runtime environments (e.g., staging, production). Considerations include:",
+          "sub_objectives": [
+            "Managing ephemeral environments",
+            "Managing configuration and policy",
+            "Managing Google Kubernetes Engine (GKE) clusters across an enterprise (e.g., fleets)",
+            "Managing serverless environments",
+            "Safe and secure patching and upgrading practices",
+            "Isolating agent execution environments (e.g., GKE Agent Sandbox)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "1.5 Managing multiple cloud development environments. Considerations include:",
+          "sub_objectives": [
+            "Configuring and managing cloud development environments (e.g., Cloud Workstations, Cloud Shell)",
+            "Bootstrapping environments with required tooling (e.g., custom images, IDE, Google Cloud SDK)",
+            "Leveraging AI to assist with development and operations (e.g., Antigravity, Gemini Cloud Assist)",
+            "Configuring and leveraging Model Context Protocol (MCP) servers"
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Section 4: Implementing observability practices and troubleshooting issues",
-      "weight_percent": 25.0,
-      "objectives": []
+      "id": "",
+      "name": "Building, implementing, and maintaining CI/CD pipelines, including continuous testing, for application, infrastructure, and ML workloads",
+      "weight_min": 30.0,
+      "weight_max": 30.0,
+      "weight_percent": 30.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "2.1 Building pipelines. Considerations include:",
+          "sub_objectives": [
+            "CI/CD of applications and infrastructure",
+            "Artifact management with Artifact Registry",
+            "Deployment to hybrid and multicloud environments (e.g., GKE)",
+            "CI/CD pipeline triggers",
+            "Configuring deployment processes (e.g., approval flows)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.2 Implementing and managing pipelines. Considerations include:",
+          "sub_objectives": [
+            "Auditing and tracking deployments (e.g., Artifact Registry, Cloud Build, Cloud Deploy, Cloud Audit Logs)",
+            "Deployment strategies (e.g., canary, blue/green, rolling, traffic splitting, feature flags) and defining success metrics based on application or ML pipeline telemetry"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.3 Managing pipeline configuration and secrets. Considerations include:",
+          "sub_objectives": [
+            "Key management (e.g., Cloud Key Management Service)",
+            "Configuration and secret management (e.g., Secret Manager, Certificate Manager, Parameter Manager, Workload Identity Federation)",
+            "Build versus runtime secret injection",
+            "Managing short-lived credentials"
+          ]
+        },
+        {
+          "id": "",
+          "title": "2.4 Securing the deployment pipeline. Considerations include:",
+          "sub_objectives": [
+            "Artifact Analysis and vulnerability scanning",
+            "Software supply chain security (e.g., Binary Authorization, Supply-chain Levels for Software Artifacts [SLSA] framework)",
+            "IAM policies based on environment"
+          ]
+        }
+      ]
     },
     {
-      "id": "5",
-      "name": "Section 5: Optimizing performance and cost",
+      "id": "",
+      "name": "Applying site reliability engineering practices",
+      "weight_min": 18.0,
+      "weight_max": 18.0,
+      "weight_percent": 18.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "3.1 Balancing change, velocity, and reliability of the service. Considerations include:",
+          "sub_objectives": [
+            "Defining SLIs (e.g., availability, latency), SLOs, and SLAs",
+            "Error budgets (e.g., Cloud Service Mesh definitions, Cloud Run, Cloud Monitoring)",
+            "Opportunity cost of risk and reliability (e.g., number of “nines”)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.2 Managing service lifecycle. Considerations include:",
+          "sub_objectives": [
+            "Service management (e.g., planning, deployment, maintenance, retirement)",
+            "Capacity planning (e.g., quotas, limits, reservations, Dynamic Workload Scheduler)",
+            "Autoscaling (e.g., managed instance groups, Cloud Run, GKE)",
+            "Implementing feedback loops for continuous improvement"
+          ]
+        },
+        {
+          "id": "",
+          "title": "3.3 Mitigating incident impact on users. Considerations include:",
+          "sub_objectives": [
+            "Draining/redirecting traffic",
+            "Adding capacity",
+            "Rollback strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Implementing observability practices and troubleshooting issues",
+      "weight_min": 22.0,
+      "weight_max": 22.0,
+      "weight_percent": 22.0,
+      "objectives": [
+        {
+          "id": "",
+          "title": "4.1 Instrumenting and collecting telemetry. Considerations include:",
+          "sub_objectives": [
+            "Collecting and importing logs (e.g., Ops Agent, OpenTelemetry, Cloud Audit Logs, VPC Flow Logs, Cloud Service Mesh)",
+            "Optimizing logs (e.g., filtering, sampling, exclusions, cost management, source considerations)",
+            "Collecting metrics (e.g., from applications, platforms, networking, Cloud Service Mesh, Google Cloud Managed Service for Prometheus, hybrid/multicloud environments)",
+            "Creating synthetic monitors to proactively probe application endpoints and workflows",
+            "Creating custom metrics, including log-based metrics",
+            "Emitting metrics or logs from services and agents (e.g., GKE, Cloud Run, Gemini Enterprise Agent Platform, Agent Development Kit, Antigravity)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.2 Managing and analyzing logs and traces. Considerations include:",
+          "sub_objectives": [
+            "Analyzing logs using the Logs Explorer (e.g., AI-assisted analysis)",
+            "Exporting and retaining logs (e.g., routing to BigQuery, Pub/Sub, Cloud Storage)",
+            "Handling sensitive data (e.g., using log processors to redact personally identifiable information [PII], protected health information [PHI])",
+            "Capturing and analyzing distributed traces (e.g., OpenTelemetry, trace waterfalls, span analysis, correlating trace IDs with structured logs, AI-assisted analysis)"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.3 Managing metrics, dashboards, and alerts. Considerations include:",
+          "sub_objectives": [
+            "Analyzing metrics using the Metrics Explorer",
+            "Managing dashboards (e.g., creating, filtering, sharing, playbooks, PromQL)",
+            "Configuring alerting and alerting policies (e.g., SLIs, SLOs, cost control)",
+            "Integrating with third-party alerting tools (e.g., webhooks, PagerDuty, Slack, Discord)",
+            "Performing AI-assisted metrics interpretation"
+          ]
+        },
+        {
+          "id": "",
+          "title": "4.4 Troubleshooting issues. Considerations include:",
+          "sub_objectives": [
+            "Infrastructure issues",
+            "CI/CD pipeline issues",
+            "Application issues",
+            "Observability issues",
+            "Performance and latency issues"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Optimizing performance and cost",
+      "weight_min": 12.0,
+      "weight_max": 12.0,
       "weight_percent": 12.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "5.1 Collecting performance and utilization information in Google Cloud. Considerations include:",
+          "sub_objectives": [
+            "Application and agent performance monitoring",
+            "Active Assist insights and recommendations"
+          ]
+        },
+        {
+          "id": "",
+          "title": "5.2 Implementing FinOps practices for optimizing resource utilization and costs. Considerations include:",
+          "sub_objectives": [
+            "Observability costs",
+            "Spot VMs",
+            "Optimizing resource usage for cost and efficiency",
+            "Infrastructure cost planning (e.g., committed-use discounts, sustained-use discounts, network tiers)",
+            "Leveraging Google Cloud recommenders (e.g., cost, security, performance, manageability, reliability)",
+            "Optimizing individual workload costs (e.g., GKE, Cloud Run, Compute Engine)",
+            "Using Provisioned Throughput to control costs",
+            "Optimizing token consumption"
+          ]
+        }
+      ]
     }
   ],
+  "official_objectives_url": "https://services.google.com/fh/files/misc/professional_cloud_devops_engineer_exam_guide_english.pdf",
   "aliases": [
     "professional cloud devops engineer"
   ],
@@ -52,6 +268,5 @@
     "examination": true,
     "verified_at": "2026-09-25T06:13:53Z",
     "evidence_url": "https://cloud.google.com/learn/certification/cloud-devops-engineer"
-  },
-  "official_objectives_url": "https://services.google.com/fh/files/misc/professional_cloud_devops_engineer_exam_guide_english.pdf"
+  }
 }
