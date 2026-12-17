@@ -15,7 +15,7 @@
   "exam_format": "90-minute, 60-question assessment",
   "duration_minutes": null,
   "exam_price_usd": null,
-  "exam_price_notes": "Purchase a CrowdStrike exam voucher to register for the exam",
+  "exam_price_notes": "Contact your CrowdStrike Account Executive to request a quote or purchase a CrowdStrike \nexam voucher through Pearson.",
   "voucher_url": null,
   "exam_registration_url": null,
   "testing_centers": [
@@ -27,14 +27,14 @@
   ],
   "online_proctoring_available": true,
   "id_requirements": "Government-issued photo ID required. Name on ID must match registration exactly.",
-  "exam_rules": "Accept the CrowdStrike Certification Exam Agreement",
+  "exam_rules": "Refrain from any conduct that violates the CrowdStrike Certification Exam Agreement",
   "certification_validity_years": 3,
   "renewal_required": true,
-  "renewal_options": "Recertification requires passing the most current version of the exam upon expiration of certification",
+  "renewal_options": "Recertification requires passing the most current version of the \nexam upon expiration of certification.",
   "continuing_education_units": null,
   "available_languages": [],
   "target_audience": "A successful CrowdStrike Certified SIEM Analyst",
-  "recommended_experience": "At least six (6) months of experience with CrowdStrike Falcon in a production environment",
+  "recommended_experience": "At least six (6) months of experience with CrowdStrike Falcon in a production \nenvironment",
   "prerequisites": [
     {
       "prerequisite_type": "other",
@@ -59,32 +59,137 @@
     "waiting_period_days": 30,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "30-day waiting period between failed attempts. No limit on total attempts."
+    "notes": "Must wait 48 hours to retake the exam (wait time begins after the exam)"
   },
   "domains": [
     {
       "id": "1",
       "name": "Querying and Analytics",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Construct CQL searches using filters, logical operators, and time parameters",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leverage dashboards and prebuilt scripts to hunt and analyze for suspicious behaviors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Interpret query results to identify suspicious or malicious behaviors",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply analytical reasoning to pivot and correlate between related Falcon Next-Gen SIEM data \nsets (network, host, email, etc.)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize the CrowdStrike Parsing Standard to perform data source agnostic queries",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "2",
       "name": "Detection Logic and Alert Analysis",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Explain the purpose and function of correlation rules within Falcon Next-Gen SIEM",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate between detection types in Falcon Next-Gen SIEM (first-party detections, third-\nparty passthrough detections, and correlation rule detections)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Apply the components of the MITRE ATT&CK framework used in Falcon Next-Gen SIEM",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Differentiate false positives from legitimate detections based on event context",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Understand alert metadata (severity, tactic, confidence) and investigative priority",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "3",
       "name": "Incident Investigation",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Construct the chain of events for a detection by correlating logs from multiple data sources",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify lateral movement, persistence, and privilege escalation indicators",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Pivot between related observables (IP, user, or other indicators)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Assess incident severity and scope based on correlated evidence",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Recommend response action and/or remediation steps based on findings",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Utilize existing Falcon Fusion SOAR workflows to contain or remediate malicious activity",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify and interpret indicators of compromise (IOCs)",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Leverage contextual data (geolocation, IP reputation, or TTPs) to assess threat relevance",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Identify available data sources and retention",
+          "sub_objectives": []
+        }
+      ]
     },
     {
       "id": "4",
       "name": "Reporting and Communication",
-      "weight_percent": null,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Document and summarize investigation results using Case Management",
+          "sub_objectives": []
+        },
+        {
+          "id": "",
+          "title": "Use aggregations and visual summaries to reveal trends and anomalies",
+          "sub_objectives": []
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/crowdstrike-university-ccsa-certification-exam-guide.pdf",
