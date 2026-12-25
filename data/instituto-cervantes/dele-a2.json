@@ -3,14 +3,18 @@
   "exam_name": "DELE A2 (Plataforma)",
   "exam_code": "DELE A2",
   "certifying_body": "Instituto Cervantes",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.cervantes.es/lengua_y_ensenanza/dele/dele_a2.htm",
-  "passing_score": 33,
-  "passing_score_scale": null,
+  "certification_name": "Diploma de español nivel A2",
+  "version": "versión 2020",
+  "source_url": "https://examenes.cervantes.es/sites/default/files/DELE_A2_v2020_Gu%C3%ADa_de_examen_0.pdf",
+  "passing_score": 30,
+  "passing_score_scale": "«Apto» y «No apto»",
   "total_questions": null,
-  "question_types": [],
-  "exam_format": null,
+  "question_types": [
+    "selección múltiple",
+    "correspondencias",
+    "respuesta abierta"
+  ],
+  "exam_format": "La prueba de Comprensión de lectura se presenta junto con la prueba de Comprensión auditiva en un único cuadernillo donde aparecen los textos y las preguntas.",
   "duration_minutes": 150,
   "exam_price_usd": null,
   "exam_price_notes": "Approx. €110–€155 (~$120–$170 USD) depending on country",
@@ -18,33 +22,34 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Instituto Cervantes Exam Centres (worldwide)",
-      "scheduling_url": "https://dele.org/en/exam-centres/",
+      "provider": "Los centros del Instituto Cervantes",
+      "scheduling_url": null,
       "notes": null
     },
     {
-      "provider": "SIELE (Online, Computer-Based)",
-      "scheduling_url": "https://siele.org/en/exam-centres",
+      "provider": "Otras instituciones, públicas o privadas, españolas o extranjeras, con las que se concierte la colaboración",
+      "scheduling_url": null,
       "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Valid government-issued photo ID (Passport, National ID card, or equivalent)",
-  "exam_rules": "No electronic devices or dictionaries. Oral exams conducted with examiner present or recorded. SIELE is fully computer-based.",
+  "exam_rules": "Los candidatos disponen de una Hoja de respuestas separada en la que deben marcar la casilla correspondiente a su respuesta.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "DELE certificates have lifetime validity. SIELE is valid for 5 years.",
   "continuing_education_units": null,
   "available_languages": [
-    "Spanish"
+    "español"
   ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "None; recommended ~180 hours of Spanish study",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "Los candidatos pueden inscribirse en cualquiera de los exámenes DELE sin necesidad de estar en posesión de ninguna certificación de dominio lingüístico ni haber realizado ningún examen DELE de nivel inferior previamente.",
+      "is_required": false,
+      "source_url": "https://examenes.cervantes.es/sites/default/files/DELE_A2_v2020_Gu%C3%ADa_de_examen_0.pdf"
     }
   ],
   "retake_policy": {
@@ -55,31 +60,155 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Reading Comprehension (short texts, personal letters, notices, emails)",
+      "id": "",
+      "name": "Comprensión de lectura",
       "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "La tarea consiste en leer un texto y responder a cinco preguntas con tres opciones de respuesta cada una.",
+            "En esta tarea se evalúa la capacidad del candidato para extraer la idea principal e identificar información específica, sencilla y de carácter previsible.",
+            "Tipos básicos de cartas personales, correos electrónicos y otros textos epistolares breves de uso habitual. Ámbito personal."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "La tarea consiste en leer ocho textos y responder a ocho preguntas con tres opciones de respuesta cada una.",
+            "En esta tarea se evalúa la capacidad del candidato para extraer las ideas relevantes e identificar información concisa y explícita, de carácter previsible, en textos breves y sencillos que incluyen descripciones, instrucciones, avisos, indicaciones o normas.",
+            "Adaptados de material informativo o promocional: artículos muy breves y sencillos de revistas o periódicos, folletos, anuncios publicitarios, carteles, convocatorias, blogs, foros y avisos de acontecimientos de diverso tipo. Ámbito público."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 3",
+          "sub_objectives": [
+            "Leer tres textos y relacionar seis enunciados o preguntas con el texto que les corresponde.",
+            "En esta tarea se evalúa la capacidad del candidato para extraer información específica y predecible contenida en textos informativos o descriptivos de uso habitual.",
+            "Adaptados de material informativo o promocional: artículos muy breves y sencillos de revistas o periódicos, folletos, anuncios publicitarios, blogs, foros y avisos de acontecimientos de diverso tipo, recetas, programaciones, ofertas de trabajo. Ámbito público."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 4",
+          "sub_objectives": [
+            "La tarea consiste en leer un texto y responder a seis preguntas con tres opciones de respuesta cada una.",
+            "En esta tarea se evalúa la capacidad del candidato para identificar las ideas esenciales y los cambios de tema en textos narrativos y sencillos.",
+            "Reseñas biográficas sobre personajes de actualidad, diarios, entradas de blog, cuentos, noticias de periódicos y revistas, textos de guías de viaje sobre personajes, lugares y acontecimientos, etc. Ámbitos personal y público."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Writing (personal email/letter, short descriptions, form-filling)",
+      "id": "",
+      "name": "Comprensión auditiva",
       "weight_percent": 25.0,
-      "objectives": []
+      "question_count": 25,
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "Escuchar seis conversaciones y contestar a seis preguntas con tres opciones de respuesta (imágenes) cada una.",
+            "Comprender las ideas principales de conversaciones informales breves.",
+            "Seis conversaciones cara a cara de carácter informal",
+            "diálogos informales, sencillos y rutinarios sobre actividades cotidianas, tiempo libre, gustos e intereses; e intercambios transaccionales: compras y servicios en tiendas, restaurantes, estaciones y aeropuertos. Ámbito personal, público o educativo."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "Escuchar 6 mensajes breves y responder a 6 preguntas con tres opciones de respuesta cada una.",
+            "Captar la idea general en noticias radiofónicas o fragmentos breves y sencillos. Captar la idea general de cortes radiofónicos breves emitidos a velocidad lenta y articulados con claridad.",
+            "Titulares o cortes radiofónicos breves de información cotidiana: noticias, cortes de programas, anuncios publicitarios o información sobre eventos (estrenos, periodos de ofertas, convocatorias…) de extensión media y estructura sencilla. Ámbito público."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 3",
+          "sub_objectives": [
+            "Escuchar una conversación y relacionar seis enunciados con la persona a la que corresponden (hombre, mujer o ninguno de los dos).",
+            "Reconocer las ideas principales y la información específica en conversaciones informales sobre distintos aspectos de la vida cotidiana, articuladas con claridad y lentitud.",
+            "Conversaciones entre dos personas para intercambiar información personal sencilla, como noticias, aspectos relevantes de la vida cotidiana, sugerencias o citas. Ámbito personal."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 4",
+          "sub_objectives": [
+            "Escuchar siete mensajes y relacionarlos con siete de los diez enunciados disponibles.",
+            "Extraer la información esencial contenida en material grabado o de megafonía, emitido a velocidad lenta y articulado con claridad.",
+            "Avisos, instrucciones o material publicitario, grabado o emitido por megafonía radio, de contenido previsible y cotidiano (información horaria, ofertas precauciones de seguridad, etc.) o mensajes en contestadores automáticos, breves y sencillos, que tratan sobre asuntos prácticos de la vida cotidiana: citas, avisos, peticiones, etc. Los mensajes no presentan distorsiones o ruidos ambientales. Ámbitos personal y público."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Listening Comprehension (conversations, radio announcements, interviews)",
+      "id": "",
+      "name": "Expresión e interacción escritas",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "Redactar una nota, postal, mensaje, correo electrónico o carta breve en respuesta a un texto dado. Ámbito personal.",
+            "Escribir, a partir de la lectura de un texto breve, un texto epistolar (postal, carta, nota o correos electrónico) con información sobre el entorno personal, relativa a asuntos cotidianos, como hábitos, deseos, gustos, preferencias, el lugar y las experiencias de trabajo o de estudios, la residencia, las condiciones de vida, el estado general de las cosas, etc.",
+            "Instrucciones: pautas para redactar el texto. Texto al que el candidato debe referirse en su respuesta, presentado en el formato del género al que pertenece: carta, nota, mensaje, invitación o correo electrónico."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "Redactar una composición breve en la que se incluyan descripción, narración, exposición de gustos… Se le ofrecen al candidato dos opciones, de las que tiene que elegir una: Opción A: Texto sobre un tema cotidiano de la vida personal. Opción B: Texto biográfico o narrativo a partir de fotos o datos. Ámbito personal o público.",
+            "Redactar, con oraciones enlazadas, textos sobre aspectos cotidianos de su entorno (personas, lugares, experiencias de estudio o trabajo) y descripciones muy breves y básicas de hechos, actividades pasadas y experiencias personales.",
+            "Instrucciones: pautas para redactar el texto. Estímulo gráfico (fotos) y/o escrito con información clara y muy sencilla, que ayuda a acotar y contextualizar el texto del candidato para la elaboración de una biografía, etc."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Spoken Production and Interaction (describe daily routine, react to situations)",
+      "id": "",
+      "name": "Expresión e interacción orales",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "Realizar un monólogo breve. Ámbito personal. El candidato elige un tema entre dos opciones y prepara la tarea.",
+            "Realizar una presentación oral breve y preparada en la que el candidato describe, en términos sencillos, aspectos y experiencias de su vida cotidiana en relación con un tema concreto.",
+            "Lámina con instrucciones para realizar la tarea y un desglose de los diversos aspectos del tema sobre los que debe desarrollar el monólogo."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "Realizar un monólogo breve a partir de una fotografía. Ámbito público. El candidato prepara la tarea.",
+            "Describir, de manera breve y sencilla, los elementos de una escena de la vida cotidiana en la que se reflejan aspectos de tipo práctico: compras, uso de medios de transporte, etc.",
+            "Lámina con pautas para desarrollar la presentación y una fotografía que refleja una situación de la vida cotidiana."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 3",
+          "sub_objectives": [
+            "Mantener una conversación con el examinador en una situación simulada a partir de la fotografía descrita en la Tarea 2. Ámbito público. El candidato prepara la tarea.",
+            "Participar en conversaciones breves, de tipo transaccional, con el fin de satisfacer necesidades de supervivencia básica; o en conversaciones informales, sobre actividades cotidianas, tiempo libre, trabajo, gustos e intereses.",
+            "Instrucciones para realizar la tarea."
+          ]
+        }
+      ]
     }
   ],
-  "official_objectives_url": null,
+  "official_objectives_url": "https://examenes.cervantes.es/sites/default/files/DELE_A2_v2020_Gu%C3%ADa_de_examen_0.pdf",
   "official_study_resources": [
     {
       "resource_type": "practice_exam",
