@@ -3,13 +3,16 @@
   "exam_name": "DELE A1 (Acceso)",
   "exam_code": "DELE A1",
   "certifying_body": "Instituto Cervantes",
-  "certification_name": null,
-  "version": null,
-  "source_url": "https://www.cervantes.es/lengua_y_ensenanza/dele/dele_a1.htm",
-  "passing_score": 33,
-  "passing_score_scale": null,
+  "certification_name": "Diploma de español nivel A1",
+  "version": "versión 2020",
+  "source_url": "https://examenes.cervantes.es/sites/default/files/DELE_A1_v2020_Guia-de-examen_0.pdf",
+  "passing_score": 30,
+  "passing_score_scale": "«Apto» y «No apto»",
   "total_questions": null,
-  "question_types": [],
+  "question_types": [
+    "Selección múltiple (con tres opciones de respuesta) y correspondencias (relacionar textos con enunciados sencillos)",
+    "Selección múltiple (con tres opciones de respuesta en forma de texto o de imagen) y correspondencias (relacionar textos con enunciados sencillos o imágenes)"
+  ],
   "exam_format": null,
   "duration_minutes": 90,
   "exam_price_usd": null,
@@ -18,33 +21,34 @@
   "exam_registration_url": null,
   "testing_centers": [
     {
-      "provider": "Instituto Cervantes Exam Centres (worldwide)",
-      "scheduling_url": "https://dele.org/en/exam-centres/",
+      "provider": "Los centros del Instituto Cervantes",
+      "scheduling_url": null,
       "notes": null
     },
     {
-      "provider": "SIELE (Online, Computer-Based)",
-      "scheduling_url": "https://siele.org/en/exam-centres",
+      "provider": "Otras instituciones, públicas o privadas, españolas o extranjeras, con las que se concierte la colaboración",
+      "scheduling_url": null,
       "notes": null
     }
   ],
   "online_proctoring_available": true,
   "id_requirements": "Valid government-issued photo ID (Passport, National ID card, or equivalent)",
-  "exam_rules": "No electronic devices or dictionaries. Oral exams conducted with examiner present or recorded. SIELE is fully computer-based.",
+  "exam_rules": "Los candidatos disponen de una Hoja de respuestas separada en la que deben marcar la casilla correspondiente a su respuesta.",
   "certification_validity_years": null,
   "renewal_required": false,
   "renewal_options": "DELE certificates have lifetime validity. SIELE is valid for 5 years.",
   "continuing_education_units": null,
   "available_languages": [
-    "Spanish"
+    "español"
   ],
   "target_audience": null,
   "recommended_experience": null,
   "prerequisites": [
     {
-      "prerequisite_type": "recommended",
-      "description": "None; suitable for absolute beginners",
-      "is_required": false
+      "prerequisite_type": "certification",
+      "description": "Los candidatos pueden inscribirse en cualquiera de los exámenes DELE sin necesidad de estar en posesión de ninguna certificación de dominio lingüístico ni haber realizado ningún examen DELE de nivel inferior previamente.",
+      "is_required": false,
+      "source_url": "https://examenes.cervantes.es/sites/default/files/DELE_A1_v2020_Guia-de-examen_0.pdf"
     }
   ],
   "retake_policy": {
@@ -55,28 +59,170 @@
   },
   "domains": [
     {
-      "id": "1",
-      "name": "Reading Comprehension (texts up to ~50 words, everyday signs and notices)",
+      "id": "",
+      "name": "Comprensión de lectura",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "La tarea consiste en leer un texto y responder a las preguntas de selección múltiple seleccionando una de las tres opciones de respuesta, la última de ellas con imágenes.",
+            "En esta tarea se evalúa la capacidad del candidato para comprender mensajes breves y sencillos, transmitidos a través de tarjetas postales, correos electrónicos, etc.",
+            "Textos epistolares breves (correo electrónico, tarjeta postal, etc.) presentados en el formato propio del género.",
+            "Ámbito personal.",
+            "Extensión de los textos: entre 150 y 175 palabras."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "La tarea consiste en leer nueve textos muy breves y relacionar seis de ellos con enunciados muy breves.",
+            "En esta tarea se evalúa la capacidad del candidato para comprender e identificar información específica, palabras o frases en notas, letreros, carteles, etc.",
+            "Textos muy breves, con apoyo gráfico: notas o anotaciones en agendas, catálogos, anuncios, instrucciones, carteles o señales, avisos, etc.",
+            "Ámbito personal y público.",
+            "Extensión de los textos: entre 20 y 30 palabras cada uno."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 3",
+          "sub_objectives": [
+            "La tarea consiste en leer nueve anuncios breves y relacionar seis de ellos con declaraciones de personas.",
+            "En esta tarea se evalúa la capacidad del candidato para captar el sentido general de material informativo, instrucciones de uso frecuente, y descripciones breves y sencillas, con apoyo gráfico.",
+            "Textos breves con apoyo gráfico, extraídos de instrucciones, material informativo o promocional: folletos, anuncios, catálogos, etc.",
+            "Ámbito público.",
+            "Extensión de los textos: entre 20 y 30 palabras. Declaraciones o enunciados: entre 10 y 25 palabras."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 4",
+          "sub_objectives": [
+            "La tarea consiste en leer un texto y responder a ocho ítems con tres opciones de respuesta cada uno.",
+            "En esta tarea se evalúa la capacidad del candidato para extraer información específica contenida en textos informativos o instrucciones muy breves, de uso muy corriente.",
+            "Tipo de textos: anuncios o avisos breves extraídos o adaptados de material informativo o promocional, carteles o señales, etiquetas o embalajes, billetes, etc.",
+            "Ámbito público.",
+            "Extensión de los textos: entre 175 y 210 palabras."
+          ]
+        }
+      ]
     },
     {
-      "id": "2",
-      "name": "Writing (short personal forms, simple postcards, basic information)",
+      "id": "",
+      "name": "Comprensión auditiva",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "La tarea consiste en escuchar cinco diálogos breves y contestar a cinco preguntas con tres opciones de respuesta (imágenes).",
+            "En esta tarea se evalúa la capacidad del candidato para captar la idea general y datos concretos en conversaciones muy breves y sencillas, a velocidad lenta, con articulación clara.",
+            "Intercambios conversacionales muy breves (dos o tres turnos), entre dos interlocutores, sobre asuntos cotidianos o áreas de necesidad inmediata.",
+            "Extensión de los textos: entre 30 y 40 palabras cada uno."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "La tarea consiste en escuchar cinco mensajes muy breves y relacionarlos con cinco imágenes, de ocho posibles.",
+            "En esta tarea se evalúa la capacidad del candidato para captar la idea general en mensajes muy breves, transmitidos con lentitud y con articulación clara.",
+            "Mensajes o avisos muy breves, transmitidos cara a cara o a través de megafonía.",
+            "Extensión de los textos: entre 15 y 30 palabras cada uno."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 3",
+          "sub_objectives": [
+            "La tarea consiste en escuchar ocho enunciados de un mismo texto y relacionar ocho principios de frase con ocho de las once continuaciones disponibles.",
+            "En esta tarea se evalúa la capacidad del candidato para comprender la idea general y datos concretos de enunciados sencillos y breves sobre aspectos muy conocidos y cotidianos: personas, lugares, objetos…",
+            "Enunciados breves y aislados, de carácter explicativo o descriptivo, pertenecientes a un mismo monólogo.",
+            "Extensión de los textos: entre 15 y 25 palabras cada uno."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 4",
+          "sub_objectives": [
+            "La tarea consiste en escuchar una conversación y completar siete enunciados breves con la opción correspondiente, de un total de ocho posibles.",
+            "En esta tarea se evalúa la capacidad del candidato para comprender nombres, palabras o frases en un discurso emitido a velocidad lenta y con articulación clara.",
+            "Conversación entre dos interlocutores que tratan sobre temas conocidos o cotidianos.",
+            "Extensión de los textos: entre 160 y 185 palabras."
+          ]
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Listening Comprehension (short recordings, everyday dialogues)",
+      "id": "",
+      "name": "Expresión e interacción escritas",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "La tarea consiste en completar un formulario, con campos de respuesta breve, en el que se solicita información personal, básica o relacionada con áreas de necesidad inmediata.",
+            "Ámbito público.",
+            "Entre 15 y 25 palabras.",
+            "En esta tarea se evalúa la capacidad del candidato para proporcionar datos personales básicos por escrito y escribir frases y oraciones sencillas sobre la propia identidad o el entorno inmediato.",
+            "Formato de formulario en soporte electrónico o tradicional."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "La tarea consiste en redactar un texto epistolar (una postal, un correo electrónico, un mensaje o una carta breve).",
+            "Ámbitos personal y público.",
+            "Entre 30 y 40 palabras.",
+            "En esta tarea se evalúa la capacidad del candidato para intercambiar por escrito mensajes de cortesía, información personal sencilla y básica, relacionada con áreas de necesidad inmediata.",
+            "Texto al que el candidato debe referirse en su respuesta, presentado en el formato del género al que pertenece: una postal, un correo electrónico, un mensaje o una carta breve, un anuncio o nota informativa, con apoyo escrito (pautas que el candidato debe seguir)."
+          ]
+        }
+      ]
     },
     {
-      "id": "4",
-      "name": "Spoken Production and Interaction (personal questions, describe images)",
+      "id": "",
+      "name": "Expresión e interacción orales",
       "weight_percent": 25.0,
-      "objectives": []
+      "objectives": [
+        {
+          "id": "",
+          "title": "Tarea 1",
+          "sub_objectives": [
+            "La tarea consiste en un monólogo sostenido breve, sobre datos de identidad personal. El candidato prepara la tarea.",
+            "Ámbito personal.",
+            "Entre 1 y 2 minutos.",
+            "En esta tarea se evalúa la capacidad del candidato para proporcionar información muy básica sobre uno mismo: nombre, edad, nacionalidad...",
+            "Lámina con instrucciones para realizar la tarea y estímulos verbales, centrados en los datos de identidad que debe proporcionar el candidato."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 2",
+          "sub_objectives": [
+            "La tarea consiste en un monólogo sostenido breve, sobre un tema del entorno personal inmediato. El candidato prepara la tarea.",
+            "Ámbito personal.",
+            "Entre 2 y 3 minutos.",
+            "En esta tarea se evalúa la capacidad del candidato para proporcionar, mediante enunciados muy sencillos, información muy básica sobre uno mismo y sobre el entorno inmediato: vida cotidiana, personas conocidas, pertenencias, lugares, actividad académica, etc…",
+            "Lámina con instrucciones para realizar la tarea y estímulos verbales, centrados en diferentes aspectos de un mismo tema y organizados gráficamente en forma de opciones."
+          ]
+        },
+        {
+          "id": "",
+          "title": "Tarea 3",
+          "sub_objectives": [
+            "La tarea consiste en participar en una interacción con el entrevistador sobre la información previamente proporcionada y formular al entrevistador dos preguntas previamente preparadas.",
+            "Entre 3 y 4 minutos.",
+            "En esta tarea se evalúa la capacidad del candidato para participar en intercambios conversacionales breves con un interlocutor cooperativo, en relación con la información previamente proporcionada.",
+            "Lámina con las instrucciones y preguntas del entrevistador."
+          ]
+        }
+      ]
     }
   ],
   "official_objectives_url": "https://examenes.cervantes.es/es/dele/examenes/a1",
