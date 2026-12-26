@@ -7,42 +7,49 @@
   "version": null,
   "source_url": "https://immi.homeaffairs.gov.au/citizenship-subsite/files/life-in-australia.pdf",
   "passing_score": 75,
-  "passing_score_scale": "Percentage correct (pass/fail threshold varies by country)",
+  "passing_score_scale": "To pass the test you must: answer 20 multiple choice questions; answer 5/5 (100%) of the Australian values questions correctly; achieve an overall mark of at least 15/20 (75%).",
   "total_questions": 20,
   "question_types": [
-    "Multiple Choice",
-    "True/False",
-    "Oral Interview"
+    "multiple choice"
   ],
-  "exam_format": null,
-  "duration_minutes": null,
+  "exam_format": "computer-based, multiple choice test in English",
+  "duration_minutes": 45,
   "exam_price_usd": 0.0,
   "exam_price_notes": "No separate exam fee; included in the Australian citizenship application fee. Based on the 'Australian Citizenship: Our Common Bond' study resource.",
   "voucher_url": null,
   "exam_registration_url": null,
-  "testing_centers": [],
+  "testing_centers": [
+    {
+      "provider": "Department of Home Affairs",
+      "scheduling_url": null,
+      "notes": null
+    }
+  ],
   "online_proctoring_available": false,
-  "id_requirements": "Valid government-issued photo ID or passport required at all test centers. For USCIS: applicants present at naturalization interview with required documents. For Life in the UK: photo ID required at test center.",
-  "exam_rules": "No unauthorized materials, mobile phones, or notes permitted during testing. USCIS civics test is conducted orally by a USCIS officer; answers may be given in any order. Life in the UK: computer-based at approved test centers; results available immediately. Canadian citizenship test: conducted online or in-person; supervised by IRCC. Results and pass/fail status determine eligibility for the citizenship ceremony or further steps.",
+  "id_requirements": "Bring a photo identity document (photo ID) to your appointment. Examples of photo identity documents include: an Australian driver licence; a passport; an Australian issued proof of age card. You will need to bring a copy of your appointment letter, either as a printed hard copy or displayed on your mobile phone. In addition, bring any other documents we have requested you to provide for your appointment. We will not accept certified copies or electronic images of your photo ID. If you do not bring a photo ID, your appointment will be changed to a later date.",
+  "exam_rules": "When you sit the citizenship test, you must follow these rules: Do not use mobile phones or other electronic devices (such as laptops, cameras, smart watches or smart glasses); Do not talk to other people, other than the Test Facilitator, during the test; Do not use books, notes or any other materials to help during the test; Do not copy answers from another person. If you do not follow the rules, we may decide that you have not successfully completed the test and refuse your application.",
   "certification_validity_years": null,
   "renewal_required": false,
-  "renewal_options": "Citizenship is permanent once granted; these tests are one-time requirements as part of the application process. Test result validity period may apply: Life in the UK results valid indefinitely once passed.",
+  "renewal_options": null,
   "continuing_education_units": null,
-  "available_languages": [],
-  "target_audience": null,
+  "available_languages": [
+    "English"
+  ],
+  "target_audience": "Most applicants for citizenship by conferral aged between 18 and 59 years will need to attend an appointment to sit the citizenship test.",
   "recommended_experience": null,
   "prerequisites": [
     {
-      "description": "Applied for Australian citizenship; met residency requirements; English language proficiency demonstrated",
-      "is_required": false,
-      "prerequisite_type": "recommended"
+      "prerequisite_type": "other",
+      "description": "The citizenship test is part of the application process for most applicants for Australian citizenship by conferral.",
+      "is_required": true,
+      "source_url": "https://immi.homeaffairs.gov.au/citizenship/test-and-interview/learn-about-citizenship-interview-and-test/learn-about-citizenship-test"
     }
   ],
   "retake_policy": {
+    "waiting_period_days": null,
     "max_attempts_per_year": null,
     "max_attempts_total": null,
-    "notes": "USCIS: applicants who fail are retested within 60–90 days on the failed components only. Life in the UK: candidates may retake immediately; each attempt costs £50. Canadian citizenship test: IRCC will schedule a retake if needed. Australian citizenship test: retakes available at departmental discretion.",
-    "waiting_period_days": null
+    "notes": "If you do not pass the test: This will not affect your visa. You can continue living in Australia. We will book another appointment for you at no extra cost. While you wait for your next appointment, you should prepare for the test. If you do not pass the test after three appointments, we may refuse your application."
   },
   "domains": [
     {
@@ -73,31 +80,22 @@
   "official_objectives_url": "https://immi.homeaffairs.gov.au/citizenship/test-and-interview/our-common-bond",
   "official_study_resources": [
     {
-      "is_official": true,
-      "notes": "Free; includes all 100 civics questions with answers, flashcards, and audio recordings",
-      "price_usd": 0.0,
-      "provider": "USCIS",
       "resource_type": "study_guide",
-      "title": "USCIS 100 Civics Questions and Answers",
-      "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
+      "title": "Australian Citizenship: Our Common Bond - Testable - English",
+      "url": "https://immi.homeaffairs.gov.au/citizenship-subsite/files/our-common-bond-testable.pdf",
+      "provider": "Department of Home Affairs",
+      "is_official": true,
+      "price_usd": 0.0,
+      "notes": "Home Affairs: \"The testable section includes all the information you need to pass the test.\""
     },
     {
+      "resource_type": "practice_exam",
+      "title": "Citizenship practice test",
+      "url": "https://citizenshippracticetest.homeaffairs.gov.au/",
+      "provider": "Department of Home Affairs",
       "is_official": true,
-      "notes": "Free online; official study guide for the Canadian Citizenship Test",
       "price_usd": 0.0,
-      "provider": "Immigration, Refugees and Citizenship Canada",
-      "resource_type": "study_guide",
-      "title": "Discover Canada: The Rights and Responsibilities of Citizenship",
-      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html"
-    },
-    {
-      "is_official": true,
-      "notes": "Official study book; available for purchase; required for Life in the UK Test preparation",
-      "price_usd": null,
-      "provider": "UK Home Office",
-      "resource_type": "study_guide",
-      "title": "Life in the United Kingdom: A Guide for New Residents (3rd edition)",
-      "url": "https://www.gov.uk/life-in-the-uk-test/overview"
+      "notes": "Home Affairs: \"The citizenship practice test is designed to look and feel like the official test. It is a sample test only. The questions will be different on the day of the test.\""
     }
   ],
   "aliases": [
